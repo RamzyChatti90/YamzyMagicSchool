@@ -1,0 +1,228 @@
+/*
+  LA PAGE D'ACCUEIL DE LA YAMZY MAGIC SCHOOL — refaite le 1er déc. 2026 (créateur : « il est boring, nos anim très old, fais quelque chose
+  digne d'une école de magie »). La grande salle : un ciel d'étoiles, des bougies qui flottent, un château sur son lac, un hibou et sa lettre,
+  une baguette qui laisse des étincelles, les six cercles. Tout est écrit ici et dans vitrine.js ; aucune image, aucune police du dehors.
+  Les couleurs : le jaune de la Magic Academy (#f5c542) sur la nuit. Les mouvements s'arrêtent si l'appareil le demande
+  (prefers-reduced-motion) ; sans JavaScript, tout se lit, rien n'est caché.
+  Les cartes, les boutons et les pastilles viennent de trousse.css (les classes .yz-*) ; ici on les habille et on les met en place.
+*/
+
+@font-face { font-family: "Henny Penny"; src: url("../jouer/assets/magic-school/polices/HennyPenny-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../jouer/assets/magic-school/polices/DMSans-Variable.ttf") format("truetype"); font-weight: 100 1000; font-display: swap; }
+
+:root {
+  --vt-feerie: "Henny Penny", "Segoe Script", "Bradley Hand", cursive;
+  --vt-or: #f5c542;
+  --vt-or-clair: #fff0b3;
+  --vt-nuit: #050818;
+  --vt-nuit-2: #0b1030;
+  --vt-parchemin: #f4e4bc;
+  --vt-encre: #3a2a17;
+}
+
+/* ── la page ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── */
+html { background: var(--vt-nuit); overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body { display: block; max-width: none; margin: 0; padding: 0; height: auto; min-height: 100%; position: relative; color: #f3efe2;
+  font-family: "DM Sans", system-ui, sans-serif; text-shadow: none;
+  background: radial-gradient(120% 60% at 50% 0%, #1a1450 0%, var(--vt-nuit-2) 38%, var(--vt-nuit) 75%) fixed; }
+h1, h2, h3, .yz-title, .yz-section-title { font-family: var(--vt-feerie) !important; font-weight: 400 !important; text-transform: none !important; letter-spacing: .01em; }
+img { max-width: 100%; }
+a { color: var(--vt-or-clair); }
+a.yz-btn, a.yz-btn-2 { display: inline-flex; align-items: center; text-decoration: none; }
+code { color: var(--vt-or-clair); }
+
+.vt-passer { position: absolute; left: -999rem; z-index: 100; }
+.vt-passer:focus { position: fixed; left: .75rem; top: .75rem; }
+
+/* le ciel d'étoiles, derrière tout (vitrine.js le dessine) */
+.vt-ciel { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+.vt-ciel canvas, .vt-baguette { display: block; width: 100%; height: 100%; }
+.vt-baguette { position: fixed; inset: 0; z-index: 90; pointer-events: none; }
+body > header, body > nav, body > main, body > footer { position: relative; z-index: 1; }
+
+/* ── la grande salle (l'entrée) ──────────────────────────────────────────────────────────────────────────────────────────────────── */
+.vt-salle { --px: 0; --py: 0; position: relative; isolation: isolate; overflow: hidden; min-height: max(100svh, 50rem); display: grid; place-items: start center;
+  background:
+    radial-gradient(60% 38% at 50% 78%, rgb(245 197 66 / .22), transparent 70%),
+    radial-gradient(90% 70% at 50% 0%, rgb(120 90 220 / .30), transparent 70%),
+    linear-gradient(180deg, rgb(5 8 24 / 0) 0%, rgb(5 8 24 / .0) 60%, rgb(5 8 24 / .65) 100%); }
+.vt-salle-corps { position: relative; z-index: 4; display: grid; justify-items: center; gap: var(--space-s, .75rem); text-align: center; padding: clamp(4rem, 11vh, 7rem) var(--space-m, 1rem) 0; max-inline-size: 60rem; }
+.vt-salle .yz-label { color: var(--vt-or-clair); letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; opacity: 0; animation: vt-monte 1.2s .1s ease-out forwards; }
+.vt-titre { margin: 0; font-size: clamp(2.6rem, 9vw, 6.4rem) !important; line-height: 1.02; padding-block: .1em;
+  background: linear-gradient(100deg, #b8860b 0%, var(--vt-or) 22%, #fff6c8 50%, var(--vt-or) 78%, #b8860b 100%); background-size: 260% 100%;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+  filter: drop-shadow(0 0 22px rgb(245 197 66 / .5)) drop-shadow(0 4px 12px rgb(0 0 0 / .7));
+  opacity: 0; animation: vt-apparait 1.8s .25s cubic-bezier(.2, .8, .2, 1) forwards, vt-eclat 7s 1.5s linear infinite; }
+.vt-chapeau { margin: 0; max-inline-size: 42rem; font-size: clamp(1.05rem, 2.2vw, 1.3rem); line-height: 1.5; color: #efe8d6; text-shadow: 0 2px 12px rgb(0 0 0 / .8); opacity: 0; animation: vt-monte 1.2s .9s ease-out forwards; }
+.vt-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-s, .75rem); margin: var(--space-s, .75rem) 0 0; padding: 0; opacity: 0; animation: vt-monte 1.2s 1.2s ease-out forwards; }
+.vt-pastilles { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: .4rem 0 0; padding: 0; list-style: none; opacity: 0; animation: vt-monte 1.2s 1.5s ease-out forwards; }
+.vt-pastilles .yz-badge { background: rgb(8 12 36 / .72); border: 1px solid rgb(245 197 66 / .35); color: #f3efe2; backdrop-filter: blur(6px); }
+.vt-pastilles .yz-badge-ok { border-color: rgb(110 231 160 / .55); color: #c9f7dc; }
+
+/* le château, son lac et ses reflets */
+.vt-chateau { position: absolute; z-index: 2; inset: auto 0 0; width: 100%; height: clamp(20rem, 52%, 36rem); overflow: visible; pointer-events: none; transform: translate3d(calc(var(--px) * -8px), calc(var(--py) * -3px), 0); transition: transform .4s ease-out; }
+.vt-fenetre { fill: #ffd36b; filter: drop-shadow(0 0 4px #ffb43a); animation: vt-fenetre 4.5s ease-in-out var(--d, 0s) infinite alternate; }
+.vt-drapeau { transform-origin: 0 50%; transform-box: fill-box; animation: vt-drapeau 3s ease-in-out infinite alternate; }
+.vt-eau-trait { animation: vt-eau 7s ease-in-out var(--d, 0s) infinite alternate; }
+.vt-brume { position: absolute; z-index: 3; inset: auto -10% 6% -10%; height: 22%; pointer-events: none; opacity: .55;
+  background: radial-gradient(50% 60% at 20% 60%, rgb(190 200 255 / .30), transparent 70%), radial-gradient(45% 55% at 75% 50%, rgb(190 200 255 / .24), transparent 70%);
+  animation: vt-brume 26s ease-in-out infinite alternate; }
+
+/* les bougies qui flottent (vitrine.js les pose) */
+.vt-bougies { position: absolute; inset: 0 0 30% 0; z-index: 3; pointer-events: none; transform: translate3d(calc(var(--px) * 16px), calc(var(--py) * 8px), 0); transition: transform .5s ease-out; }
+.vt-bougie { position: absolute; left: var(--x); top: var(--y); inline-size: calc(10px * var(--s, 1)); block-size: calc(44px * var(--s, 1)); animation: vt-flotte var(--t, 7s) ease-in-out var(--d, 0s) infinite alternate; opacity: var(--o, 1); filter: blur(var(--f, 0px)); }
+.vt-bougie::before { content: ""; position: absolute; inset: 30% 0 0 0; border-radius: 2px 2px 3px 3px; background: linear-gradient(90deg, #cdbd96, #fff4d6 45%, #cdbd96); box-shadow: 0 0 0 1px rgb(0 0 0 / .15); }
+.vt-bougie i { position: absolute; left: 50%; top: 0; inline-size: 70%; block-size: 34%; translate: -50% 0; border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+  background: radial-gradient(50% 65% at 50% 70%, #fffbe0 0%, #ffd36b 45%, rgb(255 140 40 / .0) 100%); transform-origin: 50% 90%; animation: vt-flamme .35s ease-in-out infinite alternate; }
+.vt-bougie::after { content: ""; position: absolute; left: 50%; top: -30%; inline-size: calc(90px * var(--s, 1)); block-size: calc(90px * var(--s, 1)); translate: -50% 0; border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(255 200 90 / .42), transparent); animation: vt-halo 2.2s ease-in-out infinite alternate; pointer-events: none; }
+
+/* le hibou et sa lettre, qui traversent le ciel */
+.vt-hibou { position: absolute; z-index: 3; top: 16%; left: 0; inline-size: clamp(5.5rem, 11vw, 8.5rem); pointer-events: none; animation: vt-traverse 26s linear 3s infinite; opacity: 0; }
+.vt-hibou .vt-aile { transform-box: fill-box; animation: .42s ease-in-out infinite alternate; }
+.vt-hibou .vt-aile-g { transform-origin: 100% 90%; animation-name: vt-aile-g; }
+.vt-hibou .vt-aile-d { transform-origin: 0% 90%; animation-name: vt-aile-d; }
+
+/* ── le menu ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────── */
+/* 1er déc. 2026 (créateur : « le header s'affiche et se cache quand on approche la souris vers le haut ») : le menu est posé en haut de la fenêtre, il se cache,
+   et il revient dès que la souris s'approche du haut (vitrine.js pose .vt-cache). Sur un écran tactile, il se cache quand on descend et revient quand on remonte.
+   Sans JavaScript il reste là, tout le temps. */
+.vt-sommaire { position: fixed; top: .5rem; left: 50%; z-index: 40; display: flex; flex-wrap: nowrap; gap: .4rem; overflow-x: auto; scrollbar-width: none; inline-size: min(72rem, calc(100% - 1rem)); margin: 0; padding: .4rem .5rem;
+  transform: translate(-50%, 0); transition: transform .45s cubic-bezier(.2, .8, .2, 1), opacity .35s;
+  border-radius: 999px; background: rgb(6 10 30 / .78); border: 1px solid rgb(245 197 66 / .3); backdrop-filter: blur(12px); box-shadow: 0 8px 30px rgb(0 0 0 / .45); }
+.vt-sommaire.vt-cache { transform: translate(-50%, -170%); opacity: 0; pointer-events: none; }
+.vt-appel { position: fixed; top: 0; left: 50%; z-index: 39; inline-size: min(16rem, 40vw); block-size: 6px; translate: -50% 0; border-radius: 0 0 999px 999px; pointer-events: none; opacity: 0; transition: opacity .4s;
+  background: linear-gradient(90deg, transparent, var(--vt-or), transparent); box-shadow: 0 0 18px 2px rgb(245 197 66 / .55); animation: vt-appel 2.4s ease-in-out infinite alternate; }
+html.vt-js .vt-sommaire.vt-cache ~ .vt-appel, html.vt-js .vt-appel.vt-visible { opacity: 1; }
+.vt-sommaire::-webkit-scrollbar { display: none; }
+.vt-sommaire a { flex: none; white-space: nowrap; border-radius: 999px; padding: .4rem .9rem; font-size: .92rem; color: #efe8d6; background: none; border: 0; text-decoration: none; transition: background .25s, color .25s; }
+.vt-sommaire a:hover, .vt-sommaire a:focus-visible { background: rgb(245 197 66 / .18); color: #fff; }
+.vt-sommaire a[aria-current="true"] { background: var(--vt-or); color: #1b1305; }
+
+/* ── la mise en page du reste ────────────────────────────────────────────────────────────────────────────────────────────────── */
+main { display: grid; gap: clamp(2.5rem, 7vw, 5rem); max-inline-size: 72rem; margin: clamp(2rem, 6vw, 4rem) auto 0; padding: 0 var(--space-m, 1rem); }
+main > .yz-section { margin: 0; }
+.vt-pied { max-inline-size: 72rem; margin: 0 auto; text-align: center; padding: clamp(2.5rem, 6vw, 4rem) var(--space-m, 1rem) 3rem; }
+.vt-grille, .vt-galerie, .vt-deux { display: grid; gap: var(--space-m, 1rem); margin: var(--space-m, 1rem) 0; }
+.vt-grille { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.vt-galerie, .vt-deux { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.vt-carte { margin: 0; padding: var(--space-m, 1rem); }
+.vt-carte h3 { margin: 0 0 var(--space-xs, .5rem); font-size: var(--text-l, 1.25rem); line-height: 1.15; color: var(--vt-or-clair); }
+.vt-carte p { margin: 0; }
+.vt-carte ul { margin: 0; padding-left: 1.2rem; display: grid; gap: var(--space-xs, .5rem); }
+.vt-image { margin: 0; }
+.vt-image img { display: block; width: 100%; height: auto; }
+.vt-image figcaption { padding: var(--space-xs, .5rem) var(--space-m, 1rem); }
+.vt-liste { display: grid; gap: var(--space-s, .75rem); padding-left: 1.2rem; margin: 0; }
+.vt-table { overflow-x: auto; margin: var(--space-m, 1rem) 0; }
+.vt-table table { width: 100%; min-width: 44rem; border-collapse: collapse; }
+
+/* les sections et les cartes, habillées en verre de nuit et filet d'or */
+.yz-section { background: linear-gradient(180deg, rgb(14 20 56 / .66), rgb(8 12 36 / .72)); border: 1px solid rgb(245 197 66 / .26); border-radius: 22px; box-shadow: 0 18px 50px rgb(0 0 0 / .4), inset 0 1px 0 rgb(255 240 190 / .08); backdrop-filter: blur(8px); }
+.yz-section-head { border: 0; background: none; }
+.yz-section-title { color: var(--vt-or) !important; font-size: clamp(1.6rem, 4vw, 2.4rem) !important; text-shadow: 0 0 18px rgb(245 197 66 / .35); }
+.yz-num { background: var(--vt-or); color: #1b1305; border-radius: 50%; }
+.yz-card { background: linear-gradient(160deg, rgb(26 32 78 / .72), rgb(10 14 40 / .82)); border: 1px solid rgb(245 197 66 / .22); border-radius: 18px; transition: transform .35s cubic-bezier(.2, .8, .2, 1), border-color .3s, box-shadow .35s; }
+.vt-carte:hover, .vt-image:hover { transform: translateY(-4px); border-color: rgb(245 197 66 / .7); box-shadow: 0 14px 36px rgb(0 0 0 / .45), 0 0 26px rgb(245 197 66 / .16); }
+.vt-image { overflow: hidden; }
+.vt-image img { transition: transform .8s cubic-bezier(.2, .8, .2, 1); }
+.vt-image:hover img { transform: scale(1.04); }
+blockquote { border-left: 3px solid var(--vt-or); background: rgb(245 197 66 / .07); border-radius: 0 14px 14px 0; margin-inline: 0; }
+
+/* les boutons : un doré qui brille, un contour d'or */
+.yz-btn { position: relative; overflow: hidden; background: linear-gradient(180deg, #ffe08a, var(--vt-or) 55%, #d9a21c); color: #1b1305; border: 0; border-radius: 999px; padding: .85rem 1.6rem; font-weight: 700; font-size: 1.05rem;
+  box-shadow: 0 6px 22px rgb(245 197 66 / .35), inset 0 1px 0 rgb(255 255 255 / .6); transition: transform .25s, box-shadow .25s; text-shadow: none; }
+.yz-btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / .65) 50%, transparent 70%); translate: -120% 0; transition: translate .7s; }
+.yz-btn:hover, .yz-btn:focus-visible { transform: translateY(-2px) scale(1.03); box-shadow: 0 10px 30px rgb(245 197 66 / .55), inset 0 1px 0 rgb(255 255 255 / .7); }
+.yz-btn:hover::after, .yz-btn:focus-visible::after { translate: 120% 0; }
+.yz-btn-2 { background: rgb(8 12 36 / .55); color: var(--vt-or-clair); border: 1px solid rgb(245 197 66 / .55); border-radius: 999px; padding: .8rem 1.4rem; transition: background .25s, transform .25s, color .25s; }
+.yz-btn-2:hover, .yz-btn-2:focus-visible { background: rgb(245 197 66 / .18); color: #fff; transform: translateY(-2px); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--vt-or-clair); outline-offset: 3px; }
+
+/* ── la lettre d'admission ───────────────────────────────────────────────────────────────────────────────────────────────────── */
+.vt-lettre-zone { display: grid; justify-items: center; gap: var(--space-s, .75rem); text-align: center; }
+.vt-lettre-zone > h2 { margin: 0; color: var(--vt-or); font-size: clamp(1.6rem, 4vw, 2.4rem); text-shadow: 0 0 18px rgb(245 197 66 / .35); }
+.vt-lettre { position: relative; inline-size: min(100%, 36rem); perspective: 1400px; }
+.vt-sceau { position: relative; z-index: 3; display: grid; justify-items: center; gap: .6rem; margin: 0 auto; padding: 1.2rem 1.6rem; background: none; border: 0; cursor: pointer; color: var(--vt-or-clair); font: 600 1rem/1.2 "DM Sans", system-ui, sans-serif; }
+.vt-cire { position: relative; display: grid; place-items: center; inline-size: 5.4rem; block-size: 5.4rem; border-radius: 52% 48% 55% 45% / 48% 54% 46% 52%;
+  background: radial-gradient(circle at 35% 30%, #ff7a6b 0%, #c0261d 45%, #6d0f0b 100%); box-shadow: 0 10px 24px rgb(0 0 0 / .55), inset 0 -6px 12px rgb(0 0 0 / .35), inset 0 4px 8px rgb(255 190 170 / .45);
+  font: 400 2.6rem/1 var(--vt-feerie); color: #ffd9a0; text-shadow: 0 1px 0 rgb(0 0 0 / .5); animation: vt-sceau 2.6s ease-in-out infinite; }
+.vt-cire::before { content: ""; position: absolute; inset: .55rem; border-radius: inherit; border: 2px solid rgb(255 217 160 / .5); }
+.vt-cire b { font-weight: 400; }
+.vt-sceau:hover .vt-cire, .vt-sceau:focus-visible .vt-cire { transform: scale(1.08) rotate(-4deg); }
+.vt-papier { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 1.1s cubic-bezier(.2, .8, .2, 1); margin-top: -2.6rem; }
+.vt-papier > div { overflow: hidden; min-block-size: 0; }
+.vt-papier-int { padding: 3.6rem clamp(1.2rem, 5vw, 2.6rem) 2rem; border-radius: 6px 6px 14px 14px; color: var(--vt-encre); text-align: left; font: 400 clamp(1rem, 2.2vw, 1.15rem)/1.65 Georgia, "Times New Roman", serif;
+  background: radial-gradient(120% 80% at 50% 0%, #fff4d0, var(--vt-parchemin) 60%, #e3cc98); box-shadow: 0 20px 50px rgb(0 0 0 / .55), inset 0 0 40px rgb(120 80 20 / .25);
+  transform-origin: 50% 0; transform: rotateX(-70deg); opacity: 0; transition: transform 1.1s cubic-bezier(.2, .8, .2, 1) .15s, opacity .8s .15s; }
+.vt-papier-int p { margin: 0 0 .8rem; }
+.vt-papier-int .vt-signature { font-family: var(--vt-feerie); font-size: 1.5rem; color: #7a2a1a; text-align: right; margin: 1rem 0 1.2rem; }
+.vt-papier-int .yz-btn { display: inline-flex; }
+.vt-lettre.vt-ouverte .vt-papier { grid-template-rows: 1fr; }
+.vt-lettre.vt-ouverte .vt-papier-int { transform: none; opacity: 1; }
+.vt-lettre.vt-ouverte .vt-sceau { pointer-events: none; }
+.vt-lettre.vt-ouverte .vt-cire { animation: vt-casse .9s ease-in forwards; }
+.vt-lettre.vt-ouverte .vt-sceau-aide { opacity: 0; transition: opacity .3s; }
+html:not(.vt-js) .vt-papier { grid-template-rows: 1fr; }
+html:not(.vt-js) .vt-papier-int { transform: none; opacity: 1; }
+html:not(.vt-js) .vt-sceau { display: none; }
+html:not(.vt-js) .vt-papier { margin-top: 0; }
+html:not(.vt-js) .vt-papier-int { padding-top: 2rem; }
+
+/* ── les six cercles ─────────────────────────────────────────────────────────────────────────────────────────────────────────── */
+.vt-cercles-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: var(--space-m, 1rem); margin: var(--space-m, 1rem) 0; perspective: 1200px; }
+.vt-cercle { --c: var(--vt-or); --rx: 0deg; --ry: 0deg; --mx: 50%; --my: 0%; position: relative; display: grid; gap: .5rem; align-content: start; padding: 1.4rem 1.3rem 1.3rem; border-radius: 20px; overflow: hidden;
+  background: radial-gradient(120% 90% at var(--mx) var(--my), color-mix(in srgb, var(--c) 26%, transparent), transparent 60%), linear-gradient(165deg, rgb(24 30 74 / .86), rgb(8 12 36 / .92));
+  border: 1px solid color-mix(in srgb, var(--c) 55%, transparent); box-shadow: 0 12px 34px rgb(0 0 0 / .42);
+  transform: rotateX(var(--rx)) rotateY(var(--ry)); transform-style: preserve-3d; transition: transform .25s ease-out, box-shadow .3s; }
+.vt-cercle:hover { box-shadow: 0 18px 44px rgb(0 0 0 / .5), 0 0 34px color-mix(in srgb, var(--c) 40%, transparent); }
+.vt-cercle h3 { margin: 0; font-size: 1.5rem; color: var(--c); line-height: 1.1; }
+.vt-cercle .vt-prof { margin: 0; font-size: .9rem; letter-spacing: .06em; text-transform: uppercase; color: #cfc8b4; }
+.vt-cercle ul { margin: .4rem 0 0; padding: 0; list-style: none; display: grid; gap: .2rem; font-size: .95rem; color: #ece6d4; }
+.vt-cercle li::before { content: "✦"; color: var(--c); margin-right: .5rem; font-size: .8em; }
+.vt-blason { inline-size: 4.2rem; block-size: 4.2rem; margin-bottom: .2rem; filter: drop-shadow(0 0 12px color-mix(in srgb, var(--c) 70%, transparent)); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.vt-blason * { fill: none; stroke: var(--c); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.vt-blason .vt-plein { fill: color-mix(in srgb, var(--c) 30%, transparent); }
+.vt-cercle:hover .vt-blason { transform: scale(1.12) rotate(-6deg); }
+.vt-note { text-align: center; color: #cfc8b4; margin: 0; }
+
+/* ── l'apparition au défilement (seulement si JavaScript tourne : sans lui, tout est déjà là) ─────────────────────────────────────── */
+html.vt-js .vt-revele { opacity: 0; transform: translateY(28px); transition: opacity .9s ease-out calc(var(--i, 0) * 70ms), transform .9s cubic-bezier(.2, .8, .2, 1) calc(var(--i, 0) * 70ms); }
+html.vt-js .vt-revele.vt-vu { opacity: 1; transform: none; }
+html.vt-js .vt-revele.vt-vu.vt-carte:hover, html.vt-js .vt-revele.vt-vu.vt-image:hover { transform: translateY(-4px); }
+
+/* la version du site (1er déc. 2026) : discrète, dorée, sous les pastilles et dans le pied */
+.vt-version { margin: .6rem 0 0; font-size: .85rem; letter-spacing: .08em; color: var(--vt-or-clair); opacity: 0; text-shadow: 0 1px 8px #000; animation: vt-monte 1.2s 1.8s ease-out forwards; }
+.vt-version-pied { margin: 0 0 .4rem; font-size: .85rem; letter-spacing: .06em; color: var(--vt-or-clair); }
+
+/* ── les mouvements ──────────────────────────────────────────────────────────────────────────────────────────────────────────── */
+@keyframes vt-appel { from { opacity: .35; } to { opacity: 1; } }
+@keyframes vt-apparait { from { opacity: 0; transform: translateY(26px) scale(.94); letter-spacing: .14em; filter: blur(10px) drop-shadow(0 0 0 transparent); } to { opacity: 1; transform: none; letter-spacing: .01em; } }
+@keyframes vt-monte { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes vt-eclat { to { background-position: -260% 0; } }
+@keyframes vt-flotte { from { transform: translate3d(0, -8px, 0) rotate(-2deg); } to { transform: translate3d(5px, 10px, 0) rotate(2deg); } }
+@keyframes vt-flamme { from { transform: scale(1, .92) rotate(-3deg); } to { transform: scale(.92, 1.08) rotate(3deg); } }
+@keyframes vt-halo { from { opacity: .65; transform: scale(.92); } to { opacity: 1; transform: scale(1.06); } }
+@keyframes vt-fenetre { 0%, 70% { opacity: 1; } 85% { opacity: .55; } 100% { opacity: .9; } }
+@keyframes vt-drapeau { from { transform: skewY(-8deg) scaleX(.9); } to { transform: skewY(8deg) scaleX(1.06); } }
+@keyframes vt-eau { from { transform: translateX(-14px); opacity: .25; } to { transform: translateX(14px); opacity: .6; } }
+@keyframes vt-brume { from { transform: translateX(-4%); } to { transform: translateX(4%); } }
+@keyframes vt-traverse { 0% { transform: translate3d(-22vw, 6vh, 0); opacity: 0; } 4% { opacity: 1; } 46% { transform: translate3d(46vw, -4vh, 0); } 96% { opacity: 1; } 100% { transform: translate3d(118vw, -12vh, 0); opacity: 0; } }
+@keyframes vt-aile-g { from { transform: rotate(20deg); } to { transform: rotate(-18deg) scaleY(.8); } }
+@keyframes vt-aile-d { from { transform: rotate(-20deg); } to { transform: rotate(18deg) scaleY(.8); } }
+@keyframes vt-sceau { 0%, 100% { box-shadow: 0 10px 24px rgb(0 0 0 / .55), 0 0 0 0 rgb(255 120 90 / .55), inset 0 -6px 12px rgb(0 0 0 / .35), inset 0 4px 8px rgb(255 190 170 / .45); } 50% { box-shadow: 0 10px 24px rgb(0 0 0 / .55), 0 0 30px 8px rgb(255 120 90 / .35), inset 0 -6px 12px rgb(0 0 0 / .35), inset 0 4px 8px rgb(255 190 170 / .45); } }
+@keyframes vt-casse { 0% { transform: scale(1); } 30% { transform: scale(1.18) rotate(-6deg); } 100% { transform: scale(.2) rotate(40deg) translateY(20px); opacity: 0; } }
+
+@media (max-width: 52rem) {
+  .vt-salle { min-height: 100svh; }
+  .vt-salle-corps { padding-bottom: 62vw; }   /* la place du château, sous le texte */
+  .vt-chateau { inset-inline: -55% auto; width: 210%; height: auto; aspect-ratio: 2 / 1; }
+  .vt-bougies { inset-block-end: 40%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
+  .vt-salle .yz-label, .vt-titre, .vt-chapeau, .vt-actions, .vt-pastilles { opacity: 1; }
+  .vt-hibou, .vt-baguette { display: none; }
+  html.vt-js .vt-revele { opacity: 1; transform: none; }
+}

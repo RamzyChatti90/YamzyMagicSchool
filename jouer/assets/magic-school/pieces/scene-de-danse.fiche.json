@@ -1,0 +1,1 @@
+{"cle": "scene-de-danse", "glb": "scene-de-danse.glb", "ancre": [234.9, 0.08, -233.4], "cap_deg": 45, "echelle": 1, "obstacles": [{"rond": [0, 0, 4.7]}], "sols": [], "lieux": {"danse": {"point": [0, 0, 6.2]}, "danse_vue": {"point": [0, 1.6, 0], "exact": true}}}

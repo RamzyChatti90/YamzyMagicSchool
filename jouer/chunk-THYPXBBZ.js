@@ -1,0 +1,1 @@
+function n(e){let t=String(e||"");return/^deco_[a-z0-9_]*livres(_poses|_cuir_[a-z0-9]+)?(_\d{3})?$/.test(t)&&!/grimoire/.test(t)}var o=12;function i(e,t){return e+"#"+Math.max(0,Math.floor(t/o))}function c(e){let t=2166136261;for(let r=0;r<e.length;r++)t^=e.charCodeAt(r),t=Math.imul(t,16777619)>>>0;return t>>>0}export{n as a,o as b,i as c,c as d};

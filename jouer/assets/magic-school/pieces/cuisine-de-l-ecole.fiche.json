@@ -1,0 +1,81 @@
+{
+ "cle": "cuisine-de-l-ecole",
+ "glb": "cuisine.glb",
+ "dossier": "cuisine",
+ "ancre": [
+  -265.05,
+  0.04,
+  41.65
+ ],
+ "cap_deg": 180,
+ "echelle": 1,
+ "obstacles": [
+  {
+   "carre": [
+    -3.9,
+    -1.3,
+    3.9,
+    1.3
+   ]
+  },
+  {
+   "carre": [
+    -7.4,
+    -5.5,
+    7.4,
+    -3.0
+   ]
+  },
+  {
+   "carre": [
+    -8.0,
+    -5.5,
+    -5.0,
+    5.3
+   ]
+  },
+  {
+   "carre": [
+    5.0,
+    -5.5,
+    8.0,
+    5.3
+   ]
+  }
+ ],
+ "sols": [],
+ "lieux": {},
+ "cacher": [
+  "pomme",
+  "banane",
+  "fraise",
+  "citron",
+  "moitie",
+  "morceau",
+  "coupe",
+  "gobelet",
+  "gobelet_jus",
+  "boule",
+  "pain",
+  "biscuit",
+  "biscuit_cuit",
+  "beurre_de",
+  "moule",
+  "fromage",
+  "pot_verre",
+  "pot_yaourt",
+  "etiquette",
+  "cube_glace",
+  "boule_glace",
+  "eau",
+  "crepe",
+  "caille_tas",
+  "bol_farine",
+  "bol_pate",
+  "epluchures",
+  "pichet_jus",
+  "verre_lait",
+  "casserole_lait",
+  "thermo_rouge"
+ ]
+}

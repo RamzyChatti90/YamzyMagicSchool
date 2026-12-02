@@ -1,0 +1,1 @@
+{"cle": "livre-electricite", "glb": "livre-electricite.glb", "ancre": [173.4, 1.95, 59.05], "cap_deg": 0, "echelle": 1, "obstacles": [{"rond": [0, 0, 1.2]}], "sols": [], "lieux": {"livre_electricite": {"point": [0, 0, 3.4]}, "livre_electricite_vue": {"point": [0, 2, -0.2], "exact": true}}}

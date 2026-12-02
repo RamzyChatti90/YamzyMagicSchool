@@ -1,0 +1,1 @@
+{"cle": "cage-du-hamster", "glb": "cage-du-hamster.glb", "ancre": [-95, 0.2, -157.8], "cap_deg": 180, "echelle": 1, "obstacles": [{"carre": [-2.6, -1.6, 2.6, 1.6]}], "sols": [], "lieux": {"hamster": {"point": [0, 0, 4.0]}, "hamster_vue": {"point": [0, 2, 0], "exact": true}}}

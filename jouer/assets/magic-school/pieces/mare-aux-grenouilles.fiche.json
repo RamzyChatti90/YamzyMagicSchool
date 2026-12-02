@@ -1,0 +1,1 @@
+{"cle": "mare-aux-grenouilles", "glb": "mare-aux-grenouilles.glb", "ancre": [764, -90, 774], "cap_deg": -134, "echelle": 1, "relie": true, "obstacles": [], "sols": [[0, 0, 3.9, 1.1], [0, -4.5, 3.6, 1.1], [0, -8, 2.8, 1.1]], "lieux": {"mare": {"point": [0, 1.1, 0.4]}, "mare_vue": {"point": [0, 0.5, 9.2], "exact": true}}}

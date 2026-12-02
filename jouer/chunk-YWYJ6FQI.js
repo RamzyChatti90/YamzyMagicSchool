@@ -1,0 +1,1 @@
+var e={tableau:"deco_salle_globale_tableau_plan",professeur:"ancre_salle_globale_professeur",eleves:"ancre_salle_globale_eleves",regard:"ancre_salle_globale_regard",arrivee:"ancre_salle_globale_arrivee"},_={x:-43.14,z:-71},l={x:-34.7,z:-71},a=16;export{e as a,_ as b,l as c,a as d};

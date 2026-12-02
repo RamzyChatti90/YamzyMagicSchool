@@ -1,0 +1,1 @@
+var l="#f4e9d4",i="#3b2a1e";var o='"Brother Signature", "Henny Penny", cursive';function u(e,n){let r=Math.round(e*n),t=Math.round(e*.062);return{largeur:e,hauteur:r,marge:Math.round(e*.12),haut:Math.round(e*.13),interligne:t,tailleTexte:Math.round(t*.62),tailleJour:Math.round(t*.92)}}export{l as a,i as b,o as c,u as d};

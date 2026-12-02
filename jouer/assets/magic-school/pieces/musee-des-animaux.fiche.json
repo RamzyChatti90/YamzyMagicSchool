@@ -1,0 +1,1 @@
+{"cle": "musee-des-animaux", "glb": "musee-des-animaux.glb", "ancre": [-173.4, 0, 33.55], "cap_deg": 0, "echelle": 1, "obstacles": [{"carre": [-23, -18.5, -17.5, 18.5]}, {"carre": [17.5, -18.5, 23, 18.5]}, {"rond": [0, 0, 4.7]}], "sols": [], "lieux": {"musee_animaux": {"point": [0, 0, 14]}, "musee_animaux_vue": {"point": [0, 3.2, 0], "exact": true}}}

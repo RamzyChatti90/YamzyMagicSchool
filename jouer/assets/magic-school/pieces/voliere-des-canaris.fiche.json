@@ -1,0 +1,1 @@
+{"cle": "voliere-des-canaris", "glb": "voliere-des-canaris.glb", "ancre": [-106.0, 0.2, -170], "cap_deg": 90, "echelle": 1.2, "obstacles": [{"rond": [0, 0, 2.4]}], "sols": [], "lieux": {"canaris": {"point": [0, 0, 4.8]}, "canaris_vue": {"point": [0, 2.8, 0], "exact": true}}}

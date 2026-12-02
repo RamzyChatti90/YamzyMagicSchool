@@ -1,0 +1,39 @@
+{
+ "cle": "porte-des-marques",
+ "glb": "porte-des-marques.glb",
+ "ancre": [
+  -85.66,
+  0,
+  -47.46
+ ],
+ "cap_deg": 70,
+ "echelle": 1,
+ "obstacles": [
+  {
+   "carre": [
+    -4.2,
+    -2.5,
+    3.2,
+    2.6
+   ]
+  }
+ ],
+ "sols": [],
+ "lieux": {
+  "porte_marques": {
+   "point": [
+    0,
+    0,
+    6
+   ]
+  },
+  "porte_marques_vue": {
+   "point": [
+    0,
+    3,
+    0
+   ],
+   "exact": true
+  }
+ }
+}

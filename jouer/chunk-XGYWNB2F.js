@@ -1,0 +1,1 @@
+var c={ouvert:!1,cours:1,libre:1},u=[.5,1,1.5,2],s=5;function n(r){let o=r&&typeof r=="object"?r:{},e=o.cours,t=o.libre;return{ouvert:o.ouvert===!0,cours:Number.isInteger(e)&&e>=0&&e<=s?e:1,libre:u.includes(t)?t:1}}export{c as a,u as b,n as c};

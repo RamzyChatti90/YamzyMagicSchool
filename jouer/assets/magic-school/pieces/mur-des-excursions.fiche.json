@@ -1,0 +1,1 @@
+{"cle": "mur-des-excursions", "glb": "mur-des-excursions.glb", "ancre": [231.1, 0.0, -10.54], "cap_deg": 0, "echelle": 1, "obstacles": [{"carre": [-20.3, 0.0, 20.3, 1.4]}], "sols": [[0.0, 8.5, 4.5, 0.0]], "lieux": {"mes_excursions": {"point": [0.0, 0, 9.0]}, "mes_excursions_vue": {"point": [0.0, 6.0, 0.5], "exact": true}}}

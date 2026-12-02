@@ -1,0 +1,1 @@
+{"cle": "musee-de-l-astronomie", "glb": "musee-de-l-astronomie.glb", "ancre": [-165.0, 0, -162.0], "cap_deg": 0, "echelle": 1, "obstacles": [{"rond": [0, 0, 4.7]}], "sols": [], "lieux": {"musee_astronomie": {"point": [11.5, 0, 0]}, "musee_astronomie_vue": {"point": [0, 3.2, 0], "exact": true}}}

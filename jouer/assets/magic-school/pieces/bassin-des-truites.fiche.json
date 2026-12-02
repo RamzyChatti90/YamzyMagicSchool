@@ -1,0 +1,1 @@
+{"cle": "bassin-des-truites", "glb": "bassin-des-truites.glb", "ancre": [745.5, -90, 790.5], "cap_deg": -134, "echelle": 1, "relie": true, "obstacles": [], "sols": [[0, 0, 3.3, 1.1], [0, -4.5, 3.2, 1.1], [0, -8, 2.8, 1.1]], "lieux": {"truites": {"point": [0, 1.1, 0.6]}, "truites_vue": {"point": [0, 0.5, 9], "exact": true}}}
