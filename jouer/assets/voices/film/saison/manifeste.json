@@ -1,0 +1,3592 @@
+{
+  "version": 1,
+  "film": "saison",
+  "genere_le": "2026-11-19T09:04:37.786Z",
+  "entrees": {
+    "25069589": {
+      "url": "assets/voices/film/saison/fr/25069589.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Un par un. On ne crie pas sur une pierre : on lui demande une seule chose, et on la demande bien. Fusée, à toi.",
+      "sources": [
+        "film.saison.131",
+        "film.saison.190",
+        "film.saison.205"
+      ],
+      "duree_s": 7.78,
+      "octets": 312467,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "83205323": {
+      "url": "assets/voices/film/saison/fr/83205323.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Non. Je surveille mon investissement. Si vous vous faites prendre, je perds deux clients.",
+      "sources": [
+        "film.saison.263"
+      ],
+      "duree_s": 5.98,
+      "octets": 240369,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "00a756e8": {
+      "url": "assets/voices/film/saison/fr/00a756e8.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Il y avait autre chose, sous les marques. Il a écrit une phrase, et cette fois il n'a pas mis son bras. Si je ne suis plus là. Et puis il a froissé.",
+      "sources": [
+        "film.saison.279"
+      ],
+      "duree_s": 10.68,
+      "octets": 428451,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "00be3405": {
+      "url": "assets/voices/film/saison/fr/00be3405.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Trois mille bêtes la première fois, un bol de lait aujourd'hui. Ils progressent. C'est agaçant, c'est merveilleux, c'est agaçant.",
+      "sources": [
+        "film.saison.282"
+      ],
+      "duree_s": 7.39,
+      "octets": 296794,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "0175b12e": {
+      "url": "assets/voices/film/saison/fr/0175b12e.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "On leur fera des cours.",
+      "sources": [
+        "film.saison.352"
+      ],
+      "duree_s": 1.54,
+      "octets": 62737,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "01ec8542": {
+      "url": "assets/voices/film/saison/fr/01ec8542.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Passionnant.",
+      "sources": [
+        "film.saison.270"
+      ],
+      "duree_s": 1.33,
+      "octets": 54377,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "02251dcc": {
+      "url": "assets/voices/film/saison/fr/02251dcc.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Une pièce la lettre. Deux si elle est triste, c'est plus lourd.",
+      "sources": [
+        "film.saison.55",
+        "film.saison.77",
+        "film.saison.85"
+      ],
+      "duree_s": 4.05,
+      "octets": 163047,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "042db2ee": {
+      "url": "assets/voices/film/saison/fr/042db2ee.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Jamais ?",
+      "sources": [
+        "film.saison.122",
+        "film.saison.181",
+        "film.saison.196"
+      ],
+      "duree_s": 0.94,
+      "octets": 38704,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "059cf265": {
+      "url": "assets/voices/film/saison/fr/059cf265.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Le premier sceau s'appelle la lumière. J'ai dessiné des miroirs le premier jour. Avant de savoir qu'il y avait des sceaux.",
+      "sources": [
+        "film.saison.337",
+        "film.saison.338"
+      ],
+      "duree_s": 6.95,
+      "octets": 279030,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "060ba6db": {
+      "url": "assets/voices/film/saison/fr/060ba6db.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "Pour sa petite bête, il suffit d'un bol de lait. Elles boivent, elles se serrent, il n'en reste qu'une, et elle s'endort.",
+      "sources": [
+        "film.saison.297"
+      ],
+      "duree_s": 6.3,
+      "octets": 252908,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "06c99a32": {
+      "url": "assets/voices/film/saison/fr/06c99a32.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "Je l'ai dit : on ne nourrit pas ce qui brille dans l'eau. Ça prend l'habitude, et après ça réclame des réponses.",
+      "sources": [
+        "film.saison.33",
+        "film.saison.55",
+        "film.saison.59"
+      ],
+      "duree_s": 5.88,
+      "octets": 236190,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "0706d7de": {
+      "url": "assets/voices/film/saison/fr/0706d7de.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "C'est sur le plan, à la page deux. C'est ici qu'on a le droit d'essayer ses sorts : au-dessus de l'eau, on ne casse rien.",
+      "sources": [
+        "film.saison.147",
+        "film.saison.160",
+        "film.saison.88"
+      ],
+      "duree_s": 7.34,
+      "octets": 294704,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "080b4e63": {
+      "url": "assets/voices/film/saison/fr/080b4e63.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Seul ?",
+      "sources": [
+        "film.saison.232"
+      ],
+      "duree_s": 1.04,
+      "octets": 42884,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "08164437": {
+      "url": "assets/voices/film/saison/fr/08164437.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Dix. Je vous ai comptés deux fois. Venez me voir, un jour d'orage : je vous montrerai comment on fait un professeur.",
+      "sources": [
+        "film.saison.107",
+        "film.saison.117"
+      ],
+      "duree_s": 6.24,
+      "octets": 250818,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "0833bfce": {
+      "url": "assets/voices/film/saison/fr/0833bfce.mp3",
+      "agent": "ELEVE_05",
+      "voix": "tc_69e0462f3e5413d26878521e",
+      "langue": "fr",
+      "texte": "Waouh ! C'est géant !",
+      "sources": [
+        "film.saison.70"
+      ],
+      "duree_s": 2.38,
+      "octets": 96173,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "0a0b6bbf": {
+      "url": "assets/voices/film/saison/fr/0a0b6bbf.mp3",
+      "agent": "SENTINEL",
+      "voix": "tc_6271b9639382aa2d68e2d5c1",
+      "langue": "fr",
+      "texte": "Le créateur. Tout, ici.",
+      "sources": [
+        "film.saison.231"
+      ],
+      "duree_s": 2.09,
+      "octets": 84679,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "0b0afeb5": {
+      "url": "assets/voices/film/saison/fr/0b0afeb5.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Dix secondes ?",
+      "sources": [
+        "film.saison.151",
+        "film.saison.210",
+        "film.saison.225"
+      ],
+      "duree_s": 1.59,
+      "octets": 64826,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "0ebec076": {
+      "url": "assets/voices/film/saison/fr/0ebec076.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Tu dors ?",
+      "sources": [
+        "film.saison.137",
+        "film.saison.150",
+        "film.saison.78"
+      ],
+      "duree_s": 0.89,
+      "octets": 36614,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "102c887f": {
+      "url": "assets/voices/film/saison/fr/102c887f.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Et le petit ? Il a trouvé le registre, avec le corbeau. Tiens, le corbeau s'attache, maintenant.",
+      "sources": [
+        "film.saison.283"
+      ],
+      "duree_s": 5.88,
+      "octets": 236190,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "10a9ec53": {
+      "url": "assets/voices/film/saison/fr/10a9ec53.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Je ne sais pas. Je crois que quelque chose m'a répondu.",
+      "sources": [
+        "film.saison.158",
+        "film.saison.171",
+        "film.saison.99"
+      ],
+      "duree_s": 2.95,
+      "octets": 119161,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "112f72a1": {
+      "url": "assets/voices/film/saison/fr/112f72a1.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Une semaine. On a fouillé une semaine pour rien, et on a gagné une semaine de rangement.",
+      "sources": [
+        "film.saison.315"
+      ],
+      "duree_s": 4.94,
+      "octets": 198573,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "11d21552": {
+      "url": "assets/voices/film/saison/fr/11d21552.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Pierres chaudes !",
+      "sources": [
+        "film.saison.132",
+        "film.saison.191",
+        "film.saison.206"
+      ],
+      "duree_s": 1.23,
+      "octets": 50198,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "1215e819": {
+      "url": "assets/voices/film/saison/fr/1215e819.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Il y avait quelque chose, ici.",
+      "sources": [
+        "film.saison.285"
+      ],
+      "duree_s": 2.14,
+      "octets": 86769,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "128b61d1": {
+      "url": "assets/voices/film/saison/fr/128b61d1.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "C'est un poste de travail. On y écrit des sorts. C'est dans le règlement, à la page neuf.",
+      "sources": [
+        "film.saison.128",
+        "film.saison.140",
+        "film.saison.73"
+      ],
+      "duree_s": 5.54,
+      "octets": 222606,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "13a773f9": {
+      "url": "assets/voices/film/saison/fr/13a773f9.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Il fait ça souvent ?",
+      "sources": [
+        "film.saison.295"
+      ],
+      "duree_s": 1.33,
+      "octets": 54377,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "141e8e5e": {
+      "url": "assets/voices/film/saison/fr/141e8e5e.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Debout. On descend au laboratoire.",
+      "sources": [
+        "film.saison.126",
+        "film.saison.185",
+        "film.saison.200"
+      ],
+      "duree_s": 2.59,
+      "octets": 104532,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "14cfaa3e": {
+      "url": "assets/voices/film/saison/fr/14cfaa3e.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Alors il ne faut pas le protéger.",
+      "sources": [
+        "film.saison.448"
+      ],
+      "duree_s": 2.9,
+      "octets": 117071,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "16aba10f": {
+      "url": "assets/voices/film/saison/fr/16aba10f.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "J'ai une pièce et un caramel. Le caramel est collé à un bouton. C'est un lot.",
+      "sources": [
+        "film.saison.260"
+      ],
+      "duree_s": 4.05,
+      "octets": 163047,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "1843e68e": {
+      "url": "assets/voices/film/saison/fr/1843e68e.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Je n'ai pas d'idées. J'ai des tarifs.",
+      "sources": [
+        "film.saison.308",
+        "film.saison.309"
+      ],
+      "duree_s": 2.8,
+      "octets": 112892,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "18607f11": {
+      "url": "assets/voices/film/saison/fr/18607f11.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "C'était lui, la fenêtre verte, sur la falaise ?",
+      "sources": [
+        "film.saison.112",
+        "film.saison.122"
+      ],
+      "duree_s": 3.29,
+      "octets": 132745,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "19b2bcee": {
+      "url": "assets/voices/film/saison/fr/19b2bcee.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Et un laboratoire au-dessous, avec un établi. Je veux un établi qui dure plus longtemps que nous.",
+      "sources": [
+        "film.saison.347"
+      ],
+      "duree_s": 4.28,
+      "octets": 172451,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "1b502af3": {
+      "url": "assets/voices/film/saison/fr/1b502af3.mp3",
+      "agent": "ELEVE_02",
+      "voix": "tc_632a759503f3cb7b9c8a717b",
+      "langue": "fr",
+      "texte": "Tu parles toujours comme ça ?",
+      "sources": [
+        "film.saison.111",
+        "film.saison.170",
+        "film.saison.185"
+      ],
+      "duree_s": 1.88,
+      "octets": 76320,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "1c6ace06": {
+      "url": "assets/voices/film/saison/fr/1c6ace06.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "Qu'est-ce que tu as dit ?",
+      "sources": [
+        "film.saison.301"
+      ],
+      "duree_s": 1.49,
+      "octets": 60647,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "1de001f1": {
+      "url": "assets/voices/film/saison/fr/1de001f1.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Ce matin, quand j'ai touché l'établi, je n'étais plus là. J'ai vu le créateur, jeune, à son bureau, devant ses pages. Il a levé la tête vers quelqu'un, et ce n'était pas moi. J'ai vu par les yeux d'un autre.",
+      "sources": [
+        "film.saison.236"
+      ],
+      "duree_s": 13.04,
+      "octets": 522492,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "2085f031": {
+      "url": "assets/voices/film/saison/fr/2085f031.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Dix secondes pour traverser une pièce. Tu es prudent même avec tes pieds. Reviens t'asseoir.",
+      "sources": [
+        "film.saison.150",
+        "film.saison.209",
+        "film.saison.224"
+      ],
+      "duree_s": 4.94,
+      "octets": 198573,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "208e5e7c": {
+      "url": "assets/voices/film/saison/fr/208e5e7c.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Forge. Je forge. Vous forgerez.",
+      "sources": [
+        "film.saison.86",
+        "film.saison.96"
+      ],
+      "duree_s": 3.03,
+      "octets": 122296,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "20b0748b": {
+      "url": "assets/voices/film/saison/fr/20b0748b.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Tu as lu jusqu'à la page neuf ?",
+      "sources": [
+        "film.saison.129",
+        "film.saison.141",
+        "film.saison.74"
+      ],
+      "duree_s": 1.78,
+      "octets": 72141,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "210458b1": {
+      "url": "assets/voices/film/saison/fr/210458b1.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "On y est ! Tu as vu ? Il y a un château, un vrai, avec des tours !",
+      "sources": [
+        "film.saison.17",
+        "film.saison.39"
+      ],
+      "duree_s": 3.94,
+      "octets": 158867,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "21149e4d": {
+      "url": "assets/voices/film/saison/fr/21149e4d.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Parce que c'est ce que je fais. Je me lève, il y a la foudre, et puis je vous attaque, avec soin, jamais trop. Je ne sais pas pourquoi jamais trop : je sens que ce serait mal élevé.",
+      "sources": [
+        "film.saison.528"
+      ],
+      "duree_s": 10.45,
+      "octets": 419047,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "2302f155": {
+      "url": "assets/voices/film/saison/fr/2302f155.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "On a un corbeau !",
+      "sources": [
+        "film.saison.265"
+      ],
+      "duree_s": 1.28,
+      "octets": 52288,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "237980b7": {
+      "url": "assets/voices/film/saison/fr/237980b7.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Je lis d'abord.",
+      "sources": [
+        "film.saison.123",
+        "film.saison.182",
+        "film.saison.197"
+      ],
+      "duree_s": 1.59,
+      "octets": 64826,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "23f3af5c": {
+      "url": "assets/voices/film/saison/fr/23f3af5c.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Tu es l'un des dix de la première promo. Descends à la gare, suis la lanterne du gardien, et ne lève jamais les yeux vers la falaise.",
+      "sources": [
+        "film.saison.10",
+        "film.saison.32"
+      ],
+      "duree_s": 7.5,
+      "octets": 300973,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "295dea65": {
+      "url": "assets/voices/film/saison/fr/295dea65.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Ah, si. Je suis l'ennemi de votre école, c'est très important. Je ne sais plus pourquoi, mais si je cessais de l'être, il arriverait quelque chose de grave : vous n'apprendriez plus rien. Tiens, d'où est-ce que je sors ça ?",
+      "sources": [
+        "film.saison.539"
+      ],
+      "duree_s": 15.15,
+      "octets": 607128,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "2b409a40": {
+      "url": "assets/voices/film/saison/fr/2b409a40.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Tant pis ! Volteron, qu'est-ce qu'on leur envoie le mois prochain ?",
+      "sources": [
+        "film.saison.287"
+      ],
+      "duree_s": 2.85,
+      "octets": 114981,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "2b883222": {
+      "url": "assets/voices/film/saison/fr/2b883222.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Non. Ce sont quatre attaques, et à côté de chacune, ce que l'école a appris. Et la dernière ligne dit : quatre sceaux, un par leçon. Ce qu'il a oublié est derrière.",
+      "sources": [
+        "film.saison.328"
+      ],
+      "duree_s": 11.89,
+      "octets": 476516,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "2dee1d92": {
+      "url": "assets/voices/film/saison/fr/2dee1d92.mp3",
+      "agent": "SENTINEL",
+      "voix": "tc_6271b9639382aa2d68e2d5c1",
+      "langue": "fr",
+      "texte": "Sentinel. Je relis tout : vos sorts, vos devoirs, vos excuses. Ça sent toujours quelque chose, et je vous dirai quoi.",
+      "sources": [
+        "film.saison.100",
+        "film.saison.90"
+      ],
+      "duree_s": 7.18,
+      "octets": 288435,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "2e927ac8": {
+      "url": "assets/voices/film/saison/fr/2e927ac8.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Douze. J'ai compté douze. Tu n'étais pas là.",
+      "sources": [
+        "film.saison.276"
+      ],
+      "duree_s": 2.85,
+      "octets": 114981,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "307e9cea": {
+      "url": "assets/voices/film/saison/fr/307e9cea.mp3",
+      "agent": "ELEVE_01",
+      "voix": "tc_603fa0459441d42bc362eadf",
+      "langue": "fr",
+      "texte": "Waouh. Vous avez vu la taille de ce train ?",
+      "sources": [
+        "film.saison.44"
+      ],
+      "duree_s": 2.69,
+      "octets": 108712,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "308a73e1": {
+      "url": "assets/voices/film/saison/fr/308a73e1.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Pourquoi est-ce que cela me fait plaisir ?",
+      "sources": [
+        "film.saison.192"
+      ],
+      "duree_s": 3.29,
+      "octets": 132745,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "310a7168": {
+      "url": "assets/voices/film/saison/fr/310a7168.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "C'est toi qui as fait ça ?",
+      "sources": [
+        "film.saison.157",
+        "film.saison.170",
+        "film.saison.98"
+      ],
+      "duree_s": 1.54,
+      "octets": 62737,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "31eab667": {
+      "url": "assets/voices/film/saison/fr/31eab667.mp3",
+      "agent": "YAMZY",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Non. Ça, ils contourneront.",
+      "sources": [
+        "film.saison.143",
+        "film.saison.202",
+        "film.saison.217"
+      ],
+      "duree_s": 2.53,
+      "octets": 102443,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "329ef01f": {
+      "url": "assets/voices/film/saison/fr/329ef01f.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Elles sautent ! Vous avez vu ? Il y en a deux, et elles ont des couronnes !",
+      "sources": [
+        "film.saison.35",
+        "film.saison.57",
+        "film.saison.61"
+      ],
+      "duree_s": 4.34,
+      "octets": 174541,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "32ed51d2": {
+      "url": "assets/voices/film/saison/fr/32ed51d2.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Il y a aussi quelque chose dans l'eau. Ça nous suit depuis la gare.",
+      "sources": [
+        "film.saison.32",
+        "film.saison.54",
+        "film.saison.58"
+      ],
+      "duree_s": 4.05,
+      "octets": 163047,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "3382d9fe": {
+      "url": "assets/voices/film/saison/fr/3382d9fe.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "Allez, filez. La question, vous la trouverez bien assez tôt.",
+      "sources": [
+        "film.saison.116",
+        "film.saison.175",
+        "film.saison.190"
+      ],
+      "duree_s": 3.58,
+      "octets": 144239,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "33cfc52b": {
+      "url": "assets/voices/film/saison/fr/33cfc52b.mp3",
+      "agent": "ELEVE_10",
+      "voix": "tc_6080369d3211aa112ab131db",
+      "langue": "fr",
+      "texte": "Chut. Écoutez comme ça résonne.",
+      "sources": [
+        "film.saison.72"
+      ],
+      "duree_s": 2.09,
+      "octets": 84679,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "34f3d94e": {
+      "url": "assets/voices/film/saison/fr/34f3d94e.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Ce sont mes mains.",
+      "sources": [
+        "film.saison.339",
+        "film.saison.340"
+      ],
+      "duree_s": 1.65,
+      "octets": 66916,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "3a0916a9": {
+      "url": "assets/voices/film/saison/fr/3a0916a9.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "Par ici, les enfants ! Laissez le train repartir, il a sommeil. Venez à la lumière.",
+      "sources": [
+        "film.saison.20",
+        "film.saison.42"
+      ],
+      "duree_s": 5.69,
+      "octets": 228875,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "3f97ce2b": {
+      "url": "assets/voices/film/saison/fr/3f97ce2b.mp3",
+      "agent": "ELEVE_03",
+      "voix": "tc_62fb678f9b93d9207fa8c032",
+      "langue": "fr",
+      "texte": "Pourquoi on le garde, s'il est fou ?",
+      "sources": [
+        "film.saison.115",
+        "film.saison.125",
+        "film.saison.61"
+      ],
+      "duree_s": 2.35,
+      "octets": 95128,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "40b28e85": {
+      "url": "assets/voices/film/saison/fr/40b28e85.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "S'il arrête de construire ? Alors il n'y a plus rien à voir. C'est logique. C'est même la seule preuve qu'on ait.",
+      "sources": [
+        "film.saison.537"
+      ],
+      "duree_s": 6.69,
+      "octets": 268581,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "413f1dd5": {
+      "url": "assets/voices/film/saison/fr/413f1dd5.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Je prends le lot. Vous allez au laboratoire. Je porte les lettres depuis que ce château a des murs : je sais où vont les gens avant qu'ils l'écrivent.",
+      "sources": [
+        "film.saison.261"
+      ],
+      "duree_s": 8.83,
+      "octets": 354263,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "42172e22": {
+      "url": "assets/voices/film/saison/fr/42172e22.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "Et si on n'a rien à écrire ?",
+      "sources": [
+        "film.saison.56",
+        "film.saison.78",
+        "film.saison.86"
+      ],
+      "duree_s": 1.83,
+      "octets": 74230,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "42a879fb": {
+      "url": "assets/voices/film/saison/fr/42a879fb.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "C'est peut-être le bocal.",
+      "sources": [
+        "film.saison.23",
+        "film.saison.45",
+        "film.saison.47"
+      ],
+      "duree_s": 1.65,
+      "octets": 66916,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "445e1056": {
+      "url": "assets/voices/film/saison/fr/445e1056.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Les bêtes. Plus on frappait, plus il y en avait. Depuis, ils regardent d'abord. C'est la bête au lait !",
+      "sources": [
+        "film.saison.324"
+      ],
+      "duree_s": 6.09,
+      "octets": 244549,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "45aa1f35": {
+      "url": "assets/voices/film/saison/fr/45aa1f35.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Et je sais ce que tu vas dire. Que le dernier qui a vu des choses, ici, il habite sur la falaise.",
+      "sources": [
+        "film.saison.237"
+      ],
+      "duree_s": 5.33,
+      "octets": 214247,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "46e1f462": {
+      "url": "assets/voices/film/saison/fr/46e1f462.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Tu vas être pénible toute l'année ?",
+      "sources": [
+        "film.saison.141",
+        "film.saison.154",
+        "film.saison.82"
+      ],
+      "duree_s": 1.93,
+      "octets": 78410,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "47d6e208": {
+      "url": "assets/voices/film/saison/fr/47d6e208.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Ce n'est pas régulier. C'est rythmé. Ce n'est pas pareil.",
+      "sources": [
+        "film.saison.140",
+        "film.saison.153",
+        "film.saison.81"
+      ],
+      "duree_s": 3.94,
+      "octets": 158867,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "490608d9": {
+      "url": "assets/voices/film/saison/fr/490608d9.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "Le roi et la reine du lac. Ils viennent voir qui arrive. Saluez, c'est tout. Ne leur demandez rien ce soir.",
+      "sources": [
+        "film.saison.36",
+        "film.saison.58",
+        "film.saison.62"
+      ],
+      "duree_s": 6.58,
+      "octets": 264402,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "4cfb4fd4": {
+      "url": "assets/voices/film/saison/fr/4cfb4fd4.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Depuis le train. On s'y fait, et après on ne peut plus s'en passer.",
+      "sources": [
+        "film.saison.112",
+        "film.saison.171",
+        "film.saison.186"
+      ],
+      "duree_s": 3.4,
+      "octets": 136924,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "4f8c9dbc": {
+      "url": "assets/voices/film/saison/fr/4f8c9dbc.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Alors on ne sait pas. Prouve-le, ou dis que tu ne sais pas.",
+      "sources": [
+        "film.saison.244"
+      ],
+      "duree_s": 2.85,
+      "octets": 114981,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "500bc39d": {
+      "url": "assets/voices/film/saison/fr/500bc39d.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Alors on fouille les quatre. Je prends les endroits hauts, tu prends les tiroirs.",
+      "sources": [
+        "film.saison.309",
+        "film.saison.310"
+      ],
+      "duree_s": 3.74,
+      "octets": 150508,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "507a0660": {
+      "url": "assets/voices/film/saison/fr/507a0660.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Elle recommence ! Ma manche recommence !",
+      "sources": [
+        "film.saison.149",
+        "film.saison.208",
+        "film.saison.223"
+      ],
+      "duree_s": 2.53,
+      "octets": 102443,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "50c8fe3e": {
+      "url": "assets/voices/film/saison/fr/50c8fe3e.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Les deux camps. Le château coupé en deux. Depuis, ils se parlent avant que ça casse.",
+      "sources": [
+        "film.saison.325"
+      ],
+      "duree_s": 5.33,
+      "octets": 214247,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "523addd9": {
+      "url": "assets/voices/film/saison/fr/523addd9.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Du thé ! J'ai du thé, j'avais du thé. Hihihi. Personne ne vient jamais, alors le thé, vous comprenez, on ne sait plus.",
+      "sources": [
+        "film.saison.522"
+      ],
+      "duree_s": 7.24,
+      "octets": 290524,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "530a4b7a": {
+      "url": "assets/voices/film/saison/fr/530a4b7a.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "J'ai annoté ton carnet. Là, j'ai écrit : c'est où ? Et là : tu as six doigts sur celui-là.",
+      "sources": [
+        "film.saison.287"
+      ],
+      "duree_s": 4.78,
+      "octets": 192304,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "5506541b": {
+      "url": "assets/voices/film/saison/fr/5506541b.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "C'est tout ?",
+      "sources": [
+        "film.saison.298"
+      ],
+      "duree_s": 0.89,
+      "octets": 36614,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "550fa59b": {
+      "url": "assets/voices/film/saison/fr/550fa59b.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Le créateur l'a laissé.",
+      "sources": [
+        "film.saison.116",
+        "film.saison.126",
+        "film.saison.62"
+      ],
+      "duree_s": 1.7,
+      "octets": 69006,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "557b443b": {
+      "url": "assets/voices/film/saison/fr/557b443b.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Dix. Ils sont venus. La première promo est là, toute entière, dans son château tout neuf.",
+      "sources": [
+        "film.saison.65"
+      ],
+      "duree_s": 6.09,
+      "octets": 244549,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "55d301bc": {
+      "url": "assets/voices/film/saison/fr/55d301bc.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Ha ! Ha, ha, ha ! Maintenant je peux commencer. Ni, ha, ha, ha, ha !",
+      "sources": [
+        "film.saison.66"
+      ],
+      "duree_s": 4.94,
+      "octets": 198573,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "56bed363": {
+      "url": "assets/voices/film/saison/fr/56bed363.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Et toi des choses qui changent. C'est pour ça que ça marche.",
+      "sources": [
+        "film.saison.349"
+      ],
+      "duree_s": 2.98,
+      "octets": 120206,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "57f22d5b": {
+      "url": "assets/voices/film/saison/fr/57f22d5b.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "Une nuit ? Non. Il y a mis une question, et la question a mis des années.",
+      "sources": [
+        "film.saison.115",
+        "film.saison.174",
+        "film.saison.189"
+      ],
+      "duree_s": 4.49,
+      "octets": 180810,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "5931dd61": {
+      "url": "assets/voices/film/saison/fr/5931dd61.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Premier cours. Je fabrique, je casse, je recommence plus propre. Vous ferez pareil. Qui a déjà raté un sort ?",
+      "sources": [
+        "film.saison.120",
+        "film.saison.179",
+        "film.saison.194"
+      ],
+      "duree_s": 7.5,
+      "octets": 300973,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "593463da": {
+      "url": "assets/voices/film/saison/fr/593463da.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Alors réussis quelque chose.",
+      "sources": [
+        "film.saison.272"
+      ],
+      "duree_s": 1.93,
+      "octets": 78410,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "59bc6ed4": {
+      "url": "assets/voices/film/saison/fr/59bc6ed4.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Une fête ! Une fête, et je ne suis pas invité ?",
+      "sources": [
+        "film.saison.100",
+        "film.saison.110"
+      ],
+      "duree_s": 2.98,
+      "octets": 120206,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "5ae1268b": {
+      "url": "assets/voices/film/saison/fr/5ae1268b.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "On trouvera. On trouve toujours.",
+      "sources": [
+        "film.saison.354"
+      ],
+      "duree_s": 2.38,
+      "octets": 96173,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "5c4d2b38": {
+      "url": "assets/voices/film/saison/fr/5c4d2b38.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "Commencez par la lumière. Sans le premier, les autres ne répondent pas.",
+      "sources": [
+        "film.saison.335"
+      ],
+      "duree_s": 4.34,
+      "octets": 174541,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "5f2307af": {
+      "url": "assets/voices/film/saison/fr/5f2307af.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Oui. Je ne sais pas ce que c'est. Il était dans mon jardin, il avait l'air de vouloir venir.",
+      "sources": [
+        "film.saison.27",
+        "film.saison.5"
+      ],
+      "duree_s": 4.88,
+      "octets": 196484,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "60f7da1b": {
+      "url": "assets/voices/film/saison/fr/60f7da1b.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Je ne suis pas fou.",
+      "sources": [
+        "film.saison.277"
+      ],
+      "duree_s": 1.59,
+      "octets": 64826,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "6138365e": {
+      "url": "assets/voices/film/saison/fr/6138365e.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Je prends le haut ! Non, attends, il y a une estrade. Je prends l'estrade.",
+      "sources": [
+        "film.saison.127",
+        "film.saison.139",
+        "film.saison.72"
+      ],
+      "duree_s": 4.13,
+      "octets": 166181,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "61e29974": {
+      "url": "assets/voices/film/saison/fr/61e29974.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Ça tombe juste parce que tu as tourné la page jusqu'à ce que ça tombe juste. Je t'ai vu faire.",
+      "sources": [
+        "film.saison.306",
+        "film.saison.307"
+      ],
+      "duree_s": 5.33,
+      "octets": 214247,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "6305a682": {
+      "url": "assets/voices/film/saison/fr/6305a682.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Et toi, Élio ? Tu comptes les convaincre par le regard ?",
+      "sources": [
+        "film.saison.134",
+        "film.saison.193",
+        "film.saison.208"
+      ],
+      "duree_s": 3.74,
+      "octets": 150508,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "634fbac2": {
+      "url": "assets/voices/film/saison/fr/634fbac2.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "J'allais dire : on y va quand ?",
+      "sources": [
+        "film.saison.238"
+      ],
+      "duree_s": 1.93,
+      "octets": 78410,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "6427920b": {
+      "url": "assets/voices/film/saison/fr/6427920b.mp3",
+      "agent": "ELEVE_04",
+      "voix": "tc_6088209815f2f9881e08e815",
+      "langue": "fr",
+      "texte": "Et personne ne la tient. Elle coule toute seule.",
+      "sources": [
+        "film.saison.177"
+      ],
+      "duree_s": 3.34,
+      "octets": 134835,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "691d71b8": {
+      "url": "assets/voices/film/saison/fr/691d71b8.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "J'ai posé sa page sur le plan. Ça tombe juste.",
+      "sources": [
+        "film.saison.305",
+        "film.saison.306"
+      ],
+      "duree_s": 3.19,
+      "octets": 128565,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "6b4f1b64": {
+      "url": "assets/voices/film/saison/fr/6b4f1b64.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Fusée.",
+      "sources": [
+        "film.saison.341",
+        "film.saison.342"
+      ],
+      "duree_s": 0.94,
+      "octets": 38704,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "6bcf0d55": {
+      "url": "assets/voices/film/saison/fr/6bcf0d55.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Dehors.",
+      "sources": [
+        "film.saison.106",
+        "film.saison.116"
+      ],
+      "duree_s": 1.1,
+      "octets": 44973,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "6c6a4fd8": {
+      "url": "assets/voices/film/saison/fr/6c6a4fd8.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Tu en es sûr ?",
+      "sources": [
+        "film.saison.304",
+        "film.saison.305"
+      ],
+      "duree_s": 1.2,
+      "octets": 49153,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "6d04a93b": {
+      "url": "assets/voices/film/saison/fr/6d04a93b.mp3",
+      "agent": "ELEVE_02",
+      "voix": "tc_632a759503f3cb7b9c8a717b",
+      "langue": "fr",
+      "texte": "Chambre deux ! Elle est à nous !",
+      "sources": [
+        "film.saison.132"
+      ],
+      "duree_s": 2.43,
+      "octets": 98263,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "6df07014": {
+      "url": "assets/voices/film/saison/fr/6df07014.mp3",
+      "agent": "YAMZY",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Non. Ça, ils oublieront.",
+      "sources": [
+        "film.saison.142",
+        "film.saison.201",
+        "film.saison.216"
+      ],
+      "duree_s": 2.09,
+      "octets": 84679,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "6ecbf8f6": {
+      "url": "assets/voices/film/saison/fr/6ecbf8f6.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Revenez. Enfin, non : on ne vient pas. Mais si vous vous trompiez de chemin, un jeudi.",
+      "sources": [
+        "film.saison.543"
+      ],
+      "duree_s": 4.34,
+      "octets": 174541,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "6f1b6917": {
+      "url": "assets/voices/film/saison/fr/6f1b6917.mp3",
+      "agent": "ELEVE_05",
+      "voix": "tc_69e0462f3e5413d26878521e",
+      "langue": "fr",
+      "texte": "Et la trois est là. Venez voir, elle est immense !",
+      "sources": [
+        "film.saison.133"
+      ],
+      "duree_s": 3.24,
+      "octets": 130655,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "6fac2187": {
+      "url": "assets/voices/film/saison/fr/6fac2187.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Chambre un. C'est nous. Il y a déjà nos deux noms sur la porte, et on ne les avait donnés à personne.",
+      "sources": [
+        "film.saison.122",
+        "film.saison.134",
+        "film.saison.68"
+      ],
+      "duree_s": 4.73,
+      "octets": 190214,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "6fb1bc01": {
+      "url": "assets/voices/film/saison/fr/6fb1bc01.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Il a dit cinq mots.",
+      "sources": [
+        "film.saison.87",
+        "film.saison.97"
+      ],
+      "duree_s": 1.59,
+      "octets": 64826,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "70bc6ab2": {
+      "url": "assets/voices/film/saison/fr/70bc6ab2.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Bonne nuit, docteur.",
+      "sources": [
+        "film.saison.108",
+        "film.saison.118"
+      ],
+      "duree_s": 1.59,
+      "octets": 64826,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "7167563b": {
+      "url": "assets/voices/film/saison/fr/7167563b.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "On ne sait pas.",
+      "sources": [
+        "film.saison.313"
+      ],
+      "duree_s": 1.23,
+      "octets": 50198,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "71a22ec3": {
+      "url": "assets/voices/film/saison/fr/71a22ec3.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Et maintenant, la tradition de la rentrée. Elle a un soir d'âge, mais c'est une tradition. Aura, s'il te plaît.",
+      "sources": [
+        "film.saison.102",
+        "film.saison.92"
+      ],
+      "duree_s": 5.93,
+      "octets": 238279,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "725993f1": {
+      "url": "assets/voices/film/saison/fr/725993f1.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "Sept, huit, neuf, dix. Onze. On m'a dit dix. La première promo, dix élèves, pas un de plus.",
+      "sources": [
+        "film.saison.22",
+        "film.saison.44",
+        "film.saison.46"
+      ],
+      "duree_s": 8.23,
+      "octets": 330230,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "7325626c": {
+      "url": "assets/voices/film/saison/fr/7325626c.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Je cherche qui a construit le laboratoire.",
+      "sources": [
+        "film.saison.230"
+      ],
+      "duree_s": 2.48,
+      "octets": 100353,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "73b0cd0a": {
+      "url": "assets/voices/film/saison/fr/73b0cd0a.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Si. Dans le train, au corbeau. C'est sur la lettre, en tout petit, sous la signature.",
+      "sources": [
+        "film.saison.124",
+        "film.saison.136",
+        "film.saison.69"
+      ],
+      "duree_s": 5.75,
+      "octets": 230965,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "7465d06d": {
+      "url": "assets/voices/film/saison/fr/7465d06d.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Tu n'as pas le droit d'être ici, Fulgurin.",
+      "sources": [
+        "film.saison.101",
+        "film.saison.111"
+      ],
+      "duree_s": 2.69,
+      "octets": 108712,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "749652f2": {
+      "url": "assets/voices/film/saison/fr/749652f2.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Il y a des états ! La neige est un état, le thé chaud en est un, le thé froid en est un autre. Deuxième fait : sans temps, pas d'avenir à regarder. Il n'y a rien là-bas : ce n'est pas encore fait.",
+      "sources": [
+        "film.saison.532"
+      ],
+      "duree_s": 10.68,
+      "octets": 428451,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "74a1f55a": {
+      "url": "assets/voices/film/saison/fr/74a1f55a.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Il a fallu neuf ans à… à… Pardon. À qui est-ce qu'il a fallu neuf ans ?",
+      "sources": [
+        "film.saison.378"
+      ],
+      "duree_s": 4.1,
+      "octets": 165137,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "7572eb98": {
+      "url": "assets/voices/film/saison/fr/7572eb98.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Au milieu, le chaudron. Dessous, des pierres froides. Vous voulez des pierres chaudes. Pas un feu, pas une explosion : des pierres chaudes.",
+      "sources": [
+        "film.saison.128",
+        "film.saison.187",
+        "film.saison.202"
+      ],
+      "duree_s": 7.89,
+      "octets": 316647,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "77a8485a": {
+      "url": "assets/voices/film/saison/fr/77a8485a.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "Ce sont eux. Les six professeurs.",
+      "sources": [
+        "film.saison.92"
+      ],
+      "duree_s": 2.43,
+      "octets": 98263,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "78c1c0f9": {
+      "url": "assets/voices/film/saison/fr/78c1c0f9.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Pas le droit ! Regarde-les, rangés comme des fioles. Je les ai faits un par un, sur ma table, sous la foudre. On invite bien le boulanger au mariage.",
+      "sources": [
+        "film.saison.102",
+        "film.saison.112"
+      ],
+      "duree_s": 7.78,
+      "octets": 312467,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "7a4a6273": {
+      "url": "assets/voices/film/saison/fr/7a4a6273.mp3",
+      "agent": "YAMZY",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Voilà. Ça, ils le chercheront.",
+      "sources": [
+        "film.saison.145",
+        "film.saison.204",
+        "film.saison.219"
+      ],
+      "duree_s": 2.43,
+      "octets": 98263,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "7d0ff7af": {
+      "url": "assets/voices/film/saison/fr/7d0ff7af.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "La forêt derrière le château. Trente lieux, et personne pour vous tenir la main. Qui vous a parlé d'un sceau ?",
+      "sources": [
+        "film.saison.331"
+      ],
+      "duree_s": 5.98,
+      "octets": 240369,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "7dd07152": {
+      "url": "assets/voices/film/saison/fr/7dd07152.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Il se voit de dos, n'est-ce pas ? Naturellement. On se voit toujours de dos, quand on se regarde depuis là où l'on va.",
+      "sources": [
+        "film.saison.535"
+      ],
+      "duree_s": 7.89,
+      "octets": 316647,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "7de5c663": {
+      "url": "assets/voices/film/saison/fr/7de5c663.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Regardez ! Il est de l'autre côté de l'eau. Il y a de la lumière à toutes les fenêtres.",
+      "sources": [
+        "film.saison.31",
+        "film.saison.53",
+        "film.saison.57"
+      ],
+      "duree_s": 4,
+      "octets": 160957,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "7f38033e": {
+      "url": "assets/voices/film/saison/fr/7f38033e.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "C'est le docteur. Il est fou. On n'y va pas.",
+      "sources": [
+        "film.saison.114",
+        "film.saison.124",
+        "film.saison.60"
+      ],
+      "duree_s": 3.45,
+      "octets": 139014,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "7fa52f4a": {
+      "url": "assets/voices/film/saison/fr/7fa52f4a.mp3",
+      "agent": "ARCHITECT",
+      "voix": "tc_6075b391922523862ea7598d",
+      "langue": "fr",
+      "texte": "Architect. Avant d'écrire un sort, on le dessine. Sans plan, pas de pierre : c'est la seule règle, et elle a trois annexes.",
+      "sources": [
+        "film.saison.89",
+        "film.saison.99"
+      ],
+      "duree_s": 7.94,
+      "octets": 318737,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "8123ad90": {
+      "url": "assets/voices/film/saison/fr/8123ad90.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Et le docteur ? Quelqu'un sait pourquoi il est encore là ?",
+      "sources": [
+        "film.saison.107",
+        "film.saison.166",
+        "film.saison.181"
+      ],
+      "duree_s": 3.4,
+      "octets": 136924,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "842e2f5f": {
+      "url": "assets/voices/film/saison/fr/842e2f5f.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Je sais. J'ai peur aussi. C'est pour ça que je dis des bêtises. On verra bien si la pièce existe.",
+      "sources": [
+        "film.saison.342",
+        "film.saison.343"
+      ],
+      "duree_s": 5.54,
+      "octets": 222606,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "84cd2fed": {
+      "url": "assets/voices/film/saison/fr/84cd2fed.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Tu as six doigts sur celui-là.",
+      "sources": [
+        "film.saison.340",
+        "film.saison.341"
+      ],
+      "duree_s": 1.83,
+      "octets": 74230,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "84e9ca92": {
+      "url": "assets/voices/film/saison/fr/84e9ca92.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "Waouh ! La fontaine ! Elle monte plus haut que le donjon !",
+      "sources": [
+        "film.saison.176"
+      ],
+      "duree_s": 3.63,
+      "octets": 146328,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "853c9ead": {
+      "url": "assets/voices/film/saison/fr/853c9ead.mp3",
+      "agent": "ELEVE_02",
+      "voix": "tc_632a759503f3cb7b9c8a717b",
+      "langue": "fr",
+      "texte": "Et le lac, tout en bas. Il est immense.",
+      "sources": [
+        "film.saison.54"
+      ],
+      "duree_s": 3.03,
+      "octets": 122296,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "857fd06b": {
+      "url": "assets/voices/film/saison/fr/857fd06b.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Tu l'as peut-être vu dans un livre.",
+      "sources": [
+        "film.saison.338",
+        "film.saison.339"
+      ],
+      "duree_s": 2.3,
+      "octets": 93039,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "85a17162": {
+      "url": "assets/voices/film/saison/fr/85a17162.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "Dis-moi pourquoi, je te dirai quoi. Aujourd'hui : pourquoi protège-t-on un…",
+      "sources": [
+        "film.saison.290"
+      ],
+      "duree_s": 4.23,
+      "octets": 170361,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "86d4f59f": {
+      "url": "assets/voices/film/saison/fr/86d4f59f.mp3",
+      "agent": "NEXUS",
+      "voix": "tc_69ce0c7958c6e79cc692db32",
+      "langue": "fr",
+      "texte": "Tempo. Je tiens la mesure de cette maison. Une semaine a un début et une fin ; entre les deux, on avance d'un pas, pas de dix.",
+      "sources": [
+        "film.saison.85",
+        "film.saison.95"
+      ],
+      "duree_s": 7.84,
+      "octets": 314557,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "885046bd": {
+      "url": "assets/voices/film/saison/fr/885046bd.mp3",
+      "agent": "ELEVE_03",
+      "voix": "tc_62fb678f9b93d9207fa8c032",
+      "langue": "fr",
+      "texte": "C'est quoi, cette ardoise ?",
+      "sources": [
+        "film.saison.151",
+        "film.saison.164",
+        "film.saison.92"
+      ],
+      "duree_s": 1.83,
+      "octets": 74230,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "887760f7": {
+      "url": "assets/voices/film/saison/fr/887760f7.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Quatre marques sur sa page. Je les ai placées sur le plan. La bibliothèque, l'observatoire, la chambre du cristal, le laboratoire. Il a caché quelque chose dans ces quatre pièces.",
+      "sources": [
+        "film.saison.303",
+        "film.saison.304"
+      ],
+      "duree_s": 10.84,
+      "octets": 434720,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "8b768b78": {
+      "url": "assets/voices/film/saison/fr/8b768b78.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Ce ne sont pas des pièces.",
+      "sources": [
+        "film.saison.327"
+      ],
+      "duree_s": 1.59,
+      "octets": 64826,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "8c9195ed": {
+      "url": "assets/voices/film/saison/fr/8c9195ed.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "Les registres parlent trop. Tenez, une carte. Elle est presque vide : elle n'ouvre que ce que vous avez compris. Ne la forcez pas, elle se vexe.",
+      "sources": [
+        "film.saison.333"
+      ],
+      "duree_s": 8.18,
+      "octets": 328141,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "8e4d4a93": {
+      "url": "assets/voices/film/saison/fr/8e4d4a93.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "C'est ça. Va t'adosser à l'établi, et regarde les autres. Ne touche à rien.",
+      "sources": [
+        "film.saison.137",
+        "film.saison.196",
+        "film.saison.211"
+      ],
+      "duree_s": 4.78,
+      "octets": 192304,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "914c0d56": {
+      "url": "assets/voices/film/saison/fr/914c0d56.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Et il n'en a gaspillé aucun.",
+      "sources": [
+        "film.saison.88",
+        "film.saison.98"
+      ],
+      "duree_s": 1.83,
+      "octets": 74230,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "92be4f18": {
+      "url": "assets/voices/film/saison/fr/92be4f18.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Vous logerez deux par chambre : trois chambres à la résidence des Connus, deux à celle des Inconnus. Vos cours commencent à l'amphithéâtre. Vos lettres passent par le Crow.",
+      "sources": [
+        "film.saison.54",
+        "film.saison.76",
+        "film.saison.84"
+      ],
+      "duree_s": 11.05,
+      "octets": 443079,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "93ce486d": {
+      "url": "assets/voices/film/saison/fr/93ce486d.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Bonne nuit ! Dansez, dansez ! Je ne voulais que voir vos têtes. Ha, ha, ha, ha !",
+      "sources": [
+        "film.saison.109",
+        "film.saison.119"
+      ],
+      "duree_s": 4.7,
+      "octets": 189169,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "94d3542b": {
+      "url": "assets/voices/film/saison/fr/94d3542b.mp3",
+      "agent": "ELEVE_01",
+      "voix": "tc_603fa0459441d42bc362eadf",
+      "langue": "fr",
+      "texte": "Regardez leurs robes ! On dirait une fête.",
+      "sources": [
+        "film.saison.93"
+      ],
+      "duree_s": 2.8,
+      "octets": 112892,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "95432d3d": {
+      "url": "assets/voices/film/saison/fr/95432d3d.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "Aura. Avec moi, vous apprendrez à voir ce que vous voulez faire avant de le faire. Ma vision est claire. La vôtre le deviendra.",
+      "sources": [
+        "film.saison.84",
+        "film.saison.94"
+      ],
+      "duree_s": 6.53,
+      "octets": 262312,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "96cf6199": {
+      "url": "assets/voices/film/saison/fr/96cf6199.mp3",
+      "agent": "YAMZY",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Tu vois ? Quatre. Pas une de plus.",
+      "sources": [
+        "film.saison.147",
+        "film.saison.206",
+        "film.saison.221"
+      ],
+      "duree_s": 2.98,
+      "octets": 120206,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "9721fbe1": {
+      "url": "assets/voices/film/saison/fr/9721fbe1.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "La marmite n'est pas au centre du foyer.",
+      "sources": [
+        "film.saison.135",
+        "film.saison.194",
+        "film.saison.209"
+      ],
+      "duree_s": 2.74,
+      "octets": 110802,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "978bf368": {
+      "url": "assets/voices/film/saison/fr/978bf368.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Des gâteaux. Pour moi ? Vous savez qui je suis ? On vous a dit ?",
+      "sources": [
+        "film.saison.524"
+      ],
+      "duree_s": 3.68,
+      "octets": 148418,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "98fd8b39": {
+      "url": "assets/voices/film/saison/fr/98fd8b39.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Une pour que je me taise. Une pour que je n'aie rien vu. Ce sont deux services.",
+      "sources": [
+        "film.saison.259"
+      ],
+      "duree_s": 5.93,
+      "octets": 238279,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "997b5c78": {
+      "url": "assets/voices/film/saison/fr/997b5c78.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Il parle ! Vous avez vu ? Le corbeau parle, et il nous fait payer !",
+      "sources": [
+        "film.saison.30",
+        "film.saison.8"
+      ],
+      "duree_s": 4.1,
+      "octets": 165137,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "9a1899a7": {
+      "url": "assets/voices/film/saison/fr/9a1899a7.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Tu as tes cours. En dehors de tes cours, tu restes sur ta falaise. Et pendant tes cours, tu gardes ta folie pour toi.",
+      "sources": [
+        "film.saison.104",
+        "film.saison.114"
+      ],
+      "duree_s": 6.24,
+      "octets": 250818,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "9c402dae": {
+      "url": "assets/voices/film/saison/fr/9c402dae.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "On ne vous a pas payé pour nous suivre.",
+      "sources": [
+        "film.saison.262"
+      ],
+      "duree_s": 2.38,
+      "octets": 96173,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "9c697684": {
+      "url": "assets/voices/film/saison/fr/9c697684.mp3",
+      "agent": "ELEVE_04",
+      "voix": "tc_6088209815f2f9881e08e815",
+      "langue": "fr",
+      "texte": "Waouh ! Regardez toutes ces lanternes !",
+      "sources": [
+        "film.saison.53"
+      ],
+      "duree_s": 2.8,
+      "octets": 112892,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "9cf10103": {
+      "url": "assets/voices/film/saison/fr/9cf10103.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Il ne voit pas l'avenir, c'est impossible. Premier fait : ici, il n'y a pas de temps. Regardez mes pendules. Je les ai toutes arrêtées moi-même, le jour où je l'ai démontré.",
+      "sources": [
+        "film.saison.530"
+      ],
+      "duree_s": 9.2,
+      "octets": 368892,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "9cfd46de": {
+      "url": "assets/voices/film/saison/fr/9cfd46de.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "La grande nuit. Tout le château éteint. Ils ont cru n'importe quoi pendant trois jours. Depuis, ils vérifient.",
+      "sources": [
+        "film.saison.322"
+      ],
+      "duree_s": 6.58,
+      "octets": 264402,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "9e7a6052": {
+      "url": "assets/voices/film/saison/fr/9e7a6052.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "Ma sœur dit qu'il a fabriqué les sages. Tous. Avec de la foudre, un par un.",
+      "sources": [
+        "film.saison.109",
+        "film.saison.168",
+        "film.saison.183"
+      ],
+      "duree_s": 4.55,
+      "octets": 182900,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "a1096cb4": {
+      "url": "assets/voices/film/saison/fr/a1096cb4.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Non. Tu es absent. C'est différent, et c'est pire pour les cours.",
+      "sources": [
+        "film.saison.278"
+      ],
+      "duree_s": 3.68,
+      "octets": 148418,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "a1719776": {
+      "url": "assets/voices/film/saison/fr/a1719776.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Et là, une bibliothèque ! Grande ! Trop grande !",
+      "sources": [
+        "film.saison.375"
+      ],
+      "duree_s": 3.08,
+      "octets": 124386,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "a181069a": {
+      "url": "assets/voices/film/saison/fr/a181069a.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Bienvenue. Vous êtes dix, et vous êtes les premiers. Ici, personne ne court. On cherche, on se trompe, on recommence, et on finit par savoir.",
+      "sources": [
+        "film.saison.53",
+        "film.saison.75",
+        "film.saison.83"
+      ],
+      "duree_s": 8.33,
+      "octets": 334410,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "a1d2e986": {
+      "url": "assets/voices/film/saison/fr/a1d2e986.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Aujourd'hui : la transmutation simple. La théorie tient en une ligne, le reste se fait avec les mains.",
+      "sources": [
+        "film.saison.125",
+        "film.saison.184",
+        "film.saison.199"
+      ],
+      "duree_s": 6.9,
+      "octets": 276941,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "a3fc3ba7": {
+      "url": "assets/voices/film/saison/fr/a3fc3ba7.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Parfait. Moi aussi.",
+      "sources": [
+        "film.saison.143",
+        "film.saison.156",
+        "film.saison.84"
+      ],
+      "duree_s": 1.54,
+      "octets": 62737,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "a51e14d4": {
+      "url": "assets/voices/film/saison/fr/a51e14d4.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "J'avais dit de ne pas regarder. Maintenant il sait que vous êtes là.",
+      "sources": [
+        "film.saison.39",
+        "film.saison.61",
+        "film.saison.66"
+      ],
+      "duree_s": 3.45,
+      "octets": 139014,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "a58941e4": {
+      "url": "assets/voices/film/saison/fr/a58941e4.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "Un par un. Je veux voir vos têtes.",
+      "sources": [
+        "film.saison.130",
+        "film.saison.189",
+        "film.saison.204"
+      ],
+      "duree_s": 2.38,
+      "octets": 96173,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "a8260e2e": {
+      "url": "assets/voices/film/saison/fr/a8260e2e.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Le premier, déjà ? Hahahaha ! Avec le miroir de l'ouest à moitié ? Personne ne le tourne à moitié du premier coup !",
+      "sources": [
+        "film.saison.377"
+      ],
+      "duree_s": 7.5,
+      "octets": 300973,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "a86780d6": {
+      "url": "assets/voices/film/saison/fr/a86780d6.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Parce que je l'ai fermée. On ne ferme pas une porte pour rien : j'ai dû avoir une excellente raison. Je me fais confiance là-dessus, j'étais beaucoup plus intelligent, à l'époque.",
+      "sources": [
+        "film.saison.542"
+      ],
+      "duree_s": 8.23,
+      "octets": 330230,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "acde10fb": {
+      "url": "assets/voices/film/saison/fr/acde10fb.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "Regardez, là-bas. Quelqu'un nous fait signe.",
+      "sources": [
+        "film.saison.19",
+        "film.saison.41"
+      ],
+      "duree_s": 2.59,
+      "octets": 104532,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "aef2aaca": {
+      "url": "assets/voices/film/saison/fr/aef2aaca.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Voilà ! C'est exact ! Trois phrases, trois faits. J'aime les faits.",
+      "sources": [
+        "film.saison.526"
+      ],
+      "duree_s": 4,
+      "octets": 160957,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "afc61ab3": {
+      "url": "assets/voices/film/saison/fr/afc61ab3.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Dans la lumière, on te voit.",
+      "sources": [
+        "film.saison.256"
+      ],
+      "duree_s": 1.83,
+      "octets": 74230,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "b1efd562": {
+      "url": "assets/voices/film/saison/fr/b1efd562.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Ce qu'il est en train de faire. Troisième fait : votre ami ne reçoit pas la solution, il la fabrique, morceau par morceau. Chaque pièce qu'il traverse en pose un. Et il en aperçoit certains par le mauvais bout.",
+      "sources": [
+        "film.saison.534"
+      ],
+      "duree_s": 12.2,
+      "octets": 489055,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "b201763b": {
+      "url": "assets/voices/film/saison/fr/b201763b.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "À qui ?",
+      "sources": [
+        "film.saison.25",
+        "film.saison.47",
+        "film.saison.49"
+      ],
+      "duree_s": 1.04,
+      "octets": 42884,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "b2bbdf4d": {
+      "url": "assets/voices/film/saison/fr/b2bbdf4d.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "Tous les mois, bien avant votre arrivée. La dernière fois, c'était la pluie à l'intérieur : nous, les sages, avons appris le sort de parapluie en une matinée. On a essayé d'effacer son émission, personne n'a jamais réussi.",
+      "sources": [
+        "film.saison.296"
+      ],
+      "duree_s": 12.7,
+      "octets": 508908,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "b32188cf": {
+      "url": "assets/voices/film/saison/fr/b32188cf.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "C'est tout. La première fois, il nous en a envoyé trois mille, et il n'y avait pas encore d'élèves : seulement nous. Nous avons mis une semaine à comprendre.",
+      "sources": [
+        "film.saison.299"
+      ],
+      "duree_s": 8.1,
+      "octets": 325006,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "b393a07c": {
+      "url": "assets/voices/film/saison/fr/b393a07c.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Pas mal. Juste assez : une chose à la fois, à leur taille. Qu'ils aient à trouver la parade eux-mêmes. Et la fois d'après, un peu plus dur.",
+      "sources": [
+        "film.saison.450"
+      ],
+      "duree_s": 15.49,
+      "octets": 620712,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "b3a08c57": {
+      "url": "assets/voices/film/saison/fr/b3a08c57.mp3",
+      "agent": "ELEVE_03",
+      "voix": "tc_62fb678f9b93d9207fa8c032",
+      "langue": "fr",
+      "texte": "Moi, on m'a dit qu'il descend tous les jours, mais qu'on ne le reconnaît pas.",
+      "sources": [
+        "film.saison.106",
+        "film.saison.165",
+        "film.saison.180"
+      ],
+      "duree_s": 3.84,
+      "octets": 154688,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "b47ea25b": {
+      "url": "assets/voices/film/saison/fr/b47ea25b.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Dans le noir, on te mange.",
+      "sources": [
+        "film.saison.257"
+      ],
+      "duree_s": 1.59,
+      "octets": 64826,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "b531f351": {
+      "url": "assets/voices/film/saison/fr/b531f351.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "La cloche a sonné deux fois, les enfants. Forge n'aime pas attendre, et il le dit en tapant sur une enclume.",
+      "sources": [
+        "film.saison.113",
+        "film.saison.172",
+        "film.saison.187"
+      ],
+      "duree_s": 5.85,
+      "octets": 235145,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "b5695170": {
+      "url": "assets/voices/film/saison/fr/b5695170.mp3",
+      "agent": "SENTINEL",
+      "voix": "tc_6271b9639382aa2d68e2d5c1",
+      "langue": "fr",
+      "texte": "Tu cherches une sortie, ou une entrée ?",
+      "sources": [
+        "film.saison.229"
+      ],
+      "duree_s": 2.8,
+      "octets": 112892,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "b5771f3f": {
+      "url": "assets/voices/film/saison/fr/b5771f3f.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Ce matin je portais la pierre. Je venais de réussir.",
+      "sources": [
+        "film.saison.271"
+      ],
+      "duree_s": 3.89,
+      "octets": 156777,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "b64dadec": {
+      "url": "assets/voices/film/saison/fr/b64dadec.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Un défaut, c'est un rat ?",
+      "sources": [
+        "film.saison.153",
+        "film.saison.166",
+        "film.saison.94"
+      ],
+      "duree_s": 1.7,
+      "octets": 69006,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "b6fe859b": {
+      "url": "assets/voices/film/saison/fr/b6fe859b.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Il y a quelque chose de vivant dans le bocal.",
+      "sources": [
+        "film.saison.26",
+        "film.saison.4"
+      ],
+      "duree_s": 2.74,
+      "octets": 110802,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "b8d2c292": {
+      "url": "assets/voices/film/saison/fr/b8d2c292.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Vos chambres sont en haut.",
+      "sources": [
+        "film.saison.118",
+        "film.saison.128",
+        "film.saison.64"
+      ],
+      "duree_s": 1.7,
+      "octets": 69006,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "bb0a607b": {
+      "url": "assets/voices/film/saison/fr/bb0a607b.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Il y avait un autre nom, sur le plan du château. Effacé.",
+      "sources": [
+        "film.saison.334"
+      ],
+      "duree_s": 4.39,
+      "octets": 176630,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "bc8beecd": {
+      "url": "assets/voices/film/saison/fr/bc8beecd.mp3",
+      "agent": "SENTINEL",
+      "voix": "tc_6271b9639382aa2d68e2d5c1",
+      "langue": "fr",
+      "texte": "Prouvez-moi que vous étiez en train de faire vos devoirs, sous l'établi, à minuit, avec une bougie.",
+      "sources": [
+        "film.saison.312"
+      ],
+      "duree_s": 6.35,
+      "octets": 254998,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "bd1223ab": {
+      "url": "assets/voices/film/saison/fr/bd1223ab.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Elle ne dit jamais pourquoi. C'est ce qui la rend intéressante. Personne ne m'a encore payé pour le dire.",
+      "sources": [
+        "film.saison.13",
+        "film.saison.35"
+      ],
+      "duree_s": 6.64,
+      "octets": 266492,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "be80350b": {
+      "url": "assets/voices/film/saison/fr/be80350b.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Et il a posé la main sur l'établi.",
+      "sources": [
+        "film.saison.190"
+      ],
+      "duree_s": 2.64,
+      "octets": 106622,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "beb601f5": {
+      "url": "assets/voices/film/saison/fr/beb601f5.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Deux pièces.",
+      "sources": [
+        "film.saison.258"
+      ],
+      "duree_s": 1.33,
+      "octets": 54377,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "bf7ae530": {
+      "url": "assets/voices/film/saison/fr/bf7ae530.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Tu l'as lue deux fois. Elle dit ce qui arrive, si on sort ?",
+      "sources": [
+        "film.saison.242"
+      ],
+      "duree_s": 3.53,
+      "octets": 142149,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "bfe3a0fc": {
+      "url": "assets/voices/film/saison/fr/bfe3a0fc.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "Vous êtes là ! Le petit déjeuner est servi dans le hall, et vous, vous regardez de l'eau.",
+      "sources": [
+        "film.saison.150",
+        "film.saison.163",
+        "film.saison.91"
+      ],
+      "duree_s": 4.49,
+      "octets": 180810,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "c4eda4bc": {
+      "url": "assets/voices/film/saison/fr/c4eda4bc.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Oui. Tu t'es trompé avec beaucoup de méthode.",
+      "sources": [
+        "film.saison.317"
+      ],
+      "duree_s": 2.53,
+      "octets": 102443,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "c522effa": {
+      "url": "assets/voices/film/saison/fr/c522effa.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Deux fois.",
+      "sources": [
+        "film.saison.130",
+        "film.saison.142",
+        "film.saison.75"
+      ],
+      "duree_s": 1.23,
+      "octets": 50198,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "c62168c2": {
+      "url": "assets/voices/film/saison/fr/c62168c2.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "C'est libre ? Tant mieux, ma malle vient de s'ouvrir. Ne marchez pas sur le bocal.",
+      "sources": [
+        "film.saison.25",
+        "film.saison.3"
+      ],
+      "duree_s": 3.63,
+      "octets": 146328,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "c644466a": {
+      "url": "assets/voices/film/saison/fr/c644466a.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Au laboratoire. Tu retouches l'établi, je regarde ta tête, et on saura si tu es fou ou si c'est l'établi.",
+      "sources": [
+        "film.saison.240"
+      ],
+      "duree_s": 6.3,
+      "octets": 252908,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "c67a73e7": {
+      "url": "assets/voices/film/saison/fr/c67a73e7.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Moi non plus. Je compte les éclairs. Il y en a un toutes les onze respirations. Il est régulier, pour un fou.",
+      "sources": [
+        "film.saison.139",
+        "film.saison.152",
+        "film.saison.80"
+      ],
+      "duree_s": 6.14,
+      "octets": 246639,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "c67b823d": {
+      "url": "assets/voices/film/saison/fr/c67b823d.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Où ?",
+      "sources": [
+        "film.saison.239"
+      ],
+      "duree_s": 0.78,
+      "octets": 32435,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "c791ec64": {
+      "url": "assets/voices/film/saison/fr/c791ec64.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Je me suis trompé.",
+      "sources": [
+        "film.saison.316"
+      ],
+      "duree_s": 1.7,
+      "octets": 69006,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "c8431dfa": {
+      "url": "assets/voices/film/saison/fr/c8431dfa.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Il est interdit de sortir après le couvre-feu. Règle douze.",
+      "sources": [
+        "film.saison.241"
+      ],
+      "duree_s": 3.79,
+      "octets": 152598,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "c9024fd2": {
+      "url": "assets/voices/film/saison/fr/c9024fd2.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Probablement.",
+      "sources": [
+        "film.saison.142",
+        "film.saison.155",
+        "film.saison.83"
+      ],
+      "duree_s": 1.23,
+      "octets": 50198,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "cb0f07ac": {
+      "url": "assets/voices/film/saison/fr/cb0f07ac.mp3",
+      "agent": "GARDIEN",
+      "voix": "tc_602bd4fa8cfef478f1ceef0d",
+      "langue": "fr",
+      "texte": "Dix, et un bocal. Suivez la lanterne. On ne quitte pas le chemin, on ne nourrit pas ce qui brille dans l'eau, et on ne lève pas les yeux vers la falaise. Ça lui fait trop plaisir.",
+      "sources": [
+        "film.saison.24",
+        "film.saison.46",
+        "film.saison.48"
+      ],
+      "duree_s": 9.64,
+      "octets": 386655,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "cee36e35": {
+      "url": "assets/voices/film/saison/fr/cee36e35.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Qu'est-ce que tu fais ?",
+      "sources": [
+        "film.saison.254"
+      ],
+      "duree_s": 1.54,
+      "octets": 62737,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "d2090b50": {
+      "url": "assets/voices/film/saison/fr/d2090b50.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Non.",
+      "sources": [
+        "film.saison.138",
+        "film.saison.151",
+        "film.saison.243",
+        "film.saison.79"
+      ],
+      "duree_s": 1.04,
+      "octets": 42884,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "d30e9530": {
+      "url": "assets/voices/film/saison/fr/d30e9530.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Et la falaise ? Il y a une fenêtre verte, là-haut.",
+      "sources": [
+        "film.saison.58"
+      ],
+      "duree_s": 2.85,
+      "octets": 114981,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "d66409a9": {
+      "url": "assets/voices/film/saison/fr/d66409a9.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Je ne savais pas qu'il l'avait écrit. Je n'ai rien dit. Une pièce pour que je n'aie rien dit.",
+      "sources": [
+        "film.saison.329"
+      ],
+      "duree_s": 5.28,
+      "octets": 212157,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "d70bd309": {
+      "url": "assets/voices/film/saison/fr/d70bd309.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Pourquoi ?",
+      "sources": [
+        "film.saison.117",
+        "film.saison.127",
+        "film.saison.63"
+      ],
+      "duree_s": 0.99,
+      "octets": 40794,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "d74dd22c": {
+      "url": "assets/voices/film/saison/fr/d74dd22c.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Hihihi. Un nouveau ? Qui lit le règlement ? Deux fois ?",
+      "sources": [
+        "film.saison.189"
+      ],
+      "duree_s": 3.58,
+      "octets": 144239,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "d7ff85be": {
+      "url": "assets/voices/film/saison/fr/d7ff85be.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Première erreur. Je la note. C'est gratuit, ça m'amuse.",
+      "sources": [
+        "film.saison.318"
+      ],
+      "duree_s": 3.84,
+      "octets": 154688,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "d9d2a77a": {
+      "url": "assets/voices/film/saison/fr/d9d2a77a.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Alors ce n'est pas un fou qu'on a laissé là-haut. C'est l'atelier.",
+      "sources": [
+        "film.saison.110",
+        "film.saison.169",
+        "film.saison.184"
+      ],
+      "duree_s": 3.53,
+      "octets": 142149,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "dbd0fa9e": {
+      "url": "assets/voices/film/saison/fr/dbd0fa9e.mp3",
+      "agent": "SENTINEL",
+      "voix": "tc_6271b9639382aa2d68e2d5c1",
+      "langue": "fr",
+      "texte": "Prouve-le, ou dis que tu ne sais pas. C'est ma règle. Je ne sais pas.",
+      "sources": [
+        "film.saison.233"
+      ],
+      "duree_s": 4.28,
+      "octets": 172451,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "dbffa8ff": {
+      "url": "assets/voices/film/saison/fr/dbffa8ff.mp3",
+      "agent": "ELEVE_03",
+      "voix": "tc_62fb678f9b93d9207fa8c032",
+      "langue": "fr",
+      "texte": "Les statues ! Elles sont plus hautes que ma maison.",
+      "sources": [
+        "film.saison.71"
+      ],
+      "duree_s": 3.4,
+      "octets": 136924,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "dd1f2ef8": {
+      "url": "assets/voices/film/saison/fr/dd1f2ef8.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Vas-y. Je regarde ta tête.",
+      "sources": [
+        "film.saison.268"
+      ],
+      "duree_s": 2.48,
+      "octets": 100353,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "dda21dd6": {
+      "url": "assets/voices/film/saison/fr/dda21dd6.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Alors ? Combien ? Ne couine pas, compte !",
+      "sources": [
+        "film.saison.63"
+      ],
+      "duree_s": 2.48,
+      "octets": 100353,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "dddfde2e": {
+      "url": "assets/voices/film/saison/fr/dddfde2e.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Elle ne dit pas pourquoi. J'ai lu le règlement deux fois : quarante et une règles, et la dernière dit la même chose.",
+      "sources": [
+        "film.saison.12",
+        "film.saison.34"
+      ],
+      "duree_s": 6.14,
+      "octets": 246639,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "e096aa3d": {
+      "url": "assets/voices/film/saison/fr/e096aa3d.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Le péril que tout le monde a vu. Personne ne voulait s'en occuper. Depuis, chaque péril a un nom en face.",
+      "sources": [
+        "film.saison.323"
+      ],
+      "duree_s": 6.03,
+      "octets": 242459,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "e0bfaa53": {
+      "url": "assets/voices/film/saison/fr/e0bfaa53.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Je t'ai cherché partout ! Il y a une plage. Tu savais, toi, qu'il y avait une plage ?",
+      "sources": [
+        "film.saison.146",
+        "film.saison.159",
+        "film.saison.87"
+      ],
+      "duree_s": 4,
+      "octets": 160957,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "e1be8fb1": {
+      "url": "assets/voices/film/saison/fr/e1be8fb1.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Vous avez une meilleure idée ?",
+      "sources": [
+        "film.saison.307",
+        "film.saison.308"
+      ],
+      "duree_s": 1.78,
+      "octets": 72141,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "e2aa36af": {
+      "url": "assets/voices/film/saison/fr/e2aa36af.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Alors on m'en doit une quand même. J'ai fait le déplacement.",
+      "sources": [
+        "film.saison.57",
+        "film.saison.79",
+        "film.saison.87"
+      ],
+      "duree_s": 3.19,
+      "octets": 128565,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "e4d270f9": {
+      "url": "assets/voices/film/saison/fr/e4d270f9.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "J'ai dévissé quelque chose, à l'observatoire. Ça servait ?",
+      "sources": [
+        "film.saison.282"
+      ],
+      "duree_s": 3.29,
+      "octets": 132745,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "e505849a": {
+      "url": "assets/voices/film/saison/fr/e505849a.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Non. Mais on a déjà le droit de les rater ici. C'est écrit juste en dessous.",
+      "sources": [
+        "film.saison.149",
+        "film.saison.162",
+        "film.saison.90"
+      ],
+      "duree_s": 5.33,
+      "octets": 214247,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "e5d346ca": {
+      "url": "assets/voices/film/saison/fr/e5d346ca.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Hahahahaha ! C'est l'heure de mon émission ! Ce mois-ci, j'ai une surprise pour…",
+      "sources": [
+        "film.saison.502"
+      ],
+      "duree_s": 4.44,
+      "octets": 178720,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "e608338a": {
+      "url": "assets/voices/film/saison/fr/e608338a.mp3",
+      "agent": "ELEVE_02",
+      "voix": "tc_632a759503f3cb7b9c8a717b",
+      "langue": "fr",
+      "texte": "On dit aussi qu'il habite tout en haut du donjon, et qu'il ne descend jamais.",
+      "sources": [
+        "film.saison.105",
+        "film.saison.164",
+        "film.saison.179"
+      ],
+      "duree_s": 4.1,
+      "octets": 165137,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "e7e086a0": {
+      "url": "assets/voices/film/saison/fr/e7e086a0.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "C'est presque ça. Ma manche brûle un peu, mais c'est presque ça.",
+      "sources": [
+        "film.saison.133",
+        "film.saison.192",
+        "film.saison.207"
+      ],
+      "duree_s": 3.29,
+      "octets": 132745,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "ea527896": {
+      "url": "assets/voices/film/saison/fr/ea527896.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Chaque fois qu'il attaque, vous apprenez quelque chose.",
+      "sources": [
+        "film.saison.300"
+      ],
+      "duree_s": 3.19,
+      "octets": 128565,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "eb28f5b5": {
+      "url": "assets/voices/film/saison/fr/eb28f5b5.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "On n'a pas encore de sorts.",
+      "sources": [
+        "film.saison.148",
+        "film.saison.161",
+        "film.saison.89"
+      ],
+      "duree_s": 1.75,
+      "octets": 71096,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "ebbfc6e3": {
+      "url": "assets/voices/film/saison/fr/ebbfc6e3.mp3",
+      "agent": "ELEVE_07",
+      "voix": "tc_62fb679683a541c351dc7c3a",
+      "langue": "fr",
+      "texte": "Et ça sent le sapin. On est vraiment arrivés !",
+      "sources": [
+        "film.saison.45"
+      ],
+      "duree_s": 2.98,
+      "octets": 120206,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "ef8e6e33": {
+      "url": "assets/voices/film/saison/fr/ef8e6e33.mp3",
+      "agent": "ELEVE_01",
+      "voix": "tc_603fa0459441d42bc362eadf",
+      "langue": "fr",
+      "texte": "On dit que le créateur a bâti tout ça en une nuit.",
+      "sources": [
+        "film.saison.104",
+        "film.saison.163",
+        "film.saison.178"
+      ],
+      "duree_s": 2.95,
+      "octets": 119161,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "efc8341b": {
+      "url": "assets/voices/film/saison/fr/efc8341b.mp3",
+      "agent": "ELEVE_03",
+      "voix": "tc_62fb678f9b93d9207fa8c032",
+      "langue": "fr",
+      "texte": "On y va tous ensemble, ou un par un ?",
+      "sources": [
+        "film.saison.129",
+        "film.saison.188",
+        "film.saison.203"
+      ],
+      "duree_s": 2.53,
+      "octets": 102443,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "f081133b": {
+      "url": "assets/voices/film/saison/fr/f081133b.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "C'est ce qui est écrit. Et quelqu'un a ajouté, plus bas : ne le chassez pas, il vous montre où regarder.",
+      "sources": [
+        "film.saison.154",
+        "film.saison.167",
+        "film.saison.95"
+      ],
+      "duree_s": 7.39,
+      "octets": 296794,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "f0b67abc": {
+      "url": "assets/voices/film/saison/fr/f0b67abc.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Là-haut, sur la falaise. La fenêtre verte. Elle vient de s'allumer.",
+      "sources": [
+        "film.saison.38",
+        "film.saison.60",
+        "film.saison.64"
+      ],
+      "duree_s": 5.15,
+      "octets": 206932,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "f42e138d": {
+      "url": "assets/voices/film/saison/fr/f42e138d.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Ma folie est très bien élevée, madame. Elle ne sort jamais sans moi.",
+      "sources": [
+        "film.saison.105",
+        "film.saison.115"
+      ],
+      "duree_s": 4.1,
+      "octets": 165137,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "f43fb7a3": {
+      "url": "assets/voices/film/saison/fr/f43fb7a3.mp3",
+      "agent": "YAMETOILE",
+      "voix": "tc_6359e7f6467f9e240b68292c",
+      "langue": "fr",
+      "texte": "Ce soir, vos professeurs se présentent. Ils sont six, et ils n'ont jamais fait ça devant personne. Tenez la haie : ils aiment les entrées.",
+      "sources": [
+        "film.saison.81",
+        "film.saison.89"
+      ],
+      "duree_s": 7.44,
+      "octets": 298884,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "f4641abe": {
+      "url": "assets/voices/film/saison/fr/f4641abe.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Et j'ai du courrier. Une lettre par élève, dix lettres, dix pièces. La maison ne fait pas crédit.",
+      "sources": [
+        "film.saison.31",
+        "film.saison.9"
+      ],
+      "duree_s": 6.14,
+      "octets": 246639,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "f59ff664": {
+      "url": "assets/voices/film/saison/fr/f59ff664.mp3",
+      "agent": "FORGE",
+      "voix": "tc_6076e25ac80469168e3771cf",
+      "langue": "fr",
+      "texte": "Alors tu n'as jamais rien lancé. Ce n'est pas la même chose que de ne jamais rater.",
+      "sources": [
+        "film.saison.124",
+        "film.saison.183",
+        "film.saison.198"
+      ],
+      "duree_s": 4.55,
+      "octets": 182900,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "f5c77a5a": {
+      "url": "assets/voices/film/saison/fr/f5c77a5a.mp3",
+      "agent": "CROW",
+      "voix": "tc_603513d91860484c4dcb6a11",
+      "langue": "fr",
+      "texte": "Un bocal vivant, c'est un bagage. Un bagage, c'est une pièce. Je ne fais pas les prix, je les applique.",
+      "sources": [
+        "film.saison.29",
+        "film.saison.7"
+      ],
+      "duree_s": 7.5,
+      "octets": 300973,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "f781e463": {
+      "url": "assets/voices/film/saison/fr/f781e463.mp3",
+      "agent": "ELEVE_06",
+      "voix": "tc_6347828cd3835443f0fcd572",
+      "langue": "fr",
+      "texte": "Il nous regarde. Il a l'air de compter.",
+      "sources": [
+        "film.saison.28",
+        "film.saison.6"
+      ],
+      "duree_s": 2.35,
+      "octets": 95128,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "f7b5c095": {
+      "url": "assets/voices/film/saison/fr/f7b5c095.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Rien.",
+      "sources": [
+        "film.saison.302"
+      ],
+      "duree_s": 0.94,
+      "octets": 38704,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "f7d10bf9": {
+      "url": "assets/voices/film/saison/fr/f7d10bf9.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Je ne marche pas dans le noir. On ne sait pas ce qu'il y a dedans.",
+      "sources": [
+        "film.saison.255"
+      ],
+      "duree_s": 3.03,
+      "octets": 122296,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    },
+    "f85317e8": {
+      "url": "assets/voices/film/saison/fr/f85317e8.mp3",
+      "agent": "SENTINEL",
+      "voix": "tc_6271b9639382aa2d68e2d5c1",
+      "langue": "fr",
+      "texte": "Alors vous rangerez les archives. Toutes.",
+      "sources": [
+        "film.saison.314"
+      ],
+      "duree_s": 2.9,
+      "octets": 117071,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "f8817f5f": {
+      "url": "assets/voices/film/saison/fr/f8817f5f.mp3",
+      "agent": "ELEVE_01",
+      "voix": "tc_603fa0459441d42bc362eadf",
+      "langue": "fr",
+      "texte": "Madame ! C'est vrai que le créateur a tout bâti en une nuit ?",
+      "sources": [
+        "film.saison.114",
+        "film.saison.173",
+        "film.saison.188"
+      ],
+      "duree_s": 3.34,
+      "octets": 134835,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "f97eb9fb": {
+      "url": "assets/voices/film/saison/fr/f97eb9fb.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Aujourd'hui, j'ai mis une petite chose dans vos couloirs. Elle double chaque fois qu'on la frappe. Bonne journée !",
+      "sources": [
+        "film.saison.229",
+        "film.saison.293"
+      ],
+      "duree_s": 5.59,
+      "octets": 224696,
+      "emotion": "happy",
+      "modele": "ssfm-v30"
+    },
+    "fa84ab7b": {
+      "url": "assets/voices/film/saison/fr/fa84ab7b.mp3",
+      "agent": "AURA",
+      "voix": "tc_638efbaec39679f98353178d",
+      "langue": "fr",
+      "texte": "Vous avez entendu. Personne ne frappe. Regardez d'abord : je vous montre.",
+      "sources": [
+        "film.saison.294"
+      ],
+      "duree_s": 4.7,
+      "octets": 189169,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "fad19017": {
+      "url": "assets/voices/film/saison/fr/fad19017.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "On a un témoin.",
+      "sources": [
+        "film.saison.266"
+      ],
+      "duree_s": 1.54,
+      "octets": 62737,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "fb0b3569": {
+      "url": "assets/voices/film/saison/fr/fb0b3569.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Celle-là, elle est à moi.",
+      "sources": [
+        "film.saison.320"
+      ],
+      "duree_s": 1.59,
+      "octets": 64826,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "fb5e4a99": {
+      "url": "assets/voices/film/saison/fr/fb5e4a99.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Il y a aussi une marche. Tu as failli tomber dedans.",
+      "sources": [
+        "film.saison.18",
+        "film.saison.40"
+      ],
+      "duree_s": 3.34,
+      "octets": 134835,
+      "emotion": "tonedown",
+      "modele": "ssfm-v30"
+    },
+    "fb8c428a": {
+      "url": "assets/voices/film/saison/fr/fb8c428a.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Bon. Je tente. Reculez, on ne sait jamais.",
+      "sources": [
+        "film.saison.155",
+        "film.saison.168",
+        "film.saison.96"
+      ],
+      "duree_s": 3.03,
+      "octets": 122296,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "fc1dacb1": {
+      "url": "assets/voices/film/saison/fr/fc1dacb1.mp3",
+      "agent": "BUG_HUNTER",
+      "voix": "tc_6075b407b8a5c6f36b877c88",
+      "langue": "fr",
+      "texte": "Bug Hunter. Un sort qui rate laisse une trace. Je vous apprendrai à la suivre, au lieu de recommencer en fermant les yeux.",
+      "sources": [
+        "film.saison.101",
+        "film.saison.91"
+      ],
+      "duree_s": 5.98,
+      "octets": 240369,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "fe08737f": {
+      "url": "assets/voices/film/saison/fr/fe08737f.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Pourquoi la falaise ?",
+      "sources": [
+        "film.saison.11",
+        "film.saison.33"
+      ],
+      "duree_s": 1.49,
+      "octets": 60647,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "ff667538": {
+      "url": "assets/voices/film/saison/fr/ff667538.mp3",
+      "agent": "ELEVE_09",
+      "voix": "tc_641c10bfb62ae5eee6db3f9e",
+      "langue": "fr",
+      "texte": "Un registre.",
+      "sources": [
+        "film.saison.332"
+      ],
+      "duree_s": 1.1,
+      "octets": 44973,
+      "emotion": "normal",
+      "modele": "ssfm-v30"
+    },
+    "ff931513": {
+      "url": "assets/voices/film/saison/fr/ff931513.mp3",
+      "agent": "MEDECIN_FOU",
+      "voix": "tc_6a867e6bd49b8f6a07db59da",
+      "langue": "fr",
+      "texte": "Hahahahaha ! Bonjour l'école ! C'est l'heure de mon émission !",
+      "sources": [
+        "film.saison.228",
+        "film.saison.292"
+      ],
+      "duree_s": 3.4,
+      "octets": 136924,
+      "emotion": "toneup",
+      "modele": "ssfm-v30"
+    },
+    "ffcbd09e": {
+      "url": "assets/voices/film/saison/fr/ffcbd09e.mp3",
+      "agent": "ELEVE_08",
+      "voix": "tc_6791c4a4c79515dea68b4a75",
+      "langue": "fr",
+      "texte": "Il n'y a pas que le lac qui nous regarde. Ne levez pas la tête : la fenêtre verte est allumée depuis tout à l'heure.",
+      "sources": [
+        "film.saison.100",
+        "film.saison.159",
+        "film.saison.172"
+      ],
+      "duree_s": 6.48,
+      "octets": 260222,
+      "emotion": "whisper",
+      "modele": "ssfm-v30"
+    }
+  }
+}

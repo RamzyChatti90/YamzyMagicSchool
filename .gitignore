@@ -6,9 +6,6 @@ target/
 
 # non redistribués (licence d’un tiers) : à poser à la main sur son poste
 src/assets/games/bagheera.glb
-src/assets/magic-school/film/FUSEE.glb
-src/assets/magic-school/film/ELIO.glb
-src/assets/magic-school/film/PREMIER_ELEVE.glb
 
 # les voix enregistrées partent ; les autres MP3 ne sont pas touchés
 !src/assets/magic-school/voix/**/*.mp3
