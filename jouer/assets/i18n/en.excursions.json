@@ -34,6 +34,7 @@
    "monter": "go up",
    "descendre": "go down",
    "sirene_invite": "To dive into the lake, touch the mermaid tail at the top.",
+   "sirene_plonger": "dive as a mermaid",
    "sirene_devenir": "become a mermaid",
    "sirene_remonter": "go back up to the deck",
    "sirene_titre": "under the lake",

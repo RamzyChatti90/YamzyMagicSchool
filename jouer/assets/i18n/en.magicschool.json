@@ -76,6 +76,7 @@
   "je_revois": "review what is left",
   "je_recommence": "start the lesson again",
   "une_autre_lecon": "another lesson",
+  "excursion_de_la_lecon": "go on an excursion",
   "quitter": "leave the lesson",
   "directrice": {
    "nom": "Ardoisine",
@@ -431,6 +432,7 @@
    "m_emmener_camarade": "my language friends",
    "m_emmener_cercle": "the trips",
    "m_emmener_rester": "I stay here",
+   "m_emmener_plonger": "dive as a mermaid",
    "yam_demander": "talk with my guardian angel",
    "yam_parler_avec": "talk with Yamétoile",
    "yam_a_toi": "your turn! press the microphone to answer Yamétoile.",
@@ -1148,6 +1150,7 @@
    "gm_questions": "The child only asks questions if you allowed it in “rules” (safeguards).",
    "gm_illustrer": "Illustrate lessons with AI (board, 3D examples, made-to-measure excursions)",
    "gm_avis_illustrer": "Illustrating lessons: to write on the board, show a 3D example or compose an excursion, the lesson title and notion, its key ideas, the current step and what the child asks for (“write it on the board”, “show me in 3D”, “explain it with an excursion”) are sent to Google if Gemini is on, otherwise to the model on this computer. Never the child’s first name, age or notebook. Everything the model returns is checked by the school before it appears: choices from a closed list, never code or free images. On by default as soon as a model answers; untick to turn it all off.",
+   "gm_avis_missions": "Residents’ missions: to write the story, the request and the thank-you of a mission, the character’s sheet (job, character, passion), closed lists of places, characters and quests, the time of day and the language are sent to Google if Gemini is on, otherwise to the model on this computer. Never the child’s first name, age or notebook. You can turn missions off in the child’s settings.",
    "gm_question_d_essai": "Why is the sky blue?",
    "gm_cle_titre": "My Gemini key",
    "gm_cle_intro": "Each parent uses their own free key: the school does not provide one. To get it, four steps:",

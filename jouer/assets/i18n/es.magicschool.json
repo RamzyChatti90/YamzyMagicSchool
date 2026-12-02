@@ -76,6 +76,7 @@
   "je_revois": "repaso lo que queda",
   "je_recommence": "empiezo la lección otra vez",
   "une_autre_lecon": "otra lección",
+  "excursion_de_la_lecon": "salir de excursión",
   "quitter": "salir de la lección",
   "directrice": {
    "nom": "Ardoisine",
@@ -431,6 +432,7 @@
    "m_emmener_camarade": "mis compañeros de idioma",
    "m_emmener_cercle": "las excursiones",
    "m_emmener_rester": "me quedo aquí",
+   "m_emmener_plonger": "bucear como sirena",
    "yam_demander": "hablar con mi ángel de la guarda",
    "yam_parler_avec": "hablar con Yamétoile",
    "yam_a_toi": "¡tu turno! pulsa el micrófono para responder a Yamétoile.",
@@ -1148,6 +1150,7 @@
    "gm_questions": "El niño solo hace preguntas si usted lo permitió en «reglas» (protecciones).",
    "gm_illustrer": "Ilustrar las lecciones con IA (pizarra, ejemplos en 3D, excursiones a medida)",
    "gm_avis_illustrer": "Ilustrar las lecciones: para escribir en la pizarra, mostrar un ejemplo en 3D o componer una excursión, se envían a Google (si Gemini está activado; si no, al modelo de este ordenador) el título y la noción de la lección, sus ideas clave, el paso actual y lo que pide el niño («escríbelo en la pizarra», «muéstramelo en 3D», «explícamelo con una excursión»). Nunca el nombre, la edad ni el cuaderno del niño. La escuela revisa todo lo que devuelve el modelo antes de mostrarlo: opciones de una lista cerrada, nunca código ni imágenes libres. Activado por defecto en cuanto un modelo responde; desmarque para cortarlo todo.",
+   "gm_avis_missions": "Misiones de los habitantes: para escribir la historia, la petición y el agradecimiento de una misión, se envían a Google (si Gemini está activado; si no, al modelo de este ordenador) la ficha del personaje (su oficio, su carácter, su pasión), listas cerradas de lugares, personajes y búsquedas, la hora del día y el idioma. Nunca el nombre, la edad ni el cuaderno del niño. Puedes apagar las misiones en los ajustes del niño.",
    "gm_question_d_essai": "¿Por qué el cielo es azul?",
    "gm_cle_titre": "Mi clave de Gemini",
    "gm_cle_intro": "Cada padre o madre usa su propia clave gratuita: la escuela no la proporciona. Para obtenerla, cuatro pasos:",

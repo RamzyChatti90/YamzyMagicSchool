@@ -34,6 +34,7 @@
    "monter": "monter",
    "descendre": "descendre",
    "sirene_invite": "Pour plonger dans le lac, touche la queue de sirène, en haut.",
+   "sirene_plonger": "plonger en sirène",
    "sirene_devenir": "devenir sirène",
    "sirene_remonter": "remonter à la terrasse",
    "sirene_titre": "sous le lac",
