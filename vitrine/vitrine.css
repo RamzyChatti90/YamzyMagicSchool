@@ -483,12 +483,14 @@ html.vt-js .vt-slide.vt-actif .vt-puces li { animation: vt-pop .7s cubic-bezier(
 html .vt-s-feuilleton { display: grid; grid-template-rows: none; align-content: center; justify-items: center; padding: 4.5rem .8rem 2rem; }
 html .vt-s-feuilleton .vt-scene { inset: 0; block-size: auto; }
 html .vt-s-feuilleton .vt-texte.vt-feuilleton { position: relative; z-index: 1; grid-row: auto; align-self: center; justify-self: center; inline-size: min(62rem, 100%); max-inline-size: 62rem; max-block-size: none; margin: 0; text-align: center; overflow: visible; }
-.vt-calendrier { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .7rem; }
+.vt-calendrier { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .7rem; }
 .vt-calendrier li { display: grid; justify-items: center; gap: .15rem; padding: .6rem .4rem; border-radius: 12px; border: 2px solid rgb(245 197 66 / .55); background: rgb(10 5 14 / .72); color: #fff6d8; line-height: 1.25; }
 .vt-calendrier li b { font: 700 1.9rem/1 var(--vt-feerie); color: var(--vt-or); }
 .vt-calendrier li em { font-style: normal; font-size: .85rem; }
 .vt-calendrier li.vt-cal-ouvert { border-color: var(--vt-or); background: linear-gradient(160deg, #7c1624, #2a0a16); }
 @media (max-width: 30rem), (max-height: 520px) {
-  .vt-calendrier { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .35rem; }
-  .vt-calendrier li { padding: .35rem .15rem; } .vt-calendrier li b { font-size: 1.35rem; } .vt-calendrier li span { font-size: .7rem; } .vt-calendrier li em { font-size: .68rem; }
+  .vt-calendrier { gap: .35rem; }
+  .vt-calendrier li { padding: .35rem .15rem; }
+  html .vt-s-feuilleton { padding-block: 3.6rem .6rem; } .vt-calendrier li b { font-size: 1.35rem; } .vt-calendrier li span { font-size: .7rem; } .vt-calendrier li em { font-size: .68rem; }
 }
+@media (max-width: 30rem) { .vt-calendrier { grid-template-columns: repeat(2, minmax(0, 1fr)); } .vt-calendrier li b { display: none; } .vt-calendrier li span { font-size: .8rem; } .vt-calendrier li em { font-size: .74rem; } }
