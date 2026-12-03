@@ -1,0 +1,290 @@
+{
+  "coffre": {
+    "titre": {
+      "magic": "the sealed chest",
+      "tech": "the vault"
+    },
+    "sous_titre": {
+      "magic": "{n} secret(s) stored, each under its seal",
+      "tech": "{n} entr(ies), encrypted at rest"
+    },
+    "ferme_aide": {
+      "magic": "it opens with your signature",
+      "tech": "unlocks with your signature"
+    },
+    "etat_ouvert": {
+      "magic": "open",
+      "tech": "unlocked"
+    },
+    "etat_ferme": {
+      "magic": "sealed",
+      "tech": "locked"
+    },
+    "verrou_dans": {
+      "magic": "reseals in {t}",
+      "tech": "locks in {t}"
+    },
+    "verrouiller": {
+      "magic": "reseal",
+      "tech": "lock"
+    },
+    "retour": "home",
+    "copie": {
+      "magic": "{libelle} copied · cleared in {s} s",
+      "tech": "{libelle} copied · clipboard cleared in {s} s"
+    },
+    "sceau_titre": {
+      "magic": "the signature seal",
+      "tech": "signature unlock"
+    },
+    "sceau_aide": {
+      "magic": "trace your signature: the seal knows it and the door opens. nobody else can open your chest.",
+      "tech": "re-trace your signature: the server checks it and opens a 5-minute session bound to your account."
+    },
+    "ouvrir": {
+      "magic": "open with my signature",
+      "tech": "unlock (signature)"
+    },
+    "promesse_chiffre": {
+      "magic": "each secret is hidden by a spell only the castle can read",
+      "tech": "encrypted at rest (aes-256-gcm, server key), bound to your account"
+    },
+    "promesse_signature": {
+      "magic": "seeing a secret asks for your signature, one entry at a time",
+      "tech": "revealing a value is signed, entry by entry"
+    },
+    "promesse_journal": {
+      "magic": "the chest remembers who opened it and when, never what it holds",
+      "tech": "audit log: who, what, when — never a value"
+    },
+    "promesse_presse_papiers": {
+      "magic": "what you copy fades away after 30 seconds",
+      "tech": "clipboard cleared after 30 s; locks after 5 min idle"
+    },
+    "chercher": {
+      "magic": "search a secret…",
+      "tech": "search…"
+    },
+    "cat_tout": "all",
+    "cat_CLE_API": "api keys",
+    "cat_IDENTIFIANT": {
+      "magic": "passwords",
+      "tech": "logins"
+    },
+    "cat_CONFIG": {
+      "magic": "configurations",
+      "tech": "project configs"
+    },
+    "cat_NOTE": {
+      "magic": "secret notes",
+      "tech": "notes"
+    },
+    "nouvelle": {
+      "magic": "store a secret",
+      "tech": "new entry"
+    },
+    "generateur": "generator",
+    "journal": {
+      "magic": "log",
+      "tech": "audit log"
+    },
+    "choisir_modele": {
+      "magic": "what are you storing? everything is ready to fill",
+      "tech": "pick a ready-to-fill template"
+    },
+    "libre": "custom",
+    "annuler": "cancel",
+    "modifier_titre": {
+      "magic": "edit the secret",
+      "tech": "edit entry"
+    },
+    "nouvelle_titre": {
+      "magic": "a new secret",
+      "tech": "new entry"
+    },
+    "titre_entree": {
+      "magic": "its name",
+      "tech": "title"
+    },
+    "nom_variable": "VARIABLE_NAME",
+    "garder": "unchanged",
+    "voir": "show / hide",
+    "generer": {
+      "magic": "generate a password",
+      "tech": "generate"
+    },
+    "secret": "secret",
+    "retirer": "remove",
+    "ajouter_variable": {
+      "magic": "add a line",
+      "tech": "add a variable"
+    },
+    "coller_env": "paste a .env",
+    "importer_env": {
+      "magic": "store these lines",
+      "tech": "import"
+    },
+    "manquants": {
+      "magic": "to fill: {champs}",
+      "tech": "required: {champs}"
+    },
+    "enregistrer": {
+      "magic": "seal",
+      "tech": "save"
+    },
+    "force_faible": "weak · {bits} bits",
+    "force_bonne": {
+      "magic": "good · {bits} bits",
+      "tech": "fair · {bits} bits"
+    },
+    "force_forte": {
+      "magic": "very strong · {bits} bits",
+      "tech": "strong · {bits} bits"
+    },
+    "longueur": "length: {n}",
+    "aucun_resultat": {
+      "magic": "no secret answers to that name",
+      "tech": "no result"
+    },
+    "vide": {
+      "magic": "the chest is empty: store your first key",
+      "tech": "no entries yet"
+    },
+    "copier": "copy",
+    "utilise_par": "used by:",
+    "personne": {
+      "magic": "nobody yet",
+      "tech": "not used"
+    },
+    "modifier": "edit",
+    "brancher": {
+      "magic": "hand it to the connector",
+      "tech": "link to connector"
+    },
+    "branche": {
+      "magic": "handed to the connector",
+      "tech": "linked"
+    },
+    "supprimer": {
+      "magic": "destroy",
+      "tech": "delete"
+    },
+    "journal_titre": {
+      "magic": "the chest's log",
+      "tech": "audit log"
+    },
+    "action_OUVRIR": {
+      "magic": "opened",
+      "tech": "unlock"
+    },
+    "action_FERMER": {
+      "magic": "resealed",
+      "tech": "lock"
+    },
+    "action_CREER": {
+      "magic": "stored",
+      "tech": "create"
+    },
+    "action_MODIFIER": {
+      "magic": "edited",
+      "tech": "update"
+    },
+    "action_SUPPRIMER": {
+      "magic": "destroyed",
+      "tech": "delete"
+    },
+    "action_REVELER": {
+      "magic": "revealed",
+      "tech": "reveal"
+    },
+    "action_USAGE": {
+      "magic": "used",
+      "tech": "use"
+    },
+    "action_REFUS": {
+      "magic": "refused",
+      "tech": "denied"
+    },
+    "action_MIGRER": {
+      "magic": "moved from the connector",
+      "tech": "migration"
+    },
+    "usage_integration": {
+      "magic": "the {nom} connector",
+      "tech": "{nom} connector"
+    },
+    "usage_studio_api": {
+      "magic": "the telescope ({nom})",
+      "tech": "api studio ({nom})"
+    },
+    "usage_autre": "{nom}",
+    "motif_ouvrir": {
+      "magic": "open your sealed chest",
+      "tech": "unlock the vault"
+    },
+    "motif_reveler": {
+      "magic": "show the secret “{titre}”",
+      "tech": "reveal “{titre}”"
+    },
+    "motif_supprimer": {
+      "magic": "destroy the secret “{titre}”",
+      "tech": "delete “{titre}”"
+    },
+    "erreur_ferme": {
+      "magic": "the chest resealed: trace your signature to reopen it",
+      "tech": "vault locked: signature required"
+    },
+    "erreur_indisponible": {
+      "magic": "the chest is asleep: the castle has no key yet",
+      "tech": "vault unavailable (no server key)"
+    },
+    "erreur_introuvable": {
+      "magic": "this secret isn't in your chest",
+      "tech": "entry not found"
+    },
+    "erreur_signature": {
+      "magic": "your signature is needed",
+      "tech": "signature required"
+    },
+    "erreur_titre": {
+      "magic": "give it a name",
+      "tech": "title required (200 characters max)"
+    },
+    "erreur_nom": {
+      "magic": "a line name is wrong (letters, digits, _ . -)",
+      "tech": "invalid field name (A-Z a-z 0-9 _ . -)"
+    },
+    "erreur_doublon": {
+      "magic": "two lines share a name",
+      "tech": "duplicate field name"
+    },
+    "erreur_hors_ligne": {
+      "magic": "the castle isn't answering",
+      "tech": "server unreachable"
+    },
+    "erreur_generique": {
+      "magic": "the chest refused",
+      "tech": "server refused"
+    },
+    "invite": {
+      "magic": "E · open the sealed chest",
+      "tech": "E · open the vault"
+    },
+    "type_coffre": {
+      "magic": "chest",
+      "tech": "vault"
+    },
+    "studio_coffre": {
+      "magic": "or take it from your chest",
+      "tech": "or from the vault"
+    },
+    "studio_coffre_aucun": {
+      "magic": "type it",
+      "tech": "manual entry"
+    },
+    "studio_coffre_ouvrir": {
+      "magic": "open the chest",
+      "tech": "unlock the vault"
+    }
+  }
+}

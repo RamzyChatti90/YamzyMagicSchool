@@ -1,0 +1,636 @@
+{
+  "discussions": {
+    "onglet": {
+      "magic": "discussions",
+      "tech": "discussions"
+    },
+    "titre": {
+      "magic": "les discussions",
+      "tech": "discussions"
+    },
+    "retour": {
+      "magic": "retour",
+      "tech": "retour"
+    },
+    "projet": {
+      "magic": "royaume",
+      "tech": "projet"
+    },
+    "derniers": {
+      "magic": "les {n} derniers messages sur {total}",
+      "tech": "{n} derniers messages sur {total}"
+    },
+    "presents": {
+      "magic": "présents",
+      "tech": "participants"
+    },
+    "erreur_fil": {
+      "magic": "ce fil ne s’ouvre pas : le serveur ne l’a pas rendu",
+      "tech": "fil illisible (le serveur ne l’a pas rendu)"
+    },
+    "a_venir_vide": {
+      "magic": "cette réunion n’a pas encore eu lieu : son compte rendu viendra après",
+      "tech": "réunion à venir : compte rendu après la réunion"
+    },
+    "fil_vide": {
+      "magic": "rien n’a été écrit dans ce fil",
+      "tech": "fil vide"
+    },
+    "voir_page": {
+      "magic": "voir sa page",
+      "tech": "voir sa page"
+    },
+    "refermer_page": {
+      "magic": "refermer la page",
+      "tech": "refermer la page"
+    },
+    "plus_anciens": {
+      "magic": "{n} messages plus anciens",
+      "tech": "{n} messages plus anciens"
+    },
+    "regrouper": {
+      "magic": "regrouper les discussions",
+      "tech": "regroupement"
+    },
+    "mode_tout": {
+      "magic": "tout",
+      "tech": "tout"
+    },
+    "mode_sage": {
+      "magic": "par sage",
+      "tech": "par sage"
+    },
+    "mode_projet": {
+      "magic": "par royaume",
+      "tech": "par projet"
+    },
+    "mode_groupe": {
+      "magic": "à plusieurs voix",
+      "tech": "en groupe"
+    },
+    "mode_daily": {
+      "magic": "les dailies",
+      "tech": "daily"
+    },
+    "mode_reunion": {
+      "magic": "les réunions",
+      "tech": "réunions"
+    },
+    "chercher": {
+      "magic": "cherche un mot, un sage, un ticket",
+      "tech": "rechercher : mot, sage, ticket"
+    },
+    "du": {
+      "magic": "du",
+      "tech": "du"
+    },
+    "au": {
+      "magic": "au",
+      "tech": "au"
+    },
+    "chargement": {
+      "magic": "les parchemins arrivent…",
+      "tech": "chargement…"
+    },
+    "erreur": {
+      "magic": "une partie des discussions manque ({raison})",
+      "tech": "discussions incomplètes ({raison})"
+    },
+    "aucun": {
+      "magic": "aucune discussion ici",
+      "tech": "aucun résultat"
+    },
+    "ouverture": {
+      "magic": "le fil s’ouvre…",
+      "tech": "ouverture…"
+    },
+    "fils": {
+      "magic": "{n} fils",
+      "tech": "{n} fils"
+    },
+    "non_lus": {
+      "magic": "{n} fils non lus",
+      "tech": "{n} non lus"
+    },
+    "nouveau": {
+      "magic": "nouveau",
+      "tech": "non lu"
+    },
+    "a_venir": {
+      "magic": "à venir",
+      "tech": "à venir"
+    },
+    "messages": {
+      "magic": "{n} messages",
+      "tech": "{n} messages"
+    },
+    "encore": {
+      "magic": "encore {n}",
+      "tech": "{n} de plus"
+    },
+    "groupe_tout": {
+      "magic": "toutes les discussions",
+      "tech": "toutes"
+    },
+    "genre_ticket": {
+      "magic": "les tickets commentés",
+      "tech": "tickets"
+    },
+    "genre_reunion": {
+      "magic": "les réunions et dailies",
+      "tech": "réunions"
+    },
+    "genre_echange": {
+      "magic": "les salles communes",
+      "tech": "échanges"
+    },
+    "reunion_planning": {
+      "magic": "les plannings",
+      "tech": "sprint planning"
+    },
+    "reunion_daily": {
+      "magic": "les dailies",
+      "tech": "daily stand-up"
+    },
+    "reunion_refinement": {
+      "magic": "les affinages",
+      "tech": "refinement"
+    },
+    "reunion_review": {
+      "magic": "les revues",
+      "tech": "sprint review"
+    },
+    "reunion_retro": {
+      "magic": "les rétros",
+      "tech": "rétrospective"
+    },
+    "reunion_meeting": {
+      "magic": "les réunions",
+      "tech": "réunions"
+    },
+    "reunion_call": {
+      "magic": "les appels",
+      "tech": "appels"
+    },
+    "fil_annonces": {
+      "magic": "les annonces de {nom}",
+      "tech": "annonces de {nom}"
+    },
+    "fil_studio": {
+      "magic": "{nom} à l’atelier · {chemin}",
+      "tech": "{nom} · studio · {chemin}"
+    },
+    "fil_chat": {
+      "magic": "le chat de {nom}",
+      "tech": "chat de {nom}"
+    },
+    "source": {
+      "magic": "la source",
+      "tech": "source"
+    },
+    "source_conversation": {
+      "magic": "chat",
+      "tech": "chat"
+    },
+    "source_ticket": {
+      "magic": "ticket du royaume",
+      "tech": "ticket"
+    },
+    "source_conclave_ticket": {
+      "magic": "ticket de la Conclave",
+      "tech": "ticket Conclave"
+    },
+    "source_daily": {
+      "magic": "daily de la Conclave",
+      "tech": "daily"
+    },
+    "source_reunion": {
+      "magic": "réunion de la Conclave",
+      "tech": "réunion"
+    },
+    "source_annonces": {
+      "magic": "annonces gardées ici",
+      "tech": "annonces locales"
+    },
+    "action_chat": {
+      "magic": "parler à {nom}",
+      "tech": "ouvrir le chat de {nom}"
+    },
+    "action_ticket": {
+      "magic": "voir le ticket",
+      "tech": "voir le ticket"
+    },
+    "action_reunion": {
+      "magic": "voir la réunion",
+      "tech": "voir la réunion"
+    },
+    "section_hier": {
+      "magic": "hier",
+      "tech": "hier"
+    },
+    "section_aujourdhui": {
+      "magic": "aujourd’hui",
+      "tech": "aujourd’hui"
+    },
+    "section_blocages": {
+      "magic": "ce qui bloque",
+      "tech": "blocages"
+    },
+    "presentation_voir": {
+      "magic": "voir la présentation",
+      "tech": "voir la présentation"
+    },
+    "presentation_preparer": {
+      "magic": "préparer la présentation",
+      "tech": "préparer la présentation"
+    },
+    "presentation_preparation": {
+      "magic": "les sages répètent…",
+      "tech": "préparation…"
+    },
+    "presentation_pas_encore": {
+      "magic": "pas encore de présentation",
+      "tech": "pas encore de présentation"
+    },
+    "presentation_erreur": {
+      "magic": "la présentation n’a pas pu se préparer",
+      "tech": "échec de la préparation"
+    },
+    "pres_exporter": {
+      "magic": "exporter en présentation",
+      "tech": "exporter en présentation"
+    },
+    "pres_generation": {
+      "magic": "le régisseur écrit la scène…",
+      "tech": "génération…"
+    },
+    "pres_voir": {
+      "magic": "voir",
+      "tech": "voir"
+    },
+    "pres_erreur": {
+      "magic": "la présentation n’a pas pu s’écrire",
+      "tech": "échec de la génération"
+    },
+    "pres_versions": {
+      "magic": "versions",
+      "tech": "versions"
+    },
+    "pres_versions_lecture": {
+      "magic": "lecture des versions…",
+      "tech": "lecture des versions…"
+    },
+    "pres_versions_vide": {
+      "magic": "aucune version encore",
+      "tech": "aucune version encore"
+    },
+    "pres_versions_erreur": {
+      "magic": "les versions ne se lisent pas",
+      "tech": "les versions ne se lisent pas"
+    },
+    "pres_version_courante": {
+      "magic": "courante",
+      "tech": "courante"
+    },
+    "pres_source_simule": {
+      "magic": "simulée",
+      "tech": "simulée"
+    },
+    "pres_source_grave": {
+      "magic": "gravée",
+      "tech": "gravée"
+    },
+    "pres_source_modele": {
+      "magic": "écrite par yamzy arcanum",
+      "tech": "modèle"
+    },
+    "pres_reunion_n": {
+      "magic": "réunion {n}",
+      "tech": "réunion {n}"
+    },
+    "pres_tickets_n": {
+      "magic": "décrets : {n}",
+      "tech": "tickets : {n}"
+    },
+    "pres_masquer": {
+      "magic": "masquer",
+      "tech": "masquer"
+    },
+    "pres_restaurer": {
+      "magic": "restaurer",
+      "tech": "restaurer"
+    },
+    "pres_comparer": {
+      "magic": "comparer",
+      "tech": "comparer"
+    },
+    "pres_ecart_titre": {
+      "magic": "v{n} contre la courante",
+      "tech": "v{n} contre la courante"
+    },
+    "pres_ecart_lignes": {
+      "magic": "{a} répliques ajoutées, {r} retirées, {m} changées",
+      "tech": "{a} lignes ajoutées, {r} retirées, {m} modifiées"
+    },
+    "pres_ecart_pareil": {
+      "magic": "mêmes diapos",
+      "tech": "mêmes diapos"
+    },
+    "pres_auteur_nexus": {
+      "magic": "tempo",
+      "tech": "tempo"
+    },
+    "pres_auteur_regisseur": {
+      "magic": "cintrel, le régisseur",
+      "tech": "cintrel"
+    },
+    "pres_sprints_titre": {
+      "magic": "les présentations des cycles",
+      "tech": "présentations des sprints"
+    },
+    "pres_sprints_lecture": {
+      "magic": "les cycles se lisent…",
+      "tech": "chargement des sprints…"
+    },
+    "pres_sprints_erreur": {
+      "magic": "les cycles ne se lisent pas",
+      "tech": "sprints illisibles"
+    },
+    "pres_sprints_vide": {
+      "magic": "ce royaume n’a pas de cycle",
+      "tech": "aucun sprint"
+    },
+    "pres_tickets": {
+      "magic": "décrets",
+      "tech": "tickets"
+    },
+    "pres_livres": {
+      "magic": "livrés",
+      "tech": "livrés"
+    },
+    "pres_col_presentation": {
+      "magic": "présentation",
+      "tech": "présentation"
+    },
+    "pres_col_moment": {
+      "magic": "tenue ou prévue",
+      "tech": "état"
+    },
+    "pres_col_quand": {
+      "magic": "quand",
+      "tech": "quand"
+    },
+    "pres_moment_tenue": {
+      "magic": "tenue",
+      "tech": "tenue"
+    },
+    "pres_moment_prevue": {
+      "magic": "prévue",
+      "tech": "prévue"
+    },
+    "pres_la_reunion": {
+      "magic": "la réunion",
+      "tech": "la réunion"
+    },
+    "pres_en_direct": {
+      "magic": "en direct",
+      "tech": "en direct"
+    },
+    "pres_preparation": {
+      "magic": "les sages répètent…",
+      "tech": "préparation…"
+    },
+    "pres_demo_client": {
+      "magic": "la démo au général",
+      "tech": "démo client"
+    },
+    "pres_lieu_theatre": {
+      "magic": "au théâtre, devant le général",
+      "tech": "au théâtre"
+    },
+    "pres_lieu_cour": {
+      "magic": "dans le ciel de la cour",
+      "tech": "dans le ciel de la cour"
+    },
+    "pres_retour": {
+      "magic": "retour",
+      "tech": "retour"
+    },
+    "pres_reunion_lecture": {
+      "magic": "la réunion se lit…",
+      "tech": "chargement…"
+    },
+    "pres_reunion_erreur": {
+      "magic": "cette réunion ne se lit pas",
+      "tech": "cette réunion ne se lit pas"
+    },
+    "pres_participants": {
+      "magic": "les présents",
+      "tech": "participants"
+    },
+    "pres_participants_vide": {
+      "magic": "personne n’a été noté",
+      "tech": "aucun participant noté"
+    },
+    "pres_decisions": {
+      "magic": "ce qui a été décidé",
+      "tech": "décisions"
+    },
+    "pres_decisions_vide": {
+      "magic": "aucune décision notée",
+      "tech": "aucune décision notée"
+    },
+    "pres_reunion_a_venir": {
+      "magic": "prévu : la réunion n’a pas encore eu lieu",
+      "tech": "prévu : la réunion n’a pas encore eu lieu"
+    },
+    "pres_compte_rendu": {
+      "magic": "le compte rendu",
+      "tech": "compte rendu"
+    },
+    "pres_compte_rendu_lire": {
+      "magic": "lire le compte rendu ({n} caractères)",
+      "tech": "lire le compte rendu ({n} caractères)"
+    },
+    "pres_compte_rendu_vide": {
+      "magic": "pas encore de compte rendu",
+      "tech": "pas encore de compte rendu"
+    },
+    "pres_presentation": {
+      "magic": "la présentation",
+      "tech": "la présentation"
+    },
+    "pres_direct_en_direct": {
+      "magic": "en direct",
+      "tech": "en direct"
+    },
+    "pres_direct_onglet": {
+      "magic": "ouvrir dans un nouvel onglet",
+      "tech": "ouvrir dans un nouvel onglet"
+    },
+    "pres_direct_fermer": {
+      "magic": "fermer l’écran",
+      "tech": "fermer l’écran"
+    },
+    "pres_direct_refuse": {
+      "magic": "ce site refuse d’être montré dans un cadre : ouvrez-le dans un nouvel onglet",
+      "tech": "ce site refuse d’être montré dans un cadre : ouvrez-le dans un nouvel onglet"
+    },
+    "pres_direct_incertain": {
+      "magic": "si l’écran reste blanc, le site refuse d’être encadré : ouvrez-le dans un nouvel onglet",
+      "tech": "si l’écran reste blanc, le site refuse d’être encadré : ouvrez-le dans un nouvel onglet"
+    },
+    "pres_direct_montrer": {
+      "magic": "montrer en direct",
+      "tech": "montrer en direct"
+    },
+    "pres_livraison_voir": {
+      "magic": "la scène de livraison",
+      "tech": "la scène de livraison"
+    },
+    "pres_livraison_preparer": {
+      "magic": "préparer la scène de livraison",
+      "tech": "préparer la scène de livraison"
+    },
+    "pres_livraison_sans": {
+      "magic": "pas de session à rejouer",
+      "tech": "pas de session à rejouer"
+    },
+    "pres_ticket_fiche_complete": {
+      "magic": "la fiche complète",
+      "tech": "la fiche complète"
+    },
+    "pres_ticket_lecture": {
+      "magic": "le décret se lit…",
+      "tech": "chargement du ticket…"
+    },
+    "pres_ticket_erreur": {
+      "magic": "ce décret ne se lit pas",
+      "tech": "ticket illisible"
+    },
+    "pres_ticket_etat": {
+      "magic": "état",
+      "tech": "état"
+    },
+    "pres_ticket_sage": {
+      "magic": "sage",
+      "tech": "sage"
+    },
+    "pres_ticket_points": {
+      "magic": "points",
+      "tech": "points"
+    },
+    "pres_ticket_sprint": {
+      "magic": "cycle",
+      "tech": "sprint"
+    },
+    "pres_ticket_hors_sprint": {
+      "magic": "hors cycle",
+      "tech": "hors sprint"
+    },
+    "pres_ticket_demande": {
+      "magic": "la demande",
+      "tech": "description"
+    },
+    "pres_ticket_demande_vide": {
+      "magic": "ce décret n’a pas de description",
+      "tech": "pas de description"
+    },
+    "pres_ticket_criteres": {
+      "magic": "les critères",
+      "tech": "critères d’acceptation"
+    },
+    "pres_ticket_criteres_vide": {
+      "magic": "aucun critère écrit",
+      "tech": "aucun critère écrit"
+    },
+    "pres_ticket_analyse": {
+      "magic": "le découpage d’architect",
+      "tech": "analyse architect"
+    },
+    "pres_ticket_complexite": {
+      "magic": "complexité",
+      "tech": "complexité"
+    },
+    "pres_ticket_decret": {
+      "magic": "décret",
+      "tech": "action"
+    },
+    "pres_ticket_fichier": {
+      "magic": "fichier",
+      "tech": "fichier"
+    },
+    "pres_ticket_pourquoi": {
+      "magic": "pourquoi",
+      "tech": "pourquoi"
+    },
+    "pres_ticket_risques": {
+      "magic": "les risques",
+      "tech": "risques"
+    },
+    "pres_ticket_ordre": {
+      "magic": "l’ordre du travail",
+      "tech": "ordre d’implémentation"
+    },
+    "pres_ticket_preuve": {
+      "magic": "la preuve",
+      "tech": "stratégie de test"
+    },
+    "pres_ticket_analyse_vide": {
+      "magic": "ce décret n’a pas encore d’analyse d’architect",
+      "tech": "pas encore d’analyse"
+    },
+    "pres_ticket_doc": {
+      "magic": "la documentation, en pièce jointe",
+      "tech": "documentation"
+    },
+    "pres_ticket_doc_vide": {
+      "magic": "pas encore de documentation générée",
+      "tech": "pas encore de documentation générée"
+    },
+    "pres_ticket_doc_lire": {
+      "magic": "lire la documentation",
+      "tech": "lire la documentation"
+    },
+    "pres_ticket_caracteres": {
+      "magic": "{n} caractères",
+      "tech": "{n} caractères"
+    },
+    "pres_ticket_historique": {
+      "magic": "l’historique",
+      "tech": "historique"
+    },
+    "pres_ticket_dix_de_plus": {
+      "magic": "dix de plus",
+      "tech": "dix de plus"
+    },
+    "pres_ticket_de_plus": {
+      "magic": "{n} de plus",
+      "tech": "{n} de plus"
+    },
+    "pres_ticket_historique_vide": {
+      "magic": "aucun commentaire sur ce décret",
+      "tech": "aucun commentaire"
+    },
+    "pres_ticket_eau": {
+      "magic": "l’eau et les jetons",
+      "tech": "consommation"
+    },
+    "pres_ticket_jetons": {
+      "magic": "jetons",
+      "tech": "tokens"
+    },
+    "pres_ticket_eau_vide": {
+      "magic": "aucune eau relevée pour ce décret",
+      "tech": "aucune consommation relevée"
+    },
+    "pres_ticket_rat": {
+      "magic": "le rat",
+      "tech": "bug suivi"
+    },
+    "pres_ticket_rat_vide": {
+      "magic": "ce décret ne chasse aucun rat",
+      "tech": "aucun bug suivi"
+    }
+  }
+}

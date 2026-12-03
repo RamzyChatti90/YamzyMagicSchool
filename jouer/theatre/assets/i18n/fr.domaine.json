@@ -1,0 +1,1840 @@
+{
+ "domaine": {
+  "invite_arbre": {
+   "magic": "Parler à l'arbre",
+   "tech": "Interroger l'arbre"
+  },
+  "invite_examiner": {
+   "magic": "Examiner",
+   "tech": "Inspecter"
+  },
+  "invite_ramasser": {
+   "magic": "Ramasser",
+   "tech": "Prendre"
+  },
+  "invite_champignon": {
+   "magic": "Écouter ce champignon",
+   "tech": "Écouter cette source"
+  },
+  "invite_grenouille": {
+   "magic": "Écouter la grenouille",
+   "tech": "Lancer le signal"
+  },
+  "invite_parler": {
+   "magic": "Parler",
+   "tech": "Parler"
+  },
+  "invite_chapeau": {
+   "magic": "Prendre ce chapeau",
+   "tech": "Sélectionner ce chapeau"
+  },
+  "invite_ecouter": {
+   "magic": "Écouter la pierre",
+   "tech": "Écouter la pierre"
+  },
+  "invite_chercher": {
+   "magic": "Chercher ici",
+   "tech": "Fouiller ici"
+  },
+  "invite_balai": {
+   "magic": "Saisir ce balai",
+   "tech": "Sélectionner ce balai"
+  },
+  "famille_lieu": {
+   "magic": "Le Domaine des Mages · {zone}",
+   "tech": "Domaine des Mages · {zone}"
+  },
+  "lieu_numero": {
+   "magic": "Lieu {n} sur {total} · {vus} visités",
+   "tech": "Lieu {n} / {total} · {vus} visités"
+  },
+  "gain": {
+   "magic": "Dans ton sac : {objet}",
+   "tech": "Ajouté au sac : {objet}"
+  },
+  "echo_titre": {
+   "magic": "La Grotte des murmures",
+   "tech": "La Grotte des murmures"
+  },
+  "echo_question": {
+   "magic": "répète le mot de l'écho, et la pierre te répondra.",
+   "tech": "répète le mot entendu : la pierre valide l'entrée."
+  },
+  "echo_indice_1": {
+   "magic": "c'est ce que la pierre te demande de faire, depuis le début.",
+   "tech": "c'est l'instruction même que la pierre répète."
+  },
+  "echo_indice_2": {
+   "magic": "six lettres, et elle commence comme écho.",
+   "tech": "six lettres, début : éc."
+  },
+  "l01_accueil": {
+   "magic": "bienvenue au domaine des mages, petit mage. attrape-moi si tu peux !",
+   "tech": "bienvenue au domaine des mages. je passe devant : suis le chemin."
+  },
+  "l02_accueil": {
+   "magic": "hmmm… mes feuilles frissonnent… atchoum ! oh ! pardon, petit mage. mes graines ont encore filé.",
+   "tech": "hmmm… mes feuilles frissonnent… atchoum ! pardon. approche, j'ai une question pour toi."
+  },
+  "l03_accueil": {
+   "magic": "la forêt t'écoute, suis son souffle. par ici, la lumière se souvient du chemin.",
+   "tech": "la forêt t'écoute. par ici : la lumière garde la trace du chemin."
+  },
+  "l04_accueil": {
+   "magic": "trois champignons parlent en même temps. deux mentent. un seul ne ment jamais.",
+   "tech": "trois sources parlent en même temps. deux mentent. une seule est fiable."
+  },
+  "l05_accueil": {
+   "magic": "trois grenouilles te regardent passer. elles attendent qu'on les écoute.",
+   "tech": "trois grenouilles attendent : écoute l'ordre de leurs signaux."
+  },
+  "l06_accueil": {
+   "magic": "bois si tu veux. cette eau ne guérit rien, elle se souvient de tout.",
+   "tech": "cette source ne guérit rien : elle garde la mémoire de ce qui passe."
+  },
+  "l07_accueil": {
+   "magic": "ah, un visiteur. le temps dévoile toujours la vérité, mais il m'a pris mon chapeau. il en reste cinq dans le vent, et ils bougent.",
+   "tech": "un visiteur. le temps dévoile toujours la vérité, mais j'ai perdu mon chapeau parmi ces cinq. ils bougent."
+  },
+  "l10_accueil": {
+   "magic": "prouve ta sagesse pour passer. ces trois sorciers n'ont jamais baissé le bâton, et moi non plus.",
+   "tech": "prouve ta sagesse pour passer. je vérifie tout ce qui entre : ces trois-là aussi."
+  },
+  "l11_accueil": {
+   "magic": "écoute… la pierre répond toujours à celui qui prend le temps.",
+   "tech": "écoute… la pierre répond toujours à celui qui prend le temps."
+  },
+  "l12_accueil": {
+   "magic": "je suis née de l'eau, et ce petit lac est l'un de mes miroirs. regarde bien : il ne copie pas tes gestes, il garde ceux que tu as oubliés.",
+   "tech": "ce petit lac est un de mes miroirs. regarde bien : il garde ce que tu as oublié de dire."
+  },
+  "l13_accueil": {
+   "magic": "plus haut, mage. l'étoile suivante n'attend pas les retardataires.",
+   "tech": "plus haut, mage. l'étoile suivante n'attend pas les retardataires."
+  },
+  "l16_accueil": {
+   "magic": "attrape une étoile si tu peux ! elles tombent avec l'eau, et moi je tombe avec elles.",
+   "tech": "ici l'eau tombe avec des étoiles dedans. n'essaie pas de les compter, moi j'ai essayé."
+  },
+  "l18_accueil": {
+   "magic": "mon gâteau ! quelqu'un a volé mon gâteau, et je n'ai vu personne. personne du tout.",
+   "tech": "signalement : le gâteau a disparu de la table, aucun témoin. personne du tout."
+  },
+  "l19_accueil": {
+   "magic": "j'ai des trésors rares, viens voir ! ici on échange ce que tu as ramassé contre ce qu'il te manque.",
+   "tech": "j'ai ce qu'il te manque, viens voir ! on échange ici ce que tu as ramassé."
+  },
+  "l21_accueil": {
+   "magic": "enfin ! j'ai cru que tu allais me laisser prendre racine ici. lequel de nous ne vole pas ? à toi de voir.",
+   "tech": "enfin ! lequel de ces six balais ne vole pas ? à toi de le repérer."
+  },
+  "l27_accueil": {
+   "magic": "mrrow. les ombres savent… écoute bien. ne suis pas celle qui t'imite.",
+   "tech": "mrrow. les ombres savent… écoute bien. ne suis pas celle qui t'imite."
+  },
+  "l28_accueil": {
+   "magic": "waouh ! tu sais vraiment faire des sorts ? ici on s'entraîne : la puissance ne suffit pas, il faut savoir quand attendre.",
+   "tech": "tu sais vraiment faire des sorts ? ici on s'entraîne : la puissance ne suffit pas, il faut savoir quand attendre."
+  },
+  "l29_accueil": {
+   "magic": "j'ai suivi une trace jusqu'à cette porte : trois socles vides, et un escalier qui descend au lac. ce qui se cache derrière, je le traque depuis longtemps.",
+   "tech": "j'ai suivi une trace jusqu'à cette porte : trois socles vides, et un escalier vers le lac. je n'ai pas encore reproduit ce qu'il y a derrière."
+  },
+  "l30_accueil": {
+   "magic": "ici on regardait le ciel avant que le château n'ait des tours. le temps dévoile toujours la vérité, surtout quand le toit s'en va.",
+   "tech": "un observatoire d'avant le château, sans toit. le temps dévoile toujours la vérité, surtout quand le toit s'en va."
+  },
+  "arbre_enigme": {
+   "magic": "atchoum ! je brille sans être le soleil. je pousse sans avoir de jambes. je disparais quand le jour se lève. qui suis-je ? rapporte-la-moi, et ne te trompe pas d'objet.",
+   "tech": "atchoum ! je brille sans être le soleil. je pousse sans avoir de jambes. je disparais quand le jour se lève. qui suis-je ? rapporte-la-moi."
+  },
+  "arbre_faux_fleur": {
+   "magic": "atchoum ! une fleur qui luit ? elle brille, oui. mais elle a des racines, et le jour ne lui fait rien.",
+   "tech": "atchoum ! la fleur brille, mais le jour ne lui fait rien. mauvaise réponse."
+  },
+  "arbre_faux_pierre": {
+   "magic": "atchoum ! une pierre noire. elle ne brille pas, elle ne pousse pas, et elle me donne le rhume.",
+   "tech": "atchoum ! la pierre noire ne brille pas. mauvaise réponse."
+  },
+  "arbre_faux_plume": {
+   "magic": "atchoum ! ah non, pas la plume ! pas sous mon nez ! atchoum !",
+   "tech": "atchoum ! pas la plume, pas sous mon nez ! mauvaise réponse."
+  },
+  "arbre_bravo": {
+   "magic": "bravo ! tu es moins bête que tu en as l'air. mais ne prends pas la grosse tête, elle pourrait rester coincée dans mes branches !",
+   "tech": "bravo ! tu es moins bête que tu en as l'air. mais ne prends pas la grosse tête, elle pourrait rester coincée dans mes branches !"
+  },
+  "arbre_indice_gare": {
+   "magic": "mes racines s'ouvrent. et retiens ça pour la gare : le nom que tu cherches est caché là où les étoiles touchent le toit.",
+   "tech": "mes racines s'ouvrent. pour la gare : le nom cherché est caché là où les étoiles touchent le toit."
+  },
+  "arbre_apres": {
+   "magic": "atchoum ! encore toi. évite juste de grandir, tu pourrais te cogner à mes branches.",
+   "tech": "atchoum ! encore toi. évite juste de grandir, tu pourrais te cogner à mes branches."
+  },
+  "luciole_prise": {
+   "magic": "elle t'a choisi. porte-la doucement jusqu'à l'arbre qui éternue, elle a peur des courants d'air.",
+   "tech": "tu l'as. porte-la à l'arbre qui éternue, elle a peur des courants d'air."
+  },
+  "champi_rouge": {
+   "magic": "rouge : moi, je dis la vérité ! et le bleu ment, c'est sûr !",
+   "tech": "rouge : la source bleue ment, c'est sûr !"
+  },
+  "champi_bleu": {
+   "magic": "bleu : observons avant de conclure. le jaune ment.",
+   "tech": "bleu : observons avant de conclure. la source jaune ment."
+  },
+  "champi_jaune": {
+   "magic": "jaune : je crois… je crois que le rouge et le bleu mentent tous les deux. enfin, je crois.",
+   "tech": "jaune : je crois que rouge et bleu mentent tous les deux. enfin, je crois."
+  },
+  "champi_choisis": {
+   "magic": "un seul dit vrai. réfléchis, puis retourne voir celui qui ne ment jamais.",
+   "tech": "un seul est fiable. réfléchis, puis retourne voir celui-là."
+  },
+  "champi_juste": {
+   "magic": "bleu : tu as raisonné au lieu de crier. voici la clé dorée, elle dormait sous mon chapeau.",
+   "tech": "bleu : tu as raisonné au lieu de crier. voici la clé dorée."
+  },
+  "champi_faux": {
+   "magic": "ha ha ! celui-là t'a bien eu. recommence, écoute-les tous les trois.",
+   "tech": "ha ha ! source non fiable. recommence, écoute les trois."
+  },
+  "champi_fini": {
+   "magic": "bleu : le rouge boude encore. c'est bon signe.",
+   "tech": "bleu : le rouge boude encore. c'est bon signe."
+  },
+  "grenouilles_ecoute": {
+   "magic": "écoute : aigu, moyen, grave. à toi, dans le même ordre.",
+   "tech": "séquence : aigu, moyen, grave. rejoue-la dans le même ordre."
+  },
+  "grenouilles_faux": {
+   "magic": "croâ ! ce n'est pas l'ordre. écoute encore : aigu, moyen, grave.",
+   "tech": "croâ ! ordre incorrect. encore : aigu, moyen, grave."
+  },
+  "grenouilles_juste": {
+   "magic": "croâ, croâ, croâ ! sans le mot magique, même une grenouille ne pourrait monter à bord, mais toi, tu passes. le passage est ouvert.",
+   "tech": "croâ, croâ, croâ ! séquence validée : le passage est ouvert."
+  },
+  "grenouilles_fini": {
+   "magic": "croâ. on se souvient de toi.",
+   "tech": "croâ. on se souvient de toi."
+  },
+  "chapeau_indice": {
+   "magic": "le mien est bleu nuit, comme le ciel avant les étoiles. les autres se croient malins.",
+   "tech": "le mien est bleu nuit. les autres ne sont que des copies."
+  },
+  "chapeau_faux": {
+   "magic": "non, celui-là me ferait ressembler à une lampe. cherche le bleu nuit.",
+   "tech": "non, ce n'est pas le bon. cherche le bleu nuit."
+  },
+  "chapeau_juste": {
+   "magic": "mon chapeau ! tu sais utiliser ta tête, pas seulement ton chapeau. prends cette potion, elle restaure.",
+   "tech": "mon chapeau ! tu sais utiliser ta tête. prends cette potion, elle restaure."
+  },
+  "chapeau_fini": {
+   "magic": "merci encore. tu sais, il ne m'a jamais aussi bien coiffé.",
+   "tech": "merci encore. il ne m'a jamais aussi bien coiffé."
+  },
+  "echo_mot": {
+   "magic": "écoute… écoute… écoute…",
+   "tech": "écoute… écoute… écoute…"
+  },
+  "echo_juste": {
+   "magic": "la pierre vibre : tu as répété sans rien ajouter. c'est plus rare qu'on croit. voici une rune ancienne.",
+   "tech": "la pierre vibre : tu as répété sans rien ajouter. voici une rune ancienne."
+  },
+  "echo_fini": {
+   "magic": "écoute… tu entends ? plus rien. c'est toi qu'elle écoute, maintenant.",
+   "tech": "écoute… plus rien. c'est toi qu'elle écoute, maintenant."
+  },
+  "gateau_vole": {
+   "magic": "regarde ces miettes, elles luisent encore. un voleur invisible laisse quand même des miettes.",
+   "tech": "des miettes qui luisent : un voleur invisible laisse quand même des traces."
+  },
+  "gateau_juste": {
+   "magic": "le voilà ! il l'a à peine goûté. et lui, tu ne le verras pas, mais il a laissé une pièce pour s'excuser.",
+   "tech": "retrouvé ! à peine entamé. le voleur a laissé une pièce pour s'excuser."
+  },
+  "gateau_fini": {
+   "magic": "on a coupé une part pour le voleur. au cas où.",
+   "tech": "on a coupé une part pour le voleur. au cas où."
+  },
+  "balai_faux": {
+   "magic": "ce balai s'envole dès qu'on le touche. cherche celui qui reste par terre.",
+   "tech": "celui-là vole. cherche celui qui reste au sol."
+  },
+  "balai_juste": {
+   "magic": "enfin ! il ne vole pas parce qu'il attendait quelqu'un. prends-le : pour toi, il volera.",
+   "tech": "trouvé ! il attendait quelqu'un. prends-le : pour toi, il volera."
+  },
+  "balai_fini": {
+   "magic": "les autres sont jaloux. ils tournent plus vite depuis que tu es passé.",
+   "tech": "les autres tournent plus vite depuis que tu es passé."
+  },
+  "invite_lanterne": {
+   "magic": "Prendre la petite lanterne",
+   "tech": "Prendre la lanterne"
+  },
+  "invite_poser": {
+   "magic": "Poser la lanterne ici",
+   "tech": "Poser la lanterne"
+  },
+  "invite_lettre": {
+   "magic": "Remettre cette lettre",
+   "tech": "Sélectionner cette lettre"
+  },
+  "invite_tempo": {
+   "magic": "Parler au contrôleur",
+   "tech": "Parler à Tempo"
+  },
+  "invite_barque": {
+   "magic": "Monter dans la barque",
+   "tech": "Embarquer"
+  },
+  "ondine_titre": {
+   "magic": "La porte du ponton",
+   "tech": "La porte du ponton"
+  },
+  "ondine_indice_1": {
+   "magic": "regarde au-dessus de ta tête, dans la salle d'attente.",
+   "tech": "le mot est au plafond de la salle d'attente."
+  },
+  "ondine_indice_2": {
+   "magic": "c'est la reine des sirènes.",
+   "tech": "c'est la reine des sirènes."
+  },
+  "gare_salle_accueil": {
+   "magic": "entre, entre. ne regarde pas l'horloge, elle ment depuis cent vingt-sept ans.",
+   "tech": "entre. ne regarde pas l'horloge, elle ment depuis cent vingt-sept ans."
+  },
+  "gare_tempo_accueil": {
+   "magic": "le bateau part à l'heure, et l'heure, c'est moi.",
+   "tech": "le bateau part à l'heure, et l'heure, c'est moi."
+  },
+  "gare_tempo_apres": {
+   "magic": "en voiture ! enfin, en barque.",
+   "tech": "en voiture ! enfin, en barque."
+  },
+  "gare_centre_vide": {
+   "magic": "la dalle attend quelque chose. il y a une petite lanterne sur le bureau.",
+   "tech": "la dalle attend une lanterne : il y en a une sur le bureau."
+  },
+  "gare_lettres_tombent": {
+   "magic": "la lumière traverse les six vitraux et retombe en lettres sur le sol. elles sont dans le désordre.",
+   "tech": "la lumière traverse les six vitraux et projette six lettres au sol, dans le désordre."
+  },
+  "gare_lettres_faux": {
+   "magic": "le mécanisme se remet à zéro. ce n'est pas cette lettre, pas encore.",
+   "tech": "le mécanisme se remet à zéro : mauvaise lettre."
+  },
+  "gare_lettres_juste": {
+   "magic": "six crans, six lettres. maintenant, va le dire à la porte du ponton.",
+   "tech": "les six crans sont allumés. va dire le mot à la porte du ponton."
+  },
+  "gare_orvald_1": {
+   "magic": "ah ! enfin ! le nouveau mage ! tu es en retard de… voyons… cent vingt-sept ans !",
+   "tech": "ah ! enfin ! le nouveau mage ! tu es en retard de… voyons… cent vingt-sept ans !"
+  },
+  "gare_orvald_2": {
+   "magic": "le train est souvent en avance sur le temps. tu dois prouver que tu sais utiliser ta tête… pas seulement ton chapeau !",
+   "tech": "le train est souvent en avance sur le temps. tu dois prouver que tu sais utiliser ta tête… pas seulement ton chapeau !"
+  },
+  "gare_tempo_stop": {
+   "magic": "stop ! pas si vite ! le bateau ne prend pas les passagers ordinaires !",
+   "tech": "stop ! pas si vite ! le bateau ne prend pas les passagers ordinaires !"
+  },
+  "gare_tempo_grille": {
+   "magic": "ah oui ? et moi je suis un grille-pain !",
+   "tech": "ah oui ? et moi je suis un grille-pain !"
+  },
+  "gare_tempo_mot": {
+   "magic": "sans lui, même une grenouille ne pourrait monter à bord. il est juste au-dessus de ta tête… mais attention, je ne parle pas de ton chapeau !",
+   "tech": "sans lui, même une grenouille ne pourrait monter à bord. il est juste au-dessus de ta tête… mais attention, je ne parle pas de ton chapeau !"
+  },
+  "gare_tempo_bravo": {
+   "magic": "incroyable ! tu as trouvé le mot ! je pensais que tu allais rester ici jusqu'à la retraite… et crois-moi, je suis déjà à la retraite !",
+   "tech": "incroyable ! tu as trouvé le mot ! je pensais que tu allais rester ici jusqu'à la retraite… et crois-moi, je suis déjà à la retraite !"
+  },
+  "gare_enigme": {
+   "magic": "je suis née de l'eau, mais je ne suis pas un poisson. je danse avec les vagues, mais je n'ai pas de jambes. je peux réveiller un bateau endormi. mon nom est caché là où les étoiles touchent le toit. qui suis-je ?",
+   "tech": "je suis née de l'eau, mais je ne suis pas un poisson. je danse avec les vagues, mais je n'ai pas de jambes. je peux réveiller un bateau endormi. mon nom est caché là où les étoiles touchent le toit. qui suis-je ?"
+  },
+  "ae_assoc_valide": {
+   "magic": "ces deux indices se répondent : une relation apparaît dans ton carnet.",
+   "tech": "ces deux indices sont liés : la relation est notée."
+  },
+  "ae_assoc_incomplete": {
+   "magic": "ils vont ensemble… mais il manque encore un élément pour comprendre.",
+   "tech": "la relation existe, mais une donnée manque encore."
+  },
+  "ae_assoc_incorrecte": {
+   "magic": "non. ces deux-là ne disent pas la même chose : relis-les.",
+   "tech": "aucune relation : ces deux indices ne concordent pas."
+  },
+  "ae_refus_pas_encore": {
+   "magic": "pas encore : quelque chose te manque pour comprendre ceci.",
+   "tech": "condition non remplie : il manque un indice ou un objet."
+  },
+  "ae_refus_pas_dans_le_sac": {
+   "magic": "tu ne l'as pas dans ton sac.",
+   "tech": "objet absent de l'inventaire."
+  },
+  "ae_refus_enigme_pas_prete": {
+   "magic": "le mécanisme dort. comprends d'abord ce qu'il attend.",
+   "tech": "le mécanisme exige une hypothèse validée d'abord."
+  },
+  "ae_refus_rien": {
+   "magic": "rien ne se passe.",
+   "tech": "aucun effet."
+  },
+  "ae_refus_association": {
+   "magic": "il faut deux indices différents, tous deux dans ton carnet.",
+   "tech": "deux indices distincts du carnet sont requis."
+  },
+  "ae_lieu_inconnu": {
+   "magic": "ce lieu n'est pas sur ta carte.",
+   "tech": "lieu inconnu."
+  },
+  "ae_aide_1": {
+   "magic": "relis ce passage de ton carnet : un détail y brille.",
+   "tech": "relis cet indice : un détail compte."
+  },
+  "ae_aide_2": {
+   "magic": "et si ces deux indices parlaient de la même chose ?",
+   "tech": "essaie d'associer ces deux indices."
+  },
+  "ae_aide_3": {
+   "magic": "un indice t'attend encore, là où la carte s'allume.",
+   "tech": "un indice manque : son lieu est marqué sur la carte."
+  },
+  "ae_mech_source": {
+   "magic": "la rune de lumière glisse dans la vanne : l'eau de la source baisse et découvre son fond.",
+   "tech": "la rune active la vanne : le niveau baisse, le fond est visible."
+  },
+  "ae_zone_z0": {
+   "magic": "La gare",
+   "tech": "La gare"
+  },
+  "ae_zone_z0_fermee": {
+   "magic": "la gare est toujours ouverte.",
+   "tech": "la gare est toujours ouverte."
+  },
+  "ae_zone_z1": {
+   "magic": "La forêt lumineuse",
+   "tech": "La forêt lumineuse"
+  },
+  "ae_zone_z1_fermee": {
+   "magic": "sans la carte d'orvald, tu te perdrais : va le voir à la gare.",
+   "tech": "il faut la carte reçue à la gare."
+  },
+  "ae_zone_z3": {
+   "magic": "La lisière du temps",
+   "tech": "La lisière du temps"
+  },
+  "ae_zone_z3_fermee": {
+   "magic": "sans la carte d'orvald, la lisière ne se laisse pas trouver.",
+   "tech": "il faut la carte reçue à la gare."
+  },
+  "ae_zone_z2a": {
+   "magic": "Les ruines",
+   "tech": "Les ruines"
+  },
+  "ae_zone_z2a_fermee": {
+   "magic": "les ruines dorment dans le noir. il te faut une lumière qui ne s'éteint pas : la rune de l'arbre.",
+   "tech": "accès verrouillé : il faut la rune de lumière."
+  },
+  "ae_zone_z2b": {
+   "magic": "Le royaume de l'eau",
+   "tech": "Le royaume de l'eau"
+  },
+  "ae_zone_z2b_fermee": {
+   "magic": "le royaume de l'eau attend que la source se réveille.",
+   "tech": "accès verrouillé : le mécanisme de la source doit être activé."
+  },
+  "ae_zone_z3a": {
+   "magic": "Les racines",
+   "tech": "Les racines"
+  },
+  "ae_zone_z3a_fermee": {
+   "magic": "les racines s'ouvrent à celui qui a déjà relié trois indices.",
+   "tech": "accès verrouillé : il faut une première hypothèse validée."
+  },
+  "ae_zone_z3b": {
+   "magic": "L'observatoire",
+   "tech": "L'observatoire"
+  },
+  "ae_zone_z3b_fermee": {
+   "magic": "la porte de l'observatoire attend les archives du temps.",
+   "tech": "accès verrouillé : il faut les archives temporelles."
+  },
+  "ae_zone_z4": {
+   "magic": "Le Sanctuaire des Origines",
+   "tech": "Le Sanctuaire des Origines"
+  },
+  "ae_zone_z4_fermee": {
+   "magic": "cinq forces, cinq fragments : le sanctuaire ne s'ouvre qu'à leur réunion.",
+   "tech": "accès verrouillé : les cinq sceaux et la carte finale sont requis."
+  },
+  "ae_obj_miroir_1": {
+   "magic": "Le premier miroir",
+   "tech": "Le premier miroir"
+  },
+  "ae_obj_miroir_2": {
+   "magic": "Le deuxième miroir",
+   "tech": "Le deuxième miroir"
+  },
+  "ae_obj_miroir_3": {
+   "magic": "Le troisième miroir",
+   "tech": "Le troisième miroir"
+  },
+  "ae_obj_pierre_reflet": {
+   "magic": "La pierre qui renvoie la lumière",
+   "tech": "La pierre qui renvoie la lumière"
+  },
+  "ae_obj_graine_lisse": {
+   "magic": "La graine lisse",
+   "tech": "La graine lisse"
+  },
+  "ae_obj_graine_ridee": {
+   "magic": "La graine ridée",
+   "tech": "La graine ridée"
+  },
+  "ae_obj_graine_epineuse": {
+   "magic": "La graine épineuse",
+   "tech": "La graine épineuse"
+  },
+  "ae_obj_graine_ailee": {
+   "magic": "La graine ailée",
+   "tech": "La graine ailée"
+  },
+  "ae_obj_fragment_horloge": {
+   "magic": "Le fragment d'horloge",
+   "tech": "Le fragment d'horloge"
+  },
+  "ae_obj_aiguille_minutes": {
+   "magic": "L'aiguille des minutes",
+   "tech": "L'aiguille des minutes"
+  },
+  "ae_obj_aiguille_heures": {
+   "magic": "L'aiguille des heures",
+   "tech": "L'aiguille des heures"
+  },
+  "ae_clue_solar_001_nom": {
+   "magic": "Le soleil de l'écorce",
+   "tech": "Le soleil de l'écorce"
+  },
+  "ae_clue_solar_001": {
+   "magic": "sous la mousse que l'arbre a écartée, un soleil gravé : trois rayons seulement.",
+   "tech": "sous la mousse que l'arbre a écartée, un soleil gravé : trois rayons seulement."
+  },
+  "ae_clue_solar_001_note": {
+   "magic": "un soleil à trois rayons. pas sept, pas douze : trois. je le reverrai, j'en suis sûr.",
+   "tech": "un soleil à trois rayons. pas sept, pas douze : trois. je le reverrai, j'en suis sûr."
+  },
+  "ae_clue_solar_002_nom": {
+   "magic": "Le manuscrit du vieux mage",
+   "tech": "Le manuscrit du vieux mage"
+  },
+  "ae_clue_solar_002": {
+   "magic": "« le soleil révèle ce que la nuit dissimule. trois rayons pour un seul cœur. »",
+   "tech": "« le soleil révèle ce que la nuit dissimule. trois rayons pour un seul cœur. »"
+  },
+  "ae_clue_solar_002_note": {
+   "magic": "trois rayons pour un cœur… le symbole de l'écorce dit la même chose.",
+   "tech": "trois rayons pour un cœur… le symbole de l'écorce dit la même chose."
+  },
+  "ae_clue_solar_003_nom": {
+   "magic": "La statue des trois sorciers",
+   "tech": "La statue des trois sorciers"
+  },
+  "ae_clue_solar_003": {
+   "magic": "trois sorciers tendent la main vers un soleil de pierre. à leurs pieds, trois creux en forme de miroir, vides.",
+   "tech": "trois sorciers tendent la main vers un soleil de pierre. à leurs pieds, trois creux en forme de miroir, vides."
+  },
+  "ae_clue_solar_003_note": {
+   "magic": "trois miroirs manquent ici. ils sont quelque part dans la forêt : je saurai les reconnaître.",
+   "tech": "trois miroirs manquent ici. ils sont quelque part dans la forêt : je saurai les reconnaître."
+  },
+  "ae_clue_solar_004_nom": {
+   "magic": "Le dessin des trois miroirs",
+   "tech": "Le dessin des trois miroirs"
+  },
+  "ae_clue_solar_004": {
+   "magic": "un dessin dans un tronc creux : trois miroirs tournés vers une pierre, et la pierre vers un cristal, au milieu d'un cercle de champignons.",
+   "tech": "un dessin dans un tronc creux : trois miroirs tournés vers une pierre, et la pierre vers un cristal, au milieu d'un cercle de champignons."
+  },
+  "ae_clue_solar_004_note": {
+   "magic": "un cristal dans un cercle… la clairière des lucioles en a un. tout se rejoint là-bas.",
+   "tech": "un cristal dans un cercle… la clairière des lucioles en a un. tout se rejoint là-bas."
+  },
+  "ae_clue_solar_005_nom": {
+   "magic": "La fresque de la place",
+   "tech": "La fresque de la place"
+  },
+  "ae_clue_solar_005": {
+   "magic": "une fresque de nuit : autour d'une clairière, trois miroirs, au nord-est, au sud et à l'ouest ; aucun ne regarde le centre.",
+   "tech": "une fresque de nuit : autour d'une clairière, trois miroirs, au nord-est, au sud et à l'ouest ; aucun ne regarde le centre."
+  },
+  "ae_clue_solar_005_note": {
+   "magic": "aucun miroir ne vise le cristal. alors que visent-ils ?",
+   "tech": "aucun miroir ne vise le cristal. alors que visent-ils ?"
+  },
+  "ae_clue_solar_006_nom": {
+   "magic": "La pierre polie",
+   "tech": "La pierre polie"
+  },
+  "ae_clue_solar_006": {
+   "magic": "sous le chapeau du champignon qui ne ment jamais, une pierre polie comme un miroir renvoie ta lumière.",
+   "tech": "sous le chapeau du champignon qui ne ment jamais, une pierre polie comme un miroir renvoie ta lumière."
+  },
+  "ae_clue_solar_006_note": {
+   "magic": "une pierre qui renvoie la lumière… les miroirs ne visent pas le cristal : ils visent une pierre.",
+   "tech": "une pierre qui renvoie la lumière… les miroirs ne visent pas le cristal : ils visent une pierre."
+  },
+  "ae_hyp_solar_shrine": {
+   "magic": "la clairière des lucioles est le sanctuaire du soleil : trois rayons doivent s'y unir en un seul cœur de cristal.",
+   "tech": "hypothèse : la clairière est le point de convergence ; trois entrées pour une seule sortie."
+  },
+  "ae_hyp_solar_shrine_manque": {
+   "magic": "le manuscrit et la statue parlent du même cœur… mais où se trouve-t-il ? un dessin te le dira.",
+   "tech": "deux indices concordent ; il manque celui qui situe le lieu."
+  },
+  "ae_hyp_mirror_path": {
+   "magic": "les miroirs ne visent pas le cristal : ils visent la pierre polie, posée au centre, qui renvoie les trois rayons au cœur.",
+   "tech": "hypothèse : un relais intermédiaire ; les trois sources passent par un seul point avant la cible."
+  },
+  "ae_puzzle_solar_mirrors": {
+   "magic": "pose les trois miroirs sur leurs socles et la pierre au centre, puis tourne chaque miroir jusqu'à ce que son rayon touche la pierre.",
+   "tech": "place les trois sources et le relais, puis oriente chaque source vers le relais."
+  },
+  "ae_puzzle_solar_mirrors_juste": {
+   "magic": "les trois rayons se rejoignent : le cristal s'allume, et le sceau de lumière, solaris, se pose dans ta main.",
+   "tech": "les trois rayons se rejoignent : le cristal s'allume, et le sceau de lumière, solaris, se pose dans ta main."
+  },
+  "ae_puzzle_solar_mirrors_faux": {
+   "magic": "le rayon passe à côté. tourne encore un peu : quelques degrés suffisent.",
+   "tech": "écart d'orientation : ajuste de quelques degrés."
+  },
+  "ae_clue_word_1_nom": {
+   "magic": "La ligne du soleil",
+   "tech": "La ligne du soleil"
+  },
+  "ae_clue_word_1": {
+   "magic": "gravé sous l'autel du soleil : « je ne suis ni lumière, ni ombre. » et deux runes : a, e.",
+   "tech": "gravé sous l'autel du soleil : « je ne suis ni lumière, ni ombre. » et deux runes : a, e."
+  },
+  "ae_clue_word_1_note": {
+   "magic": "deux runes et une ligne d'énigme. il doit y en avoir d'autres, une par force.",
+   "tech": "deux runes et une ligne d'énigme. il doit y en avoir d'autres, une par force."
+  },
+  "ae_clue_fire_001_nom": {
+   "magic": "L'inscription du cristal",
+   "tech": "L'inscription du cristal"
+  },
+  "ae_clue_fire_001": {
+   "magic": "au pied du cristal de la clairière : « le feu naît du soleil. »",
+   "tech": "au pied du cristal de la clairière : « le feu naît du soleil. »"
+  },
+  "ae_clue_fire_001_note": {
+   "magic": "le feu naît du soleil… le sceau du feu dormirait-il ici, dans la lumière ?",
+   "tech": "le feu naît du soleil… le sceau du feu dormirait-il ici, dans la lumière ?"
+  },
+  "ae_fp_fire_sun": {
+   "magic": "soupçon : le sceau du feu dort dans la clairière, près du soleil. à vérifier.",
+   "tech": "soupçon : deux indices corrélés ; la causalité n'est pas prouvée."
+  },
+  "ae_fp_fire_sun_corrigee": {
+   "magic": "faux : « le soleil donne la lumière, la braise garde sa chaleur. » le feu ne dort pas au soleil : il attend dans les ruines.",
+   "tech": "corrigé : corrélation n'est pas causalité ; un indice réel place le feu ailleurs."
+  },
+  "ae_clue_fire_002_nom": {
+   "magic": "Les archives de la braise",
+   "tech": "Les archives de la braise"
+  },
+  "ae_clue_fire_002": {
+   "magic": "« le soleil donne la lumière. la braise garde sa chaleur. »",
+   "tech": "« le soleil donne la lumière. la braise garde sa chaleur. »"
+  },
+  "ae_clue_fire_002_note": {
+   "magic": "la lumière et la chaleur ne vivent pas au même endroit. le feu est ailleurs.",
+   "tech": "la lumière et la chaleur ne vivent pas au même endroit. le feu est ailleurs."
+  },
+  "ae_clue_fire_003_nom": {
+   "magic": "L'écho des quatre sons",
+   "tech": "L'écho des quatre sons"
+  },
+  "ae_clue_fire_003": {
+   "magic": "après ton mot, la pierre répète quatre sons : un grondement, un sifflement, un crépitement, un souffle.",
+   "tech": "après ton mot, la pierre répète quatre sons : un grondement, un sifflement, un crépitement, un souffle."
+  },
+  "ae_clue_fire_003_note": {
+   "magic": "grondement, sifflement, crépitement, souffle. je les note dans l'ordre : l'ordre compte, je le sens.",
+   "tech": "grondement, sifflement, crépitement, souffle. je les note dans l'ordre : l'ordre compte, je le sens."
+  },
+  "ae_clue_fire_004_nom": {
+   "magic": "La carte du corbeau",
+   "tech": "La carte du corbeau"
+  },
+  "ae_clue_fire_004": {
+   "magic": "le fragment de carte que le crow a laissé tomber : quatre points autour d'une forge, chacun marqué d'un signe de saison.",
+   "tech": "le fragment de carte que le crow a laissé tomber : quatre points autour d'une forge, chacun marqué d'un signe de saison."
+  },
+  "ae_clue_fire_004_note": {
+   "magic": "quatre saisons autour d'une forge. le plan de la bibliothèque a quatre cercles vides : ils iraient l'un sur l'autre.",
+   "tech": "quatre saisons autour d'une forge. le plan de la bibliothèque a quatre cercles vides : ils iraient l'un sur l'autre."
+  },
+  "ae_clue_fire_005_nom": {
+   "magic": "Les saisons du feu",
+   "tech": "Les saisons du feu"
+  },
+  "ae_clue_fire_005": {
+   "magic": "« l'hiver gronde, le printemps siffle, l'été crépite, l'automne souffle. on réveille la forge en suivant l'année. »",
+   "tech": "« l'hiver gronde, le printemps siffle, l'été crépite, l'automne souffle. on réveille la forge en suivant l'année. »"
+  },
+  "ae_clue_fire_005_note": {
+   "magic": "les quatre sons de la grotte sont les quatre saisons. hiver d'abord.",
+   "tech": "les quatre sons de la grotte sont les quatre saisons. hiver d'abord."
+  },
+  "ae_clue_fire_006_nom": {
+   "magic": "Les quatre braseros",
+   "tech": "Les quatre braseros"
+  },
+  "ae_clue_fire_006": {
+   "magic": "quatre braseros éteints autour d'une forge froide, chacun gravé d'un signe : un flocon, un bourgeon, un épi, une feuille.",
+   "tech": "quatre braseros éteints autour d'une forge froide, chacun gravé d'un signe : un flocon, un bourgeon, un épi, une feuille."
+  },
+  "ae_clue_fire_006_note": {
+   "magic": "flocon, bourgeon, épi, feuille : les saisons encore. mais lequel est où ?",
+   "tech": "flocon, bourgeon, épi, feuille : les saisons encore. mais lequel est où ?"
+  },
+  "ae_clue_fire_007_nom": {
+   "magic": "Le plan de la forge",
+   "tech": "Le plan de la forge"
+  },
+  "ae_clue_fire_007": {
+   "magic": "un plan de la forge vu du ciel : quatre cercles vides autour du foyer, et une note : « la carte du corbeau complète ce plan ».",
+   "tech": "un plan de la forge vu du ciel : quatre cercles vides autour du foyer, et une note : « la carte du corbeau complète ce plan »."
+  },
+  "ae_clue_fire_007_note": {
+   "magic": "il me faut la carte du corbeau. il aime ce qui brille, dit-on au village.",
+   "tech": "il me faut la carte du corbeau. il aime ce qui brille, dit-on au village."
+  },
+  "ae_hyp_fire_order": {
+   "magic": "l'ordre des braseros suit l'année : hiver, printemps, été, automne.",
+   "tech": "hypothèse : la séquence d'exécution suit un cycle connu."
+  },
+  "ae_hyp_fire_places": {
+   "magic": "posée sur le plan, la carte du corbeau donne la place de chaque saison : l'hiver au nord, le printemps à l'est, l'été au sud, l'automne à l'ouest.",
+   "tech": "hypothèse : en superposant deux sources, chaque élément trouve sa position."
+  },
+  "ae_puzzle_raven_trade": {
+   "magic": "le crow garde son fragment de carte. il le céderait pour quelque chose qui brille.",
+   "tech": "échange : un objet contre une information."
+  },
+  "ae_puzzle_raven_trade_juste": {
+   "magic": "le crow prend la pièce magique, la fait tinter, et lâche le fragment de carte.",
+   "tech": "le crow prend la pièce magique, la fait tinter, et lâche le fragment de carte."
+  },
+  "ae_puzzle_raven_trade_faux": {
+   "magic": "le crow détourne la tête. ce n'est pas assez brillant.",
+   "tech": "échange refusé : objet sans valeur pour lui."
+  },
+  "ae_puzzle_fire_braziers": {
+   "magic": "allume les quatre braseros dans l'ordre de l'année, puis réveille la forge.",
+   "tech": "exécute les quatre étapes dans l'ordre, puis valide."
+  },
+  "ae_puzzle_fire_braziers_juste": {
+   "magic": "la forge s'embrase : la braise devient un sceau, ignis, chaud dans ta main.",
+   "tech": "la forge s'embrase : la braise devient un sceau, ignis, chaud dans ta main."
+  },
+  "ae_puzzle_fire_braziers_faux": {
+   "magic": "les flammes vacillent et s'éteignent toutes. ce n'était pas l'ordre de l'année.",
+   "tech": "ordre incorrect : la séquence repart de zéro."
+  },
+  "ae_clue_word_2_nom": {
+   "magic": "La ligne de la braise",
+   "tech": "La ligne de la braise"
+  },
+  "ae_clue_word_2": {
+   "magic": "dans les cendres de la forge : « je ne suis ni passé, ni avenir. » et deux runes : t, h.",
+   "tech": "dans les cendres de la forge : « je ne suis ni passé, ni avenir. » et deux runes : t, h."
+  },
+  "ae_clue_word_2_note": {
+   "magic": "une deuxième ligne, deux autres runes. elles se suivent, comme les sceaux.",
+   "tech": "une deuxième ligne, deux autres runes. elles se suivent, comme les sceaux."
+  },
+  "ae_clue_water_001_nom": {
+   "magic": "L'inscription de la source",
+   "tech": "L'inscription de la source"
+  },
+  "ae_clue_water_001": {
+   "magic": "une inscription à moitié effacée : « …l'eau tourne avec les étoiles… trois roues… »",
+   "tech": "une inscription à moitié effacée : « …l'eau tourne avec les étoiles… trois roues… »"
+  },
+  "ae_clue_water_001_note": {
+   "magic": "des étoiles et trois roues. la source cache quelque chose sous son eau.",
+   "tech": "des étoiles et trois roues. la source cache quelque chose sous son eau."
+  },
+  "ae_clue_water_002_nom": {
+   "magic": "Le fond de la source",
+   "tech": "Le fond de la source"
+  },
+  "ae_clue_water_002": {
+   "magic": "l'eau basse découvre trois roues dessinées : deux pleines, une creuse, et une flèche qui tourne vers la gauche.",
+   "tech": "l'eau basse découvre trois roues dessinées : deux pleines, une creuse, et une flèche qui tourne vers la gauche."
+  },
+  "ae_clue_water_002_note": {
+   "magic": "la flèche tourne à gauche : à rebours des aiguilles. et la creuse vient en dernier.",
+   "tech": "la flèche tourne à gauche : à rebours des aiguilles. et la creuse vient en dernier."
+  },
+  "ae_clue_water_003_nom": {
+   "magic": "Le reflet du lac",
+   "tech": "Le reflet du lac"
+  },
+  "ae_clue_water_003": {
+   "magic": "dans le reflet du lac mana, une constellation inversée : sa pointe montre l'ouest.",
+   "tech": "dans le reflet du lac mana, une constellation inversée : sa pointe montre l'ouest."
+  },
+  "ae_clue_water_003_note": {
+   "magic": "une étoile qui montre l'ouest, mais seulement dans l'eau. je m'en souviendrai en regardant le ciel.",
+   "tech": "une étoile qui montre l'ouest, mais seulement dans l'eau. je m'en souviendrai en regardant le ciel."
+  },
+  "ae_clue_water_004_nom": {
+   "magic": "L'axe du moulin",
+   "tech": "L'axe du moulin"
+  },
+  "ae_clue_water_004": {
+   "magic": "sur l'axe du moulin, une flèche gravée : « contre le courant ».",
+   "tech": "sur l'axe du moulin, une flèche gravée : « contre le courant »."
+  },
+  "ae_clue_water_004_note": {
+   "magic": "contre le courant… comme la flèche de la source. les roues tournent à rebours.",
+   "tech": "contre le courant… comme la flèche de la source. les roues tournent à rebours."
+  },
+  "ae_clue_water_005_nom": {
+   "magic": "Les pierres derrière la cascade",
+   "tech": "Les pierres derrière la cascade"
+  },
+  "ae_clue_water_005": {
+   "magic": "derrière le rideau d'eau, trois pierres creusées en étoile : à l'ouest, au nord, à l'est. une perle brille plus loin, au sec.",
+   "tech": "derrière le rideau d'eau, trois pierres creusées en étoile : à l'ouest, au nord, à l'est. une perle brille plus loin, au sec."
+  },
+  "ae_clue_water_005_note": {
+   "magic": "la perle n'est pas au fond de l'eau qui dort : elle est derrière l'eau qui tombe.",
+   "tech": "la perle n'est pas au fond de l'eau qui dort : elle est derrière l'eau qui tombe."
+  },
+  "ae_clue_water_006_nom": {
+   "magic": "La rumeur des lutins",
+   "tech": "La rumeur des lutins"
+  },
+  "ae_clue_water_006": {
+   "magic": "un lutin invisible chuchote : « la perle dort au fond du lac, sous le reflet. »",
+   "tech": "un lutin invisible chuchote : « la perle dort au fond du lac, sous le reflet. »"
+  },
+  "ae_clue_water_006_note": {
+   "magic": "une rumeur de lutin. les lutins mentent pour rire… mais pas toujours.",
+   "tech": "une rumeur de lutin. les lutins mentent pour rire… mais pas toujours."
+  },
+  "ae_fp_water_lake": {
+   "magic": "soupçon : la perle dort au fond du lac, sous la constellation. à vérifier.",
+   "tech": "soupçon : une rumeur confirmée par une coïncidence ; source non fiable."
+  },
+  "ae_fp_water_lake_corrigee": {
+   "magic": "faux : la perle est derrière la cascade, au sec. le lutin s'est bien amusé.",
+   "tech": "corrigé : une observation directe contredit la rumeur."
+  },
+  "ae_hyp_water_wheels": {
+   "magic": "les trois roues du moulin tournent à rebours, la creuse en dernier : le courant changera de lit.",
+   "tech": "hypothèse : trois réglages dans le même sens, dans l'ordre donné."
+  },
+  "ae_hyp_water_stars": {
+   "magic": "la constellation inversée donne l'ordre des pierres : ouest, nord, est.",
+   "tech": "hypothèse : le reflet inverse le motif ; on lit l'ordre dans l'image retournée."
+  },
+  "ae_puzzle_water_wheels": {
+   "magic": "tourne les trois roues, puis ouvre la vanne vers la cascade.",
+   "tech": "règle les trois roues, puis bascule la vanne."
+  },
+  "ae_puzzle_water_wheels_juste": {
+   "magic": "le courant change de lit et se jette vers la cascade.",
+   "tech": "le courant change de lit et se jette vers la cascade."
+  },
+  "ae_puzzle_water_wheels_faux": {
+   "magic": "les roues grincent et reviennent à leur place. pas dans ce sens-là.",
+   "tech": "réglage refusé : le mécanisme revient au départ."
+  },
+  "ae_puzzle_water_falls": {
+   "magic": "touche les pierres derrière l'eau dans le bon ordre, puis passe.",
+   "tech": "active les trois pierres dans l'ordre, puis le passage."
+  },
+  "ae_puzzle_water_falls_juste": {
+   "magic": "la cascade s'écarte comme un rideau : la perle t'attend, et devient undara, le sceau de l'eau.",
+   "tech": "la cascade s'écarte comme un rideau : la perle t'attend, et devient undara, le sceau de l'eau."
+  },
+  "ae_puzzle_water_falls_faux": {
+   "magic": "l'eau retombe sur les pierres. recommence par la pointe de l'étoile.",
+   "tech": "ordre incorrect : la séquence repart de zéro."
+  },
+  "ae_clue_word_3_nom": {
+   "magic": "La ligne de l'eau",
+   "tech": "La ligne de l'eau"
+  },
+  "ae_clue_word_3": {
+   "magic": "sur la perle, en lettres d'eau : « je ne suis ni naissance, ni fin. » et deux runes : e, r.",
+   "tech": "sur la perle, en lettres d'eau : « je ne suis ni naissance, ni fin. » et deux runes : e, r."
+  },
+  "ae_clue_word_3_note": {
+   "magic": "une troisième ligne. ni lumière, ni passé, ni naissance… cela décrit quelqu'un, ou quelque chose.",
+   "tech": "une troisième ligne. ni lumière, ni passé, ni naissance… cela décrit quelqu'un, ou quelque chose."
+  },
+  "ae_clue_nature_001_nom": {
+   "magic": "Les quatre graines",
+   "tech": "Les quatre graines"
+  },
+  "ae_clue_nature_001": {
+   "magic": "dans le jardin des plantes folles, quatre graines : une lisse, une ridée, une épineuse, une ailée.",
+   "tech": "dans le jardin des plantes folles, quatre graines : une lisse, une ridée, une épineuse, une ailée."
+  },
+  "ae_clue_nature_001_note": {
+   "magic": "lisse, ridée, épineuse, ailée. chacune doit avoir sa place.",
+   "tech": "lisse, ridée, épineuse, ailée. chacune doit avoir sa place."
+  },
+  "ae_clue_nature_002_nom": {
+   "magic": "Les motifs des racines",
+   "tech": "Les motifs des racines"
+  },
+  "ae_clue_nature_002": {
+   "magic": "les racines du labyrinthe dessinent quatre motifs : un cercle, une ride, une épine, une aile.",
+   "tech": "les racines du labyrinthe dessinent quatre motifs : un cercle, une ride, une épine, une aile."
+  },
+  "ae_clue_nature_002_note": {
+   "magic": "un cercle pour la lisse, une ride pour la ridée… les racines attendent les graines.",
+   "tech": "un cercle pour la lisse, une ride pour la ridée… les racines attendent les graines."
+  },
+  "ae_clue_nature_003_nom": {
+   "magic": "Le souvenir de l'arbre aux visages",
+   "tech": "Le souvenir de l'arbre aux visages"
+  },
+  "ae_clue_nature_003": {
+   "magic": "l'arbre raconte : « les anciens plantaient à la nouvelle lune, puis au premier quartier, à la pleine lune, au dernier quartier. »",
+   "tech": "l'arbre raconte : « les anciens plantaient à la nouvelle lune, puis au premier quartier, à la pleine lune, au dernier quartier. »"
+  },
+  "ae_clue_nature_003_note": {
+   "magic": "on plante avec la lune, pas avec le soleil. dans l'ordre de ses phases.",
+   "tech": "on plante avec la lune, pas avec le soleil. dans l'ordre de ses phases."
+  },
+  "ae_clue_nature_004_nom": {
+   "magic": "Les phases de l'autel",
+   "tech": "Les phases de l'autel"
+  },
+  "ae_clue_nature_004": {
+   "magic": "sur l'autel de la lune, quatre phases, chacune sur un motif : l'aile sous la nouvelle lune, l'épine sous le premier quartier, le cercle sous la pleine, la ride sous le dernier.",
+   "tech": "sur l'autel de la lune, quatre phases, chacune sur un motif : l'aile sous la nouvelle lune, l'épine sous le premier quartier, le cercle sous la pleine, la ride sous le dernier."
+  },
+  "ae_clue_nature_004_note": {
+   "magic": "aile, épine, cercle, ride : voilà l'ordre de la lune.",
+   "tech": "aile, épine, cercle, ride : voilà l'ordre de la lune."
+  },
+  "ae_clue_nature_005_nom": {
+   "magic": "Les socles de l'arbre mort",
+   "tech": "Les socles de l'arbre mort"
+  },
+  "ae_clue_nature_005": {
+   "magic": "les pierres flottantes mènent à un arbre mort ; à son pied, quatre socles, chacun creusé d'un motif de racine.",
+   "tech": "les pierres flottantes mènent à un arbre mort ; à son pied, quatre socles, chacun creusé d'un motif de racine."
+  },
+  "ae_clue_nature_005_note": {
+   "magic": "quatre socles, quatre motifs. c'est ici que l'arbre des origines dort.",
+   "tech": "quatre socles, quatre motifs. c'est ici que l'arbre des origines dort."
+  },
+  "ae_clue_nature_006_nom": {
+   "magic": "Le cri des plantes folles",
+   "tech": "Le cri des plantes folles"
+  },
+  "ae_clue_nature_006": {
+   "magic": "les plantes folles crient en chœur : « plantez à midi, en plein soleil ! »",
+   "tech": "les plantes folles crient en chœur : « plantez à midi, en plein soleil ! »"
+  },
+  "ae_clue_nature_006_note": {
+   "magic": "les plantes folles sont folles. mais elles ont l'air si sûres d'elles…",
+   "tech": "les plantes folles sont folles. mais elles ont l'air si sûres d'elles…"
+  },
+  "ae_fp_nature_noon": {
+   "magic": "soupçon : les graines se plantent à midi, au soleil. à vérifier.",
+   "tech": "soupçon : une source bruyante n'est pas une source fiable."
+  },
+  "ae_fp_nature_noon_corrigee": {
+   "magic": "faux : les anciens plantaient avec la lune. les plantes folles ont encore crié pour rien.",
+   "tech": "corrigé : le souvenir des anciens contredit les plantes."
+  },
+  "ae_hyp_seed_roots": {
+   "magic": "chaque graine va sur le socle de sa racine : la lisse sur le cercle, la ridée sur la ride, l'épineuse sur l'épine, l'ailée sur l'aile.",
+   "tech": "hypothèse : une correspondance un à un entre deux ensembles."
+  },
+  "ae_hyp_moon_order": {
+   "magic": "l'ordre de plantation suit les phases de la lune : l'aile, l'épine, le cercle, la ride.",
+   "tech": "hypothèse : l'ordre vient d'une horloge externe (la lune)."
+  },
+  "ae_puzzle_nature_tree": {
+   "magic": "pose chaque graine sur son socle, dans l'ordre de la lune, puis réveille les racines.",
+   "tech": "place les quatre éléments dans l'ordre, puis active."
+  },
+  "ae_puzzle_nature_tree_juste": {
+   "magic": "les racines se tordent, l'arbre des origines pousse en un souffle : sylva, le sceau de nature, tombe d'une branche.",
+   "tech": "les racines se tordent, l'arbre des origines pousse en un souffle : sylva, le sceau de nature, tombe d'une branche."
+  },
+  "ae_puzzle_nature_tree_faux": {
+   "magic": "les graines roulent hors des socles. la lune n'était pas d'accord.",
+   "tech": "ordre incorrect : les éléments reviennent dans ton sac."
+  },
+  "ae_clue_word_4_nom": {
+   "magic": "La ligne de la sève",
+   "tech": "La ligne de la sève"
+  },
+  "ae_clue_word_4": {
+   "magic": "dans l'écorce neuve de l'arbre des origines : « je suis la force qui relie toute chose. » et deux runes : i, o.",
+   "tech": "dans l'écorce neuve de l'arbre des origines : « je suis la force qui relie toute chose. » et deux runes : i, o."
+  },
+  "ae_clue_word_4_note": {
+   "magic": "la force qui relie toute chose. il ne manque plus qu'une rune.",
+   "tech": "la force qui relie toute chose. il ne manque plus qu'une rune."
+  },
+  "ae_clue_time_001_nom": {
+   "magic": "La date du balai",
+   "tech": "La date du balai"
+  },
+  "ae_clue_time_001": {
+   "magic": "sur le manche du balai qui ne vole pas, une date gravée : « l'an où l'horloge s'est tue ».",
+   "tech": "sur le manche du balai qui ne vole pas, une date gravée : « l'an où l'horloge s'est tue »."
+  },
+  "ae_clue_time_001_note": {
+   "magic": "l'horloge s'est tue… le silence est un événement, lui aussi.",
+   "tech": "l'horloge s'est tue… le silence est un événement, lui aussi."
+  },
+  "ae_clue_time_002_nom": {
+   "magic": "L'horloge sans aiguilles",
+   "tech": "L'horloge sans aiguilles"
+  },
+  "ae_clue_time_002": {
+   "magic": "la tour porte une horloge sans aiguilles. depuis la troisième dalle, l'ombre de la tour pose une aiguille sur le cadran.",
+   "tech": "la tour porte une horloge sans aiguilles. depuis la troisième dalle, l'ombre de la tour pose une aiguille sur le cadran."
+  },
+  "ae_clue_time_002_note": {
+   "magic": "l'horloge du ciel est ici, pas sous terre. et ses aiguilles sont ailleurs.",
+   "tech": "l'horloge du ciel est ici, pas sous terre. et ses aiguilles sont ailleurs."
+  },
+  "ae_clue_time_003_nom": {
+   "magic": "Les souvenirs des bulles",
+   "tech": "Les souvenirs des bulles"
+  },
+  "ae_clue_time_003": {
+   "magic": "dans les bulles du marais, trois souvenirs passent : le premier mage plante un arbre ; une tour s'élève ; une horloge se tait.",
+   "tech": "dans les bulles du marais, trois souvenirs passent : le premier mage plante un arbre ; une tour s'élève ; une horloge se tait."
+  },
+  "ae_clue_time_003_note": {
+   "magic": "l'arbre, la tour, le silence. trois moments, dans cet ordre.",
+   "tech": "l'arbre, la tour, le silence. trois moments, dans cet ordre."
+  },
+  "ae_clue_time_archives_nom": {
+   "magic": "La chronique du hibou",
+   "tech": "La chronique du hibou"
+  },
+  "ae_clue_time_archives": {
+   "magic": "la chronique du hibou donne une heure à chaque souvenir : l'arbre à trois heures, la tour à sept heures, le silence à onze heures.",
+   "tech": "la chronique du hibou donne une heure à chaque souvenir : l'arbre à trois heures, la tour à sept heures, le silence à onze heures."
+  },
+  "ae_clue_time_archives_note": {
+   "magic": "trois, sept, onze. ce sont les archives du temps : la porte de l'observatoire les attendait.",
+   "tech": "trois, sept, onze. ce sont les archives du temps : la porte de l'observatoire les attendait."
+  },
+  "ae_clue_time_004_nom": {
+   "magic": "La carte du ciel",
+   "tech": "La carte du ciel"
+  },
+  "ae_clue_time_004": {
+   "magic": "la carte des constellations de l'observatoire : la lunette cherche l'étoile qui montre l'ouest quand on la voit dans l'eau.",
+   "tech": "la carte des constellations de l'observatoire : la lunette cherche l'étoile qui montre l'ouest quand on la voit dans l'eau."
+  },
+  "ae_clue_time_004_note": {
+   "magic": "l'étoile du reflet du lac ! la lunette doit viser l'ouest.",
+   "tech": "l'étoile du reflet du lac ! la lunette doit viser l'ouest."
+  },
+  "ae_clue_time_005_nom": {
+   "magic": "L'épitaphe",
+   "tech": "L'épitaphe"
+  },
+  "ae_clue_time_005": {
+   "magic": "sur une pierre du cimetière : « ici repose l'horloge du ciel ».",
+   "tech": "sur une pierre du cimetière : « ici repose l'horloge du ciel »."
+  },
+  "ae_clue_time_005_note": {
+   "magic": "une horloge enterrée ? les balais d'ici ont un drôle d'humour.",
+   "tech": "une horloge enterrée ? les balais d'ici ont un drôle d'humour."
+  },
+  "ae_fp_time_grave": {
+   "magic": "soupçon : l'horloge du ciel est enterrée au cimetière. à vérifier.",
+   "tech": "soupçon : un texte qui nomme une chose ne dit pas où elle est."
+  },
+  "ae_fp_time_grave_corrigee": {
+   "magic": "faux : l'horloge est en haut de la tour, sans aiguilles. l'épitaphe était une blague de balai.",
+   "tech": "corrigé : l'observation de la tour situe l'horloge."
+  },
+  "ae_hyp_time_events": {
+   "magic": "l'horloge se règle sur les trois souvenirs, dans l'ordre : trois heures, sept heures, onze heures.",
+   "tech": "hypothèse : rejouer l'historique, événement par événement."
+  },
+  "ae_hyp_time_star": {
+   "magic": "la lunette vise l'étoile du reflet, à l'ouest : l'horloge et le ciel doivent s'accorder.",
+   "tech": "hypothèse : aligner deux repères, l'heure et la direction."
+  },
+  "ae_puzzle_time_clock": {
+   "magic": "pose le fragment et les deux aiguilles, règle les trois heures des souvenirs, aligne la lunette, puis remets l'horloge en marche.",
+   "tech": "monte les pièces, rejoue les trois horodatages, aligne la lunette, puis démarre."
+  },
+  "ae_puzzle_time_clock_juste": {
+   "magic": "les engrenages reprennent leur souffle, l'horloge céleste repart : chronos, le sceau du temps, s'arrête dans ta main.",
+   "tech": "les engrenages reprennent leur souffle, l'horloge céleste repart : chronos, le sceau du temps, s'arrête dans ta main."
+  },
+  "ae_puzzle_time_clock_faux": {
+   "magic": "l'aiguille hésite. ce n'est pas encore la bonne heure.",
+   "tech": "valeur hors tolérance : ajuste."
+  },
+  "ae_clue_word_5_nom": {
+   "magic": "La ligne du temps",
+   "tech": "La ligne du temps"
+  },
+  "ae_clue_word_5": {
+   "magic": "sur le cadran de l'horloge céleste : « cinq forces et le temps. » et une dernière rune : n.",
+   "tech": "sur le cadran de l'horloge céleste : « cinq forces et le temps. » et une dernière rune : n."
+  },
+  "ae_clue_word_5_note": {
+   "magic": "a, e, t, h, e, r, i, o, n. les runes des cinq forces, dans l'ordre des sceaux…",
+   "tech": "a, e, t, h, e, r, i, o, n. les runes des cinq forces, dans l'ordre des sceaux…"
+  },
+  "ae_hyp_origin_word": {
+   "magic": "les runes des cinq forces, lues dans l'ordre du rituel, forment un seul nom : celui de la force qui relie tout.",
+   "tech": "hypothèse : cinq fragments ordonnés forment une seule clé."
+  },
+  "ae_clue_final_voice_nom": {
+   "magic": "La voix ancienne",
+   "tech": "La voix ancienne"
+  },
+  "ae_clue_final_voice": {
+   "magic": "ton carnet tremble. une voix ancienne : « cinq forces. cinq fragments. une seule origine. là où les mondes se rejoignent, le dernier secret attend. »",
+   "tech": "ton carnet tremble. une voix ancienne : « cinq forces. cinq fragments. une seule origine. là où les mondes se rejoignent, le dernier secret attend. »"
+  },
+  "ae_clue_final_voice_note": {
+   "magic": "les cinq symboles s'illuminent sur la couverture. ils forment une carte.",
+   "tech": "les cinq symboles s'illuminent sur la couverture. ils forment une carte."
+  },
+  "ae_clue_final_map_nom": {
+   "magic": "La carte des cinq sceaux",
+   "tech": "La carte des cinq sceaux"
+  },
+  "ae_clue_final_map": {
+   "magic": "la carte en trois dimensions montre un point sous l'observatoire, derrière la bibliothèque qui tourne.",
+   "tech": "la carte en trois dimensions montre un point sous l'observatoire, derrière la bibliothèque qui tourne."
+  },
+  "ae_clue_final_map_note": {
+   "magic": "le sanctuaire est sous mes pieds. il faut faire tourner la bibliothèque.",
+   "tech": "le sanctuaire est sous mes pieds. il faut faire tourner la bibliothèque."
+  },
+  "ae_puzzle_final_map": {
+   "magic": "oriente la carte jusqu'à ce que ses cinq symboles s'alignent sur l'observatoire, puis fais tourner la bibliothèque.",
+   "tech": "aligne la carte, puis ouvre le passage."
+  },
+  "ae_puzzle_final_map_juste": {
+   "magic": "la bibliothèque pivote : un escalier descend vers le sanctuaire des origines.",
+   "tech": "la bibliothèque pivote : un escalier descend vers le sanctuaire des origines."
+  },
+  "ae_puzzle_final_map_faux": {
+   "magic": "les symboles ne s'alignent pas encore.",
+   "tech": "carte non alignée."
+  },
+  "ae_clue_ritual_inscription_nom": {
+   "magic": "L'inscription des socles",
+   "tech": "L'inscription des socles"
+  },
+  "ae_clue_ritual_inscription": {
+   "magic": "« la lumière montre la voie, le feu donne la force, l'eau unit, la nature donne la vie et le temps conserve l'équilibre. »",
+   "tech": "« la lumière montre la voie, le feu donne la force, l'eau unit, la nature donne la vie et le temps conserve l'équilibre. »"
+  },
+  "ae_clue_ritual_inscription_note": {
+   "magic": "lumière, feu, eau, nature, temps : l'ordre des socles.",
+   "tech": "lumière, feu, eau, nature, temps : l'ordre des socles."
+  },
+  "ae_rituel_enigme": {
+   "magic": "je ne suis ni lumière, ni ombre. je ne suis ni passé, ni avenir. je ne suis ni naissance, ni fin. je suis la force qui relie toute chose. quel est mon nom ?",
+   "tech": "je ne suis ni lumière, ni ombre. je ne suis ni passé, ni avenir. je ne suis ni naissance, ni fin. je suis la force qui relie toute chose. quel est mon nom ?"
+  },
+  "ae_rituel_pas_maintenant": {
+   "magic": "le cercle n'attend pas ce geste maintenant.",
+   "tech": "étape du rituel non disponible."
+  },
+  "ae_rituel_pose_faux": {
+   "magic": "les sceaux glissent de leurs socles et reviennent vers toi. relis l'inscription.",
+   "tech": "ordre de pose incorrect : les sceaux reviennent."
+  },
+  "ae_rituel_mot_faux": {
+   "magic": "le cercle reste muet. ce n'est pas ce nom-là.",
+   "tech": "mot refusé."
+  },
+  "ae_rituel_mot_pas_deduit": {
+   "magic": "tu as dit le bon nom… mais tes textes ne l'ont pas encore montré. relie d'abord les cinq lignes.",
+   "tech": "réponse non justifiée : valide d'abord l'hypothèse des cinq textes."
+  },
+  "ae_pouvoir_inconnu": {
+   "magic": "tu ne connais pas encore ce pouvoir.",
+   "tech": "pouvoir non acquis."
+  },
+  "ae_pouvoir_recharge": {
+   "magic": "aetherion se recharge : attends que ton énergie revienne.",
+   "tech": "recharge en cours."
+  },
+  "ae_pouvoir_sans_effet": {
+   "magic": "aetherion n'a pas de prise sur ceci.",
+   "tech": "aucun effet sur cette cible."
+  },
+  "ae_effet_reveler": {
+   "magic": "ce qui était invisible apparaît.",
+   "tech": "objet caché révélé."
+  },
+  "ae_effet_souvenir": {
+   "magic": "le passé du lieu se rejoue devant toi.",
+   "tech": "historique du lieu affiché."
+  },
+  "ae_effet_remonter": {
+   "magic": "le mécanisme revient à un instant d'avant.",
+   "tech": "état précédent restauré."
+  },
+  "ae_effet_pousser": {
+   "magic": "une passerelle de racines pousse sous tes pieds.",
+   "tech": "structure végétale créée."
+  },
+  "ae_effet_deplacer": {
+   "magic": "le bloc glisse, poussé par les cinq forces.",
+   "tech": "élément déplacé."
+  },
+  "ae_effet_ouvrir": {
+   "magic": "la porte magique reconnaît aetherion et s'ouvre.",
+   "tech": "porte magique ouverte."
+  },
+  "ae_don_du_carnet": {
+   "magic": "et prends ceci : ton carnet magique. il n'écrit pas ce que tu vois, il écrit ce que tu comprends. garde-le contre toi.",
+   "tech": "voici ton carnet : il garde tes indices, tes notes et tes déductions."
+  },
+  "ae_touches_du_carnet": {
+   "magic": "Carnet magique reçu · Tab (ou J) : le carnet · I : le sac · V : la vision arcanique",
+   "tech": "Carnet reçu · Tab (ou J) : carnet · I : inventaire · V : vision arcanique"
+  },
+  "ae_nom_carnet": {
+   "magic": "Ton carnet",
+   "tech": "Carnet"
+  },
+  "ae_invite_examiner": {
+   "magic": "Examiner",
+   "tech": "Inspecter"
+  },
+  "ae_invite_ramasser": {
+   "magic": "Ramasser",
+   "tech": "Prendre"
+  },
+  "ae_invite_placer": {
+   "magic": "Poser ici",
+   "tech": "Déposer"
+  },
+  "ae_invite_activer": {
+   "magic": "Activer",
+   "tech": "Activer"
+  },
+  "ae_invite_orienter": {
+   "magic": "Maintenir E pour orienter",
+   "tech": "Maintenir E : orienter"
+  },
+  "ae_invite_tourner": {
+   "magic": "Tourner (maintenir E : à rebours)",
+   "tech": "Tourner (maintenir E : sens inverse)"
+  },
+  "ae_deja": {
+   "magic": "tu l'as déjà, il dort dans ton sac.",
+   "tech": "déjà dans ton sac."
+  },
+  "ae_zone_ouverte": {
+   "magic": "un nouveau chemin se dessine sur ta carte : {zone}.",
+   "tech": "zone ouverte : {zone}."
+  },
+  "ae_enigme_pas": {
+   "magic": "le mécanisme frémit : {pas} sur {total}.",
+   "tech": "étape {pas} sur {total}."
+  },
+  "ae_sceau_obtenu": {
+   "magic": "un sceau s'éveille entre les pages de ton carnet : {sceau}.",
+   "tech": "sceau obtenu : {sceau}."
+  },
+  "ae_pouvoir_appris": {
+   "magic": "aetherion t'a choisi. ton énergie revient doucement : sers-t'en avec sagesse.",
+   "tech": "pouvoir aetherion appris : 40 d'énergie par lancer, recharge d'un point par seconde."
+  },
+  "ae_vision": {
+   "magic": "ta vision arcanique s'ouvre : {n} traces brillent autour de toi.",
+   "tech": "vision arcanique : {n} éléments interactifs ici."
+  },
+  "ae_vision_rien": {
+   "magic": "ta vision arcanique s'ouvre… rien ne brille ici, pour l'instant.",
+   "tech": "vision arcanique : aucun élément interactif ici pour l'instant."
+  },
+  "ae_aide_3_lieu": {
+   "magic": "un indice t'attend encore, là où la carte s'allume : {lieu}.",
+   "tech": "un indice manque encore : cherche du côté de {lieu}."
+  },
+  "ae_aides_on": {
+   "magic": "les aides reviennent : si tu restes bloqué, ton carnet te soufflera un détail.",
+   "tech": "aides activées (2, 5 et 8 minutes sans progrès)."
+  },
+  "ae_aides_off": {
+   "magic": "les aides se taisent : ton carnet te laisse chercher seul.",
+   "tech": "aides désactivées."
+  },
+  "ae_en_main": {
+   "magic": "dans ta main : {objet}.",
+   "tech": "objet en main : {objet}."
+  },
+  "ae_reprise": {
+   "magic": "ton carnet se rouvre à la page où tu l'avais laissé.",
+   "tech": "partie reprise à l'étape sauvegardée."
+  },
+  "ae_carnet_titre": {
+   "magic": "le carnet magique",
+   "tech": "le carnet d'enquête"
+  },
+  "ae_carnet_resume": {
+   "magic": "{indices} indices · {hypotheses} hypothèses · {sceaux} sceaux sur {total}",
+   "tech": "{indices} indices · {hypotheses} hypothèses · {sceaux}/{total} sceaux"
+  },
+  "ae_carnet_fermer": {
+   "magic": "refermer le carnet",
+   "tech": "fermer le carnet"
+  },
+  "ae_carnet_chargement": {
+   "magic": "le carnet s'ouvre…",
+   "tech": "chargement du carnet…"
+  },
+  "ae_carnet_erreur": {
+   "magic": "le carnet ne s'ouvre pas : ses pages restent collées.",
+   "tech": "le carnet ne se charge pas (données illisibles)."
+  },
+  "ae_carnet_onglet_carte": {
+   "magic": "la carte",
+   "tech": "la carte"
+  },
+  "ae_carnet_onglet_indices": {
+   "magic": "les indices",
+   "tech": "les indices"
+  },
+  "ae_carnet_onglet_association": {
+   "magic": "l'association",
+   "tech": "les corrélations"
+  },
+  "ae_carnet_onglet_inventaire": {
+   "magic": "l'inventaire",
+   "tech": "l'inventaire"
+  },
+  "ae_carnet_onglet_progression": {
+   "magic": "l'arbre",
+   "tech": "la progression"
+  },
+  "ae_carnet_onglet_memoire": {
+   "magic": "la mémoire",
+   "tech": "le journal"
+  },
+  "ae_carnet_aide_niveau": {
+   "magic": "aide {n}",
+   "tech": "aide {n}"
+  },
+  "ae_carnet_aide_voir": {
+   "magic": "voir",
+   "tech": "voir"
+  },
+  "ae_carnet_aide_pour": {
+   "magic": "pour : {noms}",
+   "tech": "concerne : {noms}"
+  },
+  "ae_carnet_aide_cache": {
+   "magic": "un indice encore caché",
+   "tech": "un indice non trouvé"
+  },
+  "ae_carnet_aide_lieu": {
+   "magic": "là où la carte s'allume : {lieu}",
+   "tech": "lieu marqué : {lieu}"
+  },
+  "ae_carnet_aides_actives": {
+   "magic": "aides : allumées",
+   "tech": "aides : activées"
+  },
+  "ae_carnet_aides_coupees": {
+   "magic": "aides : éteintes",
+   "tech": "aides : désactivées"
+  },
+  "ae_carnet_horloge": {
+   "magic": "rien n'a bougé depuis {m} min {s} s · prochaine aide à {p} min",
+   "tech": "sans progrès depuis {m} min {s} s · aide suivante à {p} min"
+  },
+  "ae_carnet_horloge_fin": {
+   "magic": "rien n'a bougé depuis {m} min {s} s · toutes les aides sont données",
+   "tech": "sans progrès depuis {m} min {s} s · dernière aide donnée"
+  },
+  "ae_carnet_horloge_coupee": {
+   "magic": "les aides dorment : tu cherches seul.",
+   "tech": "aides désactivées."
+  },
+  "ae_carnet_touches": {
+   "magic": "tab ou j : le carnet · i : l'inventaire · échap : refermer",
+   "tech": "tab ou j : carnet · i : inventaire · échap : fermer"
+  },
+  "ae_carnet_carte_surtitre": {
+   "magic": "le carnet · la carte",
+   "tech": "carnet · carte"
+  },
+  "ae_carnet_carte_titre": {
+   "magic": "la carte du domaine",
+   "tech": "la carte des zones"
+  },
+  "ae_carnet_carte_pied": {
+   "magic": "{n} lieux visités · {total} lieux ouverts",
+   "tech": "{n} lieux visités / {total} accessibles"
+  },
+  "ae_carnet_choisir_lieu": {
+   "magic": "touche un lieu de la carte.",
+   "tech": "sélectionne un lieu."
+  },
+  "ae_carnet_lieu_visite": {
+   "magic": "déjà visité",
+   "tech": "visité"
+  },
+  "ae_carnet_lieu_pas_visite": {
+   "magic": "pas encore visité",
+   "tech": "non visité"
+  },
+  "ae_carnet_lieu_indices": {
+   "magic": "indices trouvés ici : {n}",
+   "tech": "indices collectés ici : {n}"
+  },
+  "ae_carnet_zones_surtitre": {
+   "magic": "tome i · les chemins",
+   "tech": "tome i · les accès"
+  },
+  "ae_carnet_zones_titre": {
+   "magic": "les zones",
+   "tech": "les zones"
+  },
+  "ae_carnet_hypotheses_titre": {
+   "magic": "les hypothèses",
+   "tech": "les hypothèses"
+  },
+  "ae_carnet_aucune_hypothese": {
+   "magic": "aucune hypothèse encore : relie tes indices.",
+   "tech": "aucune hypothèse validée."
+  },
+  "ae_carnet_hypothese_mene": {
+   "magic": "elle mène à : {lieux}",
+   "tech": "lieu concerné : {lieux}"
+  },
+  "ae_carnet_hologramme": {
+   "magic": "voir dans l'hologramme",
+   "tech": "ouvrir l'hologramme"
+  },
+  "ae_carnet_indices_surtitre": {
+   "magic": "le carnet · les indices",
+   "tech": "carnet · indices"
+  },
+  "ae_carnet_indices_titre": {
+   "magic": "la collection des indices",
+   "tech": "la collection des indices"
+  },
+  "ae_carnet_collection_surtitre": {
+   "magic": "tome ii · ce que tu as trouvé",
+   "tech": "tome ii · indices collectés"
+  },
+  "ae_carnet_collection_titre": {
+   "magic": "les indices",
+   "tech": "les indices"
+  },
+  "ae_carnet_examine": {
+   "magic": "examiné",
+   "tech": "sélectionné"
+  },
+  "ae_carnet_designe": {
+   "magic": "un détail y brille",
+   "tech": "détail à relire"
+  },
+  "ae_carnet_geste_lire": {
+   "magic": "lire",
+   "tech": "lire"
+  },
+  "ae_carnet_geste_zoomer": {
+   "magic": "zoomer",
+   "tech": "zoomer"
+  },
+  "ae_carnet_geste_examiner": {
+   "magic": "examiner",
+   "tech": "inspecter"
+  },
+  "ae_carnet_geste_comparer": {
+   "magic": "comparer",
+   "tech": "comparer"
+  },
+  "ae_carnet_geste_ecouter": {
+   "magic": "écouter",
+   "tech": "écouter"
+  },
+  "ae_carnet_geste_reproduire": {
+   "magic": "reproduire",
+   "tech": "reproduire"
+  },
+  "ae_carnet_geste_orienter": {
+   "magic": "orienter",
+   "tech": "orienter"
+  },
+  "ae_carnet_geste_superposer": {
+   "magic": "superposer",
+   "tech": "superposer"
+  },
+  "ae_carnet_geste_assembler": {
+   "magic": "assembler",
+   "tech": "assembler"
+  },
+  "ae_carnet_geste_manipuler": {
+   "magic": "manipuler",
+   "tech": "manipuler"
+  },
+  "ae_carnet_geste_observer": {
+   "magic": "observer le passé",
+   "tech": "observer la trace"
+  },
+  "ae_carnet_zoom_moins": {
+   "magic": "réduire",
+   "tech": "réduire"
+  },
+  "ae_carnet_zoom_plus": {
+   "magic": "agrandir",
+   "tech": "agrandir"
+  },
+  "ae_carnet_examen_titre": {
+   "magic": "ce que tu peux en faire",
+   "tech": "actions possibles"
+  },
+  "ae_carnet_trouve_ici": {
+   "magic": "trouvé ici : {lieu} · indice n° {n}",
+   "tech": "source : {lieu} · indice n° {n}"
+  },
+  "ae_carnet_comparer_titre": {
+   "magic": "côte à côte",
+   "tech": "comparaison"
+  },
+  "ae_carnet_comparer_choisir": {
+   "magic": "choisis un autre indice dans la liste pour le poser à côté.",
+   "tech": "sélectionne un second indice dans la liste."
+  },
+  "ae_carnet_ta_note": {
+   "magic": "ta note",
+   "tech": "note"
+  },
+  "ae_carnet_aucun_indice": {
+   "magic": "ton carnet est encore vide : observe, examine, ramasse.",
+   "tech": "aucun indice collecté."
+  },
+  "ae_carnet_indices_pied": {
+   "magic": "{n} indices dans ton carnet",
+   "tech": "{n} indices collectés"
+  },
+  "ae_carnet_tous_types": {
+   "magic": "tous",
+   "tech": "tous"
+  },
+  "ae_carnet_type_ecrit": {
+   "magic": "écrit",
+   "tech": "écrit"
+  },
+  "ae_carnet_type_visuel": {
+   "magic": "visuel",
+   "tech": "visuel"
+  },
+  "ae_carnet_type_sonore": {
+   "magic": "sonore",
+   "tech": "sonore"
+  },
+  "ae_carnet_type_spatial": {
+   "magic": "spatial",
+   "tech": "spatial"
+  },
+  "ae_carnet_type_materiel": {
+   "magic": "matériel",
+   "tech": "matériel"
+  },
+  "ae_carnet_type_temporel": {
+   "magic": "temporel",
+   "tech": "temporel"
+  },
+  "ae_carnet_rien_de_ce_type": {
+   "magic": "aucun indice de ce type pour l'instant.",
+   "tech": "aucun indice de ce type."
+  },
+  "ae_carnet_liste_pied": {
+   "magic": "{n} sur {total}",
+   "tech": "{n} / {total}"
+  },
+  "ae_carnet_assoc_surtitre": {
+   "magic": "le carnet · le tableau",
+   "tech": "carnet · corrélations"
+  },
+  "ae_carnet_assoc_titre": {
+   "magic": "le tableau d'association",
+   "tech": "le tableau des corrélations"
+  },
+  "ae_carnet_assoc_consigne": {
+   "magic": "glisse un indice sur un autre (ou touche-les l'un après l'autre).",
+   "tech": "glisser un indice sur un autre (ou les sélectionner tour à tour)."
+  },
+  "ae_carnet_assoc_poser": {
+   "magic": "maintenant, touche l'indice qui lui répond.",
+   "tech": "sélectionne le second indice."
+  },
+  "ae_carnet_assoc_trop_peu": {
+   "magic": "il te faut au moins deux indices.",
+   "tech": "deux indices au minimum."
+  },
+  "ae_carnet_issue_valide": {
+   "magic": "valide",
+   "tech": "valide"
+  },
+  "ae_carnet_issue_incorrecte": {
+   "magic": "incorrecte",
+   "tech": "incorrecte"
+  },
+  "ae_carnet_issue_incomplete": {
+   "magic": "incomplète",
+   "tech": "incomplète"
+  },
+  "ae_carnet_issue_refus": {
+   "magic": "impossible",
+   "tech": "refusée"
+  },
+  "ae_carnet_nouvelle_hypothese": {
+   "magic": "nouvelle hypothèse",
+   "tech": "hypothèse validée"
+  },
+  "ae_carnet_assoc_pied": {
+   "magic": "{n} relations notées",
+   "tech": "{n} corrélations"
+  },
+  "ae_carnet_deductions_surtitre": {
+   "magic": "tome iii · ce que tu as compris",
+   "tech": "tome iii · déductions"
+  },
+  "ae_carnet_deductions_titre": {
+   "magic": "les déductions",
+   "tech": "les déductions"
+  },
+  "ae_carnet_liens_titre": {
+   "magic": "les relations",
+   "tech": "les corrélations"
+  },
+  "ae_carnet_soupcons_titre": {
+   "magic": "les soupçons",
+   "tech": "les pistes à vérifier"
+  },
+  "ae_carnet_hypothese_validee": {
+   "magic": "hypothèse validée",
+   "tech": "hypothèse validée"
+  },
+  "ae_carnet_soupcon_corrige": {
+   "magic": "soupçon corrigé",
+   "tech": "piste corrigée"
+  },
+  "ae_carnet_rien_relie": {
+   "magic": "rien n'est encore relié.",
+   "tech": "aucune corrélation."
+  },
+  "ae_carnet_inv_surtitre": {
+   "magic": "le carnet · le sac",
+   "tech": "carnet · inventaire"
+  },
+  "ae_carnet_inv_titre": {
+   "magic": "l'inventaire",
+   "tech": "l'inventaire"
+  },
+  "ae_carnet_sac_vide": {
+   "magic": "ton sac est vide.",
+   "tech": "inventaire vide."
+  },
+  "ae_carnet_inv_pied": {
+   "magic": "{n} objets dans le sac",
+   "tech": "{n} objets"
+  },
+  "ae_carnet_objet_surtitre": {
+   "magic": "tome iv · l'objet",
+   "tech": "tome iv · l'objet"
+  },
+  "ae_carnet_objet_titre": {
+   "magic": "dans ta main",
+   "tech": "objet sélectionné"
+  },
+  "ae_carnet_choisir_objet": {
+   "magic": "touche un objet du sac.",
+   "tech": "sélectionne un objet."
+  },
+  "ae_carnet_objet_vient_de": {
+   "magic": "trouvé à : {lieu}",
+   "tech": "origine : {lieu}"
+  },
+  "ae_carnet_objet_usage": {
+   "magic": "en jeu, approche-toi de sa place et pose-le.",
+   "tech": "en jeu : s'approcher du socle et le placer."
+  },
+  "ae_carnet_poses_titre": {
+   "magic": "posés pour de bon",
+   "tech": "objets utilisés"
+  },
+  "ae_carnet_pose_pour_de_bon": {
+   "magic": "il a trouvé sa place.",
+   "tech": "utilisé."
+  },
+  "ae_carnet_prog_surtitre": {
+   "magic": "le carnet · l'arbre",
+   "tech": "carnet · progression"
+  },
+  "ae_carnet_prog_titre": {
+   "magic": "l'arbre de progression",
+   "tech": "l'arbre de progression"
+  },
+  "ae_carnet_prog_hypotheses": {
+   "magic": "hypothèses {n}/{total}",
+   "tech": "hypothèses {n}/{total}"
+  },
+  "ae_carnet_prog_enigmes": {
+   "magic": "énigmes {n}/{total}",
+   "tech": "énigmes {n}/{total}"
+  },
+  "ae_carnet_prog_exige": {
+   "magic": "s'ouvre avec : {sceaux}",
+   "tech": "prérequis : {sceaux}"
+  },
+  "ae_carnet_prog_sceaux": {
+   "magic": "sceaux {n}/{total}",
+   "tech": "sceaux {n}/{total}"
+  },
+  "ae_carnet_prog_zones": {
+   "magic": "zones ouvertes : {n} sur {total}",
+   "tech": "zones accessibles : {n}/{total}"
+  },
+  "ae_carnet_prog_pied": {
+   "magic": "{n} sceaux sur {total}",
+   "tech": "{n}/{total} sceaux"
+  },
+  "ae_carnet_aetherion_nom": {
+   "magic": "Aetherion, le pouvoir des origines",
+   "tech": "Aetherion, le pouvoir final"
+  },
+  "ae_carnet_energie": {
+   "magic": "énergie {n} sur {max}",
+   "tech": "énergie {n}/{max}"
+  },
+  "ae_carnet_pouvoir_dort": {
+   "magic": "le pouvoir dort encore.",
+   "tech": "pouvoir non acquis."
+  },
+  "ae_carnet_chemin_surtitre": {
+   "magic": "tome v · le chemin du rituel",
+   "tech": "tome v · étapes du rituel"
+  },
+  "ae_carnet_chemin_titre": {
+   "magic": "le rituel",
+   "tech": "le rituel"
+  },
+  "ae_carnet_rituel_a_venir": {
+   "magic": "une étape encore cachée",
+   "tech": "étape à venir"
+  },
+  "ae_carnet_rituel_ferme": {
+   "magic": "le sanctuaire dort encore : il attend les cinq sceaux.",
+   "tech": "sanctuaire verrouillé : cinq sceaux requis."
+  },
+  "ae_carnet_rituel_poser": {
+   "magic": "pose les sceaux sur leurs socles, dans le bon ordre.",
+   "tech": "placer les sceaux dans l'ordre de l'inscription."
+  },
+  "ae_carnet_rituel_synchroniser": {
+   "magic": "éveille les cinq cristaux ensemble.",
+   "tech": "activer les cinq cristaux dans la fenêtre."
+  },
+  "ae_carnet_rituel_mot": {
+   "magic": "dis le mot que les cinq lignes ont écrit.",
+   "tech": "saisir le mot déduit des cinq lignes."
+  },
+  "ae_carnet_rituel_fini": {
+   "magic": "le rituel est accompli : le pouvoir est à toi.",
+   "tech": "rituel terminé : pouvoir acquis."
+  },
+  "ae_carnet_mem_surtitre": {
+   "magic": "le carnet · la mémoire",
+   "tech": "carnet · journal"
+  },
+  "ae_carnet_mem_titre": {
+   "magic": "la mémoire du mage",
+   "tech": "le journal des notes"
+  },
+  "ae_carnet_note_n": {
+   "magic": "note {n}",
+   "tech": "note {n}"
+  },
+  "ae_carnet_note_sur": {
+   "magic": "écrite en trouvant : {nom}",
+   "tech": "liée à : {nom}"
+  },
+  "ae_carnet_voir_indice": {
+   "magic": "voir l'indice",
+   "tech": "voir l'indice"
+  },
+  "ae_carnet_aucune_note": {
+   "magic": "pas encore de note : chaque indice en fera écrire une.",
+   "tech": "aucune note."
+  },
+  "ae_carnet_journal_surtitre": {
+   "magic": "tome vi · le journal",
+   "tech": "tome vi · journal"
+  },
+  "ae_carnet_journal_titre": {
+   "magic": "tes notes",
+   "tech": "les notes"
+  },
+  "ae_carnet_mem_pied": {
+   "magic": "{n} notes écrites",
+   "tech": "{n} notes"
+  },
+  "ae_carnet_quete_solaris": {
+   "magic": "Solaris, le sceau de lumière",
+   "tech": "Solaris, le sceau de lumière"
+  },
+  "ae_carnet_quete_ignis": {
+   "magic": "Ignis, le sceau du feu",
+   "tech": "Ignis, le sceau du feu"
+  },
+  "ae_carnet_quete_undara": {
+   "magic": "Undara, le sceau de l'eau",
+   "tech": "Undara, le sceau de l'eau"
+  },
+  "ae_carnet_quete_sylva": {
+   "magic": "Sylva, le sceau de la nature",
+   "tech": "Sylva, le sceau de la nature"
+  },
+  "ae_carnet_quete_chronos": {
+   "magic": "Chronos, le sceau du temps",
+   "tech": "Chronos, le sceau du temps"
+  },
+  "ae_carnet_quete_aetherion": {
+   "magic": "le rituel des origines",
+   "tech": "le rituel final"
+  }
+ }
+}

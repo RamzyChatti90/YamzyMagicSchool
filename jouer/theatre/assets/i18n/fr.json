@@ -1,0 +1,2536 @@
+{
+  "brand": {
+    "title_war": {
+      "magic": "CONCLAVE DE ",
+      "tech": "SCRUM "
+    },
+    "title_table": {
+      "magic": "VESPER",
+      "tech": "STUDIO"
+    },
+    "subtitle": {
+      "magic": "LE STUDIO DU MAGICIEN STRATÈGE",
+      "tech": "STUDIO DE GESTION AGILE"
+    }
+  },
+  "nav": {
+    "dashboard": "DASHBOARD",
+    "plannings": "PLANNINGS",
+    "backlog": "BACKLOG",
+    "analytics": "ANALYTICS",
+    "more": "MORE",
+    "all_pages": "📚 TOUTES LES PAGES",
+    "all_pages_short": "Toutes les pages (42)",
+    "search_hint": "💡 Utilise la barre de recherche du header pour tout filtrer (pages, tickets, projets)."
+  },
+  "topbar": {
+    "search_placeholder": "Rechercher une page ou un ticket…",
+    "planning_picker": "— Planning —",
+    "risks_title": "{n} risque(s)",
+    "daily_title": "Daily standup",
+    "delete_planning": "Supprimer ce planning",
+    "versions": "Versions du planning",
+    "import": "⬆ Importer",
+    "export": "Excel",
+    "exporting": "⟳"
+  },
+  "versions": {
+    "title": "🏷 Versions du planning",
+    "name_placeholder": "Nom de la version…",
+    "save_now": "💾 Sauvegarder l'état actuel",
+    "active": "ACTIVE",
+    "tickets": "{n} quêtes",
+    "restore": "Restaurer cette version",
+    "delete": "Supprimer",
+    "empty": "Aucune version. Importe ou sauvegarde pour créer la première."
+  },
+  "cat": {
+    "Documentation": "Documentation",
+    "Guides Scrum": "Guides Scrum",
+    "Dashboards": "Dashboards",
+    "Communication": "Communication",
+    "Multi-Projets": "Multi-Projets",
+    "Config": "Config",
+    "Backlogs": "Backlogs",
+    "Cérémonies": "Cérémonies",
+    "Métriques": "Métriques",
+    "Pilotage": "Pilotage",
+    "Personnel": "Personnel",
+    "Planning": "Planning",
+    "Vue Externe": "Vue Externe",
+    "Risques": "Risques",
+    "Listes": "Listes"
+  },
+  "page": {
+    "mode-emploi": "Mode d'emploi",
+    "checkup": "Check-up lancement",
+    "routine": "Routine quotidienne",
+    "daily": "Daily Stand-up",
+    "nouveau-projet": "Nouveau projet",
+    "regen-alloc": "Régénérer Allocation",
+    "dod": "DoD",
+    "dor": "DoR",
+    "templates": "Templates Tickets",
+    "dashboard": "Dashboard Global",
+    "dashboard-param": "Dashboard Paramétré",
+    "dashboard-legacy": "Dashboard",
+    "vue-stakeholder": "Vue Stakeholder",
+    "stakeholders": "Stakeholders",
+    "export-stakeholder": "Export Stakeholder",
+    "projets": "Projets",
+    "phases": "Phases",
+    "allocation": "Allocation Multi-Projets",
+    "charge": "Charge Multi-Projets",
+    "capacity": "Planification capacité",
+    "parametres": "Paramètres",
+    "backlog": "Backlog",
+    "backlog-tma": "Backlog TMA",
+    "sprint-planning": "Sprint Planning",
+    "sprint-review": "Sprint Review",
+    "retros": "Rétrospectives",
+    "detail-tickets": "Détail tickets",
+    "vue-sprint": "Vue par Sprint",
+    "sprints": "Sprints",
+    "burndown": "Burndown",
+    "cfd-velocity": "CFD & Velocity",
+    "roadmap": "Roadmap",
+    "dependances": "Dépendances",
+    "tech-debt": "Dette technique",
+    "knowledge": "Base de connaissances",
+    "overtime": "Heures Sup",
+    "gantt": "Gantt",
+    "calendrier": "Calendrier",
+    "vue-reviewer": "Vue Reviewer",
+    "risks": "Risques",
+    "lessons": "Leçons apprises",
+    "listes": "Listes"
+  },
+  "common": {
+    "no_data": "Aucune donnée.",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "close": "Fermer",
+    "loading": "Chargement…",
+    "yes": "Oui",
+    "no": "Non",
+    "edit_hint": "✎ Édite les cellules — sauvegarde auto en base",
+    "live": "En direct",
+    "results": "résultats",
+    "quests": "quêtes",
+    "guest": "Invité"
+  },
+  "empty": {
+    "title": "LA TABLE T'ATTEND, STRATÈGE",
+    "subtitle": "Importe ton classeur Excel de pilotage — ARCHITECT mappera chaque feuille en quête, sprint et jalon sur la WAR TABLE.",
+    "import_cta": "⬆ Invoquer mon Realm",
+    "no_planning": "Aucun planning",
+    "import_to_start": "Importez votre Excel pour démarrer.",
+    "no_activity_title": "Aucune activité",
+    "no_activity_sub": "Importe ton planning pour voir le flux ici.",
+    "no_planning_in_cat": "Aucun planning dans cette catégorie.",
+    "no_quest_dated": "Aucune quête datée.",
+    "no_sprint_imported": "Aucun sprint importé.",
+    "no_dep_declared": "Aucune dépendance déclarée.",
+    "no_phase": "Aucune phase.",
+    "no_capacity_imported": "Aucune capacité importée.",
+    "no_quarter": "Aucun trimestre.",
+    "no_milestone": "Aucun jalon.",
+    "no_hours": "Aucune saisie d'heures.",
+    "no_retro": "Aucune rétrospective.",
+    "no_adr": "Aucun ADR.",
+    "no_tma": "Aucun ticket TMA (préfixe TMA-).",
+    "no_dod_imported": "Aucun critère importé — ré-importe l'Excel.",
+    "no_checklist_imported": "Aucune action importée — ré-importe l'Excel.",
+    "no_stakeholder_imported": "Aucun stakeholder importé.",
+    "no_daily_imported": "Aucun daily importé.",
+    "no_date_planned": "Aucune date planifiée."
+  },
+  "dash": {
+    "tag_in_progress": "PROJET EN COURS",
+    "tag_progress": "AVANCEMENT",
+    "tag_current_sprint": "SPRINT EN COURS",
+    "tag_day": "JOUR",
+    "open_roadmap": "Ouvrir la Roadmap",
+    "roadmap": "ROADMAP",
+    "my_plannings": "Mes Plannings",
+    "cat_all": "Tous",
+    "cat_active": "Actifs",
+    "cat_archived": "Archivés",
+    "cat_templates": "Modèles",
+    "kpi_velocity": "Vélocité (SP/sprint)",
+    "kpi_throughput": "Débit",
+    "kpi_cycle": "Cycle Time",
+    "kpi_lead": "Lead Time"
+  },
+  "table": {
+    "id": "ID",
+    "title": "Titre",
+    "type": "Type",
+    "sprint": "Sprint",
+    "priority": "Priorité",
+    "status": "Statut",
+    "est_h": "Est.(h)",
+    "sp": "SP",
+    "progress": "Avanc.",
+    "assignee": "Assigné",
+    "component": "Composant",
+    "code": "Code",
+    "name": "Nom",
+    "start": "Début",
+    "end": "Fin",
+    "allocated_d": "Alloués(j)",
+    "consumed_d": "Consommés(j)",
+    "phase": "Phase",
+    "planned_d": "Jours prévus",
+    "consumed_days": "Jours consommés",
+    "rest": "Reste",
+    "person": "Personne",
+    "role": "Rôle",
+    "alloc_pct": "% Alloc",
+    "h_per_day": "h/jour",
+    "sprints_h": "Sprints (h)",
+    "risk": "Risque",
+    "proba": "Proba",
+    "severity": "Gravité",
+    "score": "Score",
+    "category": "Catégorie",
+    "cost_h": "Coût(h)",
+    "lesson": "Apprentissage",
+    "reco": "Recommandation",
+    "depends_on": "Dépend de",
+    "dep_status": "Statut dép.",
+    "ticket": "Ticket",
+    "date": "Date",
+    "day": "Jour",
+    "planned_h": "Prévu(h)",
+    "real_h": "Réel(h)",
+    "mood": "Humeur",
+    "period": "Période",
+    "goal": "Objectif",
+    "capacity_h": "Capacité(h)",
+    "committed_sp": "Engagé SP",
+    "done_sp": "Réalisé SP",
+    "success_pct": "% Réussite",
+    "carryover": "Report",
+    "yesterday": "⬅ Hier",
+    "today": "➡ Aujourd'hui",
+    "blockers": "🛑 Bloqueurs",
+    "pr_notes": "PR/Notes",
+    "verdict": "Verdict",
+    "stakeholder": "Stakeholder",
+    "note": "Note",
+    "comment": "Commentaire",
+    "action": "Action",
+    "term": "Terme",
+    "definition": "Définition",
+    "context": "Contexte",
+    "delivery": "Livraison"
+  },
+  "pager": {
+    "first": "Première page",
+    "page_of": "Page {n}/{total}",
+    "per_page": "{n} / page"
+  },
+  "import": {
+    "title": "⬆ Importer un projet Excel",
+    "subtitle": "Glisse ton classeur .xlsx de pilotage Scrum. WAR TABLE mappe tout en base.",
+    "dropzone_idle": "Clique ou dépose ton fichier ici",
+    "running": "⟳ Import en cours…",
+    "submit": "⚔ Invoquer le projet",
+    "ok": "✓ Import réussi !",
+    "projects": "{n} projets",
+    "tickets_n": "{n} quêtes",
+    "sprints": "{n} sprints",
+    "phases": "{n} phases",
+    "risks": "{n} risques",
+    "tech_debt": "{n} dettes",
+    "lessons": "{n} leçons",
+    "adrs": "{n} ADR"
+  },
+  "stakeholder": {
+    "title_sat": "😊 Satisfaction par sprint",
+    "next_deliveries": "📦 Prochaines livraisons",
+    "sprint_goals": "🎯 Objectifs de sprint",
+    "delivered": "livrées",
+    "blocked": "bloquées",
+    "export_pdf": "🖨 Exporter cette vue (PDF)",
+    "export_title": "📤 Export Stakeholder",
+    "export_desc": "Génère un rapport exécutif print-friendly.",
+    "print": "🖨 Imprimer / PDF"
+  },
+  "burndown": {
+    "title": "📉 Burndown — {h}h total",
+    "ideal": "Idéal",
+    "actual": "Réel"
+  },
+  "gantt": {
+    "quest": "Quête"
+  },
+  "roadmap_p": {
+    "quarters": "🗺 Trimestres",
+    "milestones": "🏁 Jalons"
+  },
+  "kb": {
+    "adr_title": "🏛 ADR — Décisions d'architecture",
+    "glossary": "📖 Glossaire",
+    "alternatives": "Alternatives"
+  },
+  "retro": {
+    "keep": "✅ Garder",
+    "improve": "🔧 Améliorer",
+    "start": "🚀 Démarrer",
+    "stop": "🛑 Arrêter"
+  },
+  "cfd": {
+    "title": "📊 Cumulative Flow (par sprint)",
+    "velocity": "🏃 Velocity — Engagé vs Réalisé (SP)"
+  },
+  "dashleg": {
+    "title": "📈 Répartition des quêtes par statut",
+    "done": "✓ Terminé",
+    "wip": "⚡ En cours",
+    "review": "👁 En revue",
+    "todo": "○ À faire",
+    "blocked": "🛑 Bloqué",
+    "total": "Total :",
+    "quests_word": "quêtes",
+    "hours": "Heures :",
+    "rest": "Reste :"
+  },
+  "params": {
+    "code": "Code",
+    "name": "Nom",
+    "product_goal": "Product Goal",
+    "start_date": "Date début",
+    "end_date": "Date fin",
+    "h_per_day": "Heures / jour",
+    "d_per_sprint": "Jours / sprint",
+    "sprint_capacity_h": "Capacité sprint (h)"
+  },
+  "checks": {
+    "criteria_done": "{done}/{total} critères validés",
+    "actions_done": "{done}/{total} actions faites"
+  },
+  "splash": {
+    "tagline": "PLANIFICATION TEMPORELLE",
+    "step1": "Alignement des constellations stratégiques",
+    "step2": "Calibration de la WAR TABLE",
+    "step3": "Lecture du backlog éternel",
+    "step4": "Synchronisation des sprints",
+    "step5": "Réveil des stakeholders",
+    "step6": "Chargement des risques cosmiques",
+    "step7": "Tracé du Gantt sidéral",
+    "step8": {
+      "magic": "Ouverture du portail",
+      "tech": "Démarrage de l'application"
+    },
+    "ready": "Prêt"
+  },
+  "plan": {
+    "sprint": "Sprint :",
+    "all": "Tous",
+    "total_h_quests": "Total : {h}h · {n} quêtes"
+  },
+  "filter": {
+    "ticket_search": "🔍 Rechercher un ticket (titre/ID)…",
+    "title_id": "Filtrer titre/ID…"
+  },
+  "lang": {
+    "fr": "Français",
+    "en": "English",
+    "switch_to": "Basculer en {lang}"
+  },
+  "kanban": {
+    "title": "Tableau Kanban",
+    "drag_drop_sync": "drag&drop · sync Excel",
+    "view_all": "📋 Tous",
+    "view_day": "📅 Jour",
+    "view_week": "🗓 Semaine",
+    "view_month": "📆 Mois",
+    "tip_all": "Tous les tickets (pas de filtre date)",
+    "tip_day": "Tickets du jour (deliveryDate ou startDate)",
+    "tip_week": "Tickets de la semaine",
+    "tip_month": "Tickets du mois",
+    "tip_prev": "Période précédente",
+    "tip_today": "Revenir à aujourd'hui",
+    "tip_next": "Période suivante",
+    "today": "Aujourd'hui",
+    "col_todo": "📥 À faire",
+    "col_wip": "⚡ En cours",
+    "col_review": "🔍 En revue",
+    "col_test": "🧪 En test",
+    "col_blocked": "🛑 Bloqué",
+    "col_done": "✅ Terminé",
+    "no_ticket": "Aucun ticket",
+    "card_tip": "Click pour ouvrir · drag pour déplacer",
+    "export_excel": "📥 Excel",
+    "export_tip": "Exporter le Kanban en Excel (1 feuille par colonne + synthèse)"
+  },
+  "ticket_detail": {
+    "back": "← Retour",
+    "back_tip": "Retour à la vue précédente",
+    "edit": "✏ Éditer",
+    "edit_tip": "Activer l'édition",
+    "save": "💾 Enregistrer",
+    "saving": "⏳",
+    "cancel": "✕ Annuler",
+    "export_excel": "📥 Excel",
+    "export_tip": "Exporter ce ticket en Excel (.xls)",
+    "section_details": "📋 Détails de la tâche",
+    "section_attach": "📎 Pièces jointes",
+    "attach_soon": "Bientôt disponible",
+    "field_status": "État",
+    "field_priority": "Priorité",
+    "field_start": "Date de début",
+    "field_due": "Date d'échéance",
+    "field_type": "Type",
+    "field_sprint": "Sprint",
+    "field_sp": "Story Points",
+    "field_progress": "Progression",
+    "field_spent": "Heures consommées",
+    "field_remaining": "Heures restantes",
+    "section_notes": "Notes / Description",
+    "notes_ph": "Ajouter des notes…",
+    "no_notes": "(aucune description)",
+    "section_check": "Liste de contrôle · Critères d'acceptation",
+    "check_ph": "Ex : - Test unitaire vert · - Validation PO · - Doc à jour",
+    "no_check": "(aucun critère)",
+    "assign_to": "Affecter à",
+    "assign_ph": "Nom de l'assigné",
+    "unassigned": "(non assigné)",
+    "chat_title": "💬 Conversation de tâche",
+    "chat_empty_title": "Lancer la conversation",
+    "chat_empty_sub": "Utilisez les @mentions pour inclure vos collègues et les réactions emoji pour partager rapidement votre avis.",
+    "chat_input_ph": "Taper un message…",
+    "chat_send_tip": "Envoyer (Entrée)"
+  },
+  "daily_widget": {
+    "title": "Daily Stand-up",
+    "prev": "Jour précédent",
+    "today": "Revenir à aujourd'hui",
+    "next": "Jour suivant",
+    "col_yesterday": "✅ Hier j'ai fait",
+    "col_today": "🎯 Aujourd'hui je vais faire",
+    "col_blockers": "🚧 Blocages / Points d'attention",
+    "ph_yesterday": "- Ticket TX terminé\n- Code review faite\n- Refactor du module Y",
+    "ph_today": "- Finaliser le ticket TX\n- Lancer la review du module Y\n- Sync stakeholder à 14h",
+    "ph_blockers": "- Spec X pas reçue\n- Env QA instable\n- Question à poser au PO",
+    "auto": "✨ Auto",
+    "auto_yesterday_tip": "Suggérer depuis les tickets touchés",
+    "auto_today_tip": "Suggérer depuis les tickets en cours",
+    "auto_blockers_tip": "Suggérer depuis les tickets bloqués",
+    "footer": "💾 Auto-sauvegardé · Persisté par date dans le navigateur + DB"
+  },
+  "work_panel": {
+    "title": "🎯 TÂCHE EN COURS",
+    "in_progress": "EN COURS",
+    "stop_save": "⏹ Arrêter & Enregistrer",
+    "stop_tip": "Stop & save temps consommé",
+    "start": "▶ Démarrer",
+    "start_tip": "Démarrer le travail sur ce ticket (timer + status En cours)",
+    "remaining_h": "reste {h}h",
+    "no_task_title": "Aucune tâche à démarrer",
+    "no_task_sub": "Tous les tickets sont clos ou bloqués"
+  },
+  "cockpit_toggle": {
+    "first": "1ère partie cockpit",
+    "news": "Actualité projet",
+    "pages_work": "Pages reliées + Tâche en cours",
+    "all": "Tout afficher / masquer",
+    "click_to_toggle": "clic = bascule {section}"
+  },
+  "ticket_status": {
+    "todo": "À faire",
+    "wip": "En cours",
+    "review": "En revue",
+    "test": "En test",
+    "blocked": "Bloqué",
+    "done": "Terminé"
+  },
+  "kanban_room": {
+    "tut1_title": {
+      "magic": "Une île, six zones",
+      "tech": "Un board, six colonnes"
+    },
+    "tut1_body": {
+      "magic": "L'île est divisée en zones : plage (Backlog), forêt (Refined/TODO), montagne (WIP), sommet (Done), falaise (Blocked). Chaque ticket est un voyageur.",
+      "tech": "Le board est divisé en colonnes : Backlog, Refined/TODO, WIP (en cours), Done, Blocked. Chaque carte est un ticket."
+    },
+    "tut2_title": {
+      "magic": "Plage de l'Aurore = Backlog",
+      "tech": "Backlog"
+    },
+    "tut2_body": {
+      "magic": "Les tickets s'échouent ici à leur création. Sable doré qui scintille à chaque nouveau cargo.",
+      "tech": "Les tickets arrivent ici à leur création. Un indicateur visuel signale chaque nouveau ticket entrant."
+    },
+    "tut3_title": {
+      "magic": "Montagne du Build = WIP",
+      "tech": "WIP = en cours"
+    },
+    "tut3_body": {
+      "magic": "Les tickets In Progress gravissent la montagne. Plus ils sont haut, plus ils approchent du sommet.",
+      "tech": "Les tickets In Progress avancent dans la colonne WIP. Plus ils progressent, plus ils approchent du Done."
+    },
+    "tut4_title": {
+      "magic": "Sommet = Done",
+      "tech": "Done = terminé"
+    },
+    "tut4_body": {
+      "magic": "Au sommet, les tickets terminés plantent leur drapeau. Sprint review = flash blanc qui illumine tous les drapeaux.",
+      "tech": "En colonne Done, les tickets terminés sont marqués comme livrés. Sprint review = mise en avant de tous les tickets terminés."
+    },
+    "tut5_title": {
+      "magic": "Falaise du Doute = Blocked",
+      "tech": "Blocked = bloqué"
+    },
+    "tut5_body": {
+      "magic": "Les bloqués stagnent sur la falaise sous l'œil d'un vautour. Cliquez un ticket pour voir sa raison de blocage.",
+      "tech": "Les tickets bloqués stagnent en colonne Blocked, sous surveillance. Cliquez un ticket pour voir sa raison de blocage."
+    },
+    "voice1": "Une île, six zones agiles.",
+    "voice2": "La plage de l'aurore accueille le backlog.",
+    "voice3": "La montagne, c'est le travail en cours.",
+    "voice4": "Au sommet, les drapeaux du Done.",
+    "voice5": "Sur la falaise, le vautour veille les bloqués.",
+    "hint": {
+      "magic": "Glisser souris = orbite · molette = zoom · clic ticket = détail",
+      "tech": "Glisser souris = orbite · molette = zoom · clic ticket = détail"
+    },
+    "ctl_demo": {
+      "magic": "Projet démo (30 tickets)",
+      "tech": "Projet démo (30 tickets)"
+    },
+    "ctl_tide": {
+      "magic": "Déclencher Marée",
+      "tech": "Déclencher Marée"
+    },
+    "ctl_storm": {
+      "magic": "⛈ Tempête",
+      "tech": "⛈ Tempête"
+    },
+    "ctl_storm_off": {
+      "magic": "☀️ Stop Tempête",
+      "tech": "☀️ Stop Tempête"
+    },
+    "ctl_volcano": {
+      "magic": "🌋 Volcan",
+      "tech": "🌋 Volcan"
+    },
+    "ctl_volcano_off": {
+      "magic": "🧊 Calmer Volcan",
+      "tech": "🧊 Calmer Volcan"
+    },
+    "ctl_resetcam": {
+      "magic": "Reset caméra",
+      "tech": "Reset caméra"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_play": {
+      "magic": "Jouer l'exemple",
+      "tech": "Jouer l'exemple"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "phoenix_room": {
+    "tut1_title": {
+      "magic": "L'athanor brûle vos commits",
+      "tech": "Le pipeline CI compile vos commits"
+    },
+    "tut1_body": {
+      "magic": "L'athanor central forge votre code. Chaque commit est une braise qui rejoint la flamme.",
+      "tech": "Le pipeline CI central build votre code. Chaque commit est intégré au build en cours."
+    },
+    "tut2_title": {
+      "magic": "Œuf de phénix = release en préparation",
+      "tech": "Release en préparation"
+    },
+    "tut2_body": {
+      "magic": "L'œuf doré au centre couve. Sa chaleur augmente à chaque feature mergée. Quand il craque, la release est prête.",
+      "tech": "La prochaine release se prépare au centre. Son avancement progresse à chaque feature mergée. Quand elle est complète, la release est prête."
+    },
+    "tut3_title": {
+      "magic": "Le phénix s'envole à chaque deploy",
+      "tech": "Un déploiement met la nouvelle version en production"
+    },
+    "tut3_body": {
+      "magic": "Quand vous déployez, le phénix renaît de ses cendres et traverse l'atelier en flammes. Cinématique grandiose.",
+      "tech": "Quand vous déployez, la nouvelle version part en production et le déploiement se propage sur l'atelier. Animation de mise en prod."
+    },
+    "tut4_title": {
+      "magic": "Cendres = hot-fixes",
+      "tech": "Incidents = hot-fixes"
+    },
+    "tut4_body": {
+      "magic": "Au sol, les cendres représentent les incidents. Plus elles s'accumulent, plus l'atelier est sombre — il faut nettoyer.",
+      "tech": "En bas, les incidents en attente sont listés. Plus ils s'accumulent, plus la dette grandit — il faut les traiter."
+    },
+    "tut5_title": {
+      "magic": "600 flammes = particules CI",
+      "tech": "600 indicateurs = jobs CI"
+    },
+    "tut5_body": {
+      "magic": "Les 600 flammes dansantes sont vos pipelines CI/CD. Vert = build OK, rouge = échec à investiguer.",
+      "tech": "Les 600 indicateurs animés sont vos pipelines CI/CD. Vert = build OK, rouge = échec à investiguer."
+    },
+    "voice1": "L'athanor forge votre code à partir des commits.",
+    "voice2": "L'œuf de phénix couve la prochaine release.",
+    "voice3": "Le phénix renaît à chaque déploiement.",
+    "voice4": "Les cendres représentent les hot-fixes.",
+    "voice5": "Six cents flammes pour vos pipelines CI.",
+    "hint": {
+      "magic": "Glisser = orbite · molette = zoom · clic plume = commit · clic œuf = release",
+      "tech": "Glisser = orbite · molette = zoom · clic indicateur = commit · clic release = release"
+    },
+    "ctl_demo": {
+      "magic": "Projet démo",
+      "tech": "Projet démo"
+    },
+    "ctl_release": {
+      "magic": "Rituel de release",
+      "tech": "Lancer une release"
+    },
+    "ctl_hotfix": {
+      "magic": "Hotfix express",
+      "tech": "Hotfix express"
+    },
+    "ctl_rollback": {
+      "magic": "Annuler le dernier",
+      "tech": "Annuler le dernier"
+    },
+    "ctl_resetcam": {
+      "magic": "Reset caméra",
+      "tech": "Reset caméra"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_play": {
+      "magic": "Jouer l'exemple",
+      "tech": "Jouer l'exemple"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "alchemist_room": {
+    "tut1_title": {
+      "magic": "18 fioles = postes budgétaires",
+      "tech": "18 fioles = postes budgétaires"
+    },
+    "tut1_body": {
+      "magic": "Chaque fiole colorée représente une ligne du budget IT (cloud, licences, salaires, infra). Sa hauteur de liquide montre la consommation.",
+      "tech": "Chaque fiole colorée représente une ligne du budget IT (cloud, licences, salaires, infra). Sa hauteur de liquide indique la consommation."
+    },
+    "tut2_title": {
+      "magic": "L'athanor central distille",
+      "tech": "Le compteur central agrège"
+    },
+    "tut2_body": {
+      "magic": "L'athanor au centre brûle votre OPEX du mois. Sa flamme s'intensifie quand vous approchez du plafond.",
+      "tech": "Le compteur central cumule l'OPEX du mois. L'indicateur s'intensifie quand vous approchez du plafond budgétaire."
+    },
+    "tut3_title": {
+      "magic": "Cristaux = économies générées",
+      "tech": "Cristaux = économies générées"
+    },
+    "tut3_body": {
+      "magic": "Les cristaux qui flottent sont les économies cumulées (négociations, optimisations cloud). Ils deviennent une rente.",
+      "tech": "Les cristaux affichés sont les économies cumulées (renégociations, optimisations cloud). Elles deviennent un gain récurrent."
+    },
+    "tut4_title": {
+      "magic": "Le hibou veille le budget",
+      "tech": "L'alerte surveille le budget"
+    },
+    "tut4_body": {
+      "magic": "À 80% du budget mensuel, le hibou hulule. À 100%, ses yeux deviennent rouges et il appelle l'alerte FinOps.",
+      "tech": "À 80% du budget mensuel, une alerte se déclenche. À 100%, le statut passe au rouge et déclenche l'escalade FinOps."
+    },
+    "tut5_title": {
+      "magic": "Recette = scénario d'allocation",
+      "tech": "Recette = scénario d'allocation"
+    },
+    "tut5_body": {
+      "magic": "Sauvegardez vos recettes (combinaisons de fioles) pour comparer plusieurs scénarios budgétaires avant de trancher.",
+      "tech": "Sauvegardez vos recettes (combinaisons de fioles) pour comparer plusieurs scénarios budgétaires avant l'arbitrage."
+    },
+    "voice1": "Chaque fiole est un poste budgétaire IT.",
+    "voice2": "L'athanor distille votre OPEX du mois.",
+    "voice3": "Les cristaux sont les économies cumulées.",
+    "voice4": "À quatre-vingts pourcent, le hibou hulule.",
+    "voice5": "Sauvegardez vos recettes budgétaires.",
+    "hint": {
+      "magic": "Souris = orbite · molette = zoom · clic fiole = service",
+      "tech": "Souris = orbite · molette = zoom · clic fiole = service"
+    },
+    "ctl_demo": {
+      "magic": "Demo billing",
+      "tech": "Demo billing"
+    },
+    "ctl_distill": {
+      "magic": "Distiller recommandation",
+      "tech": "Générer recommandation"
+    },
+    "ctl_anomaly": {
+      "magic": "Trigger anomalie",
+      "tech": "Trigger anomalie"
+    },
+    "ctl_owl": {
+      "magic": "Test owl alert",
+      "tech": "Test alerte budget"
+    },
+    "ctl_resetcam": {
+      "magic": "Reset cam",
+      "tech": "Reset cam"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Exemple animé",
+      "tech": "Exemple animé"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "castle_room": {
+    "tut1_title": {
+      "magic": "Bienvenue, Gardien",
+      "tech": "Bienvenue, Scrum Master"
+    },
+    "tut1_body": {
+      "magic": "Au cœur du Conclave repose le <b>Crystal de VESPER</b> — l'âme qui scelle tes plannings, qui rythme tes sprints, tes daily, tes rétrospectives.",
+      "tech": "Au cœur du tableau de bord se trouve le <b>hub VESPER</b> — l'outil central qui centralise tes plannings, qui cadence tes sprints, tes daily, tes rétrospectives."
+    },
+    "tut2_title": {
+      "magic": "Le Pouvoir du Crystal",
+      "tech": "Le rôle du hub central"
+    },
+    "tut2_body": {
+      "magic": "Veille sur ses pulsations. Chaque battement = un événement Scrum (planning, daily, review, retro). Chaque éclat = une cérémonie accomplie.",
+      "tech": "Surveille ses indicateurs. Chaque mise à jour = un événement Scrum (planning, daily, review, retro). Chaque notification = une cérémonie réalisée."
+    },
+    "tut3_title": {
+      "magic": "Le Sanctuaire",
+      "tech": "L'espace de travail"
+    },
+    "tut3_body": {
+      "magic": "La chambre du Conclave abrite parchemins, bougies, livres et fioles. C'est ici que se prépare chaque sprint, chaque release, chaque renaissance.",
+      "tech": "Le tableau de bord regroupe backlog, documentation, specs et artefacts. C'est ici que se prépare chaque sprint, chaque release, chaque nouvelle version."
+    },
+    "tut4_title": {
+      "magic": "Les Cérémonies",
+      "tech": "Les cérémonies"
+    },
+    "tut4_body": {
+      "magic": "Depuis ce sanctuaire, tu accèdes aux 11 rooms thématiques : Git Tree, Phoenix Forge, OKR Mountain, Library Cathedral, Star Map Risks, et bien d'autres.",
+      "tech": "Depuis cet espace, tu accèdes aux 11 modules thématiques : Git Tree, Phoenix Forge, OKR Mountain, Library Cathedral, Star Map Risks, et bien d'autres."
+    },
+    "tut5_title": {
+      "magic": "Entrer au Studio",
+      "tech": "Ouvrir le studio"
+    },
+    "tut5_body": {
+      "magic": "Quand tu es prêt, le bouton <b>\"Entrer au studio\"</b> en haut t'amène à l'orchestration concrète des sprints. Le rituel commence là-bas.",
+      "tech": "Quand tu es prêt, le bouton <b>\"Entrer au studio\"</b> en haut t'amène à l'orchestration concrète des sprints. Le travail commence là-bas."
+    }
+  },
+  "commerce_hub": {
+    "splash_lore": {
+      "magic": "Le Royaume Mercantile",
+      "tech": "Le Hub Commerce"
+    },
+    "splash_oneliner": {
+      "magic": "L'île aux cartes du destin et aux oracles aquatiques — où se forge la voix du client et le pipeline commercial.",
+      "tech": "L'espace pipeline commercial et Voice of Customer — où se consolident le feedback client et le suivi des deals."
+    },
+    "tut_title": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "tut1_title": {
+      "magic": "Bienvenue",
+      "tech": "Bienvenue"
+    },
+    "tut1_body": {
+      "magic": "Bienvenue sur le Royaume Mercantile. Ici la voix du client résonne dans les aquariums et le pipeline commercial se lit dans les cartes.",
+      "tech": "Bienvenue sur le Hub Commerce. Ici le feedback client est centralisé et le pipeline commercial est suivi sous forme de deals."
+    },
+    "tut2_title": {
+      "magic": "Card Tavern",
+      "tech": "Card Tavern"
+    },
+    "tut2_body": {
+      "magic": "🃏 La taverne aux cartes — leads qualifiés, deals en cours, MRR. Win rate ? Cycle de vente ? Tour les cartes du destin.",
+      "tech": "🃏 Le board des deals — leads qualifiés, deals en cours, MRR. Win rate ? Cycle de vente ? Consulte les fiches deals."
+    },
+    "tut3_title": {
+      "magic": "Oracle Aquarium",
+      "tech": "Oracle Aquarium"
+    },
+    "tut3_body": {
+      "magic": "🐠 L'étang des voix — méduses = pain points, poissons = interviews clients, trésors = JTBD validés.",
+      "tech": "🐠 L'espace Voice of Customer — pain points, interviews de discovery client, JTBD validés."
+    },
+    "tut4_title": {
+      "magic": "Mana Fountain",
+      "tech": "Mana Fountain"
+    },
+    "tut4_body": {
+      "magic": "💧 La fontaine de Mana — chaque question Yamzy coûte des tokens, des mL d'eau cooling, et des $.",
+      "tech": "💧 Le suivi de coût LLM — chaque requête Yamzy consomme des tokens, des mL d'eau de refroidissement, et des $."
+    },
+    "hint": {
+      "magic": "Drag = orbit · molette = zoom · clic bâtiment = entrer dans la room",
+      "tech": "Drag = orbit · molette = zoom · clic bâtiment = entrer dans la room"
+    }
+  },
+  "conclave_room": {
+    "tut1_title": {
+      "magic": "💎 Bienvenue, Gardien",
+      "tech": "💎 Bienvenue, Scrum Master"
+    },
+    "tut1_body": {
+      "magic": "Au cœur du Conclave repose le <b>Crystal de VESPER</b> — l'âme qui scelle tes plannings, qui rythme tes sprints, tes daily, tes rétrospectives.",
+      "tech": "Au cœur du Conclave se trouve le <b>tableau de bord VESPER</b> — l'outil central qui centralise tes plannings et cadence tes sprints, tes daily et tes rétrospectives."
+    },
+    "tut2_title": {
+      "magic": "🪄 Le Pouvoir du Crystal",
+      "tech": "🪄 Le tableau de bord"
+    },
+    "tut2_body": {
+      "magic": "Veille sur ses pulsations. Chaque battement = un événement Scrum (planning, daily, review, retro). Chaque éclat = une cérémonie accomplie.",
+      "tech": "Surveille son activité. Chaque indicateur = un événement Scrum (planning, daily, review, retro). Chaque mise à jour = une cérémonie réalisée."
+    },
+    "tut3_title": {
+      "magic": "🏛 Le Sanctuaire",
+      "tech": "🏛 L'espace de travail"
+    },
+    "tut3_body": {
+      "magic": "La chambre du Conclave abrite parchemins, bougies, livres et fioles. C'est ici que se prépare chaque sprint, chaque release, chaque renaissance.",
+      "tech": "La salle du Conclave regroupe les artefacts : backlog, documents, suivi et métriques. C'est ici que se prépare chaque sprint, chaque release, chaque nouvelle version."
+    },
+    "tut4_title": {
+      "magic": "🌌 Les Cérémonies",
+      "tech": "🌌 Les cérémonies"
+    },
+    "tut4_body": {
+      "magic": "Depuis ce sanctuaire, tu accèdes aux 11 rooms thématiques : Git Tree, Phoenix Forge, OKR Mountain, Library Cathedral, Star Map Risks, et bien d'autres.",
+      "tech": "Depuis cet espace, tu accèdes aux 11 modules thématiques : Git Tree, Phoenix Forge, OKR Mountain, Library Cathedral, Star Map Risks, et bien d'autres."
+    },
+    "tut5_title": {
+      "magic": "🪜 Entrer au Studio",
+      "tech": "🪜 Entrer au studio"
+    },
+    "tut5_body": {
+      "magic": "Quand tu es prêt, le bouton <b>\"Entrer au studio\"</b> en haut t'amène à l'orchestration concrète des sprints. Le rituel commence là-bas.",
+      "tech": "Quand tu es prêt, le bouton <b>\"Entrer au studio\"</b> en haut t'amène à l'orchestration concrète des sprints. Le pilotage commence là-bas."
+    }
+  },
+  "definitions_room": {
+    "tut1_title": {
+      "magic": "Une plage, deux drapeaux",
+      "tech": "Deux définitions de référence"
+    },
+    "tut1_body": {
+      "magic": "La plage abrite deux fanions plantés dans le sable : à gauche la Definition of Ready (DoR), à droite la Definition of Done (DoD).",
+      "tech": "Cette room présente deux référentiels de l'équipe : à gauche la Definition of Ready (DoR), à droite la Definition of Done (DoD)."
+    },
+    "tut2_title": {
+      "magic": "DoR = \"prête à entrer en sprint\"",
+      "tech": "DoR = \"prête à entrer en sprint\""
+    },
+    "tut2_body": {
+      "magic": "Le drapeau Ready liste les critères qu'une story doit cocher avant d'entrer en backlog sprint : claire, estimée, testable.",
+      "tech": "La DoR liste les critères qu'une story doit cocher avant d'entrer en backlog sprint : claire, estimée, testable."
+    },
+    "tut3_title": {
+      "magic": "DoD = \"vraiment terminée\"",
+      "tech": "DoD = \"vraiment terminée\""
+    },
+    "tut3_body": {
+      "magic": "Le drapeau Done liste ce qui rend une story livrable : tests verts, code review, doc à jour, déployée en staging.",
+      "tech": "La DoD liste ce qui rend une story livrable : tests verts, code review, doc à jour, déployée en staging."
+    },
+    "tut4_title": {
+      "magic": "Cliquez un critère pour l'éditer",
+      "tech": "Cliquez un critère pour l'éditer"
+    },
+    "tut4_body": {
+      "magic": "Chaque critère est une planche de bois flotté. Cliquez pour modifier, faites glisser pour réordonner, double-clic pour supprimer.",
+      "tech": "Chaque critère est une ligne éditable. Cliquez pour modifier, faites glisser pour réordonner, double-clic pour supprimer."
+    },
+    "tut5_title": {
+      "magic": "Export markdown vers l'équipe",
+      "tech": "Export markdown vers l'équipe"
+    },
+    "tut5_body": {
+      "magic": "Le bouton Exporter génère un fichier .md avec vos DoR/DoD à coller dans le wiki ou le README du repo.",
+      "tech": "Le bouton Exporter génère un fichier .md avec vos DoR/DoD à coller dans le wiki ou le README du repo."
+    },
+    "voice1": "Deux drapeaux plantés sur la plage : Ready et Done.",
+    "voice2": "La DoR définit ce qui rentre en sprint.",
+    "voice3": "La DoD définit ce qui est vraiment livré.",
+    "voice4": "Cliquez les planches pour éditer les critères.",
+    "voice5": "Exportez en markdown pour le wiki.",
+    "gloss1_def": {
+      "magic": "Critères d'acceptation rédigés et compris",
+      "tech": "Critères d'acceptation rédigés et compris"
+    },
+    "gloss2_def": {
+      "magic": "Objectif business clarifié + KPI mesurable",
+      "tech": "Objectif business clarifié + KPI mesurable"
+    },
+    "gloss3_def": {
+      "magic": "Dépendances identifiées et débloquées",
+      "tech": "Dépendances identifiées et débloquées"
+    },
+    "gloss4_def": {
+      "magic": "Estimation Fibonacci consensuelle ≤ 8 points",
+      "tech": "Estimation Fibonacci consensuelle ≤ 8 points"
+    },
+    "gloss5_def": {
+      "magic": "Maquette / wireframe validé Product",
+      "tech": "Maquette / wireframe validé Product"
+    },
+    "gloss6_def": {
+      "magic": "Tests unitaires verts (coverage > 80%)",
+      "tech": "Tests unitaires verts (coverage > 80%)"
+    },
+    "gloss7_def": {
+      "magic": "Tests E2E green sur la branche",
+      "tech": "Tests E2E green sur la branche"
+    },
+    "gloss8_def": {
+      "magic": "Code review approved (≥ 1 reviewer)",
+      "tech": "Code review approved (≥ 1 reviewer)"
+    },
+    "gloss9_def": {
+      "magic": "Documentation à jour (README / changelog)",
+      "tech": "Documentation à jour (README / changelog)"
+    },
+    "gloss10_def": {
+      "magic": "Déployé en staging + validation Product",
+      "tech": "Déployé en staging + validation Product"
+    },
+    "ctl_resetcam": {
+      "magic": "Recentrer caméra",
+      "tech": "Recentrer caméra"
+    },
+    "ctl_export": {
+      "magic": "Export markdown",
+      "tech": "Export markdown"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Lancer la démo",
+      "tech": "Lancer la démo"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "delivery_hub": {
+    "splash_title": {
+      "magic": "Livraison",
+      "tech": "Livraison"
+    },
+    "splash_lore": {
+      "magic": "Le Royaume Vert",
+      "tech": "Pôle Delivery"
+    },
+    "splash_oneliner": {
+      "magic": "L'île où les sprints poussent et où les forêts de tickets verdoient sous l'œil du Scrum Master.",
+      "tech": "L'espace où les sprints avancent et où le backlog de tickets se gère sous la supervision du Scrum Master."
+    },
+    "tut_title": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "tut1_title": {
+      "magic": "Bienvenue",
+      "tech": "Bienvenue"
+    },
+    "tut1_body": {
+      "magic": "Bienvenue sur le Royaume Vert. Ici poussent les sprints, les commits et les pull requests sous l'œil du Scrum Master.",
+      "tech": "Bienvenue sur le pôle Delivery. Ici on suit les sprints, les commits et les pull requests sous la supervision du Scrum Master."
+    },
+    "tut2_title": {
+      "magic": "Kanban Island",
+      "tech": "Kanban Island"
+    },
+    "tut2_body": {
+      "magic": "🏝 L'archipel des quêtes — chaque ticket est une île, chaque colonne un climat. Daily Standup = rendez-vous quotidien à l'aube.",
+      "tech": "🏝 Le tableau Kanban — chaque ticket est une carte, chaque colonne un état du workflow. Daily Standup = point d'équipe quotidien."
+    },
+    "tut3_title": {
+      "magic": "Git Tree",
+      "tech": "Git Tree"
+    },
+    "tut3_body": {
+      "magic": "🌳 L'arbre des lignées — chaque commit fait pousser une feuille colorée, chaque merge fait apparaître un fruit doré.",
+      "tech": "🌳 L'arbre Git — chaque commit ajoute un nœud à l'historique, chaque merge intègre une branche."
+    },
+    "tut4_title": {
+      "magic": "PR Mirror Hall",
+      "tech": "PR Mirror Hall"
+    },
+    "tut4_body": {
+      "magic": "🪞 La galerie des vérités — les miroirs reflètent les diffs. Approved → cristal. Changes requested → fissure. Merged → nouvel artefact.",
+      "tech": "🪞 L'espace de code review — on y compare les diffs des pull requests. Approved → validée. Changes requested → corrections demandées. Merged → mergée."
+    },
+    "hint": {
+      "magic": "Drag = orbite · molette = zoom · clic bâtiment = entrer dans la room",
+      "tech": "Drag = orbite · molette = zoom · clic bâtiment = entrer dans la room"
+    }
+  },
+  "demo_arena_room": {
+    "tut1_title": {
+      "magic": "🎪 Bienvenue dans l'Arène",
+      "tech": "🎪 Bienvenue dans la Sprint Review"
+    },
+    "tut1_body": {
+      "magic": "Bienvenue dans le théâtre des cascadeurs. Chaque ticket terminé monte sur scène et présente sa <b>cascade</b> — la fonctionnalité livrée. Le PO acclame ou demande une retake.",
+      "tech": "Bienvenue dans la revue de sprint. Chaque ticket terminé est présenté à tour de rôle via sa <b>démo</b> — la fonctionnalité livrée. Le PO valide ou demande une correction."
+    },
+    "tut2_title": {
+      "magic": "🎤 Le Programme",
+      "tech": "🎤 La liste de démo"
+    },
+    "tut2_body": {
+      "magic": "À droite, le <b>programme</b> liste les 5 tickets prêts pour la démo. Le statut <i>en attente / live / approved / rework</i> change en temps réel.",
+      "tech": "À droite, la <b>liste de démo</b> recense les 5 tickets prêts pour la revue. Le statut <i>en attente / en cours / approved / rework</i> est mis à jour en temps réel."
+    },
+    "tut3_title": {
+      "magic": "⭐ Acclamer ou Renvoyer",
+      "tech": "⭐ Valider ou Renvoyer"
+    },
+    "tut3_body": {
+      "magic": "Clique un ticket → ouvre le panneau de revue. <b>\"Acclamer\"</b> = approved (pluie de pièces dorées). <b>\"Rework\"</b> = retour au backlog.",
+      "tech": "Clique un ticket → ouvre le panneau de revue. <b>\"Valider\"</b> = approved (ticket accepté). <b>\"Rework\"</b> = retour au backlog."
+    },
+    "tut4_title": {
+      "magic": "🌟 Score du Sprint",
+      "tech": "🌟 Score du Sprint"
+    },
+    "tut4_body": {
+      "magic": "Le score du sprint en bas du panneau gauche compte les démos approved. <b>Objectif : tout valider</b> — chaque rework retarde le release.",
+      "tech": "Le score du sprint en bas du panneau gauche compte les tickets approved. <b>Objectif : tout valider</b> — chaque rework retarde la release."
+    },
+    "tut5_title": {
+      "magic": "▶ Play Demo",
+      "tech": "▶ Play Demo"
+    },
+    "tut5_body": {
+      "magic": "Bouton <b>\"Play demo\"</b> dans la barre haute : lance une démo cinématique de 60 secondes où Yamzy l'Annonceur présente chaque cascade automatiquement.",
+      "tech": "Bouton <b>\"Play demo\"</b> dans la barre haute : lance une revue automatisée de 60 secondes qui présente chaque fonctionnalité livrée l'une après l'autre."
+    }
+  },
+  "fivewhys_room": {
+    "tut1_title": {
+      "magic": "Au sommet, le problème observable",
+      "tech": "En haut, le problème observable"
+    },
+    "tut1_body": {
+      "magic": "Niveau 0 est le symptôme visible : crash, bug, perte client. Souvent on s'arrête là, ce qui est une erreur.",
+      "tech": "Niveau 0 est le symptôme visible : crash, bug, perte client. Souvent on s'arrête là, ce qui est une erreur."
+    },
+    "tut2_title": {
+      "magic": "Cinq fois \"Pourquoi ?\"",
+      "tech": "Cinq fois \"Pourquoi ?\""
+    },
+    "tut2_body": {
+      "magic": "Pour chaque niveau, on se demande pourquoi. Chaque réponse devient le prochain \"quoi\", et on creuse plus profond.",
+      "tech": "Pour chaque niveau, on se demande pourquoi. Chaque réponse devient le prochain \"quoi\", et on creuse plus profond."
+    },
+    "tut3_title": {
+      "magic": "Spirale descendante",
+      "tech": "Analyse en cascade"
+    },
+    "tut3_body": {
+      "magic": "L'escalier en spirale du puits matérialise la descente. Plus vous descendez, plus la lumière du jour s'estompe.",
+      "tech": "Chaque itération de l'analyse descend d'un niveau vers la cause. Plus on descend, plus on s'éloigne du symptôme de départ."
+    },
+    "tut4_title": {
+      "magic": "La racine est protégée",
+      "tech": "La cause racine est isolée"
+    },
+    "tut4_body": {
+      "magic": "Au fond, niveau 5, vous trouvez la cause racine. Ce n'est jamais \"qui\" mais \"quoi\" du système — la vraie source.",
+      "tech": "Au niveau 5, on identifie la cause racine. Ce n'est jamais \"qui\" mais \"quoi\" dans le système — la vraie source."
+    },
+    "tut5_title": {
+      "magic": "Graver la rune corrective",
+      "tech": "Définir l'action corrective"
+    },
+    "tut5_body": {
+      "magic": "L'action corrective qui s'attaque à la racine est gravée comme une rune dorée émissive. C'est le livrable du workshop.",
+      "tech": "L'action corrective qui s'attaque à la cause racine est le livrable de l'atelier de rétrospective."
+    },
+    "voice1": "Au sommet du puits, le symptôme visible.",
+    "voice2": "Cinq fois pourquoi pour creuser plus profond.",
+    "voice3": "La spirale descend vers l'obscurité.",
+    "voice4": "La racine est protégée tout au fond.",
+    "voice5": "Graver la rune corrective au fond du puits.",
+    "ctl_resetcam": {
+      "magic": "Reset cam",
+      "tech": "Reset cam"
+    },
+    "ctl_how": {
+      "magic": "How it works",
+      "tech": "How it works"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Play example",
+      "tech": "Play example"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "gallery_room": {
+    "hero_title": {
+      "magic": "Le Conclave des 13 Rooms",
+      "tech": "Le catalogue des 13 modules"
+    },
+    "hero_subtitle": {
+      "magic": "Choisis ta destination — chaque scène est une mécanique 3D unique de manipulation de la data.",
+      "tech": "Choisis ta destination — chaque module est un écran 3D dédié à la manipulation de la data."
+    },
+    "cta_goto": {
+      "magic": "Go to →",
+      "tech": "Go to →"
+    },
+    "hint": {
+      "magic": "{shown} / {total} scènes · 💡 Astuce : tu peux aussi explorer l'île en 3D depuis 🏝 Vue île",
+      "tech": "{shown} / {total} modules · Astuce : tu peux aussi parcourir le projet en 3D depuis Vue d'ensemble"
+    },
+    "filter_all": {
+      "magic": "Tout",
+      "tech": "Tout"
+    },
+    "filter_hub": {
+      "magic": "Hubs",
+      "tech": "Hubs"
+    },
+    "filter_studio": {
+      "magic": "Studios",
+      "tech": "Studios"
+    },
+    "filter_room": {
+      "magic": "Rooms",
+      "tech": "Modules"
+    },
+    "filter_game": {
+      "magic": "Jeux",
+      "tech": "Jeux"
+    },
+    "filter_workshop": {
+      "magic": "Workshops",
+      "tech": "Ateliers"
+    },
+    "cat_hub": {
+      "magic": "HUB",
+      "tech": "HUB"
+    },
+    "cat_studio": {
+      "magic": "STUDIO",
+      "tech": "STUDIO"
+    },
+    "cat_room": {
+      "magic": "ROOM",
+      "tech": "MODULE"
+    },
+    "cat_workshop": {
+      "magic": "WORKSHOP",
+      "tech": "ATELIER"
+    }
+  },
+  "gittree_room": {
+    "tut1_title": {
+      "magic": "Le tronc, c'est main",
+      "tech": "Le tronc = branche main"
+    },
+    "tut1_body": {
+      "magic": "Le tronc épais central représente la branche principale. Sa hauteur reflète l'historique cumulé des commits.",
+      "tech": "L'axe central représente la branche principale (main). Sa hauteur reflète l'historique cumulé des commits."
+    },
+    "tut2_title": {
+      "magic": "Branches = vraies branches git",
+      "tech": "Branches = branches git"
+    },
+    "tut2_body": {
+      "magic": "Chaque branche git pousse depuis le tronc avec un angle déterministe (hash du nom). Sa longueur est proportionnelle au nombre de commits d'avance.",
+      "tech": "Chaque branche git part du tronc avec un angle déterministe (hash du nom). Sa longueur est proportionnelle au nombre de commits d'avance."
+    },
+    "tut3_title": {
+      "magic": "Feuilles = commits",
+      "tech": "Noeuds = commits"
+    },
+    "tut3_body": {
+      "magic": "Chaque feuille colorée est un commit. La couleur correspond à l'auteur. Cliquez sur une feuille pour voir le SHA, l'auteur et le message.",
+      "tech": "Chaque noeud coloré est un commit. La couleur correspond à l'auteur. Cliquez sur un noeud pour voir le SHA, l'auteur et le message."
+    },
+    "tut4_title": {
+      "magic": "Fruits = releases",
+      "tech": "Marqueurs dorés = releases"
+    },
+    "tut4_body": {
+      "magic": "Les fruits dorés brillants au bout des branches sont des releases publiées. Les verts sont en draft.",
+      "tech": "Les marqueurs dorés au bout des branches sont des releases publiées. Les verts sont en draft."
+    },
+    "tut5_title": {
+      "magic": "Champignons = stashes",
+      "tech": "Marqueurs à la base = stashes"
+    },
+    "tut5_body": {
+      "magic": "À la base du tronc, les petits champignons rouges représentent les stashes git en attente.",
+      "tech": "À la base du tronc, les petits marqueurs rouges représentent les stashes git en attente."
+    },
+    "voice1": "Le tronc, c'est la branche main.",
+    "voice2": "Chaque branche git est une vraie branche physique.",
+    "voice3": "Les feuilles colorées sont les commits.",
+    "voice4": "Les fruits dorés sont les releases publiées.",
+    "voice5": "Les champignons à la base sont les stashes.",
+    "hint": {
+      "magic": "Mouse drag = orbit · molette = zoom · clic feuille = commit",
+      "tech": "Glisser souris = orbite · molette = zoom · clic noeud = commit"
+    },
+    "ctl_demo": {
+      "magic": "Demo repo (8 branches)",
+      "tech": "Repo de démo (8 branches)"
+    },
+    "ctl_autumn": {
+      "magic": "Automne",
+      "tech": "Automne"
+    },
+    "ctl_spring": {
+      "magic": "Printemps",
+      "tech": "Printemps"
+    },
+    "ctl_resetcam": {
+      "magic": "Recentrer caméra",
+      "tech": "Recentrer caméra"
+    },
+    "ctl_prune": {
+      "magic": "Élaguer les inactives",
+      "tech": "Élaguer les inactives"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Exemple animé",
+      "tech": "Exemple animé"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "island_hub": {
+    "tut1_title": {
+      "magic": "Bienvenue sur Yamzy Island",
+      "tech": "Bienvenue sur le hub Yamzy Island"
+    },
+    "tut1_body": {
+      "magic": "Cette île 3D est le cœur du Conclave. Chaque bâtiment est une room du Royaume.",
+      "tech": "Cette vue 3D est le hub central du projet. Chaque bâtiment ouvre un module (room) de l'outil."
+    },
+    "tut1_cite": {
+      "magic": "Yamzy le Conteur",
+      "tech": "Guide d'onboarding"
+    },
+    "tut2_title": {
+      "magic": "Conclave VESPER au centre",
+      "tech": "Tableau de bord VESPER au centre"
+    },
+    "tut2_body": {
+      "magic": "Le studio du stratège brille au centre — c'est ton port d'attache pour piloter tous les projets.",
+      "tech": "Le module de pilotage est au centre — c'est ton point d'entrée pour gérer tous les projets."
+    },
+    "tut3_title": {
+      "magic": "Onze bâtiments à explorer",
+      "tech": "Onze modules à explorer"
+    },
+    "tut3_body": {
+      "magic": "Git Tree, Kanban, Phoenix Forge, OKR Mountain, Library Cathedral, et bien d'autres. Chacun manipule la data autrement.",
+      "tech": "Git Tree, Kanban, Phoenix Forge, OKR Mountain, Library Cathedral, et bien d'autres. Chacun traite la data différemment."
+    },
+    "tut4_title": {
+      "magic": "Deux modes : PLAY et EDIT",
+      "tech": "Deux modes : PLAY et EDIT"
+    },
+    "tut4_body": {
+      "magic": "En PLAY tu cliques pour entrer dans une room. En EDIT tu peux déplacer les bâtiments à la Blender (G/R/S).",
+      "tech": "En PLAY tu cliques pour ouvrir un module. En EDIT tu peux repositionner les bâtiments à la Blender (G/R/S)."
+    },
+    "tut5_title": {
+      "magic": "Caméra orbitale",
+      "tech": "Caméra orbitale"
+    },
+    "tut5_body": {
+      "magic": "Mouse-drag = orbite, molette = zoom. Vue isométrique par défaut. Survole un bâtiment pour un aperçu.",
+      "tech": "Mouse-drag = orbite, molette = zoom. Vue isométrique par défaut. Survole un bâtiment pour un aperçu."
+    },
+    "voice1": "Bienvenue sur Yamzy Island, le cœur battant du Royaume.",
+    "voice2": "Au centre brille le Conclave VESPER, ton port d'attache.",
+    "voice3": "Onze bâtiments mythiques t'attendent, chacun avec sa mécanique unique.",
+    "voice4": "Deux modes : PLAY pour explorer, EDIT pour réaménager l'île à ta guise.",
+    "voice5": "Caméra orbitale libre. À toi de naviguer entre les temples du savoir.",
+    "ctl_iso": {
+      "magic": "Vue isométrique",
+      "tech": "Vue isométrique"
+    },
+    "ctl_iso_t": {
+      "magic": "Reset caméra",
+      "tech": "Reset caméra"
+    },
+    "ctl_axes_show": {
+      "magic": "Show axes",
+      "tech": "Show axes"
+    },
+    "ctl_axes_hide": {
+      "magic": "Hide axes",
+      "tech": "Hide axes"
+    },
+    "ctl_axes_t": {
+      "magic": "Toggle axes helper",
+      "tech": "Toggle axes helper"
+    },
+    "ctl_grid_show": {
+      "magic": "Show grid",
+      "tech": "Show grid"
+    },
+    "ctl_grid_hide": {
+      "magic": "Hide grid",
+      "tech": "Hide grid"
+    },
+    "ctl_grid_t": {
+      "magic": "Toggle grid helper",
+      "tech": "Toggle grid helper"
+    },
+    "hint_play": {
+      "magic": "Mouse drag = orbit · molette = zoom · cliquer bâtiment = entrer dans la room",
+      "tech": "Mouse drag = orbit · molette = zoom · cliquer bâtiment = ouvrir le module"
+    },
+    "hint_edit": {
+      "magic": "Mouse drag = orbit · molette = zoom · cliquer bâtiment = sélectionner",
+      "tech": "Mouse drag = orbit · molette = zoom · cliquer bâtiment = sélectionner"
+    }
+  },
+  "knowledge_hub": {
+    "splash_title": {
+      "magic": "Savoir",
+      "tech": "Savoir"
+    },
+    "splash_lore": {
+      "magic": "Le Royaume du Savoir",
+      "tech": "Base de connaissances"
+    },
+    "splash_oneliner": {
+      "magic": "L'île des vitraux et des fioles — où se conservent les leçons apprises et les sorts du Mage Alchimiste.",
+      "tech": "L'espace documentation et coûts — où sont conservés les leçons apprises (lessons learned) et les métriques d'IA."
+    },
+    "tut_title": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "tut1_title": {
+      "magic": "Bienvenue",
+      "tech": "Bienvenue"
+    },
+    "tut1_body": {
+      "magic": "Bienvenue sur le Royaume du Savoir. Ici se gardent les leçons apprises, les ADRs et les fioles alchimiques d'IA.",
+      "tech": "Bienvenue sur la base de connaissances. Ici sont conservés les leçons apprises (lessons learned), les ADR et les métriques de coût IA."
+    },
+    "tut2_title": {
+      "magic": "Library Cathedral",
+      "tech": "Library Cathedral"
+    },
+    "tut2_body": {
+      "magic": "📚 La bibliothèque sacrée — vitraux = décisions, runbooks = grimoires, RFC = parchemins éternels.",
+      "tech": "La documentation centrale — décisions = ADR, runbooks = procédures d'exploitation, RFC = specs de référence."
+    },
+    "tut3_title": {
+      "magic": "Alchemist Cellar",
+      "tech": "Alchemist Cellar"
+    },
+    "tut3_body": {
+      "magic": "⚗ La cave aux fioles — chaque fiole colorée = un coût (compute, storage, IA). Le mana magique a son prix.",
+      "tech": "Le tableau de bord des coûts — chaque indicateur coloré = un coût (compute, stockage, IA). Chaque ressource a son prix."
+    },
+    "tut4_title": {
+      "magic": "Five Whys Well",
+      "tech": "Five Whys Well"
+    },
+    "tut4_body": {
+      "magic": "🪨 Le Puits des Cinq Pourquoi — descend 5 niveaux pour trouver la racine d'un incident, pas le symptôme.",
+      "tech": "L'analyse des 5 Pourquoi — descends 5 niveaux pour trouver la cause racine d'un incident, pas le symptôme."
+    },
+    "hint": {
+      "magic": "Drag = orbite · molette = zoom · clic bâtiment = entrer dans la room",
+      "tech": "Drag = orbite · molette = zoom · clic bâtiment = entrer dans la room"
+    }
+  },
+  "leancoffee_room": {
+    "tut1_title": {
+      "magic": "Tasse = sujet proposé",
+      "tech": "Carte = sujet proposé"
+    },
+    "tut1_body": {
+      "magic": "Chaque tasse fumante sur la table est un sujet de discussion. Quiconque peut en déposer une avant le démarrage.",
+      "tech": "Chaque carte sur le tableau est un sujet de discussion. Tout participant peut en ajouter un avant le démarrage de la session."
+    },
+    "tut2_title": {
+      "magic": "Dot voting démocratique",
+      "tech": "Dot voting démocratique"
+    },
+    "tut2_body": {
+      "magic": "Les participants placent leurs dots colorés. Les sujets les plus votés remontent en haut de la file d'attente.",
+      "tech": "Les participants placent leurs dots colorés. Les sujets les plus votés remontent en haut de la file d'attente."
+    },
+    "tut3_title": {
+      "magic": "Timer 5 min par sujet",
+      "tech": "Timer 5 min par sujet"
+    },
+    "tut3_body": {
+      "magic": "Une fois le sujet ouvert, le sablier coule pendant 5 minutes. Sa lumière chaude orange indique le temps restant.",
+      "tech": "Une fois le sujet ouvert, le minuteur compte 5 minutes. L'indicateur de temps montre le temps restant."
+    },
+    "tut4_title": {
+      "magic": "Vote rouge/vert : continuer ou next",
+      "tech": "Vote rouge/vert : continuer ou next"
+    },
+    "tut4_body": {
+      "magic": "À la fin du timer, vote rapide : on continue 5 minutes de plus ou on passe au sujet suivant.",
+      "tech": "À la fin du timer, vote rapide : on continue 5 minutes de plus ou on passe au sujet suivant."
+    },
+    "tut5_title": {
+      "magic": "Discussed → Parking lot",
+      "tech": "Discussed → Parking lot"
+    },
+    "tut5_body": {
+      "magic": "Les sujets traités migrent vers la zone Discussed. Le parking lot recueille ceux à reporter ailleurs.",
+      "tech": "Les sujets traités migrent vers la zone Discussed. Le parking lot recueille ceux à reporter ailleurs."
+    },
+    "voice1": "Chaque tasse est un sujet proposé.",
+    "voice2": "Le dot voting classe démocratiquement.",
+    "voice3": "Le sablier coule cinq minutes par sujet.",
+    "voice4": "On vote pour continuer ou passer.",
+    "voice5": "Le parking lot reçoit les sujets à reporter.",
+    "zone_todiscuss": {
+      "magic": "To Discuss",
+      "tech": "To Discuss"
+    },
+    "zone_discussing": {
+      "magic": "Discussing",
+      "tech": "Discussing"
+    },
+    "zone_discussed": {
+      "magic": "Discussed",
+      "tech": "Discussed"
+    },
+    "zone_action": {
+      "magic": "Action",
+      "tech": "Action"
+    },
+    "ctl_tuto": {
+      "magic": "Tutorial",
+      "tech": "Tutorial"
+    },
+    "ctl_tuto_t": {
+      "magic": "Visite guidée",
+      "tech": "Visite guidée"
+    },
+    "ctl_play": {
+      "magic": "Play example",
+      "tech": "Play example"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "library_room": {
+    "tut1_title": {
+      "magic": "Chaque livre est un article ADR",
+      "tech": "Chaque livre est un article ADR"
+    },
+    "tut1_body": {
+      "magic": "Les 50 grimoires alignés sur les étagères sont vos décisions techniques documentées (ADR, RFC, runbook).",
+      "tech": "Les 50 documents rangés sur les étagères sont vos décisions techniques documentées (ADR, RFC, runbook)."
+    },
+    "tut2_title": {
+      "magic": "Reliure dorée = best-seller",
+      "tech": "Reliure dorée = best-seller"
+    },
+    "tut2_body": {
+      "magic": "La couleur du dos du livre traduit sa fréquence de consultation. Les vitraux dorés brillent pour les articles cultes (>1000 lectures).",
+      "tech": "La couleur du dos du livre indique sa fréquence de consultation. Les articles dorés correspondent aux articles les plus lus (>1000 lectures)."
+    },
+    "tut3_title": {
+      "magic": "L'aigle messager",
+      "tech": "Notification de publication"
+    },
+    "tut3_body": {
+      "magic": "Quand un nouvel article est publié, l'aigle traverse la nef. Cérémonie d'ouverture qui notifie le conclave.",
+      "tech": "Quand un nouvel article est publié, une notification est diffusée à toute l'équipe. Annonce d'ouverture qui notifie le conclave."
+    },
+    "tut4_title": {
+      "magic": "Sphère de recherche",
+      "tech": "Moteur de recherche"
+    },
+    "tut4_body": {
+      "magic": "Au centre, la sphère luminueuse est votre moteur de recherche full-text. Tapez votre requête, elle illumine les livres pertinents.",
+      "tech": "Au centre, le moteur de recherche full-text indexe la documentation. Tapez votre requête, il met en avant les articles pertinents."
+    },
+    "tut5_title": {
+      "magic": "Audit hebdo des poussières",
+      "tech": "Audit hebdo de la doc obsolète"
+    },
+    "tut5_body": {
+      "magic": "Chaque semaine, rituel des poussières : les livres non lus depuis 90 jours sont marqués stale et migrés en archive.",
+      "tech": "Chaque semaine, audit de la documentation : les articles non lus depuis 90 jours sont marqués stale et déplacés en archive."
+    },
+    "voice1": "Chaque livre est un ADR ou un runbook.",
+    "voice2": "Les reliures dorées sont les articles cultes.",
+    "voice3": "L'aigle messager publie un nouvel article.",
+    "voice4": "La sphère illumine vos requêtes de recherche.",
+    "voice5": "Audit hebdo : les livres stales sont archivés.",
+    "hint": {
+      "magic": "Souris = orbit · molette = zoom · clic livre = article",
+      "tech": "Souris = orbit · molette = zoom · clic livre = article"
+    },
+    "ctl_demo": {
+      "magic": "Démo wiki",
+      "tech": "Démo wiki"
+    },
+    "ctl_search": {
+      "magic": "Rechercher « react »",
+      "tech": "Rechercher « react »"
+    },
+    "ctl_eagle": {
+      "magic": "Envoyer l'aigle",
+      "tech": "Notifier la publication"
+    },
+    "ctl_newarticle": {
+      "magic": "Nouvel article",
+      "tech": "Nouvel article"
+    },
+    "ctl_resetcam": {
+      "magic": "Recentrer caméra",
+      "tech": "Recentrer caméra"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Lancer la démo",
+      "tech": "Lancer la démo"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "mana_room": {
+    "tut1_title": {
+      "magic": "Une goutte = un sort IA lancé",
+      "tech": "Une goutte = un appel IA effectué"
+    },
+    "tut1_body": {
+      "magic": "Chaque appel à un LLM (question, refinement, voix narrator) fait tomber une goutte. La fontaine mesure votre consommation magique.",
+      "tech": "Chaque appel à un LLM (question, refinement, voix narrateur) incrémente le compteur. Le tableau de bord mesure votre consommation IA."
+    },
+    "tut2_title": {
+      "magic": "Tokens, eau, dollars, CO₂",
+      "tech": "Tokens, eau, dollars, CO₂"
+    },
+    "tut2_body": {
+      "magic": "Quatre compteurs : tokens consommés, millilitres d'eau cooling datacenter, dollars dépensés, grammes de CO₂ émis.",
+      "tech": "Quatre compteurs : tokens consommés, millilitres d'eau de refroidissement datacenter, dollars dépensés, grammes de CO₂ émis."
+    },
+    "tut3_title": {
+      "magic": "Équivalences concrètes",
+      "tech": "Équivalences concrètes"
+    },
+    "tut3_body": {
+      "magic": "Vos tokens deviennent des fractions de douche, bouteilles d'eau, ou ppm de piscine. Le but : rendre l'IA tangible.",
+      "tech": "Vos tokens sont convertis en fractions de douche, bouteilles d'eau, ou ppm de piscine. Le but : rendre l'impact de l'IA tangible."
+    },
+    "tut4_title": {
+      "magic": "Budget mensuel + jauge",
+      "tech": "Budget mensuel + jauge"
+    },
+    "tut4_body": {
+      "magic": "Définissez un plafond mensuel. La barre se remplit à mesure que vous consommez. Au-delà de 80%, alerte.",
+      "tech": "Définissez un plafond mensuel. La barre se remplit à mesure que vous consommez. Au-delà de 80%, alerte."
+    },
+    "tut5_title": {
+      "magic": "Manifesto en bas",
+      "tech": "Manifesto en bas"
+    },
+    "tut5_body": {
+      "magic": "\"Aucune magie n'est gratuite.\" Le but de cette room est éducatif : sensibiliser à l'impact écologique et financier de l'IA.",
+      "tech": "\"Aucun appel IA n'est gratuit.\" L'objectif de cette room est éducatif : sensibiliser à l'impact écologique et financier de l'IA."
+    },
+    "voice1": "Une goutte tombe à chaque sort IA lancé.",
+    "voice2": "On mesure tokens, eau, dollars, et CO₂.",
+    "voice3": "Vos tokens deviennent des fractions de douche.",
+    "voice4": "Une jauge surveille votre budget mensuel.",
+    "voice5": "Aucune magie n'est gratuite.",
+    "ctl_how": {
+      "magic": "Tutorial",
+      "tech": "Tutorial"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée",
+      "tech": "Visite guidée"
+    },
+    "ctl_reset": {
+      "magic": "Reset sprint",
+      "tech": "Reset sprint"
+    },
+    "ctl_reset_t": {
+      "magic": "Reset compteurs",
+      "tech": "Reset compteurs"
+    }
+  },
+  "okr_room": {
+    "tut1_title": {
+      "magic": "La montagne, c'est votre Objectif",
+      "tech": "Le sommet, c'est votre Objective"
+    },
+    "tut1_body": {
+      "magic": "Le sommet à atteindre représente l'Objective annuel ou trimestriel. Sa hauteur reflète son ambition.",
+      "tech": "Le point à atteindre représente l'Objective annuel ou trimestriel. Plus il est haut, plus l'ambition est forte."
+    },
+    "tut2_title": {
+      "magic": "Drapeaux = Key Results",
+      "tech": "Jalons = Key Results"
+    },
+    "tut2_body": {
+      "magic": "Plantés le long du sentier en spirale, chaque drapeau est un KR mesurable. Sa position en hauteur reflète la progression.",
+      "tech": "Répartis le long de la trajectoire, chaque jalon est un KR mesurable. Sa position reflète le pourcentage de progression."
+    },
+    "tut3_title": {
+      "magic": "Cordée d'équipe en progression",
+      "tech": "Avancement de l'équipe en cours"
+    },
+    "tut3_body": {
+      "magic": "Les petits personnages encordés montent en suivant le sentier. Leur position physique trace l'avancement du sprint.",
+      "tech": "L'équipe progresse étape par étape le long de la trajectoire. Sa position trace l'avancement du sprint."
+    },
+    "tut4_title": {
+      "magic": "Solstice mi-trimestre",
+      "tech": "Check-in mi-trimestre"
+    },
+    "tut4_body": {
+      "magic": "Au milieu du trimestre, lumière pourpre du solstice : c'est le moment du check-in. Les KRs au rouge demandent une décision.",
+      "tech": "Au milieu du trimestre, c'est le moment du check-in. Les KRs au rouge demandent une décision."
+    },
+    "tut5_title": {
+      "magic": "Tempête = OKR at risk",
+      "tech": "Alerte = OKR at risk"
+    },
+    "tut5_body": {
+      "magic": "Quand un KR est en danger, la météo bascule en tempête. Foudre rouge sur la montagne — il faut réagir ou abandonner.",
+      "tech": "Quand un KR est en danger, le statut passe en alerte rouge — il faut réagir ou abandonner le KR."
+    },
+    "voice1": "La montagne est votre Objectif trimestriel.",
+    "voice2": "Les drapeaux sont les Key Results mesurables.",
+    "voice3": "La cordée monte en suivant le sentier.",
+    "voice4": "Le solstice, c'est le check-in mi-trimestre.",
+    "voice5": "Une tempête signale un OKR en danger.",
+    "hint": {
+      "magic": "Glisser la souris = orbite · molette = zoom · clic plateau = détail KR",
+      "tech": "Glisser la souris = orbite · molette = zoom · clic plateau = détail KR"
+    },
+    "ctl_demo": {
+      "magic": "Demo OKR",
+      "tech": "Demo OKR"
+    },
+    "ctl_update": {
+      "magic": "Mettre à jour un KR",
+      "tech": "Mettre à jour un KR"
+    },
+    "ctl_plant": {
+      "magic": "Planter le drapeau (sommet atteint !)",
+      "tech": "Marquer le KR comme atteint (100 %)"
+    },
+    "ctl_resetcam": {
+      "magic": "Recadrer la caméra",
+      "tech": "Recadrer la caméra"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Exemple animé",
+      "tech": "Exemple animé"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "oracle_room": {
+    "tut1_title": {
+      "magic": "30 poissons = 30 interviews user",
+      "tech": "30 entrées = 30 interviews user"
+    },
+    "tut1_body": {
+      "magic": "Chaque poisson coloré qui nage dans l'étang est une interview utilisateur. Sa taille = la durée, sa couleur = le segment.",
+      "tech": "Chaque entrée colorée du dashboard est une interview utilisateur. Sa taille = la durée, sa couleur = le segment."
+    },
+    "tut2_title": {
+      "magic": "Méduses = pain points critiques",
+      "tech": "Alertes = pain points critiques"
+    },
+    "tut2_body": {
+      "magic": "Les 3 méduses violettes pulsent. Chacune représente une douleur récurrente détectée dans plusieurs interviews.",
+      "tech": "Les 3 alertes prioritaires clignotent. Chacune représente une douleur récurrente détectée dans plusieurs interviews."
+    },
+    "tut3_title": {
+      "magic": "Plongée aigle = weekly summary",
+      "tech": "Synthèse hebdo = weekly summary"
+    },
+    "tut3_body": {
+      "magic": "Une fois par semaine, l'aigle plonge et ressort les insights synthétiques. Étincelles dorées au-dessus de l'eau.",
+      "tech": "Une fois par semaine, un job de synthèse remonte les insights agrégés. Indicateurs clés mis en avant."
+    },
+    "tut4_title": {
+      "magic": "Trésor = persona consolidé",
+      "tech": "Résultat consolidé = persona consolidé"
+    },
+    "tut4_body": {
+      "magic": "Quand un archétype utilisateur se stabilise (3+ interviews convergentes), un trésor scintille au fond — c'est votre persona.",
+      "tech": "Quand un archétype utilisateur se stabilise (3+ interviews convergentes), un persona consolidé apparaît — c'est votre persona."
+    },
+    "tut5_title": {
+      "magic": "Cliquer un poisson = lire la transcription",
+      "tech": "Cliquer une entrée = lire la transcription"
+    },
+    "tut5_body": {
+      "magic": "Cliquez sur un poisson pour ouvrir la fiche interview : citations, verbatim, tags émotionnels.",
+      "tech": "Cliquez sur une entrée pour ouvrir la fiche interview : citations, verbatim, tags émotionnels."
+    },
+    "voice1": "Chaque poisson est une interview utilisateur.",
+    "voice2": "Les méduses pulsent sur les pain points critiques.",
+    "voice3": "L'aigle plonge chaque semaine pour synthétiser.",
+    "voice4": "Le trésor scintille quand un persona émerge.",
+    "voice5": "Cliquez un poisson pour lire la transcription.",
+    "hint": {
+      "magic": "Mouse drag = orbit · molette = zoom · clic poisson = interview",
+      "tech": "Mouse drag = orbit · molette = zoom · clic entrée = interview"
+    },
+    "ctl_demo": {
+      "magic": "Demo interviews (30)",
+      "tech": "Demo interviews (30)"
+    },
+    "ctl_eagle": {
+      "magic": "Eagle dive (weekly)",
+      "tech": "Synthèse hebdo (weekly)"
+    },
+    "ctl_filter": {
+      "magic": "Filter B2B",
+      "tech": "Filter B2B"
+    },
+    "ctl_treasure": {
+      "magic": "Reveal treasure",
+      "tech": "Afficher le persona"
+    },
+    "ctl_resetcam": {
+      "magic": "Reset cam",
+      "tech": "Reset cam"
+    },
+    "ctl_how": {
+      "magic": "How it works",
+      "tech": "How it works"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Play example",
+      "tech": "Play example"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "orchard_room": {
+    "tut1_title": {
+      "magic": "6 arbres = épopées du backlog",
+      "tech": "6 colonnes = epics du backlog"
+    },
+    "tut1_body": {
+      "magic": "Chaque arbre du verger porte les tickets d'une épopée. Les fruits qui pendent sont les user stories à affiner.",
+      "tech": "Chaque colonne regroupe les tickets d'un epic. Les tickets affichés sont les user stories à affiner."
+    },
+    "tut2_title": {
+      "magic": "Vert = non affiné",
+      "tech": "Vert = non affiné"
+    },
+    "tut2_body": {
+      "magic": "Un fruit vert est encore acerbe : description floue, pas de critères, pas d'estimation. À cueillir et travailler.",
+      "tech": "Un ticket vert n'est pas prêt : description floue, pas de critères d'acceptation, pas d'estimation. À prendre et à affiner."
+    },
+    "tut3_title": {
+      "magic": "Doré = DoR respecté",
+      "tech": "Doré = DoR respectée"
+    },
+    "tut3_body": {
+      "magic": "Quand un ticket coche tous les critères Definition of Ready (clair, estimé, testable), son fruit devient doré.",
+      "tech": "Quand un ticket coche tous les critères de la Definition of Ready (clair, estimé, testable), il passe au statut doré."
+    },
+    "tut4_title": {
+      "magic": "Panier sprint en bas",
+      "tech": "Sprint backlog en bas"
+    },
+    "tut4_body": {
+      "magic": "Le grand panier rouge en torus en bas recueille les fruits dorés cueillis. C'est votre sprint backlog en construction.",
+      "tech": "La zone en bas reçoit les tickets dorés sélectionnés. C'est votre sprint backlog en construction."
+    },
+    "tut5_title": {
+      "magic": "Vent d'automne = harvest",
+      "tech": "Refinement = passage en sprint"
+    },
+    "tut5_body": {
+      "magic": "Lors de la cérémonie de refinement, le vent souffle et fait tomber tous les fruits mûrs dans le panier. Carillon doux.",
+      "tech": "Lors de la session de refinement, tous les tickets prêts sont basculés dans le sprint backlog. Confirmation sonore."
+    },
+    "voice1": "Chaque arbre porte une épopée du backlog.",
+    "voice2": "Les fruits verts sont les tickets non affinés.",
+    "voice3": "Doré signifie que la DoR est respectée.",
+    "voice4": "Le panier en bas reçoit les fruits mûrs.",
+    "voice5": "Le vent d'automne moissonne le refinement.",
+    "ctl_tuto": {
+      "magic": "Tutorial",
+      "tech": "Tutorial"
+    },
+    "ctl_tuto_t": {
+      "magic": "Visite guidée",
+      "tech": "Visite guidée"
+    },
+    "ctl_play": {
+      "magic": "Play example",
+      "tech": "Play example"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "premortem_room": {
+    "tut1_title": {
+      "magic": "Pré-mortem = imaginer l'échec",
+      "tech": "Pré-mortem = anticiper l'échec"
+    },
+    "tut1_body": {
+      "magic": "Avant d'engager une release, on imagine que le projet est déjà mort. Chaque sarcophage = une cause hypothétique d'échec.",
+      "tech": "Avant d'engager une release, on suppose que le projet a déjà échoué. Chaque carte = une cause hypothétique d'échec (risque)."
+    },
+    "tut2_title": {
+      "magic": "Bougies = votes d'impact",
+      "tech": "Votes = impact estimé"
+    },
+    "tut2_body": {
+      "magic": "Chaque compagnon allume des bougies (0 à 5) sur le sarcophage qu'il juge le plus probable. Plus de bougies = plus de gravité.",
+      "tech": "Chaque membre de l'équipe vote (0 à 5) sur le risque qu'il juge le plus probable. Plus de points = plus de gravité."
+    },
+    "tut3_title": {
+      "magic": "Éclipse = vote clôturé",
+      "tech": "Clôture = vote terminé"
+    },
+    "tut3_body": {
+      "magic": "Quand le vote est terminé, l'éclipse plonge la crypte dans la pénombre. Les 3 sarcophages les plus votés se mettent à briller.",
+      "tech": "Quand le vote est terminé, la session se ferme. Les 3 risques les plus votés sont mis en évidence."
+    },
+    "tut4_title": {
+      "magic": "Runes = contre-mesures",
+      "tech": "Actions = contre-mesures"
+    },
+    "tut4_body": {
+      "magic": "Pour chaque risque top 3, on grave une rune (action préventive). Ces runes deviennent les action items à embarquer.",
+      "tech": "Pour chaque risque du top 3, on définit une action préventive. Ces actions deviennent les action items à embarquer."
+    },
+    "tut5_title": {
+      "magic": "Sirène = risque critique",
+      "tech": "Alerte = risque critique"
+    },
+    "tut5_body": {
+      "magic": "Quand un risque atteint un consensus de gravité maximale, la sirène hurle et la bougie pulse en rouge profond.",
+      "tech": "Quand un risque atteint un consensus de gravité maximale, une alerte se déclenche et le vote passe en rouge."
+    },
+    "voice1": "Imaginez que le projet est déjà mort.",
+    "voice2": "Allumez les bougies selon l'impact perçu.",
+    "voice3": "L'éclipse révèle les trois pires scénarios.",
+    "voice4": "Gravez une rune pour chaque contre-mesure.",
+    "voice5": "La sirène hurle pour les risques critiques.",
+    "hint": {
+      "magic": "Drag = orbite · molette = zoom · clic sarcophage = détail",
+      "tech": "Drag = orbite · molette = zoom · clic carte = détail"
+    },
+    "ctl_demo": {
+      "magic": "Demo pré-mortem",
+      "tech": "Demo pré-mortem"
+    },
+    "ctl_how": {
+      "magic": "Tutorial",
+      "tech": "Tutorial"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Play example",
+      "tech": "Play example"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "prmirror_room": {
+    "tut1_title": {
+      "magic": "8 miroirs = vos pull requests ouvertes",
+      "tech": "8 vignettes = vos pull requests ouvertes"
+    },
+    "tut1_body": {
+      "magic": "Chaque miroir reflète une PR en cours. La clarté du miroir indique l'état : limpide = prête à merger, terne = checks rouges.",
+      "tech": "Chaque vignette représente une PR en cours. Son indicateur d'état le montre : vert = prête à merger, terne = checks CI en échec."
+    },
+    "tut2_title": {
+      "magic": "Statues reviewers autour",
+      "tech": "Reviewers assignés autour"
+    },
+    "tut2_body": {
+      "magic": "Les statues qui entourent chaque miroir sont les reviewers assignés. Elles s'illuminent quand un avis est posté.",
+      "tech": "Les avatars qui entourent chaque PR sont les reviewers assignés. Ils s'activent quand une code review est postée."
+    },
+    "tut3_title": {
+      "magic": "Tapis rouge = mergeable",
+      "tech": "Voie verte = mergeable"
+    },
+    "tut3_body": {
+      "magic": "Quand tous les checks passent et 2+ approvals sont obtenus, un tapis rouge se déroule du miroir vers la porte du merge.",
+      "tech": "Quand tous les checks passent et que 2+ approbations sont obtenues, la PR devient mergeable vers la branche cible."
+    },
+    "tut4_title": {
+      "magic": "Miroirs hantés = PR stale",
+      "tech": "PR en alerte = PR stale"
+    },
+    "tut4_body": {
+      "magic": "Les PR ouvertes depuis 14+ jours deviennent hantées : fumée violette, statues qui pleurent. Relance ou ferme.",
+      "tech": "Les PR ouvertes depuis 14+ jours passent en stale : signalées en alerte, reviewers en attente. Relance ou ferme."
+    },
+    "tut5_title": {
+      "magic": "Cliquer un miroir = ouvrir la PR",
+      "tech": "Cliquer une vignette = ouvrir la PR"
+    },
+    "tut5_body": {
+      "magic": "Cliquez un miroir pour zoomer : diff highlight, threads de commentaires, suggestions reviewers.",
+      "tech": "Cliquez une vignette pour zoomer : diff surligné, threads de commentaires, suggestions des reviewers."
+    },
+    "voice1": "Chaque miroir reflète une pull request ouverte.",
+    "voice2": "Les statues sont les reviewers assignés.",
+    "voice3": "Tapis rouge quand la PR est mergeable.",
+    "voice4": "Les miroirs hantés signalent les PR stales.",
+    "voice5": "Cliquez un miroir pour ouvrir le diff.",
+    "hint": {
+      "magic": "Drag = orbiter · molette = zoom · clic miroir = ouvrir PR",
+      "tech": "Drag = orbiter · molette = zoom · clic vignette = ouvrir PR"
+    },
+    "ctl_demo": {
+      "magic": "Demo PRs (8 miroirs)",
+      "tech": "Demo PRs (8 vignettes)"
+    },
+    "ctl_spotlight": {
+      "magic": "Spotlight mergeable",
+      "tech": "Spotlight mergeable"
+    },
+    "ctl_lightning": {
+      "magic": "Trigger éclair (security)",
+      "tech": "Trigger alerte (security)"
+    },
+    "ctl_resetcam": {
+      "magic": "Reset cam",
+      "tech": "Reset cam"
+    },
+    "ctl_how": {
+      "magic": "How it works",
+      "tech": "How it works"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Play example",
+      "tech": "Play example"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "retro_room": {
+    "tut1_title": {
+      "magic": "Le voilier = votre équipe",
+      "tech": "Le voilier = votre équipe"
+    },
+    "tut1_body": {
+      "magic": "Le navire au centre représente votre équipe en sprint. Les autres éléments classent ce qui s'est passé.",
+      "tech": "Le navire au centre représente votre équipe sur le sprint écoulé. Les autres éléments classent les points de la rétrospective."
+    },
+    "tut2_title": {
+      "magic": "Vent = Glad (ce qui propulse)",
+      "tech": "Vent = Glad (ce qui a bien marché)"
+    },
+    "tut2_body": {
+      "magic": "Le vent qui gonfle les voiles symbolise les forces : bonnes pratiques, succès, énergies qui ont fait avancer l'équipe.",
+      "tech": "Le vent qui gonfle les voiles symbolise les points positifs : bonnes pratiques, succès et vélocité qui ont fait avancer l'équipe."
+    },
+    "tut3_title": {
+      "magic": "Ancres = Sad (ce qui ralentit)",
+      "tech": "Ancres = Sad (ce qui a ralenti)"
+    },
+    "tut3_body": {
+      "magic": "Les ancres qui traînent au fond sont les frictions qui ont freiné : process lourds, blocages, incompréhensions.",
+      "tech": "Les ancres qui traînent au fond sont les frictions qui ont freiné l'équipe : process lourds, blocages, incompréhensions."
+    },
+    "tut4_title": {
+      "magic": "Récifs = Mad (ce qui frustre)",
+      "tech": "Récifs = Mad (ce qui frustre)"
+    },
+    "tut4_body": {
+      "magic": "Les récifs émergés sont les frustrations vives : conflits non dits, échecs douloureux, sources de colère à exprimer.",
+      "tech": "Les récifs émergés sont les frustrations fortes : conflits non dits, échecs douloureux, points de tension à exprimer."
+    },
+    "tut5_title": {
+      "magic": "Île = Actions à embarquer",
+      "tech": "Île = Actions à embarquer"
+    },
+    "tut5_body": {
+      "magic": "L'île au loin est la destination du prochain sprint. Les actions correctives décidées y sont plantées comme drapeaux.",
+      "tech": "L'île au loin est l'objectif du prochain sprint. Les actions correctives décidées en rétrospective y sont posées comme jalons."
+    },
+    "voice1": "Le voilier au centre, c'est votre équipe.",
+    "voice2": "Le vent gonfle les voiles : ce qui propulse.",
+    "voice3": "Les ancres au fond freinent l'équipe.",
+    "voice4": "Les récifs émergent les frustrations.",
+    "voice5": "L'île au loin est la destination du prochain sprint.",
+    "ctl_how": {
+      "magic": "Tutorial",
+      "tech": "Tutorial"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Play example",
+      "tech": "Play example"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    },
+    "ctl_demo": {
+      "magic": "Demo notes",
+      "tech": "Demo notes"
+    },
+    "ctl_resetcam": {
+      "magic": "Reset cam",
+      "tech": "Reset cam"
+    }
+  },
+  "starmap_room": {
+    "tut1_title": {
+      "magic": "Chaque étoile est un risque",
+      "tech": "Chaque point = un risque"
+    },
+    "tut1_body": {
+      "magic": "Le planétarium projette vos risques projet. Chaque étoile = un risque identifié dans le registre. Sa luminosité = sa probabilité.",
+      "tech": "La vue projette le registre des risques projet. Chaque point = un risque identifié dans le registre. Sa taille/intensité = sa probabilité."
+    },
+    "tut2_title": {
+      "magic": "Constellations = catégories",
+      "tech": "Groupes = catégories"
+    },
+    "tut2_body": {
+      "magic": "Les étoiles se regroupent par catégorie (tech, sécurité, business, légal, ops). Chaque constellation porte sa couleur dominante.",
+      "tech": "Les risques se regroupent par catégorie (tech, sécurité, business, légal, ops). Chaque groupe porte sa couleur dominante."
+    },
+    "tut3_title": {
+      "magic": "Comète = risque émergent",
+      "tech": "Nouvel élément = risque émergent"
+    },
+    "tut3_body": {
+      "magic": "Quand un nouveau risque est ajouté, une comète traverse le ciel. Elle vient se stabiliser dans sa constellation.",
+      "tech": "Quand un nouveau risque est ajouté, il apparaît à l'écran. Il vient se ranger dans sa catégorie."
+    },
+    "tut4_title": {
+      "magic": "Éclipse = risque mitigé",
+      "tech": "Atténuation = risque mitigé"
+    },
+    "tut4_body": {
+      "magic": "Un risque qui passe en statut mitigé subit une éclipse : son étoile s'efface progressivement. Cérémonie de clôture.",
+      "tech": "Un risque qui passe en statut mitigé est progressivement retiré de la vue. Clôture du risque."
+    },
+    "tut5_title": {
+      "magic": "Supernova = risque concrétisé",
+      "tech": "Alerte majeure = risque concrétisé"
+    },
+    "tut5_body": {
+      "magic": "Quand un risque devient un vrai problème, son étoile explose en supernova. Lumière aveuglante + ondes de choc dans tout le ciel.",
+      "tech": "Quand un risque devient un vrai problème (incident), il est mis en évidence en alerte. Signalement visible sur tout le tableau."
+    },
+    "voice1": "Chaque étoile représente un risque projet.",
+    "voice2": "Les constellations regroupent par catégorie.",
+    "voice3": "Une comète annonce un nouveau risque.",
+    "voice4": "L'éclipse efface un risque mitigé.",
+    "voice5": "La supernova explose quand un risque se concrétise.",
+    "hint": {
+      "magic": "Drag = orbite · molette = zoom · clic étoile = détail risque",
+      "tech": "Drag = orbite · molette = zoom · clic point = détail risque"
+    },
+    "ctl_demo": {
+      "magic": "Demo risques",
+      "tech": "Demo risques"
+    },
+    "ctl_comet": {
+      "magic": "Spawn comet",
+      "tech": "Ajouter risque"
+    },
+    "ctl_eclipse": {
+      "magic": "Trigger eclipse",
+      "tech": "Déclencher atténuation"
+    },
+    "ctl_supernova": {
+      "magic": "Supernova one",
+      "tech": "Déclencher alerte"
+    },
+    "ctl_resetcam": {
+      "magic": "Reset cam",
+      "tech": "Reset cam"
+    },
+    "ctl_how": {
+      "magic": "How it works",
+      "tech": "How it works"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Play example",
+      "tech": "Play example"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "story_trail_room": {
+    "tut1_title": {
+      "magic": "Story mapping de Jeff Patton",
+      "tech": "Story mapping de Jeff Patton"
+    },
+    "tut1_body": {
+      "magic": "La carte des sentiers transpose le story mapping en 3D. Les chemins représentent les parcours utilisateurs.",
+      "tech": "La carte des sentiers représente le story mapping en 3D. Les chemins représentent les parcours utilisateurs."
+    },
+    "tut2_title": {
+      "magic": "Backbone = grandes étapes",
+      "tech": "Backbone = grandes étapes"
+    },
+    "tut2_body": {
+      "magic": "Le sentier principal qui traverse le terrain est le backbone : les grandes étapes du parcours utilisateur, lues de gauche à droite.",
+      "tech": "Le sentier principal qui traverse le terrain est le backbone : les grandes étapes du parcours utilisateur, lues de gauche à droite."
+    },
+    "tut3_title": {
+      "magic": "Pierres = user stories",
+      "tech": "Pierres = user stories"
+    },
+    "tut3_body": {
+      "magic": "Les pierres plantées le long du chemin sont les user stories. Plus elles sont près du sentier, plus elles sont essentielles.",
+      "tech": "Les pierres le long du chemin sont les user stories. Plus elles sont près du sentier, plus elles sont prioritaires."
+    },
+    "tut4_title": {
+      "magic": "Drapeau orange = MVP",
+      "tech": "Drapeau orange = MVP"
+    },
+    "tut4_body": {
+      "magic": "Le drapeau triangulaire orange en haut d'un mât marque le MVP : l'objectif final minimal pour livrer de la valeur.",
+      "tech": "Le drapeau orange en haut du mât marque le MVP : le périmètre minimal à livrer pour apporter de la valeur."
+    },
+    "tut5_title": {
+      "magic": "Brume basse = walking skeleton",
+      "tech": "Brume basse = walking skeleton"
+    },
+    "tut5_body": {
+      "magic": "La brume au sol matérialise la première ligne de release : le walking skeleton. Tout ce qui dépasse la brume y participe.",
+      "tech": "La brume au sol matérialise la première ligne de release : le walking skeleton. Tout ce qui dépasse la brume en fait partie."
+    },
+    "voice1": "La carte des sentiers, c'est du story mapping.",
+    "voice2": "Le backbone trace les grandes étapes du parcours.",
+    "voice3": "Chaque pierre est une user story.",
+    "voice4": "Le drapeau orange marque le MVP.",
+    "voice5": "La brume basse, c'est le walking skeleton.",
+    "hint": {
+      "magic": "Drag = orbite · molette = zoom · clic pierre = user story",
+      "tech": "Drag = orbite · molette = zoom · clic pierre = user story"
+    },
+    "ctl_demo": {
+      "magic": "Démo Story Map",
+      "tech": "Démo Story Map"
+    },
+    "ctl_skeleton": {
+      "magic": "Walking skeleton",
+      "tech": "Walking skeleton"
+    },
+    "ctl_cut": {
+      "magic": "Cut release MVP",
+      "tech": "Cut release MVP"
+    },
+    "ctl_flag": {
+      "magic": "Drapeau sommet",
+      "tech": "Drapeau sommet"
+    },
+    "ctl_resetcam": {
+      "magic": "Reset cam",
+      "tech": "Reset cam"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Voir un exemple",
+      "tech": "Voir un exemple"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "strategy_hub": {
+    "splash_title": {
+      "magic": "Stratégie",
+      "tech": "Stratégie"
+    },
+    "splash_lore": {
+      "magic": "Le Royaume Stellaire",
+      "tech": "Pilotage Produit"
+    },
+    "splash_oneliner": {
+      "magic": "L'île de la vue d'avion du Mage Stratège — OKRs, risques cosmiques, télescope du futur.",
+      "tech": "La vue d'ensemble du Product Owner / Scrum Master — OKRs, risques projet, prévisionnel des prochaines releases."
+    },
+    "tut_title": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "tut1_title": {
+      "magic": "Bienvenue",
+      "tech": "Bienvenue"
+    },
+    "tut1_body": {
+      "magic": "Bienvenue sur le Royaume Stellaire. Ici règne le Mage Stratège qui scrute les étoiles pour piloter le projet à long terme.",
+      "tech": "Bienvenue sur le pilotage produit. C'est ici qu'on suit la vision long terme du projet et la roadmap."
+    },
+    "tut2_title": {
+      "magic": "OKR Mountain",
+      "tech": "Progression des OKR"
+    },
+    "tut2_body": {
+      "magic": "⛰ Le pic OKR Mountain te montre la progression de tes Objectifs et Key Results. Chaque drapeau à son altitude = % atteint.",
+      "tech": "La section OKR montre l'avancement de tes Objectives et Key Results. Chaque indicateur à son niveau = % atteint."
+    },
+    "tut3_title": {
+      "magic": "Star Map des Risques",
+      "tech": "Cartographie des risques"
+    },
+    "tut3_body": {
+      "magic": "🌌 La carte stellaire affiche les risques actifs comme des constellations : critique (rouge), surveillance (orange), oublié (gris).",
+      "tech": "Le registre des risques affiche les risques actifs par criticité : critique (rouge), à surveiller (orange), clôturé (gris)."
+    },
+    "tut4_title": {
+      "magic": "Telescope Island",
+      "tech": "Prévisionnel des releases"
+    },
+    "tut4_body": {
+      "magic": "🔭 Le télescope permet de scruter le futur du projet — aurores (smooth), comètes (incidents), supernovas (releases).",
+      "tech": "Le prévisionnel projette la suite du projet — déroulés normaux (smooth), incidents/hot-fixes, et mises en production (releases)."
+    },
+    "hint": {
+      "magic": "Drag = orbit · molette = zoom · clic bâtiment = entrer dans la room",
+      "tech": "Drag = orbit · molette = zoom · clic bâtiment = entrer dans la room"
+    }
+  },
+  "studio_maker": {
+    "hint_drag": {
+      "magic": "Drag-drop GLB",
+      "tech": "Drag-drop GLB"
+    },
+    "hint_shortcuts": {
+      "magic": "G/R/S = déplacer/tourner/échelle",
+      "tech": "G/R/S = déplacer/tourner/échelle"
+    }
+  },
+  "tavern_room": {
+    "tut1_title": {
+      "magic": "Chaque carte est un prospect",
+      "tech": "Chaque carte est un prospect"
+    },
+    "tut1_body": {
+      "magic": "Sur les tables de la taverne, les cartes représentent vos prospects commerciaux. Plus la table est près du feu, plus le deal est chaud.",
+      "tech": "Dans le pipeline commercial, les cartes représentent vos prospects. Plus le prospect est haut dans la liste, plus le deal est chaud (probabilité de closing élevée)."
+    },
+    "tut2_title": {
+      "magic": "L'aubergiste vous guide",
+      "tech": "L'assistant vous guide"
+    },
+    "tut2_body": {
+      "magic": "Le NPC central commente votre pipeline. Il suggère qui relancer, qui laisser refroidir, qui inviter à l'arrière-salle.",
+      "tech": "L'assistant commente votre pipeline. Il suggère qui relancer, qui laisser en stand-by, qui faire passer en phase de négociation."
+    },
+    "tut3_title": {
+      "magic": "Le feu de cheminée chauffe",
+      "tech": "Le scoring chauffe les leads"
+    },
+    "tut3_body": {
+      "magic": "Les cartes proches du feu (Hot leads) s'allument. Celles dans l'ombre (Cold leads) sont gelées et demandent un effort de réveil.",
+      "tech": "Les prospects bien scorés (hot leads) sont mis en avant. Les leads froids (cold leads) sont inactifs et demandent une action de réactivation."
+    },
+    "tut4_title": {
+      "magic": "La carte aux trésors",
+      "tech": "La carte des comptes"
+    },
+    "tut4_body": {
+      "magic": "Sur le mur, la carte révèle les territoires conquis et les zones à prospecter. X marque les comptes stratégiques.",
+      "tech": "Le tableau affiche les comptes déjà gagnés et les zones à prospecter. Les comptes stratégiques (key accounts) y sont identifiés."
+    },
+    "tut5_title": {
+      "magic": "Trinquer = closer un deal",
+      "tech": "Trinquer = closer un deal"
+    },
+    "tut5_body": {
+      "magic": "Quand vous remportez une affaire, l'aubergiste lève sa chope. Cinématique de victoire + cérémonie sonore.",
+      "tech": "Quand vous remportez une affaire, l'assistant la marque comme gagnée. Animation de réussite + notification sonore."
+    },
+    "voice1": "Chaque carte est un prospect commercial.",
+    "voice2": "L'aubergiste vous suggère qui relancer.",
+    "voice3": "Près du feu, les leads chauds brûlent.",
+    "voice4": "La carte aux trésors révèle les territoires.",
+    "voice5": "Trinquer, c'est célébrer un deal closé.",
+    "hint": {
+      "magic": "Mouse drag = orbit · molette = zoom · clic carte = info",
+      "tech": "Mouse drag = orbit · molette = zoom · clic carte = info"
+    },
+    "ctl_demo": {
+      "magic": "Demo deals",
+      "tech": "Demo deals"
+    },
+    "ctl_toast": {
+      "magic": "Trinquer (deal gagné)",
+      "tech": "Trinquer (deal gagné)"
+    },
+    "ctl_compare": {
+      "magic": "Comparer 2 cartes",
+      "tech": "Comparer 2 cartes"
+    },
+    "ctl_outbound": {
+      "magic": "Lancer outbound",
+      "tech": "Lancer outbound"
+    },
+    "ctl_resetcam": {
+      "magic": "Recentrer caméra",
+      "tech": "Recentrer caméra"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Exemple animé",
+      "tech": "Exemple animé"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "telescope_room": {
+    "tut1_title": {
+      "magic": "Observatoire global du Royaume",
+      "tech": "Tableau de bord global du projet"
+    },
+    "tut1_body": {
+      "magic": "Le télescope au centre observe TOUS les événements qui se déroulent dans l'ensemble du Yamzy World. C'est votre tour de garde.",
+      "tech": "Le dashboard central monitore TOUS les événements de l'ensemble du projet Yamzy World. C'est votre poste de supervision."
+    },
+    "tut2_title": {
+      "magic": "Comète = release importante",
+      "tech": "Comète = release majeure"
+    },
+    "tut2_body": {
+      "magic": "Quand une release majeure est taguée, une comète traverse le ciel avec une longue traînée dorée. Tout le monde la voit.",
+      "tech": "Quand une release majeure est taguée, une notification visible signale la mise en production. Toute l'équipe en est informée."
+    },
+    "tut3_title": {
+      "magic": "Éclipse = incident en cours",
+      "tech": "Éclipse = incident en cours"
+    },
+    "tut3_body": {
+      "magic": "Un incident production déclenche une éclipse partielle. La lumière baisse, les étoiles se voilent. À résoudre vite.",
+      "tech": "Un incident production déclenche une alerte. La sévérité monte, le service se dégrade. À résoudre en priorité."
+    },
+    "tut4_title": {
+      "magic": "Aurora = sprint terminé brillamment",
+      "tech": "Aurore = sprint réussi"
+    },
+    "tut4_body": {
+      "magic": "Quand un sprint s'achève avec tous ses objectifs atteints, une aurora boréale colore le ciel. Cérémonie collective.",
+      "tech": "Quand un sprint s'achève avec tous ses objectifs atteints, un indicateur de succès s'affiche. C'est la revue de sprint collective."
+    },
+    "tut5_title": {
+      "magic": "Vitesse au filage = cadence équipe",
+      "tech": "Cadence des événements = vélocité équipe"
+    },
+    "tut5_body": {
+      "magic": "Plus les étoiles filantes sont nombreuses, plus la cadence de delivery est soutenue. Un ciel calme révèle un ralentissement.",
+      "tech": "Plus les événements de delivery sont nombreux, plus la vélocité est soutenue. Une activité faible révèle un ralentissement."
+    },
+    "voice1": "Le télescope observe l'ensemble du Royaume.",
+    "voice2": "Une comète signale une release majeure.",
+    "voice3": "L'éclipse révèle un incident en cours.",
+    "voice4": "L'aurora célèbre un sprint réussi.",
+    "voice5": "Le filage des étoiles mesure la cadence.",
+    "hint": {
+      "magic": "Mouse drag = orbit · molette = zoom · clic télescope = viser le ciel",
+      "tech": "Mouse drag = orbit · molette = zoom · clic télescope = viser le ciel"
+    },
+    "ctl_demo": {
+      "magic": "Demo",
+      "tech": "Demo"
+    },
+    "ctl_comet": {
+      "magic": "Comète",
+      "tech": "Comète"
+    },
+    "ctl_eclipse": {
+      "magic": "Éclipse",
+      "tech": "Éclipse"
+    },
+    "ctl_aurora": {
+      "magic": "Aurore",
+      "tech": "Aurore"
+    },
+    "ctl_meteor": {
+      "magic": "Météores",
+      "tech": "Météores"
+    },
+    "ctl_supernova": {
+      "magic": "Supernova",
+      "tech": "Supernova"
+    },
+    "ctl_nebula": {
+      "magic": "Nébuleuse",
+      "tech": "Nébuleuse"
+    },
+    "ctl_reset": {
+      "magic": "Ciel clair",
+      "tech": "Ciel clair"
+    },
+    "ctl_how": {
+      "magic": "Comment ça marche",
+      "tech": "Comment ça marche"
+    },
+    "ctl_how_t": {
+      "magic": "Visite guidée par Yamzy",
+      "tech": "Visite guidée par Yamzy"
+    },
+    "ctl_play": {
+      "magic": "Exemple animé",
+      "tech": "Exemple animé"
+    },
+    "ctl_play_t": {
+      "magic": "Démo animée",
+      "tech": "Démo animée"
+    }
+  },
+  "toneswitch": {
+    "title": "Registre de ton",
+    "magic": "Magique",
+    "tech": "Technique",
+    "both": "Les deux"
+  }
+}

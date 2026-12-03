@@ -1,0 +1,296 @@
+{
+  "coffre": {
+    "titre": {
+      "magic": "le coffre scellé",
+      "tech": "le coffre"
+    },
+    "sous_titre": {
+      "magic": "{n} secret(s) rangé(s), chacun sous son sceau",
+      "tech": "{n} entrée(s), chiffrées au repos"
+    },
+    "ferme_aide": {
+      "magic": "il s'ouvre avec ta signature",
+      "tech": "s'ouvre avec la signature"
+    },
+    "etat_ouvert": {
+      "magic": "ouvert",
+      "tech": "déverrouillé"
+    },
+    "etat_ferme": {
+      "magic": "scellé",
+      "tech": "verrouillé"
+    },
+    "verrou_dans": {
+      "magic": "se rescelle dans {t}",
+      "tech": "verrouillage dans {t}"
+    },
+    "verrouiller": {
+      "magic": "resceller",
+      "tech": "verrouiller"
+    },
+    "retour": "accueil",
+    "copie": {
+      "magic": "{libelle} copié · effacé dans {s} s",
+      "tech": "{libelle} copié · presse-papiers effacé dans {s} s"
+    },
+    "sceau_titre": {
+      "magic": "le sceau de signature",
+      "tech": "ouverture par signature"
+    },
+    "sceau_aide": {
+      "magic": "trace ta signature : le sceau la reconnaît, la porte s'ouvre. personne d'autre ne peut ouvrir ton coffre.",
+      "tech": "re-trace ta signature : le serveur la vérifie et ouvre une session de 5 minutes, liée à ton compte."
+    },
+    "ouvrir": {
+      "magic": "ouvrir avec ma signature",
+      "tech": "déverrouiller (signature)"
+    },
+    "promesse_chiffre": {
+      "magic": "chaque secret est caché par un sort que seul le château sait lire",
+      "tech": "chiffré au repos (aes-256-gcm, clé serveur), lié à ton compte"
+    },
+    "promesse_signature": {
+      "magic": "voir un secret redemande ta signature, une entrée à la fois",
+      "tech": "révéler une valeur est signé, entrée par entrée"
+    },
+    "promesse_journal": {
+      "magic": "le coffre se souvient de qui l'a ouvert et quand, jamais de ce qu'il contient",
+      "tech": "journal : qui, quoi, quand — jamais une valeur"
+    },
+    "promesse_presse_papiers": {
+      "magic": "ce que tu copies s'efface tout seul après 30 secondes",
+      "tech": "presse-papiers effacé après 30 s ; verrouillage après 5 min sans usage"
+    },
+    "chercher": {
+      "magic": "chercher un secret…",
+      "tech": "rechercher…"
+    },
+    "cat_tout": "tout",
+    "cat_CLE_API": "clés d'api",
+    "cat_IDENTIFIANT": {
+      "magic": "mots de passe",
+      "tech": "identifiants"
+    },
+    "cat_CONFIG": {
+      "magic": "configurations",
+      "tech": "configs de projet"
+    },
+    "cat_NOTE": {
+      "magic": "notes secrètes",
+      "tech": "notes"
+    },
+    "nouvelle": {
+      "magic": "ranger un secret",
+      "tech": "nouvelle entrée"
+    },
+    "generateur": "générateur",
+    "journal": "journal",
+    "choisir_modele": {
+      "magic": "que ranges-tu ? tout est prêt à remplir",
+      "tech": "choisir un modèle prêt à remplir"
+    },
+    "libre": "libre",
+    "annuler": "annuler",
+    "modifier_titre": {
+      "magic": "retoucher le secret",
+      "tech": "modifier l'entrée"
+    },
+    "nouvelle_titre": {
+      "magic": "un nouveau secret",
+      "tech": "nouvelle entrée"
+    },
+    "titre_entree": {
+      "magic": "son nom",
+      "tech": "titre"
+    },
+    "nom_variable": "NOM_DE_LA_VARIABLE",
+    "garder": "inchangé",
+    "voir": {
+      "magic": "montrer / cacher",
+      "tech": "afficher / masquer"
+    },
+    "generer": {
+      "magic": "générer un mot de passe",
+      "tech": "générer"
+    },
+    "secret": "secret",
+    "retirer": "retirer",
+    "ajouter_variable": {
+      "magic": "ajouter une ligne",
+      "tech": "ajouter une variable"
+    },
+    "coller_env": {
+      "magic": "coller un .env",
+      "tech": "importer un .env"
+    },
+    "importer_env": {
+      "magic": "ranger ces lignes",
+      "tech": "importer"
+    },
+    "manquants": {
+      "magic": "à remplir : {champs}",
+      "tech": "champs requis : {champs}"
+    },
+    "enregistrer": {
+      "magic": "sceller",
+      "tech": "enregistrer"
+    },
+    "force_faible": "faible · {bits} bits",
+    "force_bonne": {
+      "magic": "bon · {bits} bits",
+      "tech": "correct · {bits} bits"
+    },
+    "force_forte": {
+      "magic": "très fort · {bits} bits",
+      "tech": "fort · {bits} bits"
+    },
+    "longueur": "longueur : {n}",
+    "aucun_resultat": {
+      "magic": "aucun secret ne répond à ce nom",
+      "tech": "aucun résultat"
+    },
+    "vide": {
+      "magic": "le coffre est vide : range ta première clé",
+      "tech": "aucune entrée pour l'instant"
+    },
+    "copier": "copier",
+    "utilise_par": {
+      "magic": "s'en servent :",
+      "tech": "utilisé par :"
+    },
+    "personne": {
+      "magic": "personne pour l'instant",
+      "tech": "aucun usage"
+    },
+    "modifier": {
+      "magic": "retoucher",
+      "tech": "modifier"
+    },
+    "brancher": {
+      "magic": "le confier au connecteur",
+      "tech": "brancher au connecteur"
+    },
+    "branche": {
+      "magic": "confié au connecteur",
+      "tech": "branché"
+    },
+    "supprimer": {
+      "magic": "détruire",
+      "tech": "supprimer"
+    },
+    "journal_titre": {
+      "magic": "le journal du coffre",
+      "tech": "journal d'audit"
+    },
+    "action_OUVRIR": {
+      "magic": "ouvert",
+      "tech": "ouverture"
+    },
+    "action_FERMER": {
+      "magic": "rescellé",
+      "tech": "verrouillage"
+    },
+    "action_CREER": {
+      "magic": "rangé",
+      "tech": "création"
+    },
+    "action_MODIFIER": {
+      "magic": "retouché",
+      "tech": "modification"
+    },
+    "action_SUPPRIMER": {
+      "magic": "détruit",
+      "tech": "suppression"
+    },
+    "action_REVELER": {
+      "magic": "montré",
+      "tech": "révélation"
+    },
+    "action_USAGE": {
+      "magic": "utilisé",
+      "tech": "usage"
+    },
+    "action_REFUS": {
+      "magic": "refusé",
+      "tech": "refus"
+    },
+    "action_MIGRER": {
+      "magic": "rangé depuis le connecteur",
+      "tech": "migration"
+    },
+    "usage_integration": {
+      "magic": "le connecteur {nom}",
+      "tech": "connecteur {nom}"
+    },
+    "usage_studio_api": {
+      "magic": "le télescope ({nom})",
+      "tech": "studio des api ({nom})"
+    },
+    "usage_autre": "{nom}",
+    "motif_ouvrir": {
+      "magic": "ouvrir ton coffre scellé",
+      "tech": "déverrouiller le coffre"
+    },
+    "motif_reveler": {
+      "magic": "montrer le secret « {titre} »",
+      "tech": "révéler « {titre} »"
+    },
+    "motif_supprimer": {
+      "magic": "détruire le secret « {titre} »",
+      "tech": "supprimer « {titre} »"
+    },
+    "erreur_ferme": {
+      "magic": "le coffre s'est rescellé : trace ta signature pour le rouvrir",
+      "tech": "coffre verrouillé : signature requise"
+    },
+    "erreur_indisponible": {
+      "magic": "le coffre dort : le château n'a pas encore sa clé",
+      "tech": "coffre indisponible (clé serveur absente)"
+    },
+    "erreur_introuvable": {
+      "magic": "ce secret n'est pas dans ton coffre",
+      "tech": "entrée introuvable"
+    },
+    "erreur_signature": {
+      "magic": "il faut ta signature",
+      "tech": "signature requise"
+    },
+    "erreur_titre": {
+      "magic": "donne-lui un nom",
+      "tech": "titre requis (200 caractères au plus)"
+    },
+    "erreur_nom": {
+      "magic": "un nom de ligne n'est pas bon (lettres, chiffres, _ . -)",
+      "tech": "nom de champ invalide (A-Z a-z 0-9 _ . -)"
+    },
+    "erreur_doublon": {
+      "magic": "deux lignes portent le même nom",
+      "tech": "deux champs portent le même nom"
+    },
+    "erreur_hors_ligne": {
+      "magic": "le château ne répond pas",
+      "tech": "serveur injoignable"
+    },
+    "erreur_generique": {
+      "magic": "le coffre a refusé",
+      "tech": "refus du serveur"
+    },
+    "invite": {
+      "magic": "E · ouvrir le coffre scellé",
+      "tech": "E · ouvrir le coffre"
+    },
+    "type_coffre": "coffre",
+    "studio_coffre": {
+      "magic": "ou prends-le dans ton coffre",
+      "tech": "ou depuis le coffre"
+    },
+    "studio_coffre_aucun": {
+      "magic": "tape-le",
+      "tech": "saisie manuelle"
+    },
+    "studio_coffre_ouvrir": {
+      "magic": "ouvrir le coffre",
+      "tech": "déverrouiller le coffre"
+    }
+  }
+}

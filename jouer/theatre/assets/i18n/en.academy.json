@@ -1,0 +1,1120 @@
+{
+  "academy": {
+    "intro_crystal_title": {
+      "magic": "Welcome, {nom}!",
+      "tech": "Welcome, {nom}"
+    },
+    "intro_crystal_first": {
+      "magic": "Welcome {nom}, I am Yamétoile, keeper of the Academy. Your path runs {total} weeks: each week a session awaits in a teacher's room — a ritual to learn, then its quest to carry out on your own realm. The timeline below is your journey: move your sessions whenever you like, and a reminder email goes out an hour before each one.",
+      "tech": "Welcome {nom}, I am Yamétoile, your Academy lead. The programme runs {total} weeks: each week there is a session in a trainer's room — one Scrum practice to learn, then a deliverable to produce on your own project. The timeline below is your schedule: move sessions whenever suits you, and a reminder email goes out an hour before each one."
+    },
+    "intro_crystal_back": {
+      "magic": "Welcome back, {nom}! You are on week {semaine}, with {faites} session{s} cleared out of {total}. Move your sessions on the timeline whenever you like — a reminder email goes out an hour before each one. Let us pick up where you left off.",
+      "tech": "Welcome back, {nom}. You are on week {semaine}, with {faites} session{s} completed out of {total}. Move sessions on the timeline whenever suits you — a reminder email goes out an hour before each one. Let's pick up where you left off."
+    },
+    "intro_avatar_title": {
+      "magic": "Hey {nom}, Yamzy here!",
+      "tech": "Hello {nom}, this is Yamzy"
+    },
+    "intro_avatar_first": {
+      "magic": "I'm Yamzy, your avatar in this game: I'm the one who stands for you in the castle. Hop on the auraciel with me and let's explore the Academy together.",
+      "tech": "I'm Yamzy, your avatar in this game: I'm the one who stands for you in the castle. Follow me and we'll walk the Academy together."
+    },
+    "intro_avatar_back": {
+      "magic": "Yamzy here, your avatar! We're taking the course together: {faites} session{s} cleared out of {total} — keep going, you're on the right track.",
+      "tech": "Yamzy here, your avatar. We're going through the programme together: {faites} session{s} completed out of {total} — keep going, you're on track."
+    },
+    "intro_cast": {
+      "magic": "Every session you clear raises your wizard rank: {rangs}. And on week 31 comes the final trial — pass it to seal your rank and complete the path. Three spells live in your wand: Arcane, Fire… and Vortex. The Vortex opens a passage — draw it and pick your destination in the castle; with no destination, nothing moves. Try drawing this shape.",
+      "tech": "Every session you complete raises your level: {rangs}. On week 31 comes the final exam — passing it validates the programme and locks in your level. Three actions are available: Arcane, Fire and Vortex. The Vortex opens a move — draw it and pick a room in the castle; with no destination, nothing changes. Try drawing this shape."
+    },
+    "aura_choice_title": {
+      "magic": "Choose how your realm is born",
+      "tech": "Choose how to create the project"
+    },
+    "aura_choice_scratch": {
+      "magic": "From scratch",
+      "tech": "From scratch"
+    },
+    "aura_choice_simple": {
+      "magic": "Simple project",
+      "tech": "Simple project"
+    },
+    "aura_choice_import": {
+      "magic": "Import",
+      "tech": "Import"
+    },
+    "aura_choice_desc_ph": {
+      "magic": "Describe your project (the vision, what it should do)…",
+      "tech": "Describe the project (goal, scope)…"
+    },
+    "aura_choice_name_ph": {
+      "magic": "Your project's name…",
+      "tech": "Project name…"
+    },
+    "aura_choice_path_ph": {
+      "magic": "Path to the local folder…",
+      "tech": "Local folder path…"
+    },
+    "vortex_title": {
+      "magic": "🌀 The Vortex is open — where shall we travel?",
+      "tech": "🌀 Move — which room do you want?"
+    },
+    "vortex_stay": {
+      "magic": "Stay here",
+      "tech": "Stay here"
+    },
+    "btn_create": {
+      "magic": "Create",
+      "tech": "Create"
+    },
+    "btn_simple": {
+      "magic": "Simple",
+      "tech": "Simple"
+    },
+    "btn_import": {
+      "magic": "Import",
+      "tech": "Import"
+    },
+    "aura_choice_private": "Private",
+    "aura_choice_public": "Public",
+    "plan_bouton": {
+      "magic": "Study plan",
+      "tech": "Training plan"
+    },
+    "tresor_ouvrir": "Open the treasure map",
+    "messages_ouvrir": "All received messages",
+    "tresor_titre": "Treasure map",
+    "tresor_tout": "all places: {n}",
+    "tresor_vus": "{n} places seen out of {total} — go there to reveal the others",
+    "tresor_retracer": "Draw again",
+    "tresor_toute": "Whole map",
+    "tresor_legende": "The pins",
+    "tresor_aide": "Click a pin to teleport there.",
+    "tresor_zone_chateau": "hidden places of the castle",
+    "tresor_zone_contre_chateau": "the Counter-Castle",
+    "tresor_zone_domaine": "the Mages' Domain",
+    "tresor_zone_foret": "hidden places of the forest",
+    "tresor_zone_sous_lac": "under the lake",
+    "tresor_zone_repere": "landmarks",
+    "tresor_indice": "Clue:",
+    "tresor_mene": "leads to {lieu}",
+    "tresor_clic": "Click to teleport there",
+    "tresor_clic_plonger": "Click to go to the diving point",
+    "tresor_refus": "Cannot teleport to {lieu} from here.",
+    "tresor_absente": "The treasure map is not available right now.",
+    "tresor_ouverture": "The quill is looking for its ink…",
+    "holo_ouvrir": {
+      "magic": "Open the castle hologram",
+      "tech": "Open the 3D building view"
+    },
+    "holo_titre": {
+      "magic": "Castle hologram",
+      "tech": "3D building view"
+    },
+    "holo_fermer": {
+      "magic": "Close",
+      "tech": "Close"
+    },
+    "holo_zoom_plus": {
+      "magic": "Move closer",
+      "tech": "Zoom in"
+    },
+    "holo_zoom_moins": {
+      "magic": "Move away",
+      "tech": "Zoom out"
+    },
+    "holo_chateau_entier": {
+      "magic": "Whole castle",
+      "tech": "Whole building"
+    },
+    "holo_vers_avatar": {
+      "magic": "Where I am",
+      "tech": "My position"
+    },
+    "holo_aide": {
+      "magic": "Drag to turn, wheel to zoom, Esc to go back",
+      "tech": "Drag to rotate, wheel to zoom, Esc to close"
+    },
+    "holo_construction": {
+      "magic": "The castle lights up…",
+      "tech": "Building the view…"
+    },
+    "holo_teleporter": {
+      "magic": "Teleport me there",
+      "tech": "Teleport"
+    },
+    "holo_ici": {
+      "magic": "You are here",
+      "tech": "You are here"
+    },
+    "holo_replier": {
+      "magic": "Collapse the panel",
+      "tech": "Collapse the panel"
+    },
+    "holo_deplier": {
+      "magic": "Expand the panel",
+      "tech": "Expand the panel"
+    },
+    "holo_panneau_sous": {
+      "magic": "places · sages · mages · rats · vaults",
+      "tech": "places · team · students · errors"
+    },
+    "holo_panneau_ici": {
+      "magic": "You are: {lieu}",
+      "tech": "Position: {lieu}"
+    },
+    "holo_indice": {
+      "magic": "Pick a layer: only one shows at a time",
+      "tech": "One layer shown at a time"
+    },
+    "holo_resultats": {
+      "magic": "Found",
+      "tech": "Results"
+    },
+    "holo_liste_vide": {
+      "magic": "Nothing to show here",
+      "tech": "No items"
+    },
+    "holo_distance": {
+      "magic": "{n} steps",
+      "tech": "{n} steps"
+    },
+    "holo_hors_lieu": {
+      "magic": "Somewhere in the castle",
+      "tech": "Outside any room"
+    },
+    "holo_couche_lieux": {
+      "magic": "Places",
+      "tech": "Places"
+    },
+    "holo_couche_lieux_sous": {
+      "magic": "rooms · halls",
+      "tech": "rooms · workshops"
+    },
+    "holo_couche_sages": {
+      "magic": "The sages",
+      "tech": "Team"
+    },
+    "holo_couche_sages_sous": {
+      "magic": "teachers, missions",
+      "tech": "team, missions"
+    },
+    "holo_couche_mages": {
+      "magic": "The mages",
+      "tech": "Students"
+    },
+    "holo_couche_mages_sous": {
+      "magic": "students, you",
+      "tech": "students, you"
+    },
+    "holo_couche_rats": {
+      "magic": "The rats",
+      "tech": "Errors"
+    },
+    "holo_couche_rats_sous": {
+      "magic": "and Bagheera",
+      "tech": "pending, caged"
+    },
+    "holo_couche_chats": {
+      "magic": "The cats",
+      "tech": "Cats"
+    },
+    "holo_couche_chats_sous": {
+      "magic": "ten cats",
+      "tech": "cats"
+    },
+    "holo_couche_livres": {
+      "magic": "Spell books",
+      "tech": "Booklets and scripts"
+    },
+    "holo_couche_livres_sous": {
+      "magic": "entry, spells",
+      "tech": "booklets, scripts"
+    },
+    "holo_couche_champignons": {
+      "magic": "Mushrooms",
+      "tech": "Mushrooms"
+    },
+    "holo_couche_champignons_sous": {
+      "magic": "the Domain",
+      "tech": "the Domain"
+    },
+    "holo_couche_cages": {
+      "magic": "Cages",
+      "tech": "Cages"
+    },
+    "holo_couche_cages_sous": {
+      "magic": "lab, dorms",
+      "tech": "lab, dorms"
+    },
+    "holo_couche_coffres": {
+      "magic": "Vaults",
+      "tech": "Vaults"
+    },
+    "holo_couche_coffres_sous": {
+      "magic": "dorms",
+      "tech": "dorms"
+    },
+    "holo_sous_lieux_tours": {
+      "magic": "Towers",
+      "tech": "Towers"
+    },
+    "holo_sous_lieux_pieces": {
+      "magic": "Played rooms",
+      "tech": "Rooms"
+    },
+    "holo_sous_lieux_portes": {
+      "magic": "Doors",
+      "tech": "Workshops"
+    },
+    "holo_sous_lieux_souterrain": {
+      "magic": "Underground",
+      "tech": "Basement"
+    },
+    "holo_sous_sages_travail": {
+      "magic": "At work",
+      "tech": "On a mission"
+    },
+    "holo_sous_sages_libre": {
+      "magic": "Available",
+      "tech": "Available"
+    },
+    "holo_sous_mages_moi": {
+      "magic": "You",
+      "tech": "You"
+    },
+    "holo_sous_mages_etudiants": {
+      "magic": "Students",
+      "tech": "Students"
+    },
+    "holo_sous_mages_habitants": {
+      "magic": "Residents",
+      "tech": "Residents"
+    },
+    "holo_sous_rats_liberte": {
+      "magic": "Loose",
+      "tech": "Unhandled"
+    },
+    "holo_sous_rats_cage": {
+      "magic": "Caged",
+      "tech": "Caged"
+    },
+    "holo_sous_rats_bagheera": {
+      "magic": "Bagheera",
+      "tech": "Bagheera"
+    },
+    "holo_sous_livres_entree": {
+      "magic": "Entry books",
+      "tech": "Booklets"
+    },
+    "holo_sous_livres_sorts": {
+      "magic": "Spells",
+      "tech": "Scripts"
+    },
+    "holo_sous_cages_labo": {
+      "magic": "Lab",
+      "tech": "Lab"
+    },
+    "holo_sous_cages_createur": {
+      "magic": "Yamzy's room",
+      "tech": "Office"
+    },
+    "holo_sous_cages_chambre": {
+      "magic": "Dorms",
+      "tech": "Dorms"
+    },
+    "holo_sous_coffres_createur": {
+      "magic": "Yamzy's room",
+      "tech": "Office"
+    },
+    "holo_sous_coffres_chambre": {
+      "magic": "Dorms",
+      "tech": "Dorms"
+    },
+    "holo_type_piece": {
+      "magic": "A played room",
+      "tech": "A game"
+    },
+    "holo_type_porte": {
+      "magic": "A castle door",
+      "tech": "A workshop"
+    },
+    "holo_detail_prof": {
+      "magic": "Teacher",
+      "tech": "Owner"
+    },
+    "holo_detail_type": {
+      "magic": "Place",
+      "tech": "Type"
+    },
+    "holo_detail_cours": {
+      "magic": "Sessions",
+      "tech": "Sessions"
+    },
+    "holo_detail_role": {
+      "magic": "Role",
+      "tech": "Role"
+    },
+    "holo_detail_fait": {
+      "magic": "Right now",
+      "tech": "Current mission"
+    },
+    "holo_detail_depuis": {
+      "magic": "Since",
+      "tech": "Since"
+    },
+    "holo_detail_section": {
+      "magic": "Section",
+      "tech": "Section"
+    },
+    "holo_detail_numero": {
+      "magic": "Student no.",
+      "tech": "Student no."
+    },
+    "holo_detail_code": {
+      "magic": "Rat code",
+      "tech": "Code"
+    },
+    "holo_detail_ticket": {
+      "magic": "Ticket",
+      "tech": "Ticket"
+    },
+    "holo_detail_erreur": {
+      "magic": "What it broke",
+      "tech": "Error"
+    },
+    "holo_detail_compte": {
+      "magic": "How many",
+      "tech": "Count"
+    },
+    "holo_detail_lieu": {
+      "magic": "Where",
+      "tech": "Place"
+    },
+    "holo_sage_libre": {
+      "magic": "Available",
+      "tech": "Available"
+    },
+    "holo_moi": {
+      "magic": "You",
+      "tech": "You"
+    },
+    "holo_section": {
+      "magic": "Residence {res} · room {id}",
+      "tech": "Residence {res} · room {id}"
+    },
+    "holo_bagheera_chasse": {
+      "magic": "Hunting",
+      "tech": "Hunting"
+    },
+    "holo_rat_court": {
+      "magic": "A rat on the run",
+      "tech": "A live error"
+    },
+    "holo_bagheera_repos": {
+      "magic": "Resting",
+      "tech": "Resting"
+    },
+    "holo_bagheera_bond": {
+      "magic": "Pouncing on a rat",
+      "tech": "Catching an error"
+    },
+    "holo_bagheera_joue": {
+      "magic": "Playing with a caught rat",
+      "tech": "Error caught, waiting"
+    },
+    "holo_bagheera_vient": {
+      "magic": "Coming to you",
+      "tech": "Coming to you"
+    },
+    "holo_bagheera_aupres": {
+      "magic": "By your side",
+      "tech": "By your side"
+    },
+    "holo_bagheera_part": {
+      "magic": "Off hunting again",
+      "tech": "Leaving"
+    },
+    "holo_experience": {
+      "magic": "Lab experiment",
+      "tech": "Test running in the lab"
+    },
+    "holo_experience_verse": {
+      "magic": "A spell is poured on a rat",
+      "tech": "A script is applied to an error"
+    },
+    "holo_experience_fini": {
+      "magic": "The experiment is done",
+      "tech": "Test finished"
+    },
+    "holo_experience_erreur": {
+      "magic": "The experiment failed",
+      "tech": "Test failed"
+    },
+    "holo_detail_mission": {
+      "magic": "Mission",
+      "tech": "Mission"
+    },
+    "holo_detail_experience": {
+      "magic": "In the lab",
+      "tech": "Lab"
+    },
+    "holo_detail_sort": {
+      "magic": "Spell",
+      "tech": "Script"
+    },
+    "holo_detail_phase": {
+      "magic": "Progress",
+      "tech": "Phase"
+    },
+    "holo_detail_rats_en_cage": {
+      "magic": "Caged rats",
+      "tech": "Caged errors"
+    },
+    "holo_rats_dedans": {
+      "magic": "{n} rats inside",
+      "tech": "{n} errors inside"
+    },
+    "holo_couche_souslac": { "magic": "The Under-Lake", "tech": "The Under-Lake" },
+    "holo_couche_souslac_sous": { "magic": "under water · the court", "tech": "below the surface" },
+    "holo_sous_souslac_lieux": { "magic": "Its places", "tech": "Places" },
+    "holo_sous_souslac_cour": { "magic": "The royal court", "tech": "The court" },
+    "holo_sous_souslac_plongee": { "magic": "The dive", "tech": "Access point" },
+    "holo_couche_occupation": { "magic": "Busy or free", "tech": "Occupancy" },
+    "holo_couche_occupation_sous": { "magic": "the castle floors", "tech": "floor area" },
+    "holo_couche_evacuation": { "magic": "The way out", "tech": "Evacuation" },
+    "holo_couche_evacuation_sous": { "magic": "exits · the courtyard", "tech": "exits · assembly" },
+    "holo_couche_memoire": { "magic": "The memory", "tech": "Memory" },
+    "holo_couche_memoire_sous": { "magic": "3d · sounds · videos", "tech": "disk · browser" },
+    "holo_sous_occupation_occupe": { "magic": "Busy", "tech": "Occupied" },
+    "holo_sous_occupation_vide": { "magic": "Empty", "tech": "Empty" },
+    "holo_sous_occupation_dehors": { "magic": "Outside", "tech": "Outdoor" },
+    "holo_sous_evacuation_vert": { "magic": "Green", "tech": "Compliant" },
+    "holo_sous_evacuation_orange": { "magic": "Orange", "tech": "To watch" },
+    "holo_sous_evacuation_rouge": { "magic": "Red", "tech": "Blocking" },
+    "holo_couche_vie": { "magic": "The living world", "tech": "Simulated world" },
+    "holo_couche_vie_sous": { "magic": "sages · students · beasts", "tech": "agents · students · animals" },
+    "holo_couche_traces": { "magic": "The tracks", "tech": "Footstep history" },
+    "holo_couche_traces_sous": { "magic": "their steps, from the start", "tech": "paths, by period" },
+    "holo_sous_vie_sages": { "magic": "Sages", "tech": "Agents" },
+    "holo_sous_vie_directrice": { "magic": "The headmistress", "tech": "Direction" },
+    "holo_sous_vie_etudiants": { "magic": "Students", "tech": "Students" },
+    "holo_sous_vie_betes": { "magic": "Beasts", "tech": "Animals" },
+    "holo_sous_vie_plantes": { "magic": "Plants", "tech": "Plants" },
+    "holo_sous_traces_sages": { "magic": "Sages", "tech": "Agents" },
+    "holo_sous_traces_directrice": { "magic": "The headmistress", "tech": "Direction" },
+    "holo_sous_traces_etudiants": { "magic": "Students", "tech": "Students" },
+    "holo_sous_traces_betes": { "magic": "Beasts", "tech": "Animals" },
+    "holo_sous_traces_plantes": { "magic": "Plants", "tech": "Plants" },
+    "holo_mv_frise": { "magic": "Since your first visit", "tech": "Since first connection" },
+    "holo_mv_passe": { "magic": "past", "tech": "past" },
+    "holo_mv_present": { "magic": "present", "tech": "present" },
+    "holo_mv_tout": { "magic": "all", "tech": "all" },
+    "holo_mv_jouer": { "magic": "play", "tech": "play" },
+    "holo_mv_pause": { "magic": "pause", "tech": "pause" },
+    "holo_mv_vitesse": { "magic": "Playback speed", "tech": "Speed" },
+    "holo_mv_jour": { "magic": "day", "tech": "day" },
+    "holo_mv_tous": { "magic": "all", "tech": "all" },
+    "holo_mv_depuis": { "magic": "from", "tech": "from" },
+    "holo_mv_demarrer": { "magic": "Wake the world", "tech": "Start" },
+    "holo_mv_eteindre": { "magic": "Put the world to sleep", "tech": "Shut down" },
+    "holo_mv_eteint": { "magic": "The world is asleep. Its story is kept: wake it and it carries on where it stopped.", "tech": "World off. History is kept; on restart, world time resumes." },
+    "holo_mv_equilibre": { "magic": "The balance of the world", "tech": "Balance score" },
+    "holo_mv_a_signer": { "magic": "Sages are waiting for your signature", "tech": "Requests awaiting signature" },
+    "holo_mv_meteo_clair": { "magic": "clear sky", "tech": "clear" },
+    "holo_mv_meteo_couvert": { "magic": "overcast", "tech": "overcast" },
+    "holo_mv_meteo_pluie": { "magic": "rain", "tech": "rain" },
+    "holo_mv_meteo_tempete": { "magic": "storm", "tech": "storm" },
+    "holo_mv_detail_role": { "magic": "Their role", "tech": "Role" },
+    "holo_mv_journal": { "magic": "Yamzy's chronicle", "tech": "World log" },
+    "holo_mv_tableau": { "magic": "The world board", "tech": "Dashboard" },
+    "holo_mv_vue_tableau": { "magic": "The board", "tech": "Board" },
+    "holo_mv_vue_journal": { "magic": "The chronicle", "tech": "Log" },
+    "salle_titre": { "magic": "The screening room", "tech": "Screening room" },
+    "salle_sous": { "magic": "The films the troupe shot and exported, kept on this device", "tech": "Videos exported from the Theatre (this browser\u2019s OS gallery)" },
+    "salle_actualiser": { "magic": "reread the archives", "tech": "refresh" },
+    "salle_ecran": { "magic": "The screen", "tech": "Player" },
+    "salle_ouverture": { "magic": "The curtain is rising\u2026", "tech": "Reading the gallery\u2026" },
+    "salle_indisponible": { "magic": "The archives will not open in this browser.", "tech": "OS gallery unavailable (IndexedDB)." },
+    "salle_vide_titre": { "magic": "The curtain awaits its first film.", "tech": "No exported video." },
+    "salle_vide_texte": { "magic": "Export a film from the Theatre (the \u201cdownload the video\u201d button), then come back and reread the archives.", "tech": "Export a video from the Theatre, then refresh." },
+    "salle_tourne_le": { "magic": "shot on", "tech": "exported on" },
+    "salle_sur_cet_appareil": { "magic": "it stays on this device, nothing is sent", "tech": "stored locally, never sent to the server" },
+    "salle_archives": { "magic": "The archives", "tech": "Videos" },
+    "salle_film": { "magic": "film {n}", "tech": "video {n}" },
+    "holo_mv_vue_bd": { "magic": "The comic", "tech": "Comic" },
+    "holo_mv_scenes": { "magic": "What they filmed", "tech": "Filmed scenes" },
+    "holo_mv_scenes_regle": { "magic": "They film whatever they want — creating is theirs. But nothing leaves the castle without you.", "tech": "The troupe creates freely; publishing needs your signature." },
+    "holo_mv_aucune_scene": { "magic": "The troupe has filmed nothing yet.", "tech": "No scenes filmed." },
+    "holo_mv_scene_repliques": { "magic": "lines", "tech": "lines" },
+    "holo_mv_scene_regarder": { "magic": "Watch it", "tech": "View" },
+    "holo_mv_scene_publier": { "magic": "Let it out", "tech": "Publish" },
+    "holo_mv_scene_publiee": { "magic": "out", "tech": "published" },
+    "holo_mv_scene_refusee": { "magic": "set aside", "tech": "refused" },
+    "holo_mv_bd_faits": { "magic": "things that happened", "tech": "events" },
+    "holo_mv_bd_cases": { "magic": "panels", "tech": "panels" },
+    "holo_mv_bd_garde": { "magic": "This one really happened", "tech": "Kept in the chronicle" },
+    "holo_mv_bd_avant": { "magic": "The page before", "tech": "Previous page" },
+    "holo_mv_bd_apres": { "magic": "The page after", "tech": "Next page" },
+    "holo_mv_retour": { "magic": "back to the castle", "tech": "back" },
+    "holo_mv_absent": { "magic": "The world is not open here. Enter the castle to wake it.", "tech": "No world running (outside the castle)." },
+    "holo_mv_tome": { "magic": "The chronicle of the world", "tech": "World log" },
+    "holo_mv_porteur": { "magic": "kept by Yamzy", "tech": "kept by Yamzy" },
+    "holo_mv_humeur_idle": { "magic": "at rest", "tech": "idle" },
+    "holo_mv_humeur_dance": { "magic": "dancing", "tech": "dance" },
+    "holo_mv_humeur_walk": { "magic": "walking", "tech": "walk" },
+    "holo_mv_humeur_wave": { "magic": "waving", "tech": "wave" },
+    "holo_mv_humeur_zombie": { "magic": "dragging along", "tech": "zombie" },
+    "holo_mv_humeur_sit": { "magic": "seated", "tech": "sit" },
+    "holo_mv_humeur_jump": { "magic": "jumping", "tech": "jump" },
+    "holo_mv_humeur_pray": { "magic": "head bowed", "tech": "pray" },
+    "holo_mv_humeur_glitch": { "magic": "glitching", "tech": "glitch" },
+    "holo_mv_humeur_drunk": { "magic": "staggering", "tech": "drunk" },
+    "holo_mv_humeur_bow": { "magic": "bowing", "tech": "bow" },
+    "holo_mv_humeur_scare": { "magic": "startled", "tech": "scare" },
+    "holo_mv_humeur_float": { "magic": "flying", "tech": "float" },
+    "holo_mv_humeur_spin": { "magic": "spinning", "tech": "spin" },
+    "holo_mv_humeur_collapse": { "magic": "collapsed", "tech": "collapse" },
+    "holo_mv_tableau_sous": { "magic": "what each one is doing, and their whole story", "tech": "agent actions, tasks and history" },
+    "holo_mv_habitants": { "magic": "The inhabitants", "tech": "The agents" },
+    "holo_mv_manquements": { "magic": "Rules broken", "tech": "Rule violations" },
+    "holo_mv_signer": { "magic": "Sign", "tech": "Sign" },
+    "holo_mv_refuser": { "magic": "Decline", "tech": "Decline" },
+    "holo_mv_rien_a_signer": { "magic": "Nothing awaits your signature.", "tech": "No pending requests." },
+    "holo_mv_sans_droit": { "magic": "A sage may ask; he has no right to act until you have signed.", "tech": "A request can only run once the creator has signed it." },
+    "holo_mv_eau": { "magic": "Water drunk since the start", "tech": "Water used (simulated)" },
+    "holo_mv_ne_le": { "magic": "born on", "tech": "since" },
+    "holo_mv_detail_demarche": { "magic": "How they move", "tech": "Behaviour" },
+    "holo_mv_demarche_poste": { "magic": "he stays at his post", "tech": "fixed post" },
+    "holo_mv_demarche_arpente": { "magic": "she walks the whole castle", "tech": "full sweep" },
+    "holo_mv_demarche_rassemble": { "magic": "he goes where people are", "tech": "joins groups" },
+    "holo_mv_demarche_va_voir": { "magic": "she goes to see the students", "tech": "goes to teaching rooms" },
+    "holo_mv_demarche_inspecte": { "magic": "he inspects the others' work", "tech": "visits other agents" },
+    "holo_mv_demarche_suit_les_traces": { "magic": "he follows the tracks", "tech": "follows another's path" },
+    "holo_mv_demarche_accueille": { "magic": "he keeps the entrance", "tech": "welcome post" },
+    "holo_mv_demarche_garde": { "magic": "he never leaves his place", "tech": "fixed place" },
+    "holo_mv_demarche_tourne_chef": { "magic": "he picks the place to film", "tech": "leads the crew" },
+    "holo_mv_demarche_tourne": { "magic": "he follows the crew", "tech": "follows the stage manager" },
+    "holo_mv_demarche_ronde": { "magic": "she walks her rounds", "tech": "rounds of places and agents" },
+    "holo_mv_demarche_libre": { "magic": "he comes and goes", "tech": "free" },
+    "holo_mv_garde": { "magic": "Kept in the story", "tech": "Persisted in the chronicle" },
+    "holo_mv_detail_caractere": { "magic": "Their character", "tech": "Tone" },
+    "holo_mv_detail_dit": { "magic": "What they say", "tech": "Signature phrase" },
+    "holo_mv_detail_mission": { "magic": "What they are doing", "tech": "Mission" },
+    "holo_mv_detail_espece": { "magic": "What they are", "tech": "Species" },
+    "holo_mv_detail_ou": { "magic": "Where they are", "tech": "Place" },
+    "holo_mv_activite_marche": { "magic": "walking", "tech": "moving" },
+    "holo_mv_activite_oeuvre": { "magic": "at work", "tech": "working" },
+    "holo_mv_activite_dort": { "magic": "asleep", "tech": "resting" },
+    "holo_mv_activite_abri": { "magic": "sheltering", "tech": "sheltering" },
+    "holo_mv_espece_sage": { "magic": "a sage", "tech": "agent" },
+    "holo_mv_espece_directrice": { "magic": "the headmistress", "tech": "direction" },
+    "holo_mv_espece_etudiant": { "magic": "a student", "tech": "student" },
+    "holo_mv_espece_chat": { "magic": "a cat", "tech": "cat" },
+    "holo_mv_espece_rat": { "magic": "a rat", "tech": "rat" },
+    "holo_mv_espece_plante": { "magic": "a plant", "tech": "plant" },
+    "holo_niveau_sous": { "magic": "Basement", "tech": "Basement" },
+    "holo_niveau_rez": { "magic": "Ground floor", "tech": "Ground floor" },
+    "holo_niveau_e1": { "magic": "Floor 1", "tech": "Floor 1" },
+    "holo_niveau_e2": { "magic": "Floor 2", "tech": "Floor 2" },
+    "holo_niveau_e3": { "magic": "Floor 3", "tech": "Floor 3" },
+    "holo_niveau_haut": { "magic": "Towers and keep", "tech": "Towers and keep" },
+    "holo_detail_niveau": { "magic": "Level", "tech": "Level" },
+    "holo_detail_taille": { "magic": "Size", "tech": "Size" },
+    "holo_detail_occupants": { "magic": "What is there", "tech": "Occupants" },
+    "holo_detail_piece": { "magic": "Room", "tech": "Room" },
+    "holo_detail_issues": { "magic": "Exits", "tech": "Exits" },
+    "holo_detail_longueur": { "magic": "To the outside", "tech": "Path length" },
+    "holo_detail_regles": { "magic": "Rules", "tech": "Rules" },
+    "holo_occ_rien": { "magic": "nothing is there", "tech": "no occupant" },
+    "holo_evac_vert": { "magic": "a clear way out", "tech": "compliant" },
+    "holo_evac_orange": { "magic": "a single way out", "tech": "to watch" },
+    "holo_evac_rouge": { "magic": "no way out on foot", "tech": "blocking" },
+    "holo_evac_issues": { "magic": "{n} exits", "tech": "{n} exits" },
+    "holo_evac_rassemblement": { "magic": "The gathering point", "tech": "Assembly point" },
+    "holo_evac_rassemblement_sous": { "magic": "the courtyard, by the porch", "tech": "the courtyard, by the porch" },
+    "holo_mem_mo": { "magic": "{n} MB", "tech": "{n} MB" },
+    "holo_mem_epinglee": { "magic": "kept", "tech": "pinned" },
+    "holo_ctrl_occupation_titre": { "magic": "The space in use", "tech": "Space in use" },
+    "holo_ctrl_utilise": { "magic": "in use", "tech": "in use" },
+    "holo_ctrl_libre": { "magic": "free", "tech": "free" },
+    "holo_ctrl_espaces": { "magic": "{occupes} busy · {vides} empty", "tech": "{occupes} occupied · {vides} empty" },
+    "holo_ctrl_regle": { "magic": "a 30 × 30 room per place", "tech": "estimate: 30 × 30 per occupant" },
+    "holo_ctrl_evac_titre": { "magic": "The exits", "tech": "Evacuation" },
+    "holo_ctrl_vert": { "magic": "green", "tech": "compliant" },
+    "holo_ctrl_orange": { "magic": "orange", "tech": "to watch" },
+    "holo_ctrl_rouge": { "magic": "red", "tech": "blocking" },
+    "holo_ctrl_pas_joue": { "magic": "check not run yet", "tech": "check not run yet" },
+    "holo_ctrl_date": { "magic": "measured on {date}", "tech": "measured on {date}" },
+    "holo_ctrl_memoire_titre": { "magic": "On disk", "tech": "On disk" },
+    "holo_ctrl_famille_3d": { "magic": "3d", "tech": "3d models" },
+    "holo_ctrl_famille_sons": { "magic": "sounds", "tech": "sounds" },
+    "holo_ctrl_famille_videos": { "magic": "videos", "tech": "videos" },
+    "holo_ctrl_famille_images": { "magic": "images", "tech": "images" },
+    "holo_ctrl_famille_documents": { "magic": "documents", "tech": "documents" },
+    "holo_ctrl_famille_autres": { "magic": "others", "tech": "others" },
+    "holo_ctrl_total": { "magic": "{n} MB · {f} files", "tech": "{n} MB · {f} files" },
+    "holo_ctrl_lourd": { "magic": "heaviest: {nom} ({mo} MB)", "tech": "heaviest: {nom} ({mo} MB)" },
+    "holo_ctrl_depassements": { "magic": "{n} files too heavy", "tech": "{n} over the limit" },
+    "holo_ctrl_direct": { "magic": "Right now", "tech": "Live" },
+    "holo_ctrl_budget": { "magic": "{used} of {budget} MB", "tech": "{used} / {budget} MB" },
+    "holo_ctrl_pression": { "magic": "pressure {p} %", "tech": "pressure {p} %" },
+    "holo_ctrl_tas": { "magic": "js heap {n} MB", "tech": "js heap {n} MB" },
+    "holo_ctrl_appareil": { "magic": "device {n} GB", "tech": "device memory {n} GB" },
+    "holo_ctrl_rendu": { "magic": "{g} geometries · {x} textures · {p} programs", "tech": "{g} geometries · {x} textures · {p} programs" },
+    "holo_ctrl_triangles": { "magic": "{n} triangles a frame", "tech": "{n} triangles per frame" },
+    "holo_ctrl_salles": { "magic": "{n} live rooms", "tech": "{n} rooms in memory" },
+    "holo_couche_monde": {
+      "magic": "The world",
+      "tech": "The world"
+    },
+    "holo_couche_monde_sous": {
+      "magic": "station · forest · lake",
+      "tech": "station · forest · lake"
+    },
+    "holo_sous_monde_gare": {
+      "magic": "The station",
+      "tech": "The station"
+    },
+    "holo_sous_monde_foret": {
+      "magic": "The forest",
+      "tech": "The forest"
+    },
+    "holo_sous_monde_lac": {
+      "magic": "The lake",
+      "tech": "The lake"
+    },
+    "holo_sous_monde_domaine": {
+      "magic": "The Domain",
+      "tech": "The Domain"
+    },
+    "holo_mode_monde": {
+      "magic": "The whole world",
+      "tech": "The whole world"
+    },
+    "holo_mode_chateau": {
+      "magic": "The castle",
+      "tech": "The building"
+    },
+    "holo_a_decouvrir": {
+      "magic": "To discover",
+      "tech": "Not visited"
+    },
+    "holo_decouvert": {
+      "magic": "Discovered",
+      "tech": "Visited"
+    },
+    "holo_detail_region": {
+      "magic": "Region",
+      "tech": "Region"
+    },
+    "holo_detail_acces": {
+      "magic": "Access",
+      "tech": "Access"
+    },
+    "holo_acces_plonger": {
+      "magic": "Under water: dive from the pontoon with the mermaid potion",
+      "tech": "Under water: reached by swimming (mermaid potion)"
+    },
+    "holo_detail_decouverte": {
+      "magic": "Discovery",
+      "tech": "Visit"
+    },
+    "holo_pas_de_ticket": {
+      "magic": "No ticket yet",
+      "tech": "No ticket"
+    },
+    "holo_cage_labo": {
+      "magic": "The lab cage",
+      "tech": "The lab cage"
+    },
+    "holo_cage_createur": {
+      "magic": "The cage in Yamzy's room",
+      "tech": "The office cage"
+    },
+    "holo_cage_chambre": {
+      "magic": "The cage in room {id}",
+      "tech": "Cage of room {id}"
+    },
+    "holo_coffre_createur": {
+      "magic": "The vault in Yamzy's room",
+      "tech": "The office vault"
+    },
+    "holo_coffre_chambre": {
+      "magic": "The vault in room {id}",
+      "tech": "Vault of room {id}"
+    },
+    "holo_ma_chambre": {
+      "magic": "Your room",
+      "tech": "Your room"
+    },
+    "holo_chercher": {
+      "magic": "Search a name or a place",
+      "tech": "Search a name or a place"
+    },
+    "labo_perso_nom": {
+      "magic": "Yamzy's lab",
+      "tech": "Yamzy's lab: Spell runs"
+    },
+    "holo_rats_ailleurs": {
+      "magic": "Around you",
+      "tech": "Around you"
+    },
+    "holo_explique_chats": {
+      "magic": "A castle cat",
+      "tech": "A cat in the building"
+    },
+    "holo_explique_rats": {
+      "magic": "Rats waiting for Bagheera",
+      "tech": "Errors waiting to be handled"
+    },
+    "holo_explique_livres": {
+      "magic": "The room's entry book",
+      "tech": "The room's welcome booklet"
+    },
+    "holo_explique_sorts": {
+      "magic": "Where spells are brewed",
+      "tech": "The scripts workshop"
+    },
+    "holo_explique_champignons": {
+      "magic": "The mushrooms of the Mages' Domain",
+      "tech": "The Domain's mushrooms"
+    },
+    "holo_action_aller": {
+      "magic": "Go see them",
+      "tech": "Go there"
+    },
+    "holo_action_chat": {
+      "magic": "Talk to them",
+      "tech": "Open the chat"
+    },
+    "holo_action_decrets": {
+      "magic": "The Book of Decrees",
+      "tech": "The tickets"
+    },
+    "holo_action_jouer": {
+      "magic": "Play here",
+      "tech": "Open"
+    },
+    "holo_action_atelier-sorts": {
+      "magic": "The spell workshop",
+      "tech": "The scripts workshop"
+    },
+    "holo_action_livre-sorts": {
+      "magic": "The book of spells",
+      "tech": "The spells book"
+    },
+    "holo_vide": {
+      "magic": "The castle is not loaded yet",
+      "tech": "The building is not loaded yet"
+    },
+    "holo_couche_ciel": { "magic": "The sky", "tech": "Project sky" },
+    "holo_couche_ciel_sous": { "magic": "lights · stars · runes", "tech": "tickets · ceremonies · APIs" },
+    "holo_sous_ciel_astres": { "magic": "Great lights", "tech": "Sun, moon, main" },
+    "holo_sous_ciel_etoiles": { "magic": "Stars", "tech": "Tickets" },
+    "holo_sous_ciel_runes": { "magic": "Runes", "tech": "Delivered" },
+    "holo_sous_ciel_ceremonies": { "magic": "Solar events", "tech": "Ceremonies" },
+    "holo_sous_ciel_api": { "magic": "Far stars", "tech": "APIs" },
+    "holo_couche_eaux": { "magic": "The waters", "tech": "Water network" },
+    "holo_couche_eaux_sous": { "magic": "valves · road · reservoirs", "tech": "valves · pipes · reservoirs" },
+    "holo_sous_eaux_vannes": { "magic": "Valves", "tech": "Valves" },
+    "holo_sous_eaux_conduites": { "magic": "The water's road", "tech": "Pipes" },
+    "holo_sous_eaux_reservoirs": { "magic": "Reservoirs", "tech": "Reservoirs" },
+    "holo_ou_ciel": { "magic": "In the castle sky", "tech": "In the sky" },
+    "holo_detail_anneau": { "magic": "Ring", "tech": "Orbit" },
+    "holo_anneau_0": { "magic": "the ring of stars", "tech": "the ticket orbit" },
+    "holo_anneau_1": { "magic": "the ring of runes", "tech": "the delivered orbit" },
+    "holo_anneau_2": { "magic": "the ring of time", "tech": "the sprint orbit" },
+    "holo_detail_tourne": { "magic": "It turns", "tech": "Rotation" },
+    "holo_anneau_fixe": { "magic": "fixed in the sky", "tech": "fixed" },
+    "holo_tour_en": { "magic": "one turn in {n} min", "tech": "one turn in {n} min" },
+    "holo_astre_soleil": { "magic": "The sun", "tech": "The sun" },
+    "holo_astre_lune": { "magic": "The moon", "tech": "The moon" },
+    "holo_jour_nuit": { "magic": "on your home's clock", "tech": "device local time" },
+    "holo_detail_heure": { "magic": "Time", "tech": "Local time" },
+    "holo_detail_hauteur": { "magic": "Height", "tech": "Elevation" },
+    "holo_hauteur_deg": { "magic": "{n}° above the horizon", "tech": "{n}°" },
+    "holo_detail_version": { "magic": "Version", "tech": "Version" },
+    "holo_detail_branche": { "magic": "Branch", "tech": "Branch" },
+    "holo_detail_pipeline": { "magic": "The cascade", "tech": "Pipeline" },
+    "holo_detail_genre": { "magic": "What it is", "tech": "Type" },
+    "holo_detail_etat": { "magic": "State", "tech": "State" },
+    "holo_detail_qui": { "magic": "Who carries it", "tech": "Assignee" },
+    "holo_detail_points": { "magic": "Light", "tech": "Points" },
+    "holo_detail_sprint": { "magic": "Sprint", "tech": "Sprint" },
+    "holo_detail_quand": { "magic": "When", "tech": "Date" },
+    "holo_detail_origine": { "magic": "From", "tech": "Source" },
+    "holo_ceremonie_derivee": { "magic": "read in the sprint's course (nothing stored)", "tech": "derived from the sprint dates (nothing stored)" },
+    "holo_ceremonie_en_base": { "magic": "written in the calendar", "tech": "stored (calendar)" },
+    "holo_detail_routes": { "magic": "Paths", "tech": "Routes" },
+    "holo_detail_ouverture": { "magic": "Opening", "tech": "Opening" },
+    "holo_detail_regle": { "magic": "What it sets", "tech": "Effect" },
+    "holo_regle_prise": { "magic": "the pump's flow: {debit} L/s (at most {max})", "tech": "pump flow {debit} L/s (max {max})" },
+    "holo_regle_aval": { "magic": "the pipes' pressure: {pression} bar", "tech": "pressure {pression} bar" },
+    "holo_regle_cristal": { "magic": "the water reaching the crystal: {debit} L/s, gauge {jauge} %", "tech": "inflow {debit} L/s, reservoir {jauge} %" },
+    "holo_vanne_prise": { "magic": "The intake valve", "tech": "Intake valve" },
+    "holo_vanne_aval": { "magic": "The downstream valve", "tech": "Downstream valve" },
+    "holo_vanne_cristal": { "magic": "The crystal valve", "tech": "Crystal valve" },
+    "holo_vanne_etat_ouverte": { "magic": "open", "tech": "open" },
+    "holo_vanne_etat_fermee": { "magic": "closed", "tech": "closed" },
+    "holo_vanne_etat_entrouverte": { "magic": "{n} % open", "tech": "{n} % open" },
+    "holo_tour_des_logs": { "magic": "The Tower of Logs", "tech": "Tower of Logs" },
+    "holo_etage_rez": { "magic": "the ground floor, the pump room", "tech": "ground floor" },
+    "holo_etage_e1": { "magic": "the gallery of dials", "tech": "1st floor" },
+    "holo_etage_e2": { "magic": "the chamber under the telescope", "tech": "2nd floor" },
+    "holo_lieu_tuyau_conduite": { "magic": "outside, from the intake at the cliff's foot to the tower wall", "tech": "outside: intake (cliff) to tower wall" },
+    "holo_lieu_tuyau_depart": { "magic": "the ground floor, from the tower wall to the pump", "tech": "ground floor: wall to pump" },
+    "holo_lieu_tuyau_aspiration": { "magic": "the ground floor, from the well to the pump", "tech": "ground floor: well to pump" },
+    "holo_lieu_tuyau_colonne": { "magic": "the glass column, from the ground floor to the chamber under the telescope", "tech": "glass column, ground to 2nd floor" },
+    "holo_lieu_lac": { "magic": "at the cliff's foot, under the castle", "tech": "water intake, cliff foot" },
+    "holo_lieu_cristal": { "magic": "the castle courtyard", "tech": "the courtyard" },
+    "holo_pompe": { "magic": "The pump", "tech": "The pump" },
+    "holo_debit_ls": { "magic": "{n} L/s", "tech": "{n} L/s" },
+    "holo_detail_debit": { "magic": "Flow", "tech": "Flow" },
+    "holo_detail_latence": { "magic": "A drop takes", "tech": "Latency" },
+    "holo_latence_ms": { "magic": "{n} ms", "tech": "{n} ms" },
+    "holo_detail_fuites": { "magic": "Lost drops", "tech": "Error rate" },
+    "holo_detail_alerte": { "magic": "Alert", "tech": "Alert" },
+    "holo_pompe_cavite": { "magic": "the lake is too low: the pump cavitates", "tech": "cavitation (lake level low)" },
+    "holo_tuyau_conduite": { "magic": "The lake pipe", "tech": "Supply pipe" },
+    "holo_tuyau_depart": { "magic": "The pipe's departure", "tech": "Pipe outlet" },
+    "holo_tuyau_aspiration": { "magic": "The well's suction", "tech": "Suction pipe" },
+    "holo_tuyau_colonne": { "magic": "The glass column", "tech": "Glass column" },
+    "holo_a_sec": { "magic": "dry", "tech": "no flow" },
+    "holo_detail_longueur": { "magic": "Length", "tech": "Length" },
+    "holo_detail_vanne": { "magic": "Its valve", "tech": "Valve" },
+    "holo_reservoir_lac": { "magic": "The lake", "tech": "The lake (intake)" },
+    "holo_reservoir_puits": { "magic": "The tower's well", "tech": "Well" },
+    "holo_reservoir_cristal": { "magic": "The great crystal's reservoir", "tech": "Great crystal reservoir" },
+    "holo_detail_niveau": { "magic": "Water above the intake", "tech": "Level" },
+    "holo_niveau_m": { "magic": "{n} m", "tech": "{n} m" },
+    "holo_detail_seuil": { "magic": "The pump cavitates under", "tech": "Cavitation threshold" },
+    "holo_detail_jauge": { "magic": "Gauge", "tech": "Gauge" },
+    "holo_detail_contenu": { "magic": "Content", "tech": "Volume" },
+    "holo_litres_sur": { "magic": "{n} L of {max}", "tech": "{n} L / {max}" },
+    "holo_detail_mesure": { "magic": "Measure", "tech": "Measure" },
+    "holo_sans_mesure": { "magic": "none: the tower's model does not follow the well", "tech": "not measured (not in the model)" },
+    "iti_depart": { "magic": "head {virage}", "tech": "go {virage}" },
+    "iti_depart_cap": { "magic": "head {cap}", "tech": "go {cap}" },
+    "iti_virage_gauche": { "magic": "left", "tech": "left" },
+    "iti_virage_droite": { "magic": "right", "tech": "right" },
+    "iti_virage_tout_droit": { "magic": "straight on", "tech": "straight ahead" },
+    "iti_virage_demi_tour": { "magic": "back", "tech": "back" },
+    "iti_cote_gauche": { "magic": "on the left", "tech": "on the left" },
+    "iti_cote_droite": { "magic": "on the right", "tech": "on the right" },
+    "iti_cap_nord": { "magic": "north", "tech": "north" },
+    "iti_cap_nord_est": { "magic": "north-east", "tech": "north-east" },
+    "iti_cap_est": { "magic": "east", "tech": "east" },
+    "iti_cap_sud_est": { "magic": "south-east", "tech": "south-east" },
+    "iti_cap_sud": { "magic": "south", "tech": "south" },
+    "iti_cap_sud_ouest": { "magic": "south-west", "tech": "south-west" },
+    "iti_cap_ouest": { "magic": "west", "tech": "west" },
+    "iti_cap_nord_ouest": { "magic": "north-west", "tech": "north-west" },
+    "iti_monte": { "magic": "go up", "tech": "go up" },
+    "iti_descends": { "magic": "go down", "tech": "go down" },
+    "iti_rang_1": { "magic": "first", "tech": "first" },
+    "iti_rang_2": { "magic": "second", "tech": "second" },
+    "iti_rang_3": { "magic": "third", "tech": "third" },
+    "iti_rang_4": { "magic": "fourth", "tech": "fourth" },
+    "iti_rang_5": { "magic": "fifth", "tech": "fifth" },
+    "iti_rang_6": { "magic": "sixth", "tech": "sixth" },
+    "iti_sors": { "magic": "go out, {virage}", "tech": "exit, {virage}" },
+    "iti_entre": { "magic": "go in, {virage}", "tech": "enter, {virage}" },
+    "iti_porte": { "magic": "go through the door, {virage}", "tech": "go through the door, {virage}" },
+    "iti_porte_n": { "magic": "take the {rang} door {cote}", "tech": "take the {rang} door {cote}" },
+    "iti_escalier": { "magic": "take the {cap} stairs and {sens}", "tech": "take the {cap} stairs and {sens}" },
+    "iti_haut": { "magic": "at the top, {virage}", "tech": "at the top, {virage}" },
+    "iti_bas": { "magic": "at the bottom, {virage}", "tech": "at the bottom, {virage}" },
+    "iti_pont": { "magic": "cross the bridge", "tech": "cross the walkway" },
+    "iti_secret": { "magic": "take the secret passage", "tech": "use the hidden passage" },
+    "iti_tourne": { "magic": "turn {virage}", "tech": "turn {virage}" },
+    "iti_ascenseur": { "magic": "take the lift and {sens}", "tech": "take the lift and {sens}" },
+    "iti_etoile": { "magic": "step through the star passage", "tech": "teleport" },
+    "iti_arrivee": { "magic": "here you are: {nom}", "tech": "you have arrived: {nom}" },
+    "iti_dans": { "magic": "in {n} steps, {etape}", "tech": "in {n} steps, {etape}" },
+    "iti_titre": { "magic": "the way", "tech": "route" },
+    "iti_reste": { "magic": "{n} steps to go", "tech": "{n} steps left" },
+    "iti_seule": { "magic": "walk for me", "tech": "auto-walk" },
+    "iti_seule_arret": { "magic": "i'll walk", "tech": "manual" },
+    "iti_teleporter": { "magic": "the star", "tech": "teleport" },
+    "iti_arreter": { "magic": "stop", "tech": "stop" },
+    "iti_impossible": { "magic": "no way on foot: the star takes you there", "tech": "no walking route: teleporting" },
+    "holo_guider": { "magic": "guide me", "tech": "route" },
+    "holo_itineraire": { "magic": "the way", "tech": "the steps" },
+    "holo_itineraire_long": { "magic": "{n} steps on foot", "tech": "{n} steps" },
+    "porte_eyebrow": {
+      "magic": "A castle door",
+      "tech": "A workshop"
+    },
+    "piece_eyebrow": {
+      "magic": "A castle game",
+      "tech": "A game"
+    },
+    "porte_commencer": {
+      "magic": "Start",
+      "tech": "Start"
+    },
+    "porte_rejouer": { "magic": "Replay", "tech": "Replay" },
+    "porte_historique": "History",
+    "tableau_tous_cours": "All courses ({n})",
+    "tableau_toutes_chambres": "All rooms ({n})",
+    "porte_fait": { "magic": "passed on {date} · {xp} XP", "tech": "DONE on {date} · {xp} XP" },
+    "porte_echoue": { "magic": "failed on {date}", "tech": "TEST_FAILED on {date}" },
+    "porte_tentatives": { "magic": "{n} attempts", "tech": "{n} tries" },
+    "porte_victoire": "victory",
+    "porte_defaite": "defeat",
+    "porte_en_cours": "in progress",
+    "porte_examen": {
+      "magic": "Take the trial",
+      "tech": "Take the exam"
+    },
+    "porte_ici": {
+      "magic": "Held here",
+      "tech": "Held here"
+    },
+    "porte_fermer": "Close",
+    "porte_vide": {
+      "magic": "Nothing opens here for now.",
+      "tech": "No workshop here for now."
+    },
+    "porte_seance": {
+      "magic": "Session {n}",
+      "tech": "Session {n}"
+    },
+    "porte_salle": {
+      "magic": "Classroom {id}",
+      "tech": "Course {id}"
+    },
+    "porte_cette_semaine": {
+      "magic": "This week",
+      "tech": "This week"
+    },
+    "porte_studio": {
+      "magic": "A creation studio",
+      "tech": "A studio"
+    },
+    "porte_jeu": {
+      "magic": "A place in the castle",
+      "tech": "A space"
+    },
+    "invite_fontaine": {
+      "magic": "Dive into the fountain's water: to the lake",
+      "tech": "Fountain: go to the lake"
+    },
+    "invite_entrer": {
+      "magic": "Enter",
+      "tech": "Enter"
+    },
+    "invite_chambre": {
+      "magic": "Work the mechanism",
+      "tech": "Work the mechanism"
+    },
+    "retour_porte": {
+      "magic": "Here you are, back at the door.",
+      "tech": "You are back at the door."
+    },
+    "battant_ouvrir": "Open",
+    "battant_fermer": "Close",
+    "statue_famille": { "magic": "Stone statue", "tech": "Stone statue" },
+    "statue_aide": { "magic": "Click to read their card", "tech": "Click to read their card" },
+    "statue_salle": { "magic": "Their room: {salle}", "tech": "Their office: {salle}" },
+    "statue_enseigne": { "magic": "lessons ({n}): {seances}", "tech": "lessons ({n}): {seances}" },
+    "statue_doyen": { "magic": "dean of the term {trimestre}", "tech": "lead of the term {trimestre}" },
+    "enigme_eyebrow": {
+      "magic": "A secret chamber of the Counter-Castle",
+      "tech": "A locked room of the basement"
+    },
+    "enigme_joueur": "Player {n}:",
+    "enigme_indice": {
+      "magic": "Hint ({n}/{total})",
+      "tech": "Hint ({n}/{total})"
+    },
+    "enigme_erreurs": {
+      "magic": "{n} wrong answer(s)",
+      "tech": "{n} error(s)"
+    },
+    "enigme_placeholder": {
+      "magic": "Your answer…",
+      "tech": "Your answer…"
+    },
+    "enigme_repondre": "Answer",
+    "enigme_faux": {
+      "magic": "The mechanism stays silent.",
+      "tech": "That is not the right answer."
+    },
+    "enigme_juste": {
+      "magic": "The mechanism stirs…",
+      "tech": "Right answer: the door opens."
+    },
+    "enigme_juste_suite": {
+      "magic": "Right. The chamber yields one more secret.",
+      "tech": "Right answer: one more secret."
+    },
+    "invite_enigme": {
+      "magic": "Read the lectern's riddle",
+      "tech": "Read the lectern's riddle"
+    },
+    "invite_grimoire": {
+      "magic": "Pick up the grimoire",
+      "tech": "Take the manual"
+    },
+    "invite_jeux_chambre": {
+      "magic": "The chamber's games",
+      "tech": "The room's workshops"
+    },
+    "grimoire_ramasse": {
+      "magic": "You picked up “{titre}”.",
+      "tech": "You took “{titre}”."
+    },
+    "chambre_ouverte": {
+      "magic": "{nom} opens.",
+      "tech": "{nom} is open."
+    },
+    "chambre_fermee": {
+      "magic": "This chamber stays sealed: a passage is missing.",
+      "tech": "This room stays locked: a prerequisite is missing."
+    },
+    "chambre_etudiant_connus": {
+      "magic": "Room {id}, with the Known: {noms} sleep here. On the mezzanine, the energy column leads to your terrace, up on the roof.",
+      "tech": "Room {id}, residence A (the Known): {noms}. Mezzanine column: the roof terrace."
+    },
+    "chambre_etudiant_inconnus": {
+      "magic": "Room {id}, with the Unknown: {noms}. Here, nobody signs their name; your terrace waits on the roof, up the energy column.",
+      "tech": "Room {id}, residence B (the Unknown): {noms}. Mezzanine column: the roof terrace."
+    },
+    "chambre_v5_nom": {
+      "magic": "Room {id}",
+      "tech": "Room {id}"
+    },
+    "chambre_v5_clan_connus": {
+      "magic": "The Known",
+      "tech": "Residence A"
+    },
+    "chambre_v5_clan_inconnus": {
+      "magic": "The Unknown",
+      "tech": "Residence B"
+    },
+    "chambre_v5_libre": {
+      "magic": "Room {id}: nobody sleeps here yet. On the mezzanine, the energy column leads to its terrace, up on the roof.",
+      "tech": "Room {id}: free. Mezzanine column: the roof terrace."
+    },
+    "poste_creer_sort": {
+      "magic": "Create a spell",
+      "tech": "Create a spell (workshop)"
+    },
+    "livre_legende": { "magic": "the academy's entrance, where the statues keep watch", "tech": "the academy's entrance, where the statues keep watch" },
+    "livre_murmure_qui": { "magic": "The Yametoile whispers:", "tech": "The Yametoile:" },
+    "livre_murmure_1": { "magic": "“Dear student, if you are reading these lines, your place is here.”", "tech": "“If you are reading these lines, your place is here.”" },
+    "livre_murmure_2": { "magic": "“Six mages await you at the end of the aisle, between the stone statues.”", "tech": "“Six trainers await you at the end of the aisle, between the statues.”" },
+    "livre_murmure_3": { "magic": "“Welcome to the Academy.”", "tech": "“Welcome to the Academy.”" },
+    "livre_cauldron_legende": { "magic": "the cauldron on its dais, the vials and the lab shelf", "tech": "the lab: the cauldron, the vials, the shelf" },
+    "livre_cauldron_murmure_1": { "magic": "“Here the bubbles count the hours: Tempo keeps the time of every spell.”", "tech": "“Here we measure time: Tempo keeps the schedule of every project.”" },
+    "livre_cauldron_murmure_2": { "magic": "“Come closer, the fire is gentle and the steam smells of cinnamon.”", "tech": "“Come closer, the session is ready.”" },
+    "livre_cauldron_murmure_3": { "magic": "“Welcome to the Cauldron.”", "tech": "“Welcome to the Cauldron.”" },
+    "livre_piece_murmure_1": { "magic": "“Here is {nom}.”", "tech": "“Here is {nom}.”" },
+    "livre_piece_murmure_2": { "magic": "“{prof} is dancing there, waiting for you.”", "tech": "“{prof} is waiting for you there.”" },
+    "livre_piece_murmure_3": { "magic": "“Come in, the page is open.”", "tech": "“Come in, the session is ready.”" },
+    "livre_piece_prof_repli": { "magic": "The mages", "tech": "The trainers" }
+  }
+}

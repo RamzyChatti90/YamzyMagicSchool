@@ -1,0 +1,1 @@
+import{b as e}from"./chunk-5PD6BE7B.js";var s="/assets/magic-school/excursions/jardin.glb",o="01-abeilles",t={place:{x:e.clairiere.x+9.5,z:e.clairiere.z+5.5},rayon:4};function c(r){return(r?.excursions?.[o]?.faites??0)>0}export{s as a,t as b,c};

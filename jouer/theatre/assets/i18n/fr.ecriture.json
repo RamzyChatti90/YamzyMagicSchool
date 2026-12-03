@@ -1,0 +1,281 @@
+{
+  "_lisez_moi": "L'atelier des runes (features/ecriture-runique, 6 nov. 2026) : le cahier, l'ardoise et le code. Chaque texte a son registre magique (mots d'enfant) et technique.",
+  "ecriture": {
+    "titre": {
+      "magic": "l'atelier des runes",
+      "tech": "l'écriture runique"
+    },
+    "sous_titre": {
+      "magic": "apprends à écrire les runes du code, trait après trait, comme à l'école",
+      "tech": "tracer les runes de la police du code, puis écrire du code en runes"
+    },
+    "lieu": {
+      "magic": "l'atelier d'écriture de l'aile B",
+      "tech": "atelier d'écriture, aile B, rez"
+    },
+    "bilan": {
+      "magic": "{r} / {n} runes gagnées · {e} ★",
+      "tech": "{r} / {n} runes réussies · {e} étoiles"
+    },
+    "police": {
+      "magic": "plume : {police}",
+      "tech": "police : {police}"
+    },
+    "hors_ligne": {
+      "magic": "le cahier se garde ici, le château ne répond pas",
+      "tech": "sauvegarde locale seulement (serveur injoignable)"
+    },
+    "onglet_cahier": {
+      "magic": "le cahier",
+      "tech": "le tracé guidé"
+    },
+    "onglet_ardoise": {
+      "magic": "l'ardoise",
+      "tech": "l'écriture libre"
+    },
+    "onglet_code": {
+      "magic": "le code",
+      "tech": "le code"
+    },
+    "chargement": {
+      "magic": "la plume lit les runes de la police…",
+      "tech": "extraction des traits de la police…"
+    },
+    "erreur": {
+      "magic": "le cahier ne s'ouvre pas : {erreur}",
+      "tech": "erreur : {erreur}"
+    },
+    "consigne": {
+      "magic": "repasse « {nom} » en suivant les numéros et les flèches (traits : {n})",
+      "tech": "repasser la rune « {nom} » dans l'ordre et le sens des traits ({n})"
+    },
+    "montre_moi": {
+      "magic": "montre-moi",
+      "tech": "voir l'ordre des traits"
+    },
+    "efface": {
+      "magic": "efface",
+      "tech": "effacer"
+    },
+    "noter": {
+      "magic": "j'ai fini",
+      "tech": "noter"
+    },
+    "suivante": {
+      "magic": "rune suivante",
+      "tech": "suivante"
+    },
+    "etoiles": {
+      "magic": "{n} étoiles sur 3",
+      "tech": "{n} / 3"
+    },
+    "note_0": {
+      "magic": "on recommence ensemble : regarde « montre-moi »",
+      "tech": "0 étoile : à refaire"
+    },
+    "note_1": {
+      "magic": "c'est un début ! encore un essai",
+      "tech": "1 étoile : à refaire"
+    },
+    "note_2": {
+      "magic": "bien ! la rune est gagnée",
+      "tech": "2 étoiles : réussie"
+    },
+    "note_3": {
+      "magic": "parfait, comme un vrai graveur !",
+      "tech": "3 étoiles : parfait"
+    },
+    "conseil_manque": {
+      "magic": "il manque le trait {n} : cherche son numéro et trace-le",
+      "tech": "le trait {n} n'est pas tracé"
+    },
+    "conseil_sens": {
+      "magic": "le trait {n} se trace {sens} : suis sa flèche",
+      "tech": "le trait {n} se trace {sens}"
+    },
+    "conseil_ordre": {
+      "magic": "trace les traits dans l'ordre des numéros, du 1 au {n}",
+      "tech": "l'ordre des traits n'est pas respecté (1 à {n})"
+    },
+    "conseil_en_trop": {
+      "magic": "il y a un trait en trop",
+      "tech": "1 trait en trop"
+    },
+    "conseil_en_trop_n": {
+      "magic": "il y a {n} traits en trop",
+      "tech": "{n} traits en trop"
+    },
+    "conseil_hors_trait": {
+      "magic": "reste sur la rune grise : ta plume sort du chemin",
+      "tech": "le tracé sort du modèle"
+    },
+    "sens_bas": {
+      "magic": "de haut en bas",
+      "tech": "de haut en bas"
+    },
+    "sens_haut": {
+      "magic": "de bas en haut",
+      "tech": "de bas en haut"
+    },
+    "sens_droite": {
+      "magic": "de gauche à droite",
+      "tech": "de gauche à droite"
+    },
+    "sens_gauche": {
+      "magic": "de droite à gauche",
+      "tech": "de droite à gauche"
+    },
+    "sens_bas_droite": {
+      "magic": "en descendant vers la droite",
+      "tech": "en diagonale, vers le bas et la droite"
+    },
+    "sens_bas_gauche": {
+      "magic": "en descendant vers la gauche",
+      "tech": "en diagonale, vers le bas et la gauche"
+    },
+    "sens_haut_droite": {
+      "magic": "en montant vers la droite",
+      "tech": "en diagonale, vers le haut et la droite"
+    },
+    "sens_haut_gauche": {
+      "magic": "en montant vers la gauche",
+      "tech": "en diagonale, vers le haut et la gauche"
+    },
+    "sens_point": {
+      "magic": "d'un petit toucher",
+      "tech": "d'un toucher"
+    },
+    "famille_lettre": {
+      "magic": "les lettres",
+      "tech": "les lettres (a → z)"
+    },
+    "famille_chiffre": {
+      "magic": "les chiffres",
+      "tech": "les chiffres (0 → 9)"
+    },
+    "famille_signe": {
+      "magic": "les signes",
+      "tech": "les signes"
+    },
+    "signe_point": {
+      "magic": "le point runique, entre deux mots",
+      "tech": "le point runique (séparateur, « _ »)"
+    },
+    "signe_deux_points": {
+      "magic": "les deux points, le point du code",
+      "tech": "les deux points (« . »)"
+    },
+    "signe_croix": {
+      "magic": "la croix runique, pour un signe inconnu",
+      "tech": "la croix runique (tout autre signe)"
+    },
+    "ardoise_choix": {
+      "magic": "un nom du vrai code de Yamzy",
+      "tech": "un identifiant du dépôt"
+    },
+    "ardoise_consigne": {
+      "magic": "écris « {mot} » en runes, une rune par case (cases : {n})",
+      "tech": "écrire « {mot} » en runes, une rune par case ({n})"
+    },
+    "ardoise_source": {
+      "magic": "pris dans {fichier}",
+      "tech": "source : {fichier}"
+    },
+    "ardoise_indice": {
+      "magic": "un indice",
+      "tech": "afficher les runes"
+    },
+    "ardoise_cacher": {
+      "magic": "cacher l'indice",
+      "tech": "masquer les runes"
+    },
+    "ardoise_corriger": {
+      "magic": "corriger cette case",
+      "tech": "corriger la reconnaissance"
+    },
+    "ardoise_illisible": {
+      "magic": "je ne lis pas",
+      "tech": "non reconnue"
+    },
+    "ardoise_correction": {
+      "magic": "case {n} : quelle rune voulais-tu écrire ?",
+      "tech": "case {n} : corriger la reconnaissance"
+    },
+    "ardoise_autre": {
+      "magic": "une autre…",
+      "tech": "autre rune"
+    },
+    "ardoise_juste": {
+      "magic": "c'est bien « {mot} » !",
+      "tech": "« {mot} » : correct"
+    },
+    "ardoise_presque": {
+      "magic": "presque : regarde les cases relues",
+      "tech": "différent du mot attendu"
+    },
+    "relecture": {
+      "magic": "ce que ta plume a écrit",
+      "tech": "lecture latine"
+    },
+    "code_ecrire": {
+      "magic": "écris une ligne de code en runes",
+      "tech": "écrire du code en runes"
+    },
+    "code_consigne": {
+      "magic": "essaie « {ligne} », une vraie ligne du moteur d'écriture :",
+      "tech": "exemple réel « {ligne} » :"
+    },
+    "code_vers_latin": {
+      "magic": "envoie au code",
+      "tech": "copier vers la saisie"
+    },
+    "code_taper": {
+      "magic": "ou tape en lettres, et vois les runes",
+      "tech": "saisie latine → runes"
+    },
+    "code_exemple": {
+      "magic": "const mana = 12",
+      "tech": "const mana = 12"
+    },
+    "aimant_aligne": {
+      "magic": "trait {n} aligné ! encore {r}",
+      "tech": "trait {n} aligné ; reste {r}"
+    },
+    "aimant_bout": {
+      "magic": "va jusqu'au bout du trait {n}, sans quitter les pointillés",
+      "tech": "trait {n} levé avant la fin : effacé"
+    },
+    "aimant_pastille": {
+      "magic": "pose la plume sur la pastille {n} et suis les pointillés",
+      "tech": "départ hors des pastilles : commencer au point {n}"
+    },
+    "famille_moteur": {
+      "magic": "les sorts du moteur",
+      "tech": "sorts du moteur"
+    },
+    "famille_pouvoir": {
+      "magic": "les pouvoirs",
+      "tech": "pouvoirs du grimoire"
+    },
+    "famille_formule": {
+      "magic": "les formules",
+      "tech": "formules de la baguette"
+    },
+    "famille_action": {
+      "magic": "les actions",
+      "tech": "sorts-actions"
+    },
+    "famille_metier": {
+      "magic": "les sorts des Sept",
+      "tech": "sorts des sept métiers"
+    },
+    "famille_chaudron": {
+      "magic": "les runes du Chaudron",
+      "tech": "opérations du Chaudron"
+    },
+    "famille_decret": {
+      "magic": "les décrets",
+      "tech": "décrets (create, read, update, delete)"
+    }
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "sorts": {
+    "bandeau": {
+      "magic": "Yamzy World",
+      "tech": "Yamzy World"
+    },
+    "titre_catalogue": {
+      "magic": "The Yamzy World grimoire",
+      "tech": "Spell catalogue"
+    },
+    "famille_moteur": {
+      "magic": "Traced spells",
+      "tech": "Engine"
+    },
+    "famille_pouvoir": {
+      "magic": "Powers",
+      "tech": "Forest powers"
+    },
+    "famille_formule": {
+      "magic": "Formulas",
+      "tech": "Wand formulas"
+    },
+    "toutes": {
+      "magic": "All spells",
+      "tech": "All"
+    },
+    "lancer": {
+      "magic": "Cast",
+      "tech": "Cast"
+    },
+    "script": {
+      "magic": "Script",
+      "tech": "Script"
+    },
+    "verdict_lance": {
+      "magic": "The spell flies!",
+      "tech": "Spell cast"
+    },
+    "verdict_recharge": {
+      "magic": "recharging: {s} s",
+      "tech": "recharging: {s} s"
+    },
+    "verdict_indisponible": {
+      "magic": "not available here",
+      "tech": "not available here"
+    },
+    "verdict_interdit": {
+      "magic": "this spell is closed to you for now",
+      "tech": "spell not allowed here for now"
+    },
+    "recharge": {
+      "magic": "recharges in {s} s",
+      "tech": "cooldown: {s} s"
+    },
+    "special": {
+      "magic": "the special",
+      "tech": "special spell"
+    },
+    "pouvoir_nom_lumos": {
+      "magic": "Luxa",
+      "tech": "Luxa"
+    },
+    "pouvoir_nom_revelio": {
+      "magic": "Detecta",
+      "tech": "Detecta"
+    },
+    "pouvoir_nom_inspecta": {
+      "magic": "Inspecta",
+      "tech": "Inspecta"
+    },
+    "pouvoir_nom_mutare": {
+      "magic": "Mutare",
+      "tech": "Mutare"
+    },
+    "pouvoir_nom_componere": {
+      "magic": "Componere",
+      "tech": "Componere"
+    },
+    "pouvoir_nom_debugga": {
+      "magic": "Debugga",
+      "tech": "Debugga"
+    },
+    "pouvoir_nom_resilienta": {
+      "magic": "Resilienta",
+      "tech": "Resilienta"
+    },
+    "pouvoir_nom_clonare": {
+      "magic": "Clonare",
+      "tech": "Clonare"
+    },
+    "pouvoir_nom_temporis": {
+      "magic": "Temporis",
+      "tech": "Temporis"
+    },
+    "pouvoir_nom_simulacra": {
+      "magic": "Simulacra",
+      "tech": "Simulacra"
+    },
+    "pouvoir_nom_architecta": {
+      "magic": "Architecta",
+      "tech": "Architecta"
+    },
+    "pouvoir_nom_observa": {
+      "magic": "Observa",
+      "tech": "Observa"
+    },
+    "pouvoir_nom_limitare_wip": {
+      "magic": "Limitare-WIP",
+      "tech": "Limitare-WIP"
+    },
+    "pouvoir_nom_echo": {
+      "magic": "Echo",
+      "tech": "Echo"
+    },
+    "pouvoir_nom_nomina": {
+      "magic": "Nomina",
+      "tech": "Nomina"
+    },
+    "pouvoir_nom_fractura": {
+      "magic": "Fractura",
+      "tech": "Fractura"
+    },
+    "pouvoir_nom_testimonium": {
+      "magic": "Testimonium",
+      "tech": "Testimonium"
+    },
+    "pouvoir_nom_cartographia": {
+      "magic": "Cartographia",
+      "tech": "Cartographia"
+    },
+    "pouvoir_nom_silentium": {
+      "magic": "Silentium",
+      "tech": "Silentium"
+    },
+    "pouvoir_nom_purgo": {
+      "magic": "Purgo",
+      "tech": "Purgo"
+    },
+    "pouvoir_nom_vigilia": {
+      "magic": "Vigilia",
+      "tech": "Vigilia"
+    },
+    "pouvoir_nom_revertio": {
+      "magic": "Revertio",
+      "tech": "Revertio"
+    },
+    "pouvoir_nom_epine": {
+      "magic": "Thorn",
+      "tech": "Thorn"
+    },
+    "pouvoir_nom_boules_de_feu": {
+      "magic": "Fireballs",
+      "tech": "Fireballs"
+    },
+    "pouvoir_nom_eclair": {
+      "magic": "Lightning",
+      "tech": "Lightning"
+    },
+    "pouvoir_nom_fundamenta": {
+      "magic": "Fundamenta",
+      "tech": "Fundamenta"
+    },
+    "formule_nom_ouvrir": {
+      "magic": "Open",
+      "tech": "Open"
+    },
+    "formule_txt_ouvrir": {
+      "magic": "The wand reads French: « ouvre » (open) followed by an object of the room. Aim at it, then write your formula.",
+      "tech": "Action verb the wand recognises: « ouvre » (open) + an object of the room."
+    },
+    "formule_nom_allumer": {
+      "magic": "Light",
+      "tech": "Light"
+    },
+    "formule_txt_allumer": {
+      "magic": "The wand reads French: « allume » (light) followed by an object of the room. Aim at it, then write your formula.",
+      "tech": "Action verb the wand recognises: « allume » (light) + an object of the room."
+    },
+    "formule_nom_inspecter": {
+      "magic": "Inspect",
+      "tech": "Inspect"
+    },
+    "formule_txt_inspecter": {
+      "magic": "The wand reads French: « inspecte » (inspect) followed by an object of the room. Aim at it, then write your formula.",
+      "tech": "Action verb the wand recognises: « inspecte » (inspect) + an object of the room."
+    },
+    "formule_nom_lire": {
+      "magic": "Read",
+      "tech": "Read"
+    },
+    "formule_txt_lire": {
+      "magic": "The wand reads French: « lis » (read) followed by an object of the room. Aim at it, then write your formula.",
+      "tech": "Action verb the wand recognises: « lis » (read) + an object of the room."
+    },
+    "formule_nom_fermer": {
+      "magic": "Close",
+      "tech": "Close"
+    },
+    "formule_txt_fermer": {
+      "magic": "The wand reads French: « ferme » (close) followed by an object of the room. Aim at it, then write your formula.",
+      "tech": "Action verb the wand recognises: « ferme » (close) + an object of the room."
+    },
+    "formule_nom_prendre": {
+      "magic": "Take",
+      "tech": "Take"
+    },
+    "formule_txt_prendre": {
+      "magic": "The wand reads French: « prends » (take) followed by an object of the room. Aim at it, then write your formula.",
+      "tech": "Action verb the wand recognises: « prends » (take) + an object of the room."
+    },
+    "formule_nom_regarder": {
+      "magic": "Look",
+      "tech": "Look"
+    },
+    "formule_txt_regarder": {
+      "magic": "The wand reads French: « regarde » (look at) followed by an object of the room. Aim at it, then write your formula.",
+      "tech": "Action verb the wand recognises: « regarde » (look at) + an object of the room."
+    },
+    "famille_action": { "magic": "Action spells", "tech": "Dev actions" },
+    "famille_perso": { "magic": "My spells", "tech": "My scripts" },
+    "famille_metier": { "magic": "Craft spells", "tech": "Sage tools" },
+    "epingler": { "magic": "☆ pin", "tech": "☆ favorite" },
+    "desepingler": { "magic": "★ pinned", "tech": "★ favorite" },
+    "supprimer": { "magic": "✗ erase", "tech": "✗ delete" },
+    "confirmer_supprimer": { "magic": "Erase the spell « {nom} » from your spellbook?", "tech": "Delete the script « {nom} »?" },
+    "tracer": { "magic": "Trace", "tech": "Trace a pattern" },
+    "tracer_aide": { "magic": "trace a pattern in a single stroke: its spell is cast", "tech": "draw a single-stroke pattern to run its action" },
+    "trace_inconnu": { "magic": "no spell looks like this stroke", "tech": "pattern not recognised" },
+    "trace_bulle": { "magic": "{icone} {nom} — {verdict}", "tech": "{icone} {nom} — {verdict}" },
+    "verdict_recharge_court": { "magic": "recharging", "tech": "recharging" },
+    "libelle_sort": { "magic": "spell {nom}", "tech": "action {nom}" },
+    "perso_txt": { "magic": "A spell of your own: its Python script runs where you are.", "tech": "Your bpy Yamzy script: it runs in the current environment." },
+    "action_nom_valider": { "magic": "Sigilla", "tech": "Validate" },
+    "action_nom_ajouter": { "magic": "Addita", "tech": "Add to favorites" },
+    "action_nom_supprimer": { "magic": "Delenda", "tech": "Delete" },
+    "action_nom_annuler": { "magic": "Retrova", "tech": "Undo" },
+    "action_nom_refaire": { "magic": "Itera", "tech": "Redo" },
+    "action_nom_enregistrer": { "magic": "Servata", "tech": "Save" },
+    "action_nom_dupliquer": { "magic": "Duplica", "tech": "Duplicate" },
+    "action_nom_atelier": { "magic": "Codexa", "tech": "Python workshop" },
+    "action_nom_executer": { "magic": "Impulsa", "tech": "Run the script" },
+    "action_nom_accueil": { "magic": "Domus", "tech": "Home" },
+    "action_nom_grimoire": { "magic": "Grimoria", "tech": "Catalogue" },
+    "action_nom_creer": { "magic": "Creatio", "tech": "Create a spell" },
+    "action_nom_aide": { "magic": "Auxilia", "tech": "Help" },
+    "action_nom_photo": { "magic": "Imago", "tech": "Scene photo" },
+    "action_nom_sirene": { "magic": "Sirena", "tech": "Mermaid potion (10-min swim)" },
+    "action_nom_video": {"magic":"Kinema","tech":"Scene video"},
+    "action_txt_valider": { "magic": "The check mark seals the step: in the castle it verifies the session mission; in the studio it confirms the pending deletion or transform.", "tech": "Validate: verifies the session mission (castle); confirms the pending deletion or G, S, R transform (studio)." },
+    "action_txt_ajouter": { "magic": "The + pins the last spell cast to your wheel.", "tech": "Adds the last spell cast to the wheel favorites." },
+    "action_txt_supprimer": { "magic": "The cross erases the selection: the chosen room object, like bpy.data.objects.remove, or the studio one (X).", "tech": "Deletes the selection: room objects (script journal) or studio elements (X)." },
+    "action_txt_annuler": { "magic": "The arrow that turns back undoes the last operation.", "tech": "Undoes the last operation (room or studio history)." },
+    "action_txt_refaire": { "magic": "The arrow that turns forward redoes what was just undone.", "tech": "Redoes the last undone operation." },
+    "action_txt_enregistrer": { "magic": "The floppy engraves: the spell in the forge, or the studio page as HTML.", "tech": "Saves the forge spell, or exports the studio page as HTML." },
+    "action_txt_dupliquer": { "magic": "The two squares copy the selection (Shift D in the studio).", "tech": "Duplicates the selection (room or studio)." },
+    "action_txt_atelier": { "magic": "The chevrons open the Python workshop of where you are.", "tech": "Opens the Python workshop (bpy Yamzy) of the current environment." },
+    "action_txt_executer": { "magic": "The triangle runs the script of the open workshop.", "tech": "Runs the script of the open workshop (Alt P)." },
+    "action_txt_accueil": { "magic": "The house brings you back to the Magic Academy.", "tech": "Back home (Magic Academy)." },
+    "action_txt_grimoire": { "magic": "The book opens this spellbook.", "tech": "Opens the spell catalogue." },
+    "action_txt_creer": { "magic": "The star opens the forge: a script, a pattern, a name, and the spell is yours.", "tech": "Opens the forge: Python script + pattern + name = a new spell." },
+    "action_txt_aide": { "magic": "The question mark asks the room for help, penalty included.", "tech": "Asks the classroom for help (penalty included)." },
+    "action_txt_photo": { "magic": "The camera freezes the scene like a phone: a flash, a click, and the picture is kept in your gallery, ready to download.", "tech": "Captures the 3D view as a PNG: shutter, phone-style preview, OS gallery and download." },
+    "action_txt_sirene": { "magic": "Drink the potion: a mermaid tail replaces your legs for 10 minutes, and you swim in the lake down to the world beneath the water. Space to rise, Ctrl to dive.", "tech": "Turns the avatar into a mermaid for 10 min: tail bound to the skeleton, swimming in the lake (buoyancy, Space / Ctrl, forward follows the view), back to the shore at the end." },
+    "action_txt_video": {"magic":"The camera starts rolling: cast once to film the scene and its sounds, cast again to stop — the video is kept in your gallery, ready to download.","tech":"Records the 3D view and sound as WebM (MediaRecorder): cast to start, cast again to stop; OS gallery and download."},
+    "metier_nom_praevisio": { "magic": "Praevisio", "tech": "Predict the sprint order" },
+    "metier_nom_proxima": { "magic": "Proxima", "tech": "The next ticket" },
+    "metier_nom_solva": { "magic": "Solva", "tech": "Blocked tickets first" },
+    "metier_nom_libra": { "magic": "Libra", "tech": "Remaining budget" },
+    "metier_nom_initium": { "magic": "Initium", "tech": "Start the sprint" },
+    "metier_nom_migratio": { "magic": "Migratio", "tech": "Write a changelog" },
+    "metier_nom_structura": { "magic": "Structura", "tech": "Lint the schema" },
+    "metier_nom_vincula": { "magic": "Vincula", "tech": "Constraints and cascades" },
+    "metier_nom_semina": { "magic": "Semina", "tech": "Seed data" },
+    "metier_nom_archiva": { "magic": "Archiva", "tech": "Schema history" },
+    "metier_nom_clausura": { "magic": "Clausura", "tech": "OWASP audit" },
+    "metier_nom_occulta": { "magic": "Occulta", "tech": "Secret hunt" },
+    "metier_nom_privata": { "magic": "Privata", "tech": "Personal data" },
+    "metier_nom_custodia": { "magic": "Custodia", "tech": "Harden an endpoint" },
+    "metier_nom_licentia": { "magic": "Licentia", "tech": "Dependency licenses" },
+    "metier_nom_celeritas": { "magic": "Celeritas", "tech": "Lighthouse audit" },
+    "metier_nom_mensura": { "magic": "Mensura", "tech": "Measure before / after" },
+    "metier_nom_unitas": { "magic": "Unitas", "tech": "Hunt the N+1" },
+    "metier_nom_indexa": { "magic": "Indexa", "tech": "Place the indexes" },
+    "metier_nom_pagina": { "magic": "Pagina", "tech": "Paginate a list" },
+    "metier_nom_speculum": { "magic": "Speculum", "tech": "Code reflection" },
+    "metier_nom_olfacta": { "magic": "Olfacta", "tech": "Smell report" },
+    "metier_nom_alterna": { "magic": "Alterna", "tech": "Three alternatives" },
+    "metier_nom_provoca": { "magic": "Provoca", "tech": "Full review" },
+    "metier_nom_reflexa": { "magic": "Reflexa", "tech": "Forge's diff" },
+    "metier_nom_tempestas": { "magic": "Tempestas", "tech": "Stress test" },
+    "metier_nom_gradus": { "magic": "Gradus", "tech": "Ramp-up" },
+    "metier_nom_limes": { "magic": "Limes", "tech": "The p95 budget" },
+    "metier_nom_basis": { "magic": "Basis", "tech": "The baseline" },
+    "metier_nom_explora": { "magic": "Explora", "tech": "Find the endpoints" },
+    "metier_nom_annales": { "magic": "Annales", "tech": "Sprint lessons" },
+    "metier_nom_memoria": { "magic": "Memoria", "tech": "Failure memory" },
+    "metier_nom_historia": { "magic": "Historia", "tech": "Project history" },
+    "metier_nom_nuntia": { "magic": "Nuntia", "tech": "Release notes" },
+    "metier_nom_rationes": { "magic": "Rationes", "tech": "Sprint report" },
+    "metier_txt_praevisio": { "magic": "The oracle's curve sees the sprint coming: it ranks the tickets, first to last, and says why each one comes before the next.", "tech": "Ranks the active sprint's tickets (GET /api/yamzy/oracle/prioritize), with a reason for each." },
+    "metier_txt_proxima": { "magic": "The arrow points to the ticket to start now, and only that one.", "tech": "The first ticket in the oracle's order: the one to start now." },
+    "metier_txt_solva": { "magic": "The padlock opens on the sprint's stuck tickets: those whose build or tests failed.", "tech": "Lists the active sprint's tickets in BUILD_FAILED or TEST_FAILED." },
+    "metier_txt_libra": { "magic": "The scales weigh what the missions cost: the estimate on one pan, the measure on the other.", "tech": "Estimated and measured cost of the missions (GET /api/consommation)." },
+    "metier_txt_initium": { "magic": "The starting flag: once you agree, the whole sprint gets moving, ticket after ticket.", "tech": "Starts the active sprint after confirmation (POST /api/sprints/…/start, asynchronous)." },
+    "metier_txt_migratio": { "magic": "The database cylinder gets a fresh page: a timestamped changelog, never the old one rewritten. Nothing is written without your consent.", "tech": "Forge Data writes a NEW timestamped Liquibase changelog and adds it to master.xml, after confirmation." },
+    "metier_txt_structura": { "magic": "The schema tree is reviewed branch by branch: keys, indexes, suspicious columns.", "tech": "Forge Data lints the schema like SCHEMA_LINT (keys, missing indexes, nullable columns), writing nothing." },
+    "metier_txt_vincula": { "magic": "The linked rings bind the entities properly: what is required, what is unique, and what follows on delete.", "tech": "On the open entity: @NotNull, @UniqueConstraint, ON DELETE CASCADE or SET NULL, proposed without writing." },
+    "metier_txt_semina": { "magic": "The seed sprouts: the project's starting data, planted by Liquibase and a CSV file.", "tech": "Proposes a Liquibase <loadData> and its CSV file (never a CommandLineRunner), writing nothing." },
+    "metier_txt_archiva": { "magic": "The folder reopens the commits that changed the schema: changelogs and migrations.", "tech": "The repository's commits filtered on changelogs and migrations (GET /api/git/…/commits)." },
+    "metier_txt_clausura": { "magic": "The shield goes up: injections, innerHTML, hard-coded secrets and wide-open CORS are flushed out.", "tech": "OWASP check of the project folder: SQL injection, innerHTML, hard-coded secrets, CORS open to all." },
+    "metier_txt_occulta": { "magic": "The closed eye looks for what should have stayed hidden: keys, passwords, tokens.", "tech": "Full compliance check of the project, secrets included (POST /api/yamzy/compliance/full)." },
+    "metier_txt_privata": { "magic": "The bust watches over people: names, email addresses and numbers lying around in the code.", "tech": "Looks for personal data (PII) in the project (POST /api/yamzy/compliance/pii)." },
+    "metier_txt_custodia": { "magic": "The battlemented tower guards the open controller: rights, validation, CSRF. It only writes with your consent.", "tech": "Forge Security adds @PreAuthorize, @Valid and CSRF protection to the open controller, after confirmation." },
+    "metier_txt_licentia": { "magic": "The seal reads each dependency's license and flags those that bind the project.", "tech": "Checks the licenses of the project's dependencies (POST /api/yamzy/compliance/licenses)." },
+    "metier_txt_celeritas": { "magic": "The lighthouse sweeps the project's page: speed, accessibility, best practices.", "tech": "Lighthouse audit of the project's page (POST /api/yamzy/visual/lighthouse)." },
+    "metier_txt_mensura": { "magic": "The dimension line lands on the application: a short burst, and there are its p50 and p95.", "tech": "Short load test (50 requests, 5 in parallel): p50 and p95, kept for comparison." },
+    "metier_txt_unitas": { "magic": "The 1 of N+1 tracks down bursts of queries: a single one should do.", "tech": "Forge Perf finds the N+1 in the open repository or service: FetchType.LAZY and @EntityGraph proposed." },
+    "metier_txt_indexa": { "magic": "The arrow goes down to the line: the index lands where queries filter and join.", "tech": "Forge Perf proposes an @Index on the filtered and joined columns of the open entity." },
+    "metier_txt_pagina": { "magic": "The pages turn: no endless list leaves the controller any more.", "tech": "Forge Perf paginates the open controller's lists (Pageable), never an unbounded list." },
+    "metier_txt_speculum": { "magic": "The hand mirror shows the code as it is: three flaws, three ways out, and a verdict.", "tech": "Mirror reviews the open file: 3 code smells, 3 alternatives, CHALLENGE: YES or NO." },
+    "metier_txt_olfacta": { "magic": "The swirl rises: every smell of the code is named, from the strongest to the faintest.", "tech": "Mirror lists the open file's code smells only, ranked." },
+    "metier_txt_alterna": { "magic": "The fork opens three paths for the same code, the best one first.", "tech": "Mirror proposes three concrete rewrites of the open file, the best first." },
+    "metier_txt_provoca": { "magic": "The challenge is thrown: the whole diff is sifted, file by file.", "tech": "Full review of the real diff, split per file (POST /api/revue/complete)." },
+    "metier_txt_reflexa": { "magic": "There and back: what the last commit changed, shown face to face.", "tech": "The repository's last commit: its message, author and date (GET /api/git/…/commits)." },
+    "metier_txt_tempestas": { "magic": "The storm hits the application: two hundred requests, twenty at a time, and we count what holds.", "tech": "200 requests, 20 in parallel: p50, p95, p99, max, errors, req/s (POST /api/yamzy/load-test)." },
+    "metier_txt_gradus": { "magic": "The bars climb: 5, then 15, then 30 at a time, and the p95 curve takes shape.", "tech": "The same stress test at 5, 15 then 30 in parallel: the p95 curve." },
+    "metier_txt_limes": { "magic": "Does the peak break through the ceiling? The last p95 against the project's budget.", "tech": "Compares the last p95 with the project's budget (300 ms by default): regression or not." },
+    "metier_txt_basis": { "magic": "The baseline is drawn: the last stress test becomes the reference, and the next ones are measured against it.", "tech": "Keeps the last stress test as the project's baseline; the next ones are compared with it." },
+    "metier_txt_explora": { "magic": "The magnifying glass reads the code to find the application's doors, never guessing them.", "tech": "Tester Load reads the project's GET endpoints in the code (never guessed) and says which to stress." },
+    "metier_txt_annales": { "magic": "The quill writes down what the sprint taught, three to six lessons, once you agree.", "tech": "Records 3 to 6 sprint lessons in docs/lessons-learned.md, after confirmation." },
+    "metier_txt_memoria": { "magic": "The tied ribbon recalls the failures already met, and how often they were beaten.", "tech": "Known failure patterns and their statistics (GET /api/failure-patterns, then /stats)." },
+    "metier_txt_historia": { "magic": "The clock unrolls the project's history, commit after commit.", "tech": "The repository's commit log (GET /api/git/…/commits)." },
+    "metier_txt_nuntia": { "magic": "The horn announces what the sprint delivers: the notes go on top of the CHANGELOG, once you agree.", "tech": "Writes the last sprint's release notes at the top of CHANGELOG.md, after confirmation." },
+    "metier_txt_rationes": { "magic": "The report's three lines: what is done, what is stuck, what remains.", "tech": "Generates the active sprint's audit report (POST /api/sprints/audit-report/generate/…)." },
+    "photo_titre": { "magic": "Imago", "tech": "Scene photo" },
+    "photo_rangee": { "magic": "kept in your gallery", "tech": "saved to the OS gallery" },
+    "photo_non_rangee": { "magic": "the gallery is asleep: download it", "tech": "gallery unavailable: download the PNG" },
+    "photo_telecharger": { "magic": "Download", "tech": "Download PNG" },
+    "photo_agrandir": { "magic": "See it big", "tech": "Enlarge" },
+    "photo_fermer": { "magic": "Put the photo away", "tech": "Close" },
+    "photo_echec": { "magic": "Imago saw nothing: no scene to photograph here.", "tech": "No readable 3D view: capture impossible." },
+    "video_titre": {"magic":"Kinema","tech":"Scene video"},
+    "video_rec": {"magic":"The camera is rolling","tech":"Recording"},
+    "video_developpe": {"magic":"Developing the film…","tech":"Finalizing the file…"},
+    "video_rangee": {"magic":"kept in your gallery","tech":"saved in the OS gallery"},
+    "video_non_rangee": {"magic":"the gallery sleeps: download it","tech":"gallery unavailable: download the WebM"},
+    "video_telecharger": {"magic":"Download","tech":"Download WebM"},
+    "video_fermer": {"magic":"Put the video away","tech":"Close"},
+    "video_echec": {"magic":"Kinema filmed nothing: no scene here, or this browser cannot record.","tech":"Recording impossible: no 3D view, or MediaRecorder unavailable."},
+    "corps_famille_spell": { "magic": "Spell", "tech": "Spell" },
+    "corps_famille_pouvoir": { "magic": "Power", "tech": "Power" },
+    "corps_famille_potion": { "magic": "Potion", "tech": "Potion" },
+    "corps_baguette": { "magic": "Wand", "tech": "Spell mode" },
+    "corps_main": { "magic": "Hand", "tech": "Free hands" },
+    "corps_auraciel": { "magic": "Auraciel", "tech": "Flight" },
+    "corps_sirene": { "magic": "Mermaid potion", "tech": "Swim mode" },
+    "corps_bagheera": { "magic": "Bagheera", "tech": "Cat mode" },
+    "corps_corbeau": { "magic": "The Crow", "tech": "Crow flight mode" },
+    "corps_touches_baguette": { "magic": "Click: spell at the crosshair · Hold right: the wheel", "tech": "Click: shoot · Hold right: wheel" },
+    "corps_touches_main": { "magic": "Click: take, open, touch", "tech": "Click: interact" },
+    "corps_touches_auraciel": { "magic": "Space ↑ · Ctrl ↓ · the mouse steers", "tech": "Space ↑ · Ctrl ↓ · the mouse steers" },
+    "corps_touches_sirene": { "magic": "10 minutes · dive into the lake", "tech": "10 minutes · swim in the lake" },
+    "corps_touches_bagheera": { "magic": "W forward · Shift run · Space jump", "tech": "W forward · Shift run · Space jump" },
+    "corps_touches_corbeau": { "magic": "Ctrl: land · Space: take off · the mouse steers", "tech": "Ctrl: land · Space: take off · the mouse steers" },
+    "corps_refus_potion": { "magic": "The potion can't be drunk here.", "tech": "Potion unavailable here." },
+    "corps_refus_monture": { "magic": "No auraciel here.", "tech": "Flight unavailable here." },
+    "corps_refus_charge": { "magic": "{nom} doesn't answer.", "tech": "{nom}: could not load." },
+    "sirene_titre": { "magic": "Mermaid", "tech": "Swim mode" },
+    "sirene_bue": { "magic": "You are a mermaid! Dive into the lake.", "tech": "Potion drunk: swim mode on for 10 min." },
+    "sirene_alerte": { "magic": "The potion is fading: swim back to the shore!", "tech": "Less than 30 s: head back to the shore." },
+    "sirene_fin": { "magic": "Your legs are back.", "tech": "Potion over: avatar back to normal." },
+    "sirene_indispo": { "magic": "The potion is drunk in the game, near the lake.", "tech": "Only available in a game." },
+    "sirene_dans_eau": { "magic": "swimming", "tech": "swimming" },
+    "sirene_sous_eau": { "magic": "underwater", "tech": "diving" },
+    "sirene_touches": { "magic": "Space ↑ · Ctrl ↓", "tech": "Space ↑ · Ctrl ↓" },
+    "forge_titre": { "magic": "Spell forge", "tech": "New spell" },
+    "forge_explication": { "magic": "A spell = the workshop script + a single-stroke pattern + a name. The pattern must look like no other.", "tech": "Personal spell = current script + pattern (one stroke) + name; the pattern must stay distinct from all others." },
+    "forge_nom": { "magic": "Spell name", "tech": "Name" },
+    "forge_nom_aide": { "magic": "e.g. Glow of the archives", "tech": "e.g. hide the walls" },
+    "forge_dessine": { "magic": "draw the pattern here, in a single stroke", "tech": "draw the pattern here (one stroke)" },
+    "forge_effacer": { "magic": "Clear", "tech": "Clear" },
+    "forge_graver": { "magic": "Engrave the spell", "tech": "Save" },
+    "forge_fermer": { "magic": "Close the forge", "tech": "Close" },
+    "forge_libre": { "magic": "Free pattern: the closest is « {nom} » (gap {d}).", "tech": "Pattern accepted: the closest is « {nom} » (distance {d})." },
+    "forge_libre_seul": { "magic": "Free pattern.", "tech": "Pattern accepted." },
+    "forge_vide": { "magic": "Draw the pattern, in a single stroke.", "tech": "No pattern: draw a stroke." },
+    "forge_un_trait": { "magic": "A pattern is traced in one stroke, without lifting the wand.", "tech": "A pattern = one stroke." },
+    "forge_simple": { "magic": "Pattern too simple: it would be mistaken for a camera drag (gap {d}, at least {seuil} needed).", "tech": "Pattern too simple, mistaken for a camera drag (distance {d}, minimum {seuil})." },
+    "forge_conflit": { "magic": "Too close to « {nom} »: gap {d}, at least {seuil} needed.", "tech": "Conflict with « {nom} »: distance {d}, minimum {seuil}." },
+    "forge_moteur": { "magic": "The engine already reads it as « {nom} » (likeness {score}, it takes it from {seuil}): trace it differently.", "tech": "Recognised by the engine as « {nom} »: correlation {score}, threshold {seuil}." },
+    "forge_nom_court": { "magic": "The name needs at least {min} letters.", "tech": "Name too short (minimum {min} characters)." },
+    "forge_nom_long": { "magic": "The name must fit in {max} letters.", "tech": "Name too long (maximum {max} characters)." },
+    "forge_nom_pris": { "magic": "It would be mistaken for « {nom} »: pick another name.", "tech": "Name taken or too close to « {nom} »." },
+    "forge_plein": { "magic": "Your spellbook is full ({max} spells): erase a spell first.", "tech": "Limit reached ({max} scripts)." },
+    "forge_code_vide": { "magic": "Write the spell script in the workshop first.", "tech": "Empty script." },
+    "forge_code_long": { "magic": "The script is too long (at most {max} characters).", "tech": "Script too long (maximum {max} characters)." },
+    "forge_grave": { "magic": "Spell « {nom} » engraved: trace its pattern, say its name or pin it to the wheel.", "tech": "Script « {nom} » saved: pattern, voice and wheel." }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "roue": {
+    "accueil": { "magic": "Accueil", "tech": "Accueil" },
+    "creer_sort": { "magic": "Créer un sort", "tech": "Nouveau script" },
+    "pouvoirs": { "magic": "Pouvoirs ▸", "tech": "Pouvoirs ▸" },
+    "formules": { "magic": "Formules ▸", "tech": "Commandes ▸" },
+    "metiers": { "magic": "Métiers ▸", "tech": "Métiers ▸" },
+    "lancer": { "magic": "lancer", "tech": "exécuter" },
+    "ouvrir": { "magic": "ouvrir", "tech": "ouvrir" },
+    "retour": { "magic": "◂ retour", "tech": "◂ retour" },
+    "precedent": { "magic": "arrêt précédent", "tech": "arrêt précédent" },
+    "suivant": { "magic": "arrêt suivant", "tech": "arrêt suivant" },
+    "region": { "magic": "roue des sorts", "tech": "menu radial" },
+    "legende": { "magic": "sort choisi", "tech": "action choisie" },
+    "pret": { "magic": "prêt", "tech": "prêt" },
+    "lance": { "magic": "{nom} : lancé", "tech": "{nom} : exécuté" },
+    "ecoute": { "magic": "j'écoute…", "tech": "micro ouvert…" },
+    "non_reconnu": { "magic": "je n'ai pas reconnu : {texte}", "tech": "je n'ai pas reconnu : {texte}" },
+    "micro_refuse": { "magic": "micro refusé : choisis le sort dans la roue", "tech": "micro refusé : choisis l'action dans le menu" },
+    "micro_absent": { "magic": "la voix n'est pas disponible ici : choisis le sort dans la roue", "tech": "la voix n'est pas disponible ici : choisis l'action dans le menu" },
+    "micro_erreur": { "magic": "la voix ne répond pas : choisis le sort dans la roue", "tech": "la reconnaissance vocale ne répond pas : choisis l'action dans le menu" },
+    "recharge": { "magic": "en recharge : {s} s", "tech": "en recharge : {s} s" },
+    "indisponible": { "magic": "pas disponible ici", "tech": "pas disponible ici" },
+    "interdit": { "magic": "ce sort t'est fermé pour l'instant", "tech": "sort non autorisé ici pour le moment" },
+    "mode_clic": { "magic": "clique un arrêt, ou ← → puis entrée", "tech": "clique un arrêt, ou ← → puis entrée" },
+    "aide_geste": { "magic": "garde le clic droit enfoncé pour ouvrir la roue", "tech": "garde le clic droit enfoncé pour ouvrir le menu radial" },
+    "epingler": { "magic": "épingler à la roue", "tech": "ajouter aux favoris" },
+    "desepingler": { "magic": "retirer de la roue", "tech": "retirer des favoris" }
+  }
+}

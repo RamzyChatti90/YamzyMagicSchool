@@ -1,0 +1,320 @@
+{
+  "sanstemps": {
+    "intro": {
+      "magic": "Here there is no date and no hour: only states, what comes next, and what each thing knows about itself.",
+      "tech": "Here there is no date and no hour: only states, what comes next, and what each thing knows about itself."
+    },
+    "choses": {
+      "magic": "things",
+      "tech": "things"
+    },
+    "rien": {
+      "magic": "Nothing to show: this world is empty.",
+      "tech": "Nothing to show: this world is empty."
+    },
+    "plus": {
+      "magic": "six more",
+      "tech": "six more"
+    },
+    "titre_devenir": {
+      "magic": "what comes next",
+      "tech": "what comes next"
+    },
+    "titre_consequences": {
+      "magic": "if it arrives",
+      "tech": "if it arrives"
+    },
+    "titre_sait": {
+      "magic": "it knows",
+      "tech": "it knows"
+    },
+    "titre_deduit": {
+      "magic": "it deduces",
+      "tech": "it deduces"
+    },
+    "titre_ignore": {
+      "magic": "it does not know",
+      "tech": "it does not know"
+    },
+    "rien_a_deduire": {
+      "magic": "nothing to deduce",
+      "tech": "nothing to deduce"
+    },
+    "repere_apres": {
+      "magic": "after {fait}",
+      "tech": "after {fait}"
+    },
+    "repere_avant_tout": {
+      "magic": "before any landmark",
+      "tech": "before any landmark"
+    },
+    "devenir_arrivee": {
+      "magic": "it has arrived: nothing comes after",
+      "tech": "it has arrived: nothing comes after"
+    },
+    "devenir_retenue": {
+      "magic": "it is waiting for {combien} other thing(s)",
+      "tech": "it is waiting for {combien} other thing(s)"
+    },
+    "devenir_reprend": {
+      "magic": "released, it resumes where it stopped",
+      "tech": "released, it resumes where it stopped"
+    },
+    "devenir_suit": {
+      "magic": "if nothing changes, it follows the order of states",
+      "tech": "if nothing changes, it follows the order of states"
+    },
+    "devenir_inconnu": {
+      "magic": "its state is not in the rules: what comes next cannot be told",
+      "tech": "its state is not in the rules: what comes next cannot be told"
+    },
+    "libere": {
+      "magic": "releases {qui}",
+      "tech": "releases {qui}"
+    },
+    "allege": {
+      "magic": "lightens {qui}, still waiting for something else",
+      "tech": "lightens {qui}, still waiting for something else"
+    },
+    "sait_etat": {
+      "magic": "its state: {etat}",
+      "tech": "its state: {etat}"
+    },
+    "sait_parcours": {
+      "magic": "its path: {etats}",
+      "tech": "its path: {etats}"
+    },
+    "sait_depend": {
+      "magic": "it depends on: {de}",
+      "tech": "it depends on: {de}"
+    },
+    "sait_porteur": {
+      "magic": "who carries it: {qui}",
+      "tech": "who carries it: {qui}"
+    },
+    "deduit_devenir": {
+      "magic": "its next state: {etat}",
+      "tech": "its next state: {etat}"
+    },
+    "deduit_attend": {
+      "magic": "it is held by: {de}",
+      "tech": "it is held by: {de}"
+    },
+    "deduit_libere": {
+      "magic": "its arrival would release: {qui}",
+      "tech": "its arrival would release: {qui}"
+    },
+    "deduit_allege": {
+      "magic": "its arrival would lighten: {qui}",
+      "tech": "its arrival would lighten: {qui}"
+    },
+    "ignore_duree": {
+      "magic": "how long this will take: this world has no time",
+      "tech": "how long this will take: this world has no time"
+    },
+    "ignore_parcours": {
+      "magic": "which states it went through",
+      "tech": "which states it went through"
+    },
+    "ignore_dependances": {
+      "magic": "what it depends on",
+      "tech": "what it depends on"
+    },
+    "ignore_porteur": {
+      "magic": "who carries it",
+      "tech": "who carries it"
+    },
+    "ignore_dependance_absente": {
+      "magic": "where {id} stands: it is not in this world",
+      "tech": "where {id} stands: it is not in this world"
+    },
+    "ignore_devenir": {
+      "magic": "what comes next for it",
+      "tech": "what comes next for it"
+    },
+    "sage_titre": {
+      "magic": "the awareness of {nom}",
+      "tech": "the awareness of {nom}"
+    },
+    "sage_avertissement": {
+      "magic": "computed from its memory: a self-model, not a consciousness",
+      "tech": "computed from its memory: a self-model, not a consciousness"
+    },
+    "sage_col_sait": {
+      "magic": "it knows",
+      "tech": "it knows"
+    },
+    "sage_col_croit": {
+      "magic": "it believes, it deduces",
+      "tech": "it believes, it deduces"
+    },
+    "sage_col_ignore": {
+      "magic": "it does not know",
+      "tech": "it does not know"
+    },
+    "sage_rien": {
+      "magic": "nothing",
+      "tech": "nothing"
+    },
+    "sage_sait_souvenir": {
+      "magic": "{quoi}: {dit}",
+      "tech": "{quoi}: {dit}"
+    },
+    "sage_sait_encore": {
+      "magic": "and {combien} other sure memory(ies)",
+      "tech": "and {combien} other sure memory(ies)"
+    },
+    "sage_croit_souvenir": {
+      "magic": "{quoi}: {dit} (unsure)",
+      "tech": "{quoi}: {dit} (unsure)"
+    },
+    "sage_croit_encore": {
+      "magic": "and {combien} other unsure memory(ies)",
+      "tech": "and {combien} other unsure memory(ies)"
+    },
+    "sage_ignore_souvenirs": {
+      "magic": "it has no memory",
+      "tech": "it has no memory"
+    },
+    "sage_tait": {
+      "magic": "{combien} memory(ies) it keeps to itself",
+      "tech": "{combien} memory(ies) it keeps to itself"
+    },
+    "sage_sait_lectures": {
+      "magic": "its {combien} reading(s): {titres}",
+      "tech": "its {combien} reading(s): {titres}"
+    },
+    "sage_ignore_lectures": {
+      "magic": "it has no reading",
+      "tech": "it has no reading"
+    },
+    "sage_porte": {
+      "magic": "it carries {quoi}, in state {etat}",
+      "tech": "it carries {quoi}, in state {etat}"
+    },
+    "sage_porte_encore": {
+      "magic": "and {combien} other decree(s)",
+      "tech": "and {combien} other decree(s)"
+    },
+    "sage_deduit_devenir": {
+      "magic": "{quoi} will move to {etat} if nothing changes",
+      "tech": "{quoi} will move to {etat} if nothing changes"
+    },
+    "sage_ignore_charge": {
+      "magic": "what it carries in the world",
+      "tech": "what it carries in the world"
+    },
+    "etoile_titre": {
+      "magic": "{nom} · {ou} — {combien} version(s)",
+      "tech": "{nom} · {ou} — {combien} version(s)"
+    },
+    "etoile_version_vue": {
+      "magic": "version {version}, round {tour} — seen",
+      "tech": "version {version}, round {tour} — seen"
+    },
+    "etoile_version_deduite": {
+      "magic": "version {version}, round {tour} — deduced",
+      "tech": "version {version}, round {tour} — deduced"
+    },
+    "etoile_version_imaginee": {
+      "magic": "version {version}, round {tour} — imagined",
+      "tech": "version {version}, round {tour} — imagined"
+    },
+    "etoile_version_reve": {
+      "magic": "scene {version} of dream {tour}",
+      "tech": "dream {tour}, scene {version}"
+    },
+    "ciel_titre": {
+      "magic": "the yamétoile's sky",
+      "tech": "the yamétoile's sky"
+    },
+    "ciel_compte": {
+      "magic": "{etoiles} stars, {versions} versions, {revues} revised more than once",
+      "tech": "{etoiles} stars, {versions} versions, {revues} revised more than once"
+    },
+    "ciel_legende_vue": {
+      "magic": "seen",
+      "tech": "seen"
+    },
+    "ciel_legende_deduite": {
+      "magic": "deduced",
+      "tech": "deduced"
+    },
+    "ciel_legende_imaginee": {
+      "magic": "imagined",
+      "tech": "imagined"
+    },
+    "ciel_legende_reve": {
+      "magic": "dreams, made while asleep",
+      "tech": "dreams"
+    },
+    "reve_regarder": {
+      "magic": "watch this dream at the theatre",
+      "tech": "watch this dream at the theatre"
+    },
+    "reve_regarder_aide": {
+      "magic": "the dream is stored in “my scenes” of the studio; the play button stages it in its rooms",
+      "tech": "the dream is stored in “my scenes” of the studio; the play button stages it in its rooms"
+    },
+    "etoile_fermer": {
+      "magic": "close",
+      "tech": "close"
+    },
+    "etoile_pourquoi": {
+      "magic": "because: {pourquoi}",
+      "tech": "because: {pourquoi}"
+    },
+    "porte_vers": {
+      "magic": "{nom}'s door",
+      "tech": "{nom}'s door"
+    },
+    "nuee_titre": {
+      "magic": "the yamétoile's cloud",
+      "tech": "the yamétoile's cloud"
+    },
+    "nuee_objectif": {
+      "magic": "look at the sky: each star is what a sage has seen. click a star to read its versions, or a door's veil to join the sage.",
+      "tech": "look at the sky: each star is what a sage has seen. click a star to read its versions, or a door's veil to join the sage."
+    },
+    "nuee_entree": {
+      "magic": "above the whole castle, a room made of cloud. the yamétoile stores the sages' visions there as stars.",
+      "tech": "above the whole castle, a room made of cloud. the yamétoile stores the sages' visions there as stars."
+    },
+    "nuee_hote_nom": {
+      "magic": "Yamétoile",
+      "tech": "Yamétoile"
+    },
+    "nuee_chat_contexte": {
+      "magic": "the yamétoile's cloud: the sages' visions stored as stars",
+      "tech": "the yamétoile's cloud: the sages' visions stored as stars"
+    },
+    "nuee_accueil": {
+      "magic": "welcome to my cloud. i have stored {etoiles} stars in this sky, {versions} versions in all. nothing is erased: a star seen again grows.",
+      "tech": "welcome to my cloud. i have stored {etoiles} stars in this sky, {versions} versions in all. nothing is erased: a star seen again grows."
+    },
+    "nuee_centre": {
+      "magic": "the cradle",
+      "tech": "the cradle"
+    },
+    "nuee_retour": {
+      "magic": "Magic Academy",
+      "tech": "Magic Academy"
+    },
+    "alerte_appel": {
+      "magic": "red alert. the doctor is attacking the castle. everyone go to the assembly point, in the courtyard, in front of the porch, with your teachers.",
+      "tech": "red alert. the doctor is attacking the castle. everyone go to the assembly point, in the courtyard, in front of the porch, with your teachers."
+    },
+    "alerte_bouclier": {
+      "magic": "the students are safe. the teachers step out: they are charging the sphere around the castle.",
+      "tech": "the students are safe. the teachers step out: they are charging the sphere around the castle."
+    },
+    "alerte_tenu": {
+      "magic": "the sphere holds. the lightning stops on it. behind it, we are working on the defence plan.",
+      "tech": "the sphere holds. the lightning stops on it. behind it, we are working on the defence plan."
+    },
+    "alerte_levee": {
+      "magic": "the attack is repelled. the alert is lifted. everyone may return to their place.",
+      "tech": "the attack is repelled. the alert is lifted. everyone may return to their place."
+    }
+  }
+}

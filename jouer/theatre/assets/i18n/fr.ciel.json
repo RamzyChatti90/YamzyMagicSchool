@@ -1,0 +1,213 @@
+{
+  "ciel": {
+    "sans_projet": {
+      "magic": "Un royaume sans nom",
+      "tech": "Aucun projet"
+    },
+    "sans_sprint": {
+      "magic": "aucun sprint",
+      "tech": "aucun sprint"
+    },
+    "vide": {
+      "magic": "Le ciel de ce royaume est encore vierge",
+      "tech": "Ni ticket ni cérémonie pour ce projet"
+    },
+    "vide_aide": {
+      "magic": "La première étoile naîtra avec le premier ticket",
+      "tech": "Crée un sprint et des tickets pour remplir le ciel"
+    },
+    "compte": {
+      "magic": "{sprint} · {etoiles} étoiles · {runes} runes",
+      "tech": "{sprint} · {etoiles} tickets · {runes} livrés · {ceremonies} cérémonies"
+    },
+    "aucune_prochaine": {
+      "magic": "Aucun événement solaire à venir",
+      "tech": "Aucune cérémonie à venir"
+    },
+    "nom_PLANNING": {
+      "magic": "Le Rite de Préparation",
+      "tech": "Sprint Planning"
+    },
+    "nom_DAILY": {
+      "magic": "Le Cercle des Murmures",
+      "tech": "Daily Scrum"
+    },
+    "nom_REVIEW": {
+      "magic": "Le Miroir des Reflets",
+      "tech": "Sprint Review"
+    },
+    "nom_RETRO": {
+      "magic": "Le Cercle des Regrets",
+      "tech": "Rétrospective"
+    },
+    "etat_a-faire": {
+      "magic": "étoile au repos",
+      "tech": "à faire"
+    },
+    "etat_en-cours": {
+      "magic": "étoile en forge",
+      "tech": "en cours"
+    },
+    "etat_en-revue": {
+      "magic": "sous le regard des gardiens",
+      "tech": "en revue"
+    },
+    "etat_bloque": {
+      "magic": "étoile entravée",
+      "tech": "bloqué"
+    },
+    "etat_livre": {
+      "magic": "devenue rune",
+      "tech": "livré"
+    },
+    "etat_abandonne": {
+      "magic": "étoile éteinte",
+      "tech": "abandonné"
+    },
+    "phase_passe": {
+      "magic": "déjà passé",
+      "tech": "passée"
+    },
+    "phase_a-venir": {
+      "magic": "à venir",
+      "tech": "à venir"
+    },
+    "phase_prochain": {
+      "magic": "le prochain à se lever",
+      "tech": "la prochaine"
+    },
+    "phase_en-cours": {
+      "magic": "le soleil y est, maintenant",
+      "tech": "en cours"
+    },
+    "genre_etoile": {
+      "magic": "✦ Étoile",
+      "tech": "Ticket"
+    },
+    "genre_rune": {
+      "magic": "ᚱ Rune",
+      "tech": "Ticket livré"
+    },
+    "genre_evenement": {
+      "magic": "☀ Événement solaire",
+      "tech": "Cérémonie"
+    },
+    "points": {
+      "magic": "{n} points de lumière",
+      "tech": "{n} points"
+    },
+    "personne": {
+      "magic": "Personne ne la porte encore",
+      "tech": "Non assigné"
+    },
+    "derivee": {
+      "magic": "Lue dans le cours du sprint · clique pour la voir",
+      "tech": "Déduite des dates du sprint · clic : la scène"
+    },
+    "voir_scene": {
+      "magic": "Clique pour voir la scène",
+      "tech": "Clic : la scène"
+    },
+    "voir_la_scene": {
+      "magic": "Voir la scène dans le ciel",
+      "tech": "Voir la scène"
+    },
+    "qui_NEXUS": "Tempo",
+    "qui_AURA": "Aura",
+    "qui_ARCHITECT": "Architect",
+    "qui_FORGE": "Forge",
+    "qui_SENTINEL": "Sentinel",
+    "qui_BUG_HUNTER": "Bug Hunter",
+    "qui_ORACLE": "Oracle",
+    "qui_TESTER": "Tester",
+    "qui_YAMETOILE": "Yamétoile",
+    "genre_astre": {
+      "magic": "l'astre de la vigie",
+      "tech": "l'astre principal"
+    },
+    "astre_titre": {
+      "magic": "La branche main du royaume",
+      "tech": "La branche main de Yamzy World"
+    },
+    "astre_version_inconnue": {
+      "magic": "version illisible",
+      "tech": "version non lue"
+    },
+    "astre_etat_succes": {
+      "magic": "la cascade tient",
+      "tech": "pipeline réussie"
+    },
+    "astre_etat_echec": {
+      "magic": "la cascade a cédé",
+      "tech": "pipeline en échec"
+    },
+    "astre_etat_en-cours": {
+      "magic": "la cascade coule",
+      "tech": "pipeline en cours"
+    },
+    "astre_etat_annule": {
+      "magic": "cascade interrompue",
+      "tech": "pipeline annulée"
+    },
+    "astre_etat_inconnu": {
+      "magic": "cascade illisible",
+      "tech": "état de la pipeline inconnu"
+    },
+    "astre_ouvrir": {
+      "magic": "clique sur lui pour y monter",
+      "tech": "clic : ouvrir sa room"
+    },
+    "astre_depuis_observatoire": {
+      "magic": "il se vise au télescope de l'Observatoire",
+      "tech": "à viser depuis le télescope de l'Observatoire"
+    },
+    "genre_lointaine": {
+      "magic": "✧ étoile lointaine",
+      "tech": "api"
+    },
+    "lointaine_routes": {
+      "magic": "{n} chemins de lumière",
+      "tech": "{n} routes"
+    },
+    "lointaine_studio": {
+      "magic": "elle se forge au studio des api de l'observatoire",
+      "tech": "à ouvrir dans le studio des api (observatoire)"
+    },
+    "genre_systeme": {
+      "magic": "✧ astre d'un royaume voisin",
+      "tech": "système externe"
+    },
+    "systeme_branche": {
+      "magic": "le pont vers lui est ouvert",
+      "tech": "branché"
+    },
+    "systeme_eteint": {
+      "magic": "le pont vers lui dort",
+      "tech": "non branché"
+    },
+    "systeme_contrat": {
+      "magic": "son pacte, lu dans le code, s'ouvre au studio des api",
+      "tech": "contrat lu dans le code : à ouvrir dans le studio des api"
+    },
+    "systeme_sans_api": {
+      "magic": "il n'a pas de pacte à lire",
+      "tech": "aucune route appelée : pas de contrat"
+    },
+    "systeme_tourne": {
+      "magic": "il tourne avec le ciel, un tour en dix minutes",
+      "tech": "tourne autour du zénith (un tour en 10 min)"
+    },
+    "film_passer": {
+      "magic": "passer",
+      "tech": "passer"
+    },
+    "film_rejouer": {
+      "magic": "rejouer",
+      "tech": "rejouer"
+    },
+    "film_retour": {
+      "magic": "retour",
+      "tech": "retour"
+    }
+  }
+}

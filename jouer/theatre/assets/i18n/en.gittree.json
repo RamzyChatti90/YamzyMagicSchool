@@ -1,0 +1,20 @@
+{
+  "gittree": {
+    "intro_crystal_title": {
+      "magic": "The oak of lineages",
+      "tech": "The repository tree"
+    },
+    "intro_crystal_text": {
+      "magic": "Welcome to my orchard. This oak is the realm's work, for real: every branch is a decree in flight, every leaf a commit set upon it, every fruit an increment ready to ship. The mushrooms at its foot are the work set aside. Nothing here is decoration: when the project moves, the oak grows again on its own.",
+      "tech": "Welcome to the repository view. This tree shows the real state of the work: every branch is an open ticket, every leaf a commit on it, every fruit a shippable increment. The mushrooms at its foot are work set aside. Nothing here is decoration: when the project moves, the tree rebuilds on its own."
+    },
+    "intro_avatar_title": {
+      "magic": "What I can do here",
+      "tech": "What I do here"
+    },
+    "intro_avatar_text": {
+      "magic": "I am Forge, the magician who builds. Here I show you what grows and what dries, I merge a branch when its fruit is ripe, and I tell you why a fruit stays green: while the seal of completion is incomplete, sentinel refuses to let it leave. Come near a branch to read it, or just ask me.",
+      "tech": "I am Forge, the team's developer. Here I show what moves and what stalls, I merge a branch when its increment is ready, and I explain why an increment does not ship: while the definition of done is incomplete, sentinel blocks the release. Come near a branch to read it, or just ask me."
+    }
+  }
+}

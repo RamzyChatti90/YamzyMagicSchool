@@ -1,0 +1,136 @@
+{
+  "inventaire": {
+    "ouvrir": {
+      "magic": "open the inventory",
+      "tech": "open the inventory"
+    },
+    "titre": {
+      "magic": "the inventory",
+      "tech": "the inventory"
+    },
+    "fermer": {
+      "magic": "close",
+      "tech": "close"
+    },
+    "total": {
+      "magic": "{n} things brought back from the world",
+      "tech": "{n} things brought back from the world"
+    },
+    "vide": {
+      "magic": "you have brought nothing back from the world yet",
+      "tech": "you have brought nothing back from the world yet"
+    },
+    "famille_pierres": {
+      "magic": "stones and runes",
+      "tech": "stones and runes"
+    },
+    "famille_plantes": {
+      "magic": "plants and seeds",
+      "tech": "plants and seeds"
+    },
+    "famille_potions": {
+      "magic": "potions",
+      "tech": "potions"
+    },
+    "famille_indices": {
+      "magic": "clues and maps",
+      "tech": "clues and maps"
+    },
+    "famille_objets": {
+      "magic": "objects",
+      "tech": "objects"
+    },
+    "famille_sorts": {
+      "magic": "spells learned",
+      "tech": "spells learned"
+    },
+    "famille_livres": {
+      "magic": "books read",
+      "tech": "books read"
+    },
+    "famille_images": {
+      "magic": "pictures",
+      "tech": "pictures"
+    },
+    "rien_pierres": {
+      "magic": "no stone: runes are earned in the domain of the mages",
+      "tech": "no stone: runes are earned in the domain of the mages"
+    },
+    "rien_plantes": {
+      "magic": "no plant: pick them in the garden of dependencies",
+      "tech": "no plant: pick them in the garden of dependencies"
+    },
+    "rien_potions": {
+      "magic": "no potion: the mermaid one is drunk by the lake",
+      "tech": "no potion: the mermaid one is drunk by the lake"
+    },
+    "rien_indices": {
+      "magic": "no clue: the raven and the keeper's desk hold some",
+      "tech": "no clue: the raven and the keeper's desk hold some"
+    },
+    "rien_objets": {
+      "magic": "no object: the train, the under-lake and the domain hide some",
+      "tech": "no object: the train, the under-lake and the domain hide some"
+    },
+    "rien_sorts": {
+      "magic": "no spell: each place of the forest of arcana teaches one",
+      "tech": "no spell: each place of the forest of arcana teaches one"
+    },
+    "rien_livres": {
+      "magic": "no book read: open one in the library",
+      "tech": "no book read: open one in the library"
+    },
+    "rien_images": {
+      "magic": "no picture: the imago spell and the photo button store them here",
+      "tech": "no picture: the imago spell and the photo button store them here"
+    },
+    "vient_domaine": {
+      "magic": "from the domain of the mages",
+      "tech": "from the domain of the mages"
+    },
+    "vient_jardin": {
+      "magic": "from the garden of dependencies",
+      "tech": "from the garden of dependencies"
+    },
+    "vient_sous_lac": {
+      "magic": "from the under-lake",
+      "tech": "from the under-lake"
+    },
+    "vient_train": {
+      "magic": "from the forest train",
+      "tech": "from the forest train"
+    },
+    "vient_foret": {
+      "magic": "from the forest of arcana",
+      "tech": "from the forest of arcana"
+    },
+    "vient_lac": {
+      "magic": "from the lake",
+      "tech": "from the lake"
+    },
+    "vient_bibliotheque": {
+      "magic": "from the library",
+      "tech": "from the library"
+    },
+    "vient_galerie": {
+      "magic": "from the gallery",
+      "tech": "from the gallery"
+    },
+    "reste": {
+      "magic": "{reste} left",
+      "tech": "{reste} left"
+    },
+    "objet_potion_de_sirene": {
+      "magic": "the mermaid potion",
+      "tech": "the mermaid potion"
+    },
+    "objet_photos": {
+      "magic": "photos",
+      "tech": "photos"
+    },
+    "objet_videos": {
+      "magic": "videos",
+      "tech": "videos"
+    }
+  }
+}

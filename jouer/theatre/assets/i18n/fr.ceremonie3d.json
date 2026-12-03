@@ -1,0 +1,256 @@
+{
+  "ceremonie3d": {
+    "invite_piedestal": {
+      "magic": "lire et signer le code de l'académie",
+      "tech": "lire et signer la charte"
+    },
+    "invite_presentoir": {
+      "magic": "choisir ta baguette",
+      "tech": "choisir ta baguette (ton rôle)"
+    },
+    "invite_porte": {
+      "magic": "ouvrir ta porte avec ta signature",
+      "tech": "ouvrir la chambre (signature)"
+    },
+    "residence_a": {
+      "magic": "la résidence des connus",
+      "tech": "la résidence A, section des connus"
+    },
+    "residence_b": {
+      "magic": "la résidence des inconnus",
+      "tech": "la résidence B, section des inconnus"
+    },
+    "code_signe": {
+      "magic": "le sceau s'allume : ton code est signé.",
+      "tech": "charte signée : la signature est enregistrée."
+    },
+    "guide_depart": {
+      "magic": "te voilà prêt. suis-moi, je te mène à ta chambre, dans {residence}.",
+      "tech": "c'est prêt. suis-moi jusqu'à ta chambre, dans {residence}."
+    },
+    "guide_passage": {
+      "magic": "la résidence est loin d'ici : un passage d'étoile nous y porte.",
+      "tech": "la résidence est à l'autre bout du château : je t'y téléporte."
+    },
+    "guide_attend": {
+      "magic": "je t'attends, viens.",
+      "tech": "je t'attends, rejoins-moi."
+    },
+    "guide_porte": {
+      "magic": "voici ta chambre, la {id}. elle ne s'ouvre qu'avec ta signature : trace-la, et la porte te reconnaîtra.",
+      "tech": "voici ta chambre, la {id}. la porte s'ouvre avec ta signature : trace-la pour l'ouvrir."
+    },
+    "guide_porte_refus": {
+      "magic": "sans ta signature, la porte reste scellée. appuie sur e pour la tracer.",
+      "tech": "signature refusée ou annulée : la porte reste fermée. e pour réessayer."
+    },
+    "guide_porte_ouverte": {
+      "magic": "ta signature est reconnue. entre, c'est chez toi.",
+      "tech": "signature vérifiée, la porte est ouverte. entre."
+    },
+    "objet_coffre": {
+      "magic": "ton coffre scellé : tes secrets y dorment, et lui aussi ne s'ouvre qu'avec ta signature.",
+      "tech": "ton coffre : clés d'api, mots de passe, configurations. il s'ouvre avec ta signature."
+    },
+    "objet_cercle": {
+      "magic": "le cercle des sorts et ses trois cibles : c'est ici que tu essaies tes sorts.",
+      "tech": "le cercle et ses trois cibles : tu y testes tes sorts."
+    },
+    "objet_cage": {
+      "magic": "la cage aux rats : bagheera y range les bugs qu'elle attrape. compile un bug, et le rat s'en va.",
+      "tech": "la cage aux rats : les erreurs attrapées par bagheera. corrige le bug, le rat est libéré."
+    },
+    "objet_grimoire": {
+      "magic": "ton grimoire et l'établi des sorts : ton code signé et tes diplômes y sont gardés, et tu y crées tes sorts.",
+      "tech": "le poste des sorts et son grimoire : ta charte, tes diplômes, et l'atelier pour créer des sorts."
+    },
+    "objet_colonne": {
+      "magic": "la colonne d'énergie : elle te porte jusqu'à ta terrasse, sur le toit.",
+      "tech": "la colonne d'énergie : elle mène à ta terrasse, sur le toit."
+    },
+    "guide_conge": {
+      "magic": "ta chambre est à toi. relis ton livre, le flyer, ou va explorer le château : je te laisse.",
+      "tech": "la visite est finie. tu peux relire ton livre, le flyer, ou explorer le château."
+    },
+    "chambre_introuvable": {
+      "magic": "ta chambre n'est pas encore prête : reviens me voir au présentoir.",
+      "tech": "chambre non attribuée pour l'instant : réessaie depuis le présentoir."
+    },
+    "chasse_fermee": {
+      "magic": "ce passage dort encore : la chasse au secret s'éveille le {date}.",
+      "tech": "la chasse au secret est fermée : elle ouvre le {date}."
+    },
+    "explorer": {
+      "magic": "le château est à toi. bonne exploration.",
+      "tech": "exploration libre."
+    },
+
+    "page_titre": { "magic": "la cérémonie des baguettes", "tech": "la cérémonie des baguettes (inscription)" },
+    "page_fermer": { "magic": "fermer", "tech": "fermer" },
+    "chargement": { "magic": "un instant, l'académie répond…", "tech": "chargement…" },
+    "suivant": { "magic": "continuer", "tech": "continuer" },
+    "precedent": { "magic": "retour", "tech": "retour" },
+    "etape_role": { "magic": "ton rôle", "tech": "rôle" },
+    "etape_diplome": { "magic": "ton diplôme", "tech": "diplôme" },
+    "etape_nom": { "magic": "ton nom", "tech": "nom de mage" },
+    "etape_section": { "magic": "ta section", "tech": "section" },
+    "etape_cours": { "magic": "ton cours", "tech": "mode de cours" },
+    "etape_dates": { "magic": "tes dates", "tech": "dates" },
+    "etape_code": { "magic": "le code", "tech": "la charte" },
+    "etape_baguette": { "magic": "ta baguette", "tech": "baguette" },
+    "etape_fin": { "magic": "prêt", "tech": "récapitulatif" },
+    "etape_diplomes": { "magic": "mes diplômes", "tech": "mes diplômes" },
+    "etape_fin_visite": { "magic": "la visite est finie", "tech": "fin de la visite" },
+
+    "role_intro": {
+      "magic": "qui seras-tu à l'académie ? ton rôle choisit tes sages, ton parcours de diplôme et l'étagère de ta baguette. tu pourras changer : tu repartiras alors au premier niveau du nouveau parcours.",
+      "tech": "ton rôle fixe tes sages, ton parcours de diplôme et l'étagère de baguettes mise en avant. changer de rôle remet le parcours au niveau 1."
+    },
+    "role_PO": { "magic": "product owner", "tech": "product owner" },
+    "role_SM": { "magic": "scrum master", "tech": "scrum master" },
+    "role_DEV": { "magic": "dev", "tech": "développeur" },
+    "role_PO_sages": { "magic": "avec aura, doyenne du produit", "tech": "sage : aura (produit)" },
+    "role_SM_sages": { "magic": "avec tempo, doyen de la cadence", "tech": "sage : tempo (cadence)" },
+    "role_DEV_sages": { "magic": "avec forge, doyen de la fabrique, et les sages que tu choisis", "tech": "sages : forge (fabrique) et ceux que tu choisis" },
+    "role_dev_choix": { "magic": "les sages du dev que tu veux suivre", "tech": "sages du dev à suivre" },
+    "role_neutre": { "magic": "aucun : tu restes neutre, tous les sages du dev t'enseignent", "tech": "aucun : neutre, tous les sages du dev" },
+    "role_valider": { "magic": "c'est mon rôle", "tech": "valider le rôle" },
+
+    "diplome_intro": {
+      "magic": "le diplôme magique que tu prépares : tes cours sont ceux de ce niveau, dans l'ordre de ton parcours. le dernier ne se choisit pas sans avoir passé le premier.",
+      "tech": "le niveau de diplôme suivi : il assigne tes cours. un niveau n'est choisi que si les niveaux inférieurs sont passés."
+    },
+    "diplome_niveau": { "magic": "niveau {n}", "tech": "niveau {n}" },
+    "diplome_verrouille": { "magic": "passe d'abord le niveau {n}", "tech": "prérequis : niveau {n}" },
+    "diplome_passe": { "magic": "obtenu", "tech": "obtenu" },
+    "diplome_choisi": { "magic": "ton choix", "tech": "choisi" },
+    "diplome_choisir": { "magic": "je prépare ce niveau", "tech": "choisir ce niveau" },
+    "diplome_semaines": { "magic": "{semaines} · évaluation en semaine {examen}", "tech": "{semaines} · évaluation : semaine {examen}" },
+    "diplome_signe_par": { "magic": "signé par {sage}", "tech": "sage signataire : {sage}" },
+    "diplome_equivalence_note": {
+      "magic": "les équivalences pspo, psm et psd sont des équivalences de contenu avec les certifications scrum.org : jamais une certification officielle.",
+      "tech": "les équivalences pspo, psm et psd sont des équivalences de contenu (scrum.org), pas une certification officielle."
+    },
+
+    "nom_intro": { "magic": "le nom sous lequel l'académie te connaîtra : sur ton diplôme, ta porte et ta baguette.", "tech": "ton nom de mage : il figure sur le diplôme, la chambre et la baguette." },
+    "nom_placeholder": { "magic": "ton nom de mage", "tech": "nom de mage" },
+    "nom_aide": { "magic": "3 à 40 lettres, chiffres, espaces, apostrophes ou tirets.", "tech": "3 à 40 caractères : lettres, chiffres, espaces, apostrophes, tirets." },
+    "nom_valider": { "magic": "c'est mon nom", "tech": "valider le nom" },
+
+    "section_intro": { "magic": "ta section choisit ta résidence, donc ta chambre.", "tech": "la section détermine la résidence et la chambre." },
+    "section_UNKNOWNS": { "magic": "les inconnus", "tech": "les inconnus" },
+    "section_KNOWNS": { "magic": "les connus", "tech": "les connus" },
+    "section_UNKNOWNS_sous": { "magic": "résidence b — ceux que personne n'attendait", "tech": "résidence B" },
+    "section_KNOWNS_sous": { "magic": "résidence a — ceux dont on parlait déjà", "tech": "résidence A" },
+
+    "cours_intro": {
+      "magic": "seul, à la date que tu choisis ; ou en groupe : dès {seuil} mages du même diplôme, le groupe se forme et vote ses créneaux. le crow prévient tout le monde.",
+      "tech": "cours seul (ta date) ou en groupe (bassin par diplôme : à {seuil} mages, le groupe se forme et vote un créneau ; notification à tous)."
+    },
+    "cours_GROUP": { "magic": "en groupe", "tech": "en groupe" },
+    "cours_SOLO": { "magic": "seul", "tech": "seul" },
+    "cours_GROUP_sous": { "magic": "le même cours, les mêmes dates, à plusieurs", "tech": "mêmes cours et dates pour le groupe" },
+    "cours_SOLO_sous": { "magic": "à ton rythme, à ta date", "tech": "à ta date, modifiable" },
+
+    "dates_intro_solo": { "magic": "ta date de premier cours, après la rentrée du {rentree} : tes séances suivent, une par jour de cours.", "tech": "date du premier cours (après la rentrée du {rentree}) ; les séances suivent, une par jour de cours." },
+    "dates_intro_group": { "magic": "ton groupe fixe la date de ton premier cours.", "tech": "la date vient du vote du groupe." },
+    "dates_bassin": { "magic": "{n} mage(s) attendent dans le bassin de ce diplôme : le groupe se forme à {seuil}. le crow a invité tout le monde.", "tech": "bassin : {n} mage(s) ; le groupe se forme à {seuil}. invitation envoyée à tous." },
+    "dates_pendant": { "magic": "en attendant, tu peux poser ta date seul : le vote du groupe la remplacera.", "tech": "en attendant le groupe, une date personnelle est possible ; le vote la remplace." },
+    "dates_vote": { "magic": "ton groupe est formé : {membres}. vote pour un ou plusieurs créneaux avant le {echeance}.", "tech": "groupe formé ({membres}). vote ouvert jusqu'au {echeance}." },
+    "dates_programme": { "magic": "ton groupe a voté : premier cours le {quand}.", "tech": "vote clos : premier cours le {quand}." },
+    "dates_voter": { "magic": "je vote", "tech": "voter" },
+    "dates_voix": { "magic": "{n} voix", "tech": "{n} voix" },
+    "dates_choisi": { "magic": "le créneau retenu", "tech": "retenu" },
+    "dates_poser": { "magic": "poser ma date", "tech": "enregistrer la date" },
+    "dates_premier_cours": { "magic": "premier cours : {quand}", "tech": "premier cours : {quand}" },
+    "dates_source_GROUPE": { "magic": "la date de ton groupe", "tech": "date du groupe" },
+    "dates_source_PERSONNEL": { "magic": "ta date", "tech": "date personnelle" },
+    "dates_source_RENTREE": { "magic": "la rentrée, tant que tu n'as pas choisi", "tech": "la rentrée (par défaut)" },
+    "dates_cours": { "magic": "tes cours : {semaines}, évaluation en semaine {examen}.", "tech": "cours assignés : {semaines} ; évaluation : semaine {examen}." },
+
+    "code_intro": {
+      "magic": "le code de l'académie se lit page par page et se signe au grimoire du piédestal. ta signature est celle qui ouvrira ta chambre et ton coffre : retiens-la.",
+      "tech": "la charte se lit page par page puis se signe. la même signature ouvrira ta chambre et ton coffre."
+    },
+    "code_ouvrir": { "magic": "ouvrir le grimoire", "tech": "lire et signer" },
+    "code_relire": { "magic": "relire le code", "tech": "relire la charte" },
+    "code_signe_le": { "magic": "code signé le {quand} — référence {ref}", "tech": "charte signée le {quand} — référence {ref}" },
+    "code_refus": { "magic": "sans signature, aucune baguette ne t'obéira. le grimoire t'attend.", "tech": "sans signature, pas de baguette." },
+
+    "baguette_intro": {
+      "magic": "une baguette par mage. les étagères de tes sages brillent ; une baguette rendue revient sur l'étagère de réutilisation, avec son histoire.",
+      "tech": "une baguette par mage. les étagères de tes sages sont mises en avant ; les baguettes rendues sont réutilisables, avec leur historique."
+    },
+    "baguette_etagere_de": { "magic": "l'étagère de {sage}", "tech": "étagère : {sage}" },
+    "baguette_du_role": { "magic": "tes sages", "tech": "tes sages" },
+    "baguette_reutilisation": { "magic": "l'étagère de réutilisation", "tech": "réutilisation" },
+    "baguette_numero": { "magic": "baguette {n}", "tech": "baguette n° {n}" },
+    "baguette_libre": { "magic": "libre", "tech": "libre" },
+    "baguette_prise": { "magic": "tenue par {nom}", "tech": "tenue par {nom}" },
+    "baguette_mienne": { "magic": "la tienne", "tech": "la tienne" },
+    "baguette_rendue": { "magic": "rendue", "tech": "rendue" },
+    "baguette_prendre": { "magic": "je la prends", "tech": "prendre" },
+    "baguette_reprendre": { "magic": "je la reprends", "tech": "reprendre" },
+    "baguette_rendre": { "magic": "je la rends", "tech": "rendre" },
+    "baguette_histoire": { "magic": "tenue avant toi par {noms}", "tech": "historique : {noms}" },
+    "baguette_aucune_rendue": { "magic": "aucune baguette rendue pour l'instant.", "tech": "aucune baguette rendue." },
+    "baguette_code_requis": { "magic": "signe d'abord le code, au grimoire.", "tech": "la charte doit être signée avant." },
+
+    "fin_intro": { "magic": "voici ta fiche de mage. quand tu es prêt, la yamétoile te mène à ta chambre.", "tech": "récapitulatif. « je suis prêt » lance le guidage vers ta chambre." },
+    "fin_pret": { "magic": "je suis prêt", "tech": "je suis prêt" },
+    "fin_diplomes": { "magic": "mes diplômes", "tech": "mes diplômes" },
+    "fiche_role": { "magic": "rôle", "tech": "rôle" },
+    "fiche_sages": { "magic": "sages", "tech": "sages" },
+    "fiche_diplome": { "magic": "diplôme préparé", "tech": "diplôme" },
+    "fiche_section": { "magic": "section", "tech": "section" },
+    "fiche_cours": { "magic": "cours", "tech": "mode de cours" },
+    "fiche_premier_cours": { "magic": "premier cours", "tech": "premier cours" },
+    "fiche_code": { "magic": "code", "tech": "charte" },
+    "fiche_baguette": { "magic": "baguette", "tech": "baguette" },
+    "fiche_chambre": { "magic": "chambre", "tech": "chambre" },
+    "fiche_a_faire": { "magic": "à faire", "tech": "à faire" },
+    "fiche_chambre_a_venir": { "magic": "la yamétoile te la montre", "tech": "attribuée au guidage" },
+
+    "diplomes_intro": { "magic": "tes diplômes magiques, dans l'ordre de ton parcours. un diplôme se gagne à l'évaluation de son niveau.", "tech": "tes diplômes, par niveau du parcours. un diplôme est décerné à l'évaluation du niveau." },
+    "diplomes_a_obtenir": { "magic": "à obtenir — l'évaluation de la semaine {n}", "tech": "à obtenir : évaluation de la semaine {n}" },
+    "diplomes_voir": { "magic": "voir le diplôme", "tech": "voir le diplôme" },
+    "diplomes_apercu": { "magic": "voir le gabarit", "tech": "aperçu du gabarit" },
+    "dp_gabarit": { "magic": "gabarit — ce diplôme n'est pas encore décerné", "tech": "gabarit — ce diplôme n'est pas encore décerné" },
+    "diplomes_replier": { "magic": "replier", "tech": "replier" },
+    "diplomes_aucun": { "magic": "choisis d'abord ton rôle : il ouvre ton parcours.", "tech": "aucun parcours : choisis un rôle." },
+    "diplomes_obtenu_le": { "magic": "obtenu le {quand}", "tech": "obtenu le {quand}" },
+
+    "visite_intro": { "magic": "ta chambre est à toi. que veux-tu faire ?", "tech": "la visite est finie. et maintenant ?" },
+    "visite_livre": { "magic": "relire mon livre", "tech": "relire mon livre" },
+    "visite_flyer": { "magic": "lire le flyer", "tech": "lire le flyer" },
+    "visite_explorer": { "magic": "explorer le château", "tech": "explorer le château" },
+
+    "dp_ecole": { "magic": "Yamzy Magic Academy", "tech": "Yamzy Magic Academy" },
+    "dp_quoi": { "magic": "Diplôme magique", "tech": "Diplôme magique" },
+    "dp_parcours": { "magic": "✦ Parcours {parcours} ✦", "tech": "✦ Parcours {parcours} ✦" },
+    "dp_niveau_sur": { "magic": "niveau {n} sur {total}", "tech": "niveau {n} sur {total}" },
+    "dp_decerne": { "magic": "est décerné à", "tech": "est décerné à" },
+    "dp_nom": { "magic": "nom de mage", "tech": "nom de mage" },
+    "dp_section": { "magic": "section", "tech": "section" },
+    "dp_motif": { "magic": "pour avoir passé l’évaluation de {salle} (semaine {examen}), au terme des semaines {semaines} du parcours {parcours}.", "tech": "pour avoir passé l’évaluation de {salle} (semaine {examen}), au terme des semaines {semaines} du parcours {parcours}." },
+    "dp_suite": { "magic": "ouvre le niveau suivant : {nom} (niveau {n})", "tech": "ouvre le niveau suivant : {nom} (niveau {n})" },
+    "dp_dernier": { "magic": "dernier niveau du parcours", "tech": "dernier niveau du parcours" },
+    "dp_doyen_AURA": { "magic": "doyenne du produit", "tech": "doyenne du produit" },
+    "dp_doyen_NEXUS": { "magic": "doyen de la cadence", "tech": "doyen de la cadence" },
+    "dp_doyen_FORGE": { "magic": "doyen de la fabrique", "tech": "doyen de la fabrique" },
+    "dp_doyen_ARCHITECT": { "magic": "sage de l'architecture", "tech": "sage de l'architecture" },
+    "dp_doyen_BUG_HUNTER": { "magic": "sage de la chasse aux bugs", "tech": "sage de la chasse aux bugs" },
+    "dp_doyen_SENTINEL": { "magic": "sage de la revue", "tech": "sage de la revue" },
+    "dp_directrice": { "magic": "directrice de l’Académie", "tech": "directrice de l’Académie" },
+    "dp_proprietaire": { "magic": "propriétaire du monde et de l’Académie", "tech": "propriétaire du monde et de l’Académie" },
+    "dp_fait_le": { "magic": "fait à l’Académie, le", "tech": "fait à l’Académie, le" },
+    "dp_sceau": { "magic": "le sceau de l’Académie", "tech": "le sceau de l’Académie" },
+    "dp_verif": { "magic": "code de vérification", "tech": "code de vérification" },
+    "dp_note": { "magic": "vérifiable par quiconque sur /api/diplomes/verifier/{code} — il ne révèle que le nom de mage, le niveau et la date.", "tech": "vérifiable par quiconque sur /api/diplomes/verifier/{code} — il ne révèle que le nom de mage, le niveau et la date." },
+    "dp_mention": { "magic": "Les équivalences PSPO, PSM et PSD sont des équivalences de contenu avec les certifications Scrum.org : ce diplôme n’est pas une certification officielle.", "tech": "Les équivalences PSPO, PSM et PSD sont des équivalences de contenu avec les certifications Scrum.org : ce diplôme n’est pas une certification officielle." },
+    "dp_mention_avance": { "magic": "Ce niveau avancé va au-delà de PSD I et n’a aucun équivalent officiel : ce diplôme n’est pas une certification.", "tech": "Ce niveau avancé va au-delà de PSD I et n’a aucun équivalent officiel : ce diplôme n’est pas une certification." },
+    "dp_parcours_PO": { "magic": "Product Owner", "tech": "Product Owner" },
+    "dp_parcours_SM": { "magic": "Scrum Master", "tech": "Scrum Master" },
+    "dp_parcours_DEV": { "magic": "Développeur", "tech": "Développeur" }
+  }
+}

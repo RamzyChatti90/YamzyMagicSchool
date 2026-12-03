@@ -1,0 +1,25 @@
+{
+  "camera": {
+    "onglet": { "magic": "Œil du mage", "tech": "Caméra" },
+    "titre": { "magic": "L'œil du mage", "tech": "Caméra et viseur" },
+    "bouton": { "magic": "Régler l'œil du mage", "tech": "Réglages de la caméra" },
+    "section_regard": { "magic": "Le regard", "tech": "Caméra" },
+    "souris_verrouillee": { "magic": "Le regard du mage suit ma main", "tech": "Souris verrouillée (mode jeu)" },
+    "souris_verrouillee_aide": { "magic": "Un clic droit sur le monde : la vue tourne avec la souris, la visée reste au centre, tu avances vers elle. Échap rend la souris.", "tech": "Clic droit sur la 3D : la souris est capturée, la caméra tourne avec elle, viseur fixe au centre, ZQSD avance vers le viseur. Échap libère la souris." },
+    "souris_tourne": { "magic": "Le regard suit la baguette", "tech": "La caméra suit le pointeur" },
+    "souris_tourne_aide": { "magic": "Souris libre (après Échap) : approche la baguette d'un bord, la vue tourne de ce côté.", "tech": "Souris libre (après Échap) : pointeur près d'un bord de la fenêtre 3D, la caméra tourne de ce côté." },
+    "sensibilite": { "magic": "Vivacité du regard", "tech": "Sensibilité" },
+    "zone_morte": { "magic": "Calme au centre", "tech": "Zone morte" },
+    "inverser_x": { "magic": "Inverser gauche et droite", "tech": "Inverser l'axe horizontal" },
+    "inverser_y": { "magic": "Inverser haut et bas", "tech": "Inverser l'axe vertical" },
+    "section_baguette": { "magic": "La baguette", "tech": "Pointeur" },
+    "curseur_baguette": { "magic": "Le pointeur devient ma baguette", "tech": "Curseur baguette" },
+    "clic_feerique": { "magic": "Étincelles au clic", "tech": "Effet de clic" },
+    "section_sort": { "magic": "Le sort", "tech": "Ciblage" },
+    "surlignage": { "magic": "Faire briller la cible", "tech": "Surligner l'objet visé" },
+    "camera_du_sort": { "magic": "Suivre le sort jusqu'à sa cible", "tech": "Caméra de suivi du projectile" },
+    "camera_du_sort_aide": { "magic": "Échap ou un clic pendant le vol : tu reprends la main.", "tech": "Échap ou clic pendant le vol : retour à la caméra du joueur." },
+    "mouvement_reduit": { "magic": "Mouvements réduits : le regard ne tourne plus seul aux bords, le vol de l'œil et les étincelles sont coupés.", "tech": "Mouvements réduits actifs : rotation par les bords coupée par défaut, caméra du sort et effet de clic désactivés." },
+    "reinitialiser": { "magic": "Revenir aux réglages d'origine", "tech": "Réinitialiser" }
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "studio": {
+    "retour_chateau": {
+      "magic": "Château",
+      "tech": "Château"
+    },
+    "marque": {
+      "magic": "Studio HTML",
+      "tech": "Studio HTML"
+    },
+    "menus": {
+      "magic": "menus du studio",
+      "tech": "menus du studio"
+    },
+    "menu_fichier": {
+      "magic": "Fichier",
+      "tech": "Fichier"
+    },
+    "menu_edition": {
+      "magic": "Édition",
+      "tech": "Édition"
+    },
+    "menu_selection": {
+      "magic": "Sélection",
+      "tech": "Sélection"
+    },
+    "menu_objet": {
+      "magic": "Objet",
+      "tech": "Objet"
+    },
+    "menu_aide": {
+      "magic": "Aide",
+      "tech": "Aide"
+    },
+    "menu_pages": {
+      "magic": "Pages livrées",
+      "tech": "Pages livrées"
+    },
+    "atelier_layout": {
+      "magic": "Layout",
+      "tech": "Layout"
+    },
+    "atelier_scripting": {
+      "magic": "Scripting",
+      "tech": "Scripting"
+    },
+    "atelier_rendu": {
+      "magic": "Rendu",
+      "tech": "Rendu"
+    },
+    "atelier_sorts": {
+      "magic": "Sorts",
+      "tech": "Sorts"
+    },
+    "outils": {
+      "magic": "barre d'outils",
+      "tech": "barre d'outils"
+    },
+    "outil_selection": {
+      "magic": "Sélection",
+      "tech": "Sélection"
+    },
+    "outil_deplacer": {
+      "magic": "Déplacer",
+      "tech": "Déplacer"
+    },
+    "outil_echelle": {
+      "magic": "Échelle",
+      "tech": "Échelle"
+    },
+    "outil_rotation": {
+      "magic": "Rotation",
+      "tech": "Rotation"
+    },
+    "mode": {
+      "magic": "Mode",
+      "tech": "Mode"
+    },
+    "mode_objet": {
+      "magic": "Mode Objet",
+      "tech": "Mode Objet"
+    },
+    "mode_edition": {
+      "magic": "Mode Édition",
+      "tech": "Mode Édition"
+    },
+    "zoom": {
+      "magic": "Zoom de l'aperçu",
+      "tech": "Zoom de l'aperçu"
+    },
+    "cmd_ouvrir": {
+      "magic": "Ouvrir un fichier HTML…",
+      "tech": "Ouvrir un fichier HTML…"
+    },
+    "cmd_coller": {
+      "magic": "Coller du HTML…",
+      "tech": "Coller du HTML…"
+    },
+    "cmd_exporter": {
+      "magic": "Exporter le HTML",
+      "tech": "Exporter le HTML"
+    },
+    "cmd_copier_export": {
+      "magic": "Copier le HTML exporté",
+      "tech": "Copier le HTML exporté"
+    },
+    "cmd_quitter": {
+      "magic": "Retour à la Magic Academy",
+      "tech": "Retour à la Magic Academy"
+    },
+    "cmd_annuler": {
+      "magic": "Annuler",
+      "tech": "Annuler"
+    },
+    "cmd_refaire": {
+      "magic": "Rétablir",
+      "tech": "Rétablir"
+    },
+    "cmd_rechercher": {
+      "magic": "Rechercher une commande",
+      "tech": "Rechercher une commande"
+    },
+    "cmd_tout_selectionner": {
+      "magic": "Tout sélectionner",
+      "tech": "Tout sélectionner"
+    },
+    "cmd_rien_selectionner": {
+      "magic": "Tout désélectionner",
+      "tech": "Tout désélectionner"
+    },
+    "cmd_inverser_selection": {
+      "magic": "Inverser la sélection",
+      "tech": "Inverser la sélection"
+    },
+    "cmd_deplacer": {
+      "magic": "Déplacer",
+      "tech": "Déplacer"
+    },
+    "cmd_echelle": {
+      "magic": "Mettre à l'échelle",
+      "tech": "Mettre à l'échelle"
+    },
+    "cmd_rotation": {
+      "magic": "Tourner",
+      "tech": "Tourner"
+    },
+    "cmd_dupliquer": {
+      "magic": "Dupliquer",
+      "tech": "Dupliquer"
+    },
+    "cmd_supprimer": {
+      "magic": "Supprimer",
+      "tech": "Supprimer"
+    },
+    "cmd_masquer": {
+      "magic": "Masquer la sélection",
+      "tech": "Masquer la sélection"
+    },
+    "cmd_tout_afficher": {
+      "magic": "Tout afficher",
+      "tech": "Tout afficher"
+    },
+    "cmd_renommer": {
+      "magic": "Renommer l'objet actif",
+      "tech": "Renommer l'objet actif"
+    },
+    "cmd_menu_mode": {
+      "magic": "Menu des modes",
+      "tech": "Menu des modes"
+    },
+    "cmd_basculer_mode": {
+      "magic": "Basculer Objet / Édition",
+      "tech": "Basculer Objet / Édition"
+    },
+    "cmd_barre_outils": {
+      "magic": "Afficher la barre d'outils",
+      "tech": "Afficher la barre d'outils"
+    },
+    "cmd_barre_laterale": {
+      "magic": "Afficher la barre latérale",
+      "tech": "Afficher la barre latérale"
+    },
+    "cmd_contours": {
+      "magic": "Contours de sélection",
+      "tech": "Contours de sélection"
+    },
+    "cmd_atelier_layout": {
+      "magic": "Atelier Layout",
+      "tech": "Atelier Layout"
+    },
+    "cmd_atelier_scripting": {
+      "magic": "Atelier Scripting",
+      "tech": "Atelier Scripting"
+    },
+    "cmd_atelier_rendu": {
+      "magic": "Atelier Rendu",
+      "tech": "Atelier Rendu"
+    },
+    "cmd_atelier_sorts": {
+      "magic": "Atelier Sorts",
+      "tech": "Atelier Sorts"
+    },
+    "cmd_figer_rendu": {
+      "magic": "Figer le rendu",
+      "tech": "Figer le rendu"
+    },
+    "cmd_aide_raccourcis": {
+      "magic": "Raccourcis clavier",
+      "tech": "Raccourcis clavier"
+    },
+    "cmd_aide_bpy": {
+      "magic": "À propos de bpy yamzy",
+      "tech": "À propos de bpy yamzy"
+    },
+    "recherche_titre": {
+      "magic": "Recherche de commandes",
+      "tech": "Recherche de commandes"
+    },
+    "recherche_placeholder": {
+      "magic": "rechercher une commande (F3)",
+      "tech": "rechercher une commande (F3)"
+    },
+    "recherche_vide": {
+      "magic": "aucune commande ne correspond",
+      "tech": "aucune commande ne correspond"
+    },
+    "pie_titre": {
+      "magic": "Mode",
+      "tech": "Mode"
+    },
+    "viewport_titre": {
+      "magic": "Viewport : la page éditée",
+      "tech": "Viewport : la page éditée"
+    },
+    "viewport_vue": {
+      "magic": "Vue HTML (édition, sans scripts)",
+      "tech": "Vue HTML (édition, sans scripts)"
+    },
+    "transfo_G": {
+      "magic": "Déplacer",
+      "tech": "Déplacer"
+    },
+    "transfo_S": {
+      "magic": "Échelle",
+      "tech": "Échelle"
+    },
+    "transfo_R": {
+      "magic": "Rotation",
+      "tech": "Rotation"
+    },
+    "transfo_aide": {
+      "magic": "X / Y : axe · chiffres : valeur · clic ou Entrée : valider · clic droit ou Échap : annuler",
+      "tech": "X / Y : axe · chiffres : valeur · clic ou Entrée : valider · clic droit ou Échap : annuler"
+    },
+    "badge_objets": {
+      "magic": "objets",
+      "tech": "objets"
+    },
+    "badge_selection": {
+      "magic": "sélection",
+      "tech": "sélection"
+    },
+    "outliner_titre": {
+      "magic": "Collection de la scène",
+      "tech": "Collection de la scène"
+    },
+    "outliner_deplier": {
+      "magic": "Déplier",
+      "tech": "Déplier"
+    },
+    "outliner_replier": {
+      "magic": "Replier",
+      "tech": "Replier"
+    },
+    "outliner_renommer": {
+      "magic": "Nouveau nom",
+      "tech": "Nouveau nom"
+    },
+    "outliner_oeil": {
+      "magic": "Masquer dans le viewport",
+      "tech": "Masquer dans le viewport"
+    },
+    "outliner_rendu": {
+      "magic": "Masquer au rendu (attribut hidden)",
+      "tech": "Masquer au rendu (attribut hidden)"
+    },
+    "outliner_vide": {
+      "magic": "le document n'a aucun élément affiché",
+      "tech": "le document n'a aucun élément affiché"
+    },
+    "proprietes_titre": {
+      "magic": "Propriétés",
+      "tech": "Propriétés"
+    },
+    "onglet_element": {
+      "magic": "Élément",
+      "tech": "Élément"
+    },
+    "onglet_transform": {
+      "magic": "Transform",
+      "tech": "Transform"
+    },
+    "onglet_style": {
+      "magic": "Style",
+      "tech": "Style"
+    },
+    "onglet_attributs": {
+      "magic": "Attributs",
+      "tech": "Attributs"
+    },
+    "prop_nom": {
+      "magic": "Nom",
+      "tech": "Nom"
+    },
+    "prop_balise": {
+      "magic": "Balise",
+      "tech": "Balise"
+    },
+    "prop_classes": {
+      "magic": "Classes",
+      "tech": "Classes"
+    },
+    "prop_texte": {
+      "magic": "Texte",
+      "tech": "Texte"
+    },
+    "prop_visible_viewport": {
+      "magic": "Visible dans le viewport",
+      "tech": "Visible dans le viewport"
+    },
+    "prop_visible_rendu": {
+      "magic": "Visible au rendu",
+      "tech": "Visible au rendu"
+    },
+    "prop_position": {
+      "magic": "Position (px)",
+      "tech": "Position (px)"
+    },
+    "prop_echelle": {
+      "magic": "Échelle",
+      "tech": "Échelle"
+    },
+    "prop_rotation": {
+      "magic": "Rotation (°)",
+      "tech": "Rotation (°)"
+    },
+    "prop_dimensions": {
+      "magic": "Dimensions",
+      "tech": "Dimensions"
+    },
+    "prop_reinitialiser": {
+      "magic": "Réinitialiser",
+      "tech": "Réinitialiser"
+    },
+    "prop_retirer": {
+      "magic": "Retirer",
+      "tech": "Retirer"
+    },
+    "prop_aucun_style": {
+      "magic": "aucun style en ligne",
+      "tech": "aucun style en ligne"
+    },
+    "prop_propriete": {
+      "magic": "propriété",
+      "tech": "propriété"
+    },
+    "prop_valeur": {
+      "magic": "valeur",
+      "tech": "valeur"
+    },
+    "prop_ajouter": {
+      "magic": "Ajouter",
+      "tech": "Ajouter"
+    },
+    "prop_aucun_attribut": {
+      "magic": "aucun attribut",
+      "tech": "aucun attribut"
+    },
+    "prop_attribut": {
+      "magic": "attribut",
+      "tech": "attribut"
+    },
+    "prop_aucun_objet": {
+      "magic": "Aucun objet actif",
+      "tech": "Aucun objet actif"
+    },
+    "rendu_titre": {
+      "magic": "Rendu : la page exécutée",
+      "tech": "Rendu : la page exécutée"
+    },
+    "rendu_rafraichir": {
+      "magic": "Rafraîchir",
+      "tech": "Rafraîchir"
+    },
+    "rendu_info": {
+      "magic": "les scripts de la page tournent dans un bac à sable scellé : ni réseau, ni accès à l'app",
+      "tech": "bac à sable : allow-scripts seul, origine opaque, aucune connexion"
+    },
+    "rendu_fige": {
+      "magic": "rendu figé : la page est éditable",
+      "tech": "rendu figé : la page est éditable"
+    },
+    "rendu_sans_reponse": {
+      "magic": "le rendu n'a pas répondu : rafraîchis puis réessaie",
+      "tech": "le rendu n'a pas répondu : rafraîchis puis réessaie"
+    },
+    "touche_clic": {
+      "magic": "Clic",
+      "tech": "Clic"
+    },
+    "etat_selectionner": {
+      "magic": "Sélectionner",
+      "tech": "Sélectionner"
+    },
+    "etat_transformer": {
+      "magic": "Transformer",
+      "tech": "Transformer"
+    },
+    "etat_mode": {
+      "magic": "Mode",
+      "tech": "Mode"
+    },
+    "etat_rechercher": {
+      "magic": "Rechercher",
+      "tech": "Rechercher"
+    },
+    "etat_annuler": {
+      "magic": "Annuler",
+      "tech": "Annuler"
+    },
+    "statut_pret": {
+      "magic": "prêt : la page attend ton geste",
+      "tech": "prêt"
+    },
+    "msg_transformation_aide": {
+      "magic": "clic ou Entrée pour valider, clic droit ou Échap pour annuler",
+      "tech": "clic ou Entrée pour valider, clic droit ou Échap pour annuler"
+    },
+    "msg_transformation_validee": {
+      "magic": "transformation appliquée",
+      "tech": "transformation appliquée"
+    },
+    "msg_transformation_abandonnee": {
+      "magic": "transformation annulée",
+      "tech": "transformation annulée"
+    },
+    "msg_mode_objet": {
+      "magic": "mode Objet",
+      "tech": "mode Objet"
+    },
+    "msg_mode_edition": {
+      "magic": "mode Édition : tape dans l'objet actif, Tab pour revenir",
+      "tech": "mode Édition : tape dans l'objet actif, Tab pour revenir"
+    },
+    "msg_renomme": {
+      "magic": "renommé : {nom}",
+      "tech": "renommé : {nom}"
+    },
+    "msg_rien_a_annuler": {
+      "magic": "rien à annuler",
+      "tech": "rien à annuler"
+    },
+    "msg_annule": {
+      "magic": "annulé : {libelle}",
+      "tech": "annulé : {libelle}"
+    },
+    "msg_rien_a_refaire": {
+      "magic": "rien à rétablir",
+      "tech": "rien à rétablir"
+    },
+    "msg_refait": {
+      "magic": "rétabli : {libelle}",
+      "tech": "rétabli : {libelle}"
+    },
+    "msg_duplique": {
+      "magic": "{n} objet(s) dupliqué(s) : déplace, puis clic pour poser",
+      "tech": "{n} objet(s) dupliqué(s) : déplace, puis clic pour poser"
+    },
+    "msg_supprime": {
+      "magic": "{n} objet(s) supprimé(s)",
+      "tech": "{n} objet(s) supprimé(s)"
+    },
+    "msg_masque": {
+      "magic": "{n} objet(s) masqué(s) dans le viewport",
+      "tech": "{n} objet(s) masqué(s) dans le viewport"
+    },
+    "msg_tout_affiche": {
+      "magic": "{n} objet(s) de nouveau visible(s)",
+      "tech": "{n} objet(s) de nouveau visible(s)"
+    },
+    "msg_charge": {
+      "magic": "document ouvert : {nom}",
+      "tech": "document ouvert : {nom}"
+    },
+    "msg_exporte": {
+      "magic": "exporté : {nom}",
+      "tech": "exporté : {nom}"
+    },
+    "msg_copie": {
+      "magic": "HTML copié dans le presse-papier",
+      "tech": "HTML copié dans le presse-papier"
+    },
+    "msg_copie_refusee": {
+      "magic": "le presse-papier a refusé la copie",
+      "tech": "le presse-papier a refusé la copie"
+    },
+    "msg_aide_raccourcis": {
+      "magic": "G R S transformer · X supprimer · Shift D dupliquer · H masquer · A tout · Tab mode · F3 recherche · T N barres · Ctrl Z annuler",
+      "tech": "G R S transformer · X supprimer · Shift D dupliquer · H masquer · A tout · Tab mode · F3 recherche · T N barres · Ctrl Z annuler"
+    },
+    "msg_aide_bpy": {
+      "magic": "bpy yamzy 1.0 : un sous-ensemble de l'API de Blender, pas Blender. Dans l'atelier Scripting : help(bpy.ops.yamzy)",
+      "tech": "bpy yamzy 1.0 : un sous-ensemble de l'API de Blender, pas Blender. Dans l'atelier Scripting : help(bpy.ops.yamzy)"
+    },
+    "confirmer_titre": {
+      "magic": "Supprimer ?",
+      "tech": "Supprimer ?"
+    },
+    "confirmer_suppression": {
+      "magic": "Supprimer {n} objet(s)",
+      "tech": "Supprimer {n} objet(s)"
+    },
+    "collage_titre": {
+      "magic": "Coller du HTML",
+      "tech": "Coller du HTML"
+    },
+    "collage_aide": {
+      "magic": "colle ici une page ou un fragment HTML, puis Charger (Ctrl Entrée)",
+      "tech": "colle ici une page ou un fragment HTML, puis Charger (Ctrl Entrée)"
+    },
+    "collage_charger": {
+      "magic": "Charger",
+      "tech": "Charger"
+    },
+    "annuler_bouton": {
+      "magic": "Annuler",
+      "tech": "Annuler"
+    },
+    "nom_collage": {
+      "magic": "colle.html",
+      "tech": "colle.html"
+    },
+    "ex_groupe_lecture": {
+      "magic": "Lecture",
+      "tech": "Lecture"
+    },
+    "ex_groupe_selection": {
+      "magic": "Sélection",
+      "tech": "Sélection"
+    },
+    "ex_groupe_transformation": {
+      "magic": "Transformation",
+      "tech": "Transformation"
+    },
+    "ex_groupe_style": {
+      "magic": "Style",
+      "tech": "Style"
+    },
+    "ex_hierarchie": {
+      "magic": "Lister la hiérarchie",
+      "tech": "Lister la hiérarchie"
+    },
+    "ex_version": {
+      "magic": "Version et ops déclarées",
+      "tech": "Version et ops déclarées"
+    },
+    "ex_selection_liens": {
+      "magic": "Sélectionner les liens",
+      "tech": "Sélectionner les liens"
+    },
+    "ex_renommer_boutons": {
+      "magic": "Renommer les boutons",
+      "tech": "Renommer les boutons"
+    },
+    "ex_masquer_images": {
+      "magic": "Masquer les images",
+      "tech": "Masquer les images"
+    },
+    "ex_decaler_colonne": {
+      "magic": "Décaler la sélection de 40 px",
+      "tech": "Décaler la sélection de 40 px"
+    },
+    "ex_dupliquer_decaler": {
+      "magic": "Dupliquer et décaler",
+      "tech": "Dupliquer et décaler"
+    },
+    "ex_colorer_titres": {
+      "magic": "Colorer les titres",
+      "tech": "Colorer les titres"
+    },
+    "op_export_html_desc": {
+      "magic": "exporte la page (téléchargement .html, sans trace du studio)",
+      "tech": "exporte la page (téléchargement .html, sans trace du studio)"
+    },
+    "op_open_preview_desc": {
+      "magic": "ouvre l'atelier Rendu (la page exécutée)",
+      "tech": "ouvre l'atelier Rendu (la page exécutée)"
+    },
+    "scene_refus_racine": {
+      "magic": "html et body ne se suppriment pas",
+      "tech": "html et body ne se suppriment pas"
+    },
+    "scene_refus_nom_pris": {
+      "magic": "ce nom est déjà pris : {nom}",
+      "tech": "ce nom est déjà pris : {nom}"
+    },
+    "scene_refus_attribut": {
+      "magic": "attribut refusé (script) : {nom}",
+      "tech": "attribut refusé (script) : {nom}"
+    },
+    "scene_rien_selectionne": {
+      "magic": "rien n'est sélectionné",
+      "tech": "rien n'est sélectionné"
+    },
+    "scene_document_vide": {
+      "magic": "ce document n'affiche rien sans ses scripts : utilise l'atelier rendu puis figer le rendu",
+      "tech": "ce document n'affiche rien sans ses scripts : utilise l'atelier rendu puis figer le rendu"
+    },
+    "scene_objet_inconnu": {
+      "magic": "cet objet n'existe plus dans le document",
+      "tech": "cet objet n'existe plus dans le document"
+    },
+    "scene_valeur_refusee": {
+      "magic": "valeur refusée",
+      "tech": "valeur refusée"
+    },
+    "scene_source_pas_html": {
+      "magic": "ce fichier n'est pas une page html",
+      "tech": "ce fichier n'est pas une page html"
+    },
+    "scene_source_trop_gros": {
+      "magic": "page trop lourde (plus de 5 Mo)",
+      "tech": "page trop lourde (plus de 5 Mo)"
+    },
+    "scene_source_introuvable": {
+      "magic": "page introuvable",
+      "tech": "page introuvable"
+    },
+    "scene_op_deplacer": {
+      "magic": "Déplacer",
+      "tech": "Déplacer"
+    },
+    "scene_op_echelle": {
+      "magic": "Mettre à l'échelle",
+      "tech": "Mettre à l'échelle"
+    },
+    "scene_op_rotation": {
+      "magic": "Tourner",
+      "tech": "Tourner"
+    },
+    "scene_op_transformation": {
+      "magic": "Transform",
+      "tech": "Transform"
+    },
+    "scene_op_supprimer": {
+      "magic": "Supprimer",
+      "tech": "Supprimer"
+    },
+    "scene_op_dupliquer": {
+      "magic": "Dupliquer",
+      "tech": "Dupliquer"
+    },
+    "scene_op_renommer": {
+      "magic": "Renommer",
+      "tech": "Renommer"
+    },
+    "scene_op_style": {
+      "magic": "Style",
+      "tech": "Style"
+    },
+    "scene_op_attribut": {
+      "magic": "Attribut",
+      "tech": "Attribut"
+    },
+    "scene_op_texte": {
+      "magic": "Texte",
+      "tech": "Texte"
+    },
+    "scene_op_visibilite": {
+      "magic": "Visibilité",
+      "tech": "Visibilité"
+    },
+    "scene_op_edition": {
+      "magic": "Édition du texte",
+      "tech": "Édition du texte"
+    },
+    "scene_op_figer": {
+      "magic": "Figer le rendu",
+      "tech": "Figer le rendu"
+    }
+  }
+}

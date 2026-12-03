@@ -1,0 +1,256 @@
+{
+  "ceremonie3d": {
+    "invite_piedestal": {
+      "magic": "read and sign the academy code",
+      "tech": "read and sign the charter"
+    },
+    "invite_presentoir": {
+      "magic": "choose your wand",
+      "tech": "choose your wand (your role)"
+    },
+    "invite_porte": {
+      "magic": "open your door with your signature",
+      "tech": "open the room (signature)"
+    },
+    "residence_a": {
+      "magic": "the residence of the knowns",
+      "tech": "residence A, the knowns section"
+    },
+    "residence_b": {
+      "magic": "the residence of the unknowns",
+      "tech": "residence B, the unknowns section"
+    },
+    "code_signe": {
+      "magic": "the seal lights up: your code is signed.",
+      "tech": "charter signed: your signature is recorded."
+    },
+    "guide_depart": {
+      "magic": "you are ready. follow me, i'll lead you to your room, in {residence}.",
+      "tech": "all set. follow me to your room, in {residence}."
+    },
+    "guide_passage": {
+      "magic": "the residence is far from here: a star passage will carry us.",
+      "tech": "the residence is at the other end of the castle: i'll teleport you there."
+    },
+    "guide_attend": {
+      "magic": "i'm waiting for you, come.",
+      "tech": "i'm waiting, catch up with me."
+    },
+    "guide_porte": {
+      "magic": "here is your room, {id}. it only opens with your signature: draw it, and the door will know you.",
+      "tech": "here is your room, {id}. the door opens with your signature: draw it to open it."
+    },
+    "guide_porte_refus": {
+      "magic": "without your signature, the door stays sealed. press e to draw it.",
+      "tech": "signature refused or cancelled: the door stays closed. press e to retry."
+    },
+    "guide_porte_ouverte": {
+      "magic": "your signature is recognised. come in, it's yours.",
+      "tech": "signature verified, the door is open. come in."
+    },
+    "objet_coffre": {
+      "magic": "your sealed vault: your secrets sleep there, and it too opens only with your signature.",
+      "tech": "your vault: api keys, passwords, configurations. it opens with your signature."
+    },
+    "objet_cercle": {
+      "magic": "the spell circle and its three targets: this is where you try your spells.",
+      "tech": "the circle and its three targets: you test your spells here."
+    },
+    "objet_cage": {
+      "magic": "the rat cage: bagheera keeps the bugs she catches here. compile a bug, and the rat leaves.",
+      "tech": "the rat cage: the errors bagheera caught. fix the bug, the rat is released."
+    },
+    "objet_grimoire": {
+      "magic": "your grimoire and the spell bench: your signed code and your diplomas are kept here, and you craft your spells.",
+      "tech": "the spell workstation and its grimoire: your charter, your diplomas, and the workshop to create spells."
+    },
+    "objet_colonne": {
+      "magic": "the energy column: it carries you up to your terrace, on the roof.",
+      "tech": "the energy column: it leads to your terrace, on the roof."
+    },
+    "guide_conge": {
+      "magic": "this room is yours. read your book again, the flyer, or go explore the castle: i'll leave you now.",
+      "tech": "the tour is over. you can read your book again, the flyer, or explore the castle."
+    },
+    "chambre_introuvable": {
+      "magic": "your room is not ready yet: come back to me at the wand stand.",
+      "tech": "no room assigned yet: retry from the wand stand."
+    },
+    "chasse_fermee": {
+      "magic": "this passage still sleeps: the secret hunt awakens on {date}.",
+      "tech": "the secret hunt is closed: it opens on {date}."
+    },
+    "explorer": {
+      "magic": "the castle is yours. happy exploring.",
+      "tech": "free exploration."
+    },
+
+    "page_titre": { "magic": "the wand ceremony", "tech": "the wand ceremony (enrolment)" },
+    "page_fermer": { "magic": "close", "tech": "close" },
+    "chargement": { "magic": "one moment, the academy is answering…", "tech": "loading…" },
+    "suivant": { "magic": "continue", "tech": "continue" },
+    "precedent": { "magic": "back", "tech": "back" },
+    "etape_role": { "magic": "your role", "tech": "role" },
+    "etape_diplome": { "magic": "your diploma", "tech": "diploma" },
+    "etape_nom": { "magic": "your name", "tech": "mage name" },
+    "etape_section": { "magic": "your section", "tech": "section" },
+    "etape_cours": { "magic": "your course", "tech": "course mode" },
+    "etape_dates": { "magic": "your dates", "tech": "dates" },
+    "etape_code": { "magic": "the code", "tech": "the charter" },
+    "etape_baguette": { "magic": "your wand", "tech": "wand" },
+    "etape_fin": { "magic": "ready", "tech": "summary" },
+    "etape_diplomes": { "magic": "my diplomas", "tech": "my diplomas" },
+    "etape_fin_visite": { "magic": "the tour is over", "tech": "end of the tour" },
+
+    "role_intro": {
+      "magic": "who will you be at the academy? your role chooses your sages, your diploma track and the shelf of your wand. you may change: you then start again at level 1 of the new track.",
+      "tech": "your role sets your sages, your diploma track and the highlighted wand shelf. changing role resets the track to level 1."
+    },
+    "role_PO": { "magic": "product owner", "tech": "product owner" },
+    "role_SM": { "magic": "scrum master", "tech": "scrum master" },
+    "role_DEV": { "magic": "dev", "tech": "developer" },
+    "role_PO_sages": { "magic": "with aura, dean of the product", "tech": "sage: aura (product)" },
+    "role_SM_sages": { "magic": "with tempo, dean of the cadence", "tech": "sage: tempo (cadence)" },
+    "role_DEV_sages": { "magic": "with forge, dean of the workshop, and the sages you choose", "tech": "sages: forge (workshop) and those you choose" },
+    "role_dev_choix": { "magic": "the dev sages you want to follow", "tech": "dev sages to follow" },
+    "role_neutre": { "magic": "none: you stay neutral, every dev sage teaches you", "tech": "none: neutral, all dev sages" },
+    "role_valider": { "magic": "this is my role", "tech": "confirm role" },
+
+    "diplome_intro": {
+      "magic": "the magic diploma you prepare: your courses are those of this level, in the order of your track. the last one cannot be chosen before the first is passed.",
+      "tech": "the diploma level followed: it assigns your courses. a level is chosen only once the lower levels are passed."
+    },
+    "diplome_niveau": { "magic": "level {n}", "tech": "level {n}" },
+    "diplome_verrouille": { "magic": "pass level {n} first", "tech": "prerequisite: level {n}" },
+    "diplome_passe": { "magic": "earned", "tech": "earned" },
+    "diplome_choisi": { "magic": "your choice", "tech": "chosen" },
+    "diplome_choisir": { "magic": "i prepare this level", "tech": "choose this level" },
+    "diplome_semaines": { "magic": "{semaines} · assessment in week {examen}", "tech": "{semaines} · assessment: week {examen}" },
+    "diplome_signe_par": { "magic": "signed by {sage}", "tech": "signing sage: {sage}" },
+    "diplome_equivalence_note": {
+      "magic": "the pspo, psm and psd equivalences are content equivalences with scrum.org certifications: never an official certification.",
+      "tech": "the pspo, psm and psd equivalences are content equivalences (scrum.org), not an official certification."
+    },
+
+    "nom_intro": { "magic": "the name the academy will know you by: on your diploma, your door and your wand.", "tech": "your mage name: on the diploma, the room and the wand." },
+    "nom_placeholder": { "magic": "your mage name", "tech": "mage name" },
+    "nom_aide": { "magic": "3 to 40 letters, digits, spaces, apostrophes or hyphens.", "tech": "3 to 40 characters: letters, digits, spaces, apostrophes, hyphens." },
+    "nom_valider": { "magic": "this is my name", "tech": "confirm name" },
+
+    "section_intro": { "magic": "your section chooses your residence, hence your room.", "tech": "the section sets the residence and the room." },
+    "section_UNKNOWNS": { "magic": "the unknowns", "tech": "the unknowns" },
+    "section_KNOWNS": { "magic": "the knowns", "tech": "the knowns" },
+    "section_UNKNOWNS_sous": { "magic": "residence b — those nobody expected", "tech": "residence B" },
+    "section_KNOWNS_sous": { "magic": "residence a — those already spoken of", "tech": "residence A" },
+
+    "cours_intro": {
+      "magic": "alone, on the date you pick; or in a group: from {seuil} mages of the same diploma, the group forms and votes its slots. the crow tells everyone.",
+      "tech": "course alone (your date) or in a group (pool per diploma: at {seuil} mages the group forms and votes a slot; everyone is notified)."
+    },
+    "cours_GROUP": { "magic": "in a group", "tech": "in a group" },
+    "cours_SOLO": { "magic": "alone", "tech": "alone" },
+    "cours_GROUP_sous": { "magic": "the same course, the same dates, together", "tech": "same courses and dates for the group" },
+    "cours_SOLO_sous": { "magic": "at your pace, on your date", "tech": "on your date, editable" },
+
+    "dates_intro_solo": { "magic": "your first course date, after the term start on {rentree}: your sessions follow, one per course day.", "tech": "first course date (after the term start on {rentree}); sessions follow, one per course day." },
+    "dates_intro_group": { "magic": "your group sets the date of your first course.", "tech": "the date comes from the group vote." },
+    "dates_bassin": { "magic": "{n} mage(s) wait in the pool of this diploma: the group forms at {seuil}. the crow has invited everyone.", "tech": "pool: {n} mage(s); the group forms at {seuil}. invitation sent to all." },
+    "dates_pendant": { "magic": "meanwhile, you may set your own date: the group vote will replace it.", "tech": "while waiting for the group, a personal date is possible; the vote replaces it." },
+    "dates_vote": { "magic": "your group is formed: {membres}. vote for one or more slots before {echeance}.", "tech": "group formed ({membres}). vote open until {echeance}." },
+    "dates_programme": { "magic": "your group has voted: first course on {quand}.", "tech": "vote closed: first course on {quand}." },
+    "dates_voter": { "magic": "i vote", "tech": "vote" },
+    "dates_voix": { "magic": "{n} vote(s)", "tech": "{n} vote(s)" },
+    "dates_choisi": { "magic": "the chosen slot", "tech": "chosen" },
+    "dates_poser": { "magic": "set my date", "tech": "save the date" },
+    "dates_premier_cours": { "magic": "first course: {quand}", "tech": "first course: {quand}" },
+    "dates_source_GROUPE": { "magic": "your group's date", "tech": "group date" },
+    "dates_source_PERSONNEL": { "magic": "your date", "tech": "personal date" },
+    "dates_source_RENTREE": { "magic": "the term start, until you choose", "tech": "term start (default)" },
+    "dates_cours": { "magic": "your courses: {semaines}, assessment in week {examen}.", "tech": "assigned courses: {semaines}; assessment: week {examen}." },
+
+    "code_intro": {
+      "magic": "the academy code is read page by page and signed at the grimoire of the pedestal. your signature is the one that will open your room and your vault: remember it.",
+      "tech": "the charter is read page by page then signed. the same signature will open your room and your vault."
+    },
+    "code_ouvrir": { "magic": "open the grimoire", "tech": "read and sign" },
+    "code_relire": { "magic": "read the code again", "tech": "read the charter again" },
+    "code_signe_le": { "magic": "code signed on {quand} — reference {ref}", "tech": "charter signed on {quand} — reference {ref}" },
+    "code_refus": { "magic": "without a signature, no wand will obey you. the grimoire awaits.", "tech": "without a signature, no wand." },
+
+    "baguette_intro": {
+      "magic": "one wand per mage. the shelves of your sages glow; a returned wand comes back on the reuse shelf, with its story.",
+      "tech": "one wand per mage. your sages' shelves are highlighted; returned wands are reusable, with their history."
+    },
+    "baguette_etagere_de": { "magic": "{sage}'s shelf", "tech": "shelf: {sage}" },
+    "baguette_du_role": { "magic": "your sages", "tech": "your sages" },
+    "baguette_reutilisation": { "magic": "the reuse shelf", "tech": "reuse" },
+    "baguette_numero": { "magic": "wand {n}", "tech": "wand no. {n}" },
+    "baguette_libre": { "magic": "free", "tech": "free" },
+    "baguette_prise": { "magic": "held by {nom}", "tech": "held by {nom}" },
+    "baguette_mienne": { "magic": "yours", "tech": "yours" },
+    "baguette_rendue": { "magic": "returned", "tech": "returned" },
+    "baguette_prendre": { "magic": "i take it", "tech": "take" },
+    "baguette_reprendre": { "magic": "i take it again", "tech": "take again" },
+    "baguette_rendre": { "magic": "i return it", "tech": "return" },
+    "baguette_histoire": { "magic": "held before you by {noms}", "tech": "history: {noms}" },
+    "baguette_aucune_rendue": { "magic": "no returned wand for now.", "tech": "no returned wand." },
+    "baguette_code_requis": { "magic": "sign the code first, at the grimoire.", "tech": "the charter must be signed first." },
+
+    "fin_intro": { "magic": "here is your mage card. when you are ready, the yamétoile leads you to your room.", "tech": "summary. « i am ready » starts the guidance to your room." },
+    "fin_pret": { "magic": "i am ready", "tech": "i am ready" },
+    "fin_diplomes": { "magic": "my diplomas", "tech": "my diplomas" },
+    "fiche_role": { "magic": "role", "tech": "role" },
+    "fiche_sages": { "magic": "sages", "tech": "sages" },
+    "fiche_diplome": { "magic": "diploma prepared", "tech": "diploma" },
+    "fiche_section": { "magic": "section", "tech": "section" },
+    "fiche_cours": { "magic": "course", "tech": "course mode" },
+    "fiche_premier_cours": { "magic": "first course", "tech": "first course" },
+    "fiche_code": { "magic": "code", "tech": "charter" },
+    "fiche_baguette": { "magic": "wand", "tech": "wand" },
+    "fiche_chambre": { "magic": "room", "tech": "room" },
+    "fiche_a_faire": { "magic": "to do", "tech": "to do" },
+    "fiche_chambre_a_venir": { "magic": "the yamétoile shows it to you", "tech": "assigned during the guidance" },
+
+    "diplomes_intro": { "magic": "your magic diplomas, in the order of your track. a diploma is earned at the assessment of its level.", "tech": "your diplomas, by level of the track. a diploma is awarded at the level's assessment." },
+    "diplomes_a_obtenir": { "magic": "to earn — the assessment of week {n}", "tech": "to earn: assessment of week {n}" },
+    "diplomes_voir": { "magic": "see the diploma", "tech": "see the diploma" },
+    "diplomes_apercu": { "magic": "see the template", "tech": "template preview" },
+    "dp_gabarit": { "magic": "template — this diploma is not awarded yet", "tech": "template — this diploma is not awarded yet" },
+    "diplomes_replier": { "magic": "fold", "tech": "fold" },
+    "diplomes_aucun": { "magic": "choose your role first: it opens your track.", "tech": "no track: choose a role." },
+    "diplomes_obtenu_le": { "magic": "earned on {quand}", "tech": "earned on {quand}" },
+
+    "visite_intro": { "magic": "this room is yours. what do you want to do?", "tech": "the tour is over. what now?" },
+    "visite_livre": { "magic": "read my book again", "tech": "read my book again" },
+    "visite_flyer": { "magic": "read the flyer", "tech": "read the flyer" },
+    "visite_explorer": { "magic": "explore the castle", "tech": "explore the castle" },
+
+    "dp_ecole": { "magic": "Yamzy Magic Academy", "tech": "Yamzy Magic Academy" },
+    "dp_quoi": { "magic": "Magic Diploma", "tech": "Magic Diploma" },
+    "dp_parcours": { "magic": "✦ {parcours} track ✦", "tech": "✦ {parcours} track ✦" },
+    "dp_niveau_sur": { "magic": "level {n} of {total}", "tech": "level {n} of {total}" },
+    "dp_decerne": { "magic": "is awarded to", "tech": "is awarded to" },
+    "dp_nom": { "magic": "mage name", "tech": "mage name" },
+    "dp_section": { "magic": "section", "tech": "section" },
+    "dp_motif": { "magic": "for passing the evaluation of {salle} (week {examen}), at the end of weeks {semaines} of the {parcours} track.", "tech": "for passing the evaluation of {salle} (week {examen}), at the end of weeks {semaines} of the {parcours} track." },
+    "dp_suite": { "magic": "opens the next level: {nom} (level {n})", "tech": "opens the next level: {nom} (level {n})" },
+    "dp_dernier": { "magic": "last level of the track", "tech": "last level of the track" },
+    "dp_doyen_AURA": { "magic": "Dean of Product", "tech": "Dean of Product" },
+    "dp_doyen_NEXUS": { "magic": "Dean of Cadence", "tech": "Dean of Cadence" },
+    "dp_doyen_FORGE": { "magic": "Dean of Craft", "tech": "Dean of Craft" },
+    "dp_doyen_ARCHITECT": { "magic": "sage of architecture", "tech": "sage of architecture" },
+    "dp_doyen_BUG_HUNTER": { "magic": "sage of the bug hunt", "tech": "sage of the bug hunt" },
+    "dp_doyen_SENTINEL": { "magic": "sage of the review", "tech": "sage of the review" },
+    "dp_directrice": { "magic": "Headmistress of the Academy", "tech": "Headmistress of the Academy" },
+    "dp_proprietaire": { "magic": "owner of the world and of the Academy", "tech": "owner of the world and of the Academy" },
+    "dp_fait_le": { "magic": "given at the Academy, on", "tech": "given at the Academy, on" },
+    "dp_sceau": { "magic": "the seal of the Academy", "tech": "the seal of the Academy" },
+    "dp_verif": { "magic": "verification code", "tech": "verification code" },
+    "dp_note": { "magic": "anyone can verify it on /api/diplomes/verifier/{code} — it reveals only the mage name, the level and the date.", "tech": "anyone can verify it on /api/diplomes/verifier/{code} — it reveals only the mage name, the level and the date." },
+    "dp_mention": { "magic": "The PSPO, PSM and PSD equivalences are content equivalences with the Scrum.org certifications: this diploma is not an official certification.", "tech": "The PSPO, PSM and PSD equivalences are content equivalences with the Scrum.org certifications: this diploma is not an official certification." },
+    "dp_mention_avance": { "magic": "This advanced level goes beyond PSD I and has no official equivalent: this diploma is not a certification.", "tech": "This advanced level goes beyond PSD I and has no official equivalent: this diploma is not a certification." },
+    "dp_parcours_PO": { "magic": "Product Owner", "tech": "Product Owner" },
+    "dp_parcours_SM": { "magic": "Scrum Master", "tech": "Scrum Master" },
+    "dp_parcours_DEV": { "magic": "Developer", "tech": "Developer" }
+  }
+}

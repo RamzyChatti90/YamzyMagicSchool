@@ -1,0 +1,30 @@
+{
+  "roue": {
+    "accueil": { "magic": "Home", "tech": "Home" },
+    "creer_sort": { "magic": "Create a spell", "tech": "New script" },
+    "pouvoirs": { "magic": "Powers ▸", "tech": "Powers ▸" },
+    "formules": { "magic": "Formulas ▸", "tech": "Commands ▸" },
+    "metiers": { "magic": "Crafts ▸", "tech": "Sage tools ▸" },
+    "lancer": { "magic": "cast", "tech": "run" },
+    "ouvrir": { "magic": "open", "tech": "open" },
+    "retour": { "magic": "◂ back", "tech": "◂ back" },
+    "precedent": { "magic": "previous stop", "tech": "previous stop" },
+    "suivant": { "magic": "next stop", "tech": "next stop" },
+    "region": { "magic": "spell wheel", "tech": "radial menu" },
+    "legende": { "magic": "chosen spell", "tech": "chosen action" },
+    "pret": { "magic": "ready", "tech": "ready" },
+    "lance": { "magic": "{nom}: cast", "tech": "{nom}: run" },
+    "ecoute": { "magic": "listening…", "tech": "microphone on…" },
+    "non_reconnu": { "magic": "i did not recognise: {texte}", "tech": "i did not recognise: {texte}" },
+    "micro_refuse": { "magic": "microphone refused: pick the spell on the wheel", "tech": "microphone refused: pick the action in the menu" },
+    "micro_absent": { "magic": "voice is not available here: pick the spell on the wheel", "tech": "voice is not available here: pick the action in the menu" },
+    "micro_erreur": { "magic": "the voice is not answering: pick the spell on the wheel", "tech": "speech recognition is not answering: pick the action in the menu" },
+    "recharge": { "magic": "recharging: {s} s", "tech": "recharging: {s} s" },
+    "indisponible": { "magic": "not available here", "tech": "not available here" },
+    "interdit": { "magic": "this spell is closed to you for now", "tech": "spell not allowed here for now" },
+    "mode_clic": { "magic": "click a stop, or ← → then enter", "tech": "click a stop, or ← → then enter" },
+    "aide_geste": { "magic": "keep the right click pressed to open the wheel", "tech": "keep the right button pressed to open the radial menu" },
+    "epingler": { "magic": "pin to the wheel", "tech": "add to favorites" },
+    "desepingler": { "magic": "unpin from the wheel", "tech": "remove from favorites" }
+  }
+}

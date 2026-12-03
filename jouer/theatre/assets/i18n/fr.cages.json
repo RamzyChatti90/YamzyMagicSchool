@@ -1,0 +1,194 @@
+{
+  "cages": {
+    "titre": {
+      "magic": "la cage aux rats",
+      "tech": "la cage des bugs"
+    },
+    "retour": "accueil",
+    "invite": {
+      "magic": "E · ouvrir la cage aux rats",
+      "tech": "E · ouvrir la cage des bugs"
+    },
+    "cout_mana": {
+      "magic": "un rat tué coûte {n} de mana",
+      "tech": "un bug tué coûte {n} de mana"
+    },
+    "sort_a_verser": {
+      "magic": "le sort à verser",
+      "tech": "le flow à exécuter"
+    },
+    "sorts_avec_modele": {
+      "magic": "{n} sort(s) qui parlent au modèle ne se versent pas sur un rat",
+      "tech": "{n} flow(s) avec appel au llm exclus du test"
+    },
+    "sort_variables": {
+      "magic": "le sort reçoit le rat : {variables}",
+      "tech": "variables de test : {variables}"
+    },
+    "en_cage": {
+      "magic": "en cage ({n})",
+      "tech": "en attente de test ({n})"
+    },
+    "cage_vide": {
+      "magic": "la cage est vide : bagheera la remplit quand elle attrape un rat",
+      "tech": "aucun bug en attente : bagheera dépose ici les exceptions qu'elle attrape"
+    },
+    "etat_capture": {
+      "magic": "en cage",
+      "tech": "capturé"
+    },
+    "etat_teste": "testé",
+    "etat_gueri": "guéri",
+    "etat_tue": "tué",
+    "compiler": {
+      "magic": "compiler le rat",
+      "tech": "compiler le bug"
+    },
+    "inspecter": "inspecter",
+    "preparer_ticket": "préparer le ticket",
+    "resultat": {
+      "magic": "ce que le sort a fait",
+      "tech": "résultat de la compilation"
+    },
+    "verse_en_cours": {
+      "magic": "le sort coule sur le rat…",
+      "tech": "compilation en cours…"
+    },
+    "ca_marche": "ça marche",
+    "tue": "tué · −{n} mana",
+    "reseau": "réseau",
+    "rejeu_resultat": {
+      "magic": "le rejeu répond {statut} en {ms} ms",
+      "tech": "rejeu : http {statut} en {ms} ms"
+    },
+    "rapport_en_cours": {
+      "magic": "le sort agit…",
+      "tech": "exécution en cours…"
+    },
+    "rapport_succes": {
+      "magic": "✅ le sort a réussi",
+      "tech": "✅ flow terminé avec succès"
+    },
+    "rapport_erreur": {
+      "magic": "❌ le sort a échoué",
+      "tech": "❌ erreur pendant l'exécution"
+    },
+    "rapport_etapes": "étapes",
+    "rapport_ignore": "ignoré",
+    "rapport_badge_erreur": "erreur",
+    "historique": {
+      "magic": "les rats d'avant",
+      "tech": "historique"
+    },
+    "issue_gueri": "ça marche",
+    "issue_tue": "tué",
+    "fiche_bug": {
+      "magic": "ce qu'il ronge",
+      "tech": "l'erreur"
+    },
+    "fiche_type": {
+      "magic": "sorte de rat : {type}",
+      "tech": "type : {type}"
+    },
+    "source_exception": {
+      "magic": "un sort qui a éclaté sans filet",
+      "tech": "exception non rattrapée"
+    },
+    "source_promesse": {
+      "magic": "une promesse oubliée en route",
+      "tech": "promesse rejetée sans catch"
+    },
+    "source_angular": {
+      "magic": "un accroc dans la trame du château",
+      "tech": "erreur angular"
+    },
+    "source_mangee": {
+      "magic": "une erreur avalée en silence",
+      "tech": "exception avalée (catch + console)"
+    },
+    "source_http": {
+      "magic": "un message du serveur revenu brisé",
+      "tech": "réponse http 5xx"
+    },
+    "source_serveur": {
+      "magic": "un rat du serveur",
+      "tech": "exception du serveur"
+    },
+    "source_pipeline": {
+      "magic": "une chaîne de forge cassée",
+      "tech": "pipeline en échec"
+    },
+    "fiche_vu": "vu la première fois {premiere}, la dernière {derniere}",
+    "fiche_ou": {
+      "magic": "où il a mordu",
+      "tech": "où"
+    },
+    "copier": "copier le chemin",
+    "fiche_route": "page : {route}",
+    "fiche_lieu_chateau": {
+      "magic": "dans le château : {lieu}",
+      "tech": "lieu du château : {lieu}"
+    },
+    "fiche_projet": "projet : {projet}",
+    "fiche_pile": {
+      "magic": "le chemin qu'il a pris",
+      "tech": "la pile"
+    },
+    "fiche_code": "le code · {fichier}:{ligne}",
+    "fiche_requete": {
+      "magic": "le message qui a échoué",
+      "tech": "la requête en échec"
+    },
+    "fiche_corps_envoye": "envoyé :",
+    "fiche_corps_recu": "reçu :",
+    "fiche_reproduire": {
+      "magic": "le refaire mordre",
+      "tech": "reproduire"
+    },
+    "fiche_reproduire_rejeu": {
+      "magic": "rejouer renvoie le même message au serveur",
+      "tech": "rejouer relance la même requête (get, sans effet)"
+    },
+    "rejouer": "rejouer",
+    "fiche_reproduire_ticket": {
+      "magic": "ce rat ne se rejoue pas : le sort regarde si son ticket est fini",
+      "tech": "non rejouable : le test regarde si le ticket est done"
+    },
+    "fiche_sorts": {
+      "magic": "les sorts déjà versés",
+      "tech": "les compilations"
+    },
+    "fiche_ticket": "ticket",
+    "pas_de_ticket": "pas encore de ticket",
+    "copie": "copié : {chemin}",
+    "type_rat": {
+      "magic": "rat",
+      "tech": "bug"
+    },
+    "type_cage": "cage",
+    "decret_desc_attrape": {
+      "magic": "rattrapé {fois} fois par bagheera.",
+      "tech": "capturé {fois} fois."
+    },
+    "decret_desc_lieu": "où : {lieu}",
+    "decret_desc_route": "page : {route}",
+    "decret_desc_requete": "requête : {requete}",
+    "decret_critere_rejeu": "{requete} ne répond plus en 5xx",
+    "decret_critere_compiler": {
+      "magic": "compiler le rat {code} : ça marche",
+      "tech": "compiler le bug {code} : ça marche"
+    },
+    "premier_bug_esquive": {
+      "magic": "Volteron, le rat borgne, esquive le sort d’un bond. Le bug n°1 a survécu à tous les sorts ; aucune mana perdue.",
+      "tech": "Volteron, le bug n°1 (RAT-000), esquive le flow : il a survécu à tous les correctifs ; aucune mana perdue."
+    },
+    "premier_bug_eternue": {
+      "magic": "Volteron éternue le sort, qui retombe en étincelles. Il persiste tant qu’il vit ; aucune mana perdue.",
+      "tech": "Volteron, le bug n°1 (RAT-000), rejette le flow : il persiste tant que le rat vit ; aucune mana perdue."
+    },
+    "premier_bug_proteste": {
+      "magic": "« Pas mon premier bug ! » proteste le docteur Fulgurin, la main sur Volteron. Aucune mana perdue.",
+      "tech": "« Pas mon premier bug ! » : le docteur Fulgurin garde le bug n°1 et son rattrapage en vie. Aucune mana perdue."
+    }
+  }
+}

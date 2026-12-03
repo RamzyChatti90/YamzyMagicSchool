@@ -1,0 +1,25 @@
+{
+  "camera": {
+    "onglet": { "magic": "Mage's eye", "tech": "Camera" },
+    "titre": { "magic": "The mage's eye", "tech": "Camera and reticle" },
+    "bouton": { "magic": "Tune the mage's eye", "tech": "Camera settings" },
+    "section_regard": { "magic": "Gaze", "tech": "Camera" },
+    "souris_verrouillee": { "magic": "The mage's gaze follows my hand", "tech": "Locked mouse (game mode)" },
+    "souris_verrouillee_aide": { "magic": "One right click on the world: the view turns with the mouse, the aim stays at the centre, you walk towards it. Esc frees the mouse.", "tech": "Right-click the 3D view: the mouse is captured, the camera turns with it, reticle fixed at the centre, WASD moves towards the reticle. Esc releases the mouse." },
+    "souris_tourne": { "magic": "Your gaze follows the wand", "tech": "Camera follows the pointer" },
+    "souris_tourne_aide": { "magic": "Free mouse (after Esc): bring the wand near an edge, the view turns that way.", "tech": "Free mouse (after Esc): pointer near an edge of the 3D window, the camera turns that way." },
+    "sensibilite": { "magic": "Gaze swiftness", "tech": "Sensitivity" },
+    "zone_morte": { "magic": "Calm at the centre", "tech": "Dead zone" },
+    "inverser_x": { "magic": "Swap left and right", "tech": "Invert horizontal axis" },
+    "inverser_y": { "magic": "Swap up and down", "tech": "Invert vertical axis" },
+    "section_baguette": { "magic": "The wand", "tech": "Pointer" },
+    "curseur_baguette": { "magic": "The pointer becomes my wand", "tech": "Wand cursor" },
+    "clic_feerique": { "magic": "Sparkles on click", "tech": "Click effect" },
+    "section_sort": { "magic": "The spell", "tech": "Targeting" },
+    "surlignage": { "magic": "Make the target shine", "tech": "Highlight the aimed object" },
+    "camera_du_sort": { "magic": "Follow the spell to its target", "tech": "Projectile follow camera" },
+    "camera_du_sort_aide": { "magic": "Esc or a click during the flight: you take back control.", "tech": "Esc or click during the flight: back to the player camera." },
+    "mouvement_reduit": { "magic": "Reduced motion: your gaze no longer turns by itself at the edges; the eye's flight and the sparkles are off.", "tech": "Reduced motion on: edge rotation off by default, spell camera and click effect disabled." },
+    "reinitialiser": { "magic": "Back to the original settings", "tech": "Reset" }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "studiogit": {
+    "titre": {
+      "magic": "le grimoire des lignées",
+      "tech": "le studio git"
+    },
+    "modifs": {
+      "magic": "{n} feuilles retouchées, {s} graines nouvelles",
+      "tech": "{n} fichiers modifiés, {s} non suivis"
+    },
+    "lecture_seule": {
+      "magic": "on regarde, on ne touche pas : rien n'écrit dans git",
+      "tech": "lecture seule"
+    },
+    "chercher": {
+      "magic": "chercher dans les messages",
+      "tech": "chercher un commit (message)"
+    },
+    "rafraichir": {
+      "magic": "relire le dépôt",
+      "tech": "rafraîchir"
+    },
+    "filtrer_branches": {
+      "magic": "filtrer les rameaux",
+      "tech": "filtrer les branches"
+    },
+    "toutes": {
+      "magic": "tout l'arbre",
+      "tech": "toutes les branches"
+    },
+    "groupe_locale": {
+      "magic": "rameaux du château",
+      "tech": "branches locales"
+    },
+    "groupe_distante": {
+      "magic": "rameaux lointains",
+      "tech": "branches distantes"
+    },
+    "groupe_etiquette": {
+      "magic": "sceaux",
+      "tech": "étiquettes"
+    },
+    "aucune": {
+      "magic": "aucun",
+      "tech": "aucune"
+    },
+    "n_commits": {
+      "magic": "{n} feuilles",
+      "tech": "{n} commits"
+    },
+    "journal_vide": {
+      "magic": "aucune feuille ici",
+      "tech": "aucun commit"
+    },
+    "plus": {
+      "magic": "montrer les feuilles plus anciennes",
+      "tech": "charger plus"
+    },
+    "auteur": {
+      "magic": "auteur",
+      "tech": "auteur"
+    },
+    "commiteur": {
+      "magic": "scellé par",
+      "tech": "commiteur"
+    },
+    "parent": {
+      "magic": "parent",
+      "tech": "parent"
+    },
+    "parents": {
+      "magic": "parents (une fusion)",
+      "tech": "parents (fusion)"
+    },
+    "racine": {
+      "magic": "la racine de l'arbre",
+      "tech": "commit racine"
+    },
+    "copier": {
+      "magic": "copier",
+      "tech": "copier le sha"
+    },
+    "n_fichiers": {
+      "magic": "{n} fichiers",
+      "tech": "{n} fichiers"
+    },
+    "fichiers_coupes": {
+      "magic": "les {n} premiers montrés",
+      "tech": "{n} premiers montrés"
+    },
+    "binaire": {
+      "magic": "binaire",
+      "tech": "binaire"
+    },
+    "lecture": {
+      "magic": "lecture…",
+      "tech": "lecture…"
+    },
+    "diff_vide": {
+      "magic": "aucune ligne changée",
+      "tech": "aucune différence"
+    },
+    "diff_coupee": {
+      "magic": "trop long : la suite est coupée",
+      "tech": "différence coupée (trop longue)"
+    },
+    "choisir_commit": {
+      "magic": "choisis une feuille de l'arbre",
+      "tech": "choisis un commit"
+    },
+    "il_y_a_instant": {
+      "magic": "à l'instant",
+      "tech": "à l'instant"
+    },
+    "il_y_a_minutes": {
+      "magic": "il y a {n} min",
+      "tech": "il y a {n} min"
+    },
+    "il_y_a_heures": {
+      "magic": "il y a {n} h",
+      "tech": "il y a {n} h"
+    },
+    "il_y_a_jours": {
+      "magic": "il y a {n} j",
+      "tech": "il y a {n} j"
+    },
+    "il_y_a_mois": {
+      "magic": "il y a {n} mois",
+      "tech": "il y a {n} mois"
+    },
+    "il_y_a_ans": {
+      "magic": "il y a {n} ans",
+      "tech": "il y a {n} ans"
+    },
+    "erreur_DEPOT_ABSENT": {
+      "magic": "aucun dépôt git ici",
+      "tech": "dépôt git absent"
+    },
+    "erreur_GIT_ILLISIBLE": {
+      "magic": "git ne répond pas",
+      "tech": "git illisible"
+    },
+    "erreur_REF_INVALIDE": {
+      "magic": "branche inconnue",
+      "tech": "ref invalide"
+    },
+    "erreur_SHA_INVALIDE": {
+      "magic": "feuille inconnue",
+      "tech": "sha invalide"
+    },
+    "erreur_COMMIT_INCONNU": {
+      "magic": "feuille introuvable",
+      "tech": "commit introuvable"
+    },
+    "erreur_INTERROMPU": {
+      "magic": "lecture interrompue",
+      "tech": "interrompu"
+    },
+    "erreur_RESEAU": {
+      "magic": "le château ne répond pas",
+      "tech": "serveur injoignable"
+    },
+    "lignes_non_comptees": {
+      "magic": "trop de fichiers : lignes non comptées",
+      "tech": "lignes non comptées (plus de 1 500 fichiers)"
+    },
+    "sur_l_arbre": {
+      "magic": "ce rameau pousse sur l'arbre de la serre : un clic t'y tourne",
+      "tech": "branche présente sur l'arbre 3D (un clic : l'élève s'y tourne)"
+    }
+  }
+}

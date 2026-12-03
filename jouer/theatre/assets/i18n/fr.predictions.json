@@ -1,0 +1,36 @@
+{
+  "predictions": {
+    "titre": {
+      "magic": "ce que le sage devine de ton prochain message",
+      "tech": "ce que le sage devine de ton prochain message"
+    },
+    "oui": {
+      "magic": "oui, vas-y",
+      "tech": "oui, vas-y"
+    },
+    "non": {
+      "magic": "non, pas maintenant",
+      "tech": "non, pas maintenant"
+    },
+    "suite": {
+      "magic": "et ensuite ?",
+      "tech": "et ensuite ?"
+    },
+    "plus_simple": {
+      "magic": "explique-moi plus simplement",
+      "tech": "explique-moi plus simplement"
+    },
+    "bulle_titre": {
+      "magic": "le sage parie à {n} % que c'est ton prochain message : un clic l'envoie",
+      "tech": "le sage parie à {n} % que c'est ton prochain message : un clic l'envoie"
+    },
+    "taux": {
+      "magic": "deviné {d} sur {m} · {p} %",
+      "tech": "deviné {d} sur {m} · {p} %"
+    },
+    "taux_aucun": {
+      "magic": "aucun message jugé encore",
+      "tech": "aucun message jugé encore"
+    }
+  }
+}

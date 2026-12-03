@@ -1,0 +1,512 @@
+{
+  "decrets": {
+    "titre": {
+      "magic": "le livre des décrets",
+      "tech": "le backlog"
+    },
+    "sous_titre": {
+      "magic": "{n} décrets au grimoire, {ouverts} encore ouverts",
+      "tech": "{n} tickets, {ouverts} ouverts"
+    },
+    "eau_aide": {
+      "magic": "l'eau bue par Yamzy Arcanum pour écrire le code de ces décrets",
+      "tech": "la consommation réelle du LLM Yamzy Arcanum, par ticket"
+    },
+    "eau_du_livre": {
+      "magic": "le livre a bu {eau} · {tokens} tokens",
+      "tech": "consommation : {eau} · {tokens} tokens"
+    },
+    "le_livre": {
+      "magic": "le livre",
+      "tech": "le backlog"
+    },
+    "ecrire": {
+      "magic": "écrire un décret",
+      "tech": "nouveau ticket"
+    },
+    "filtre_tous": {
+      "magic": "tous",
+      "tech": "tous"
+    },
+    "filtre_ouverts": {
+      "magic": "ouverts",
+      "tech": "ouverts"
+    },
+    "filtre_miens": {
+      "magic": "les miens",
+      "tech": "les miens"
+    },
+    "filtre_agent": {
+      "magic": "par sage",
+      "tech": "par sage"
+    },
+    "chercher": {
+      "magic": "chercher un décret…",
+      "tech": "rechercher (clé, titre, texte)…"
+    },
+    "trouves": {
+      "magic": "{n} décrets",
+      "tech": "{n} tickets"
+    },
+    "chargement": {
+      "magic": "le grimoire s’ouvre…",
+      "tech": "chargement…"
+    },
+    "erreur_lecture": {
+      "magic": "le grimoire ne s’ouvre pas ({e})",
+      "tech": "lecture impossible ({e})"
+    },
+    "sans_projet": {
+      "magic": "aucun royaume choisi : le livre est vide",
+      "tech": "aucun projet : rien à lire"
+    },
+    "page_blanche": {
+      "magic": "page blanche",
+      "tech": "aucun ticket"
+    },
+    "points": {
+      "magic": "{n} pts",
+      "tech": "{n} pts"
+    },
+    "precedente": {
+      "magic": "page d’avant",
+      "tech": "précédente"
+    },
+    "suivante": {
+      "magic": "page d’après",
+      "tech": "suivante"
+    },
+    "feuille": {
+      "magic": "feuille {k} / {n}",
+      "tech": "page {k} / {n}"
+    },
+    "rat": {
+      "magic": "né du rat {code}",
+      "tech": "issu du rat {code}"
+    },
+    "description": {
+      "magic": "le décret",
+      "tech": "description"
+    },
+    "rien": {
+      "magic": "rien d’écrit",
+      "tech": "vide"
+    },
+    "criteres": {
+      "magic": "les épreuves ({n})",
+      "tech": "critères d'acceptation ({n})"
+    },
+    "eau_titre": {
+      "magic": "l’eau bue",
+      "tech": "consommation du LLM"
+    },
+    "tokens": {
+      "magic": "{n} tokens",
+      "tech": "{n} tokens"
+    },
+    "tokens_detail": {
+      "magic": "entrée {entree} · sortie {sortie} · cache {cache} · {sessions} séances",
+      "tech": "in {entree} · out {sortie} · cache {cache} · {sessions} sessions"
+    },
+    "architect": {
+      "magic": "les décrets d’Architect ({n})",
+      "tech": "l'analyse d'Architect ({n} changements)"
+    },
+    "architect_rien": {
+      "magic": "Architect n’a pas encore tranché",
+      "tech": "pas encore d'analyse"
+    },
+    "historique": {
+      "magic": "la chronique ({n})",
+      "tech": "historique ({n})"
+    },
+    "ecrire_titre": {
+      "magic": "écrire un décret",
+      "tech": "nouveau ticket"
+    },
+    "rat_source_bagheera": {
+      "magic": "rapporté par Bagheera : rat {code}",
+      "tech": "brouillon de Bagheera : rat {code}"
+    },
+    "rat_source_cage": {
+      "magic": "tiré d’une cage : rat {code}",
+      "tech": "brouillon de la cage : rat {code}"
+    },
+    "champ_titre": {
+      "magic": "le titre",
+      "tech": "titre"
+    },
+    "titre_aide": {
+      "magic": "en tant que…, je veux…, afin de…",
+      "tech": "en tant que…, je veux…, afin de… (ou une action claire)"
+    },
+    "champ_description": {
+      "magic": "le décret",
+      "tech": "description"
+    },
+    "champ_type": {
+      "magic": "la nature",
+      "tech": "type"
+    },
+    "champ_priorite": {
+      "magic": "l’urgence",
+      "tech": "priorité"
+    },
+    "champ_points": {
+      "magic": "le poids",
+      "tech": "points"
+    },
+    "champ_agent": {
+      "magic": "le sage",
+      "tech": "sage assigné"
+    },
+    "choisir": {
+      "magic": "— choisir —",
+      "tech": "— choisir —"
+    },
+    "sans_agent": {
+      "magic": "aucun sage",
+      "tech": "non assigné"
+    },
+    "champ_criteres": {
+      "magic": "les épreuves (une par ligne)",
+      "tech": "critères d'acceptation (un par ligne)"
+    },
+    "criteres_aide": {
+      "magic": "quand je…, alors…",
+      "tech": "étant donné…, quand…, alors…"
+    },
+    "faute_titre_requis": {
+      "magic": "il faut un titre",
+      "tech": "titre requis"
+    },
+    "faute_titre_trop_long": {
+      "magic": "titre trop long",
+      "tech": "titre trop long (200 max)"
+    },
+    "faute_type_inconnu": {
+      "magic": "nature inconnue",
+      "tech": "type inconnu"
+    },
+    "faute_priorite_inconnue": {
+      "magic": "urgence inconnue",
+      "tech": "priorité inconnue"
+    },
+    "faute_points_hors_echelle": {
+      "magic": "poids hors de l’échelle",
+      "tech": "points hors échelle"
+    },
+    "faute_agent_inconnu": {
+      "magic": "sage inconnu",
+      "tech": "sage inconnu"
+    },
+    "qui_createur": {
+      "magic": "le créateur",
+      "tech": "le créateur"
+    },
+    "qui_atelier": {
+      "magic": "l’atelier",
+      "tech": "l’atelier"
+    },
+    "soumettre": {
+      "magic": "soumettre à Aura",
+      "tech": "envoyer en revue PO"
+    },
+    "envoi": {
+      "magic": "Aura relit…",
+      "tech": "revue en cours…"
+    },
+    "erreur_envoi": {
+      "magic": "le décret n’a pas pu être scellé ({e})",
+      "tech": "création impossible ({e})"
+    },
+    "revue_titre": {
+      "magic": "la revue d’Aura",
+      "tech": "revue du PO (DoR)"
+    },
+    "revue_aide": {
+      "magic": "Aura scelle un décret prêt : titre clair, épreuves testables, poids estimé (au plus {seuil}), sans doublon",
+      "tech": "Definition of Ready / INVEST : titre clair, AC testables, estimé (≤ {seuil} pts), pas de doublon"
+    },
+    "verdict_accepte": {
+      "magic": "décret scellé",
+      "tech": "accepté au backlog"
+    },
+    "verdict_refuse": {
+      "magic": "décret rendu",
+      "tech": "refusé"
+    },
+    "regle_titre": {
+      "magic": "titre clair",
+      "tech": "titre clair"
+    },
+    "regle_description": {
+      "magic": "décret écrit",
+      "tech": "description"
+    },
+    "regle_criteres": {
+      "magic": "épreuves testables",
+      "tech": "AC testables"
+    },
+    "regle_doublon": {
+      "magic": "sans doublon",
+      "tech": "pas de doublon"
+    },
+    "regle_estimation": {
+      "magic": "poids estimé",
+      "tech": "estimé"
+    },
+    "regle_taille": {
+      "magic": "tient dans un cycle",
+      "tech": "tient dans un sprint"
+    },
+    "regle_champs": {
+      "magic": "nature et urgence",
+      "tech": "type et priorité"
+    },
+    "motif_titre_absent": {
+      "magic": "le décret n’a pas de titre",
+      "tech": "titre manquant"
+    },
+    "corriger_titre_absent": {
+      "magic": "donne-lui un titre",
+      "tech": "ajoute un titre"
+    },
+    "motif_titre_histoire_incomplete": {
+      "magic": "l’histoire commence sans dire « je veux »",
+      "tech": "user story incomplète : pas de « je veux »"
+    },
+    "corriger_titre_histoire_incomplete": {
+      "magic": "écris « en tant que…, je veux…, afin de… »",
+      "tech": "forme « en tant que…, je veux…, afin de… »"
+    },
+    "motif_titre_court": {
+      "magic": "le titre est trop court pour être compris",
+      "tech": "titre trop court (moins de {mots} mots)"
+    },
+    "corriger_titre_court": {
+      "magic": "dis qui veut quoi, ou l’action à mener, en {mots} mots au moins",
+      "tech": "une action claire ou une user story, {mots} mots minimum"
+    },
+    "motif_titre_vague": {
+      "magic": "le titre est vague ou pose une question",
+      "tech": "titre vague ou interrogatif"
+    },
+    "corriger_titre_vague": {
+      "magic": "nomme l’action précise, sans « truc » ni question",
+      "tech": "une action précise, pas de question ni de mot vague"
+    },
+    "motif_description_absente": {
+      "magic": "le décret n’est pas écrit",
+      "tech": "description manquante"
+    },
+    "corriger_description_absente": {
+      "magic": "écris le besoin en {min} signes au moins",
+      "tech": "décris le besoin ({min} caractères minimum)"
+    },
+    "motif_description_courte": {
+      "magic": "le décret tient en {n} signes, c’est trop peu",
+      "tech": "description trop courte ({n} / {min} caractères)"
+    },
+    "corriger_description_courte": {
+      "magic": "dis le contexte et le pourquoi, {min} signes au moins",
+      "tech": "contexte et valeur, {min} caractères minimum"
+    },
+    "motif_criteres_absents": {
+      "magic": "aucune épreuve pour savoir quand c’est fini",
+      "tech": "aucun critère d'acceptation"
+    },
+    "corriger_criteres_absents": {
+      "magic": "ajoute au moins une épreuve : « quand je…, alors… »",
+      "tech": "ajoute au moins un AC testable (étant donné / quand / alors)"
+    },
+    "motif_criteres_vagues": {
+      "magic": "aucune des {n} épreuves ne se vérifie",
+      "tech": "aucun des {n} critères n'est testable"
+    },
+    "corriger_criteres_vagues": {
+      "magic": "remplace « rapide », « joli »… par ce qu’on voit ou un chiffre",
+      "tech": "remplace les adjectifs par un résultat observable ou une mesure"
+    },
+    "motif_doublon": {
+      "magic": "ce décret existe déjà : {cle}",
+      "tech": "doublon du ticket ouvert {cle}"
+    },
+    "corriger_doublon": {
+      "magic": "complète {cle} au lieu d’en écrire un second",
+      "tech": "complète {cle} plutôt que de le dupliquer"
+    },
+    "motif_non_estime": {
+      "magic": "le décret n’est pas pesé",
+      "tech": "non estimé"
+    },
+    "corriger_non_estime": {
+      "magic": "choisis son poids sur l’échelle",
+      "tech": "choisis des points (Fibonacci)"
+    },
+    "motif_hors_echelle": {
+      "magic": "{points} n’est pas sur l’échelle",
+      "tech": "{points} points : hors échelle"
+    },
+    "corriger_hors_echelle": {
+      "magic": "prends 1, 2, 3, 5, 8 ou 13",
+      "tech": "utilise 1, 2, 3, 5, 8 ou 13"
+    },
+    "motif_a_decouper": {
+      "magic": "{points} points, c’est trop lourd pour un cycle (au plus {seuil})",
+      "tech": "{points} points > {seuil} : trop gros pour un sprint"
+    },
+    "corriger_a_decouper": {
+      "magic": "découpe-le en décrets plus petits",
+      "tech": "découpe-le en tickets de {seuil} points au plus"
+    },
+    "motif_type_priorite": {
+      "magic": "ni nature ni urgence",
+      "tech": "type et priorité manquants"
+    },
+    "corriger_type_priorite": {
+      "magic": "choisis sa nature et son urgence",
+      "tech": "choisis un type et une priorité"
+    },
+    "motif_type_absent": {
+      "magic": "sans nature",
+      "tech": "type manquant"
+    },
+    "corriger_type_absent": {
+      "magic": "histoire, tâche ou bug ?",
+      "tech": "story, task ou bug"
+    },
+    "motif_priorite_absente": {
+      "magic": "sans urgence",
+      "tech": "priorité manquante"
+    },
+    "corriger_priorite_absente": {
+      "magic": "dis son urgence",
+      "tech": "choisis une priorité"
+    },
+    "aura_accepte": {
+      "magic": "je scelle {cle} « {titre} » : il est prêt, {n} règles sur {total} tenues. il entre au livre, à faire.",
+      "tech": "{cle} « {titre} » accepté au backlog : Definition of Ready tenue ({n}/{total}), statut à faire."
+    },
+    "aura_refuse": {
+      "magic": "je rends « {titre} » : {n} règles ne tiennent pas. corrige-le et repose-le.",
+      "tech": "« {titre} » refusé : {n} critères DoR non tenus. corrige et soumets à nouveau."
+    },
+    "aura_sobre": {
+      "magic": "ma revue suit les règles, sans Yamzy Arcanum : 0 token, l’eau de Nérée reste au lac.",
+      "tech": "revue déterministe, sans LLM : 0 token (la voie sobre de Nérée)."
+    },
+    "aura_carte": {
+      "magic": "statut {statut} · {points} pts",
+      "tech": "statut {statut} · {points} pts"
+    },
+    "cree": {
+      "magic": "{cle} est au livre",
+      "tech": "{cle} créé"
+    },
+    "ouvrir_le_decret": {
+      "magic": "ouvrir le décret",
+      "tech": "ouvrir le ticket"
+    },
+    "encore": {
+      "magic": "un autre décret",
+      "tech": "un autre ticket"
+    },
+    "corriger": {
+      "magic": "corriger le décret",
+      "tech": "corriger"
+    },
+    "type_STORY": {
+      "magic": "histoire",
+      "tech": "story"
+    },
+    "type_TASK": {
+      "magic": "tâche",
+      "tech": "tâche"
+    },
+    "type_BUG": {
+      "magic": "rat",
+      "tech": "bug"
+    },
+    "type_INIT": {
+      "magic": "fondation",
+      "tech": "init"
+    },
+    "prio_LOW": {
+      "magic": "douce",
+      "tech": "basse"
+    },
+    "prio_MEDIUM": {
+      "magic": "moyenne",
+      "tech": "moyenne"
+    },
+    "prio_HIGH": {
+      "magic": "haute",
+      "tech": "haute"
+    },
+    "prio_CRITICAL": {
+      "magic": "brûlante",
+      "tech": "critique"
+    },
+    "statut_TODO": {
+      "magic": "à faire",
+      "tech": "à faire"
+    },
+    "statut_IN_PROGRESS": {
+      "magic": "en forge",
+      "tech": "en cours"
+    },
+    "statut_PLAN_PENDING_APPROVAL": {
+      "magic": "plan à valider",
+      "tech": "plan à valider"
+    },
+    "statut_IN_REVIEW": {
+      "magic": "en relecture",
+      "tech": "en revue"
+    },
+    "statut_WAITING_REVIEW": {
+      "magic": "attend un relecteur",
+      "tech": "attente de revue"
+    },
+    "statut_BUILD_CHECK": {
+      "magic": "à l’épreuve du feu",
+      "tech": "build en cours"
+    },
+    "statut_BUILD_FAILED": {
+      "magic": "brisé au feu",
+      "tech": "build en échec"
+    },
+    "statut_WAITING_FIX": {
+      "magic": "attend un remède",
+      "tech": "attente de correctif"
+    },
+    "statut_FIX_IN_PROGRESS": {
+      "magic": "remède en cours",
+      "tech": "correctif en cours"
+    },
+    "statut_TESTING": {
+      "magic": "à l’épreuve",
+      "tech": "en test"
+    },
+    "statut_TEST_FAILED": {
+      "magic": "épreuve ratée",
+      "tech": "test en échec"
+    },
+    "statut_WAITING_ENV": {
+      "magic": "attend son monde",
+      "tech": "attente d’environnement"
+    },
+    "statut_DONE": {
+      "magic": "accompli",
+      "tech": "terminé"
+    },
+    "statut_BLOCKED": {
+      "magic": "entravé",
+      "tech": "bloqué"
+    },
+    "statut_ABANDONED": {
+      "magic": "abandonné",
+      "tech": "abandonné"
+    }
+  }
+}

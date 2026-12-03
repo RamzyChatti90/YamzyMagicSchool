@@ -1,0 +1,722 @@
+{
+  "gabarit": {
+    "barre_aria": {
+      "magic": "Le sage et les tâches",
+      "tech": "Sage et tâches"
+    },
+    "onglets_aria": {
+      "magic": "Filtrer les lieux",
+      "tech": "Filtrer les lieux"
+    },
+    "onglet_tableau": {
+      "magic": "Tableau de bord",
+      "tech": "Tableau de bord"
+    },
+    "onglet_lieux": {
+      "magic": "Les lieux du château avec salle de cours",
+      "tech": "Lieux du château avec salle de cours"
+    },
+    "taches": {
+      "magic": "Tâches",
+      "tech": "Tâches"
+    },
+    "taches_aria": {
+      "magic": "Filtrer les tâches",
+      "tech": "Filtrer les tâches"
+    },
+    "filtre_tout": {
+      "magic": "Toutes",
+      "tech": "Toutes"
+    },
+    "filtre_jour": {
+      "magic": "Aujourd'hui",
+      "tech": "Aujourd'hui"
+    },
+    "filtre_retard": {
+      "magic": "En retard",
+      "tech": "En retard"
+    },
+    "taches_vide": {
+      "magic": "Aucune séance ici.",
+      "tech": "Aucune tâche ici."
+    },
+    "xp": {
+      "magic": "+{n} XP",
+      "tech": "+{n} XP"
+    },
+    "prof_tous": {
+      "magic": "Tous les profs",
+      "tech": "Tous les profs"
+    },
+    "case_prof": {
+      "magic": "Seul le prof valide une séance",
+      "tech": "Seul le prof valide une séance"
+    },
+    "en_cours_vide": {
+      "magic": "Rien ne tourne en arrière-plan.",
+      "tech": "Aucune tâche en arrière-plan."
+    },
+    "attend_validation": {
+      "magic": "Attend ta validation",
+      "tech": "Attend ta validation"
+    },
+    "effacer": {
+      "magic": "Tout effacer",
+      "tech": "Tout effacer"
+    },
+    "liste_en_cours": { "magic": "En cours", "tech": "En cours" },
+    "liste_terminees": { "magic": "Terminées {n}", "tech": "Terminées {n}" },
+    "tache_terminee": { "magic": "Terminé", "tech": "Terminé" },
+    "tache_echec": { "magic": "Échec", "tech": "Échec" },
+    "tache_delai": { "magic": "Délai dépassé", "tech": "Délai dépassé" },
+    "tache_en_cours": { "magic": "En cours", "tech": "En cours" },
+    "precedent": {
+      "magic": "Tâche précédente",
+      "tech": "Tâche précédente"
+    },
+    "suivant": {
+      "magic": "Tâche suivante",
+      "tech": "Tâche suivante"
+    },
+    "voir_tout": {
+      "magic": "Voir tout",
+      "tech": "Voir tout"
+    },
+    "replier": {
+      "magic": "Replier la barre",
+      "tech": "Replier la barre"
+    },
+    "studio_general": {
+      "magic": "sprint, décrets, calendrier",
+      "tech": "sprint, décrets, calendrier"
+    },
+    "studio_portrait": {
+      "magic": "portrait",
+      "tech": "portrait"
+    },
+    "studio_dashboard": {
+      "magic": "tableau de bord",
+      "tech": "tableau de bord"
+    },
+    "studio_discussions": {
+      "magic": "les discussions",
+      "tech": "les discussions"
+    },
+    "studio_rapports": {
+      "magic": "les rapports du sprint",
+      "tech": "les rapports du sprint"
+    },
+    "studio_reglages": {
+      "magic": "mes réglages",
+      "tech": "mes réglages"
+    },
+    "studio_statistiques": {
+      "magic": "mes statistiques",
+      "tech": "mes statistiques"
+    },
+    "studio_comparer": {
+      "magic": "me comparer",
+      "tech": "me comparer"
+    },
+    "studio_notifications": {
+      "magic": "mes notifications",
+      "tech": "mes notifications"
+    },
+    "palais3d_titre": {
+      "magic": "Le palais de mémoire de {nom}",
+      "tech": "Le palais de mémoire de {nom}"
+    },
+    "palais3d_titre_court": {
+      "magic": "la mémoire de {nom}",
+      "tech": "la mémoire de {nom}"
+    },
+    "palais3d_centre": {
+      "magic": "le tertre de nuage",
+      "tech": "le tertre de nuage"
+    },
+    "palais3d_entree": {
+      "magic": "Une plaine de nuages. Chaque porte garde une discussion : marche jusqu’à elle, et ouvre-la.",
+      "tech": "Une plaine de nuages. Chaque porte garde une discussion : marche jusqu’à elle, et ouvre-la."
+    },
+    "palais3d_objectif": {
+      "magic": "Marche sur les nuages et ouvre une porte.",
+      "tech": "Marche sur les nuages et ouvre une porte."
+    },
+    "palais3d_compte": {
+      "magic": "{portes} portes sur la plaine · {fragments} discussions en mémoire",
+      "tech": "{portes} portes sur la plaine · {fragments} discussions en mémoire"
+    },
+    "palais3d_geste": {
+      "magic": "Clique une porte pour ouvrir sa discussion.",
+      "tech": "Clique une porte pour ouvrir sa discussion."
+    },
+    "palais3d_refermer": {
+      "magic": "‹ refermer la porte",
+      "tech": "‹ refermer la porte"
+    },
+    "palais3d_retour": {
+      "magic": "Magic Academy",
+      "tech": "Magic Academy"
+    },
+    "palais3d_chat": {
+      "magic": "Tu es dans le palais de mémoire de {nom}, sur une plaine de nuages. Chaque porte ouvre une de ses discussions.",
+      "tech": "Tu es dans le palais de mémoire de {nom}, sur une plaine de nuages. Chaque porte ouvre une de ses discussions."
+    },
+    "palais3d_liste": {
+      "magic": "les portes",
+      "tech": "les portes"
+    },
+    "palais3d_refermer_liste": {
+      "magic": "‹ refermer la liste",
+      "tech": "‹ refermer la liste"
+    },
+    "studio_memoire": {
+      "magic": "mon palais de mémoire",
+      "tech": "mon palais de mémoire"
+    },
+    "studio_lieux": {
+      "magic": "les lieux",
+      "tech": "les lieux"
+    },
+    "studios_titre": {
+      "magic": "tous les studios",
+      "tech": "tous les studios"
+    },
+    "diapo_precedent": {
+      "magic": "Précédent",
+      "tech": "Précédent"
+    },
+    "diapo_suivant": {
+      "magic": "Suivant",
+      "tech": "Suivant"
+    },
+    "diapo_fermer": {
+      "magic": "Fermer la page du professeur",
+      "tech": "Fermer la page du professeur"
+    },
+    "fermer": {
+      "magic": "Fermer la barre",
+      "tech": "Fermer la barre"
+    },
+    "cloche": {
+      "magic": "Ouvrir le sage et les tâches, {n} notifications",
+      "tech": "Ouvrir le sage et les tâches, {n} notifications"
+    },
+    "rail_agent": {
+      "magic": "Afficher le sage, {n} tâches en cours",
+      "tech": "Afficher le sage, {n} tâches en cours"
+    },
+    "rail_taches": {
+      "magic": "Afficher les tâches ({n})",
+      "tech": "Afficher les tâches ({n})"
+    },
+    "statut_mission": {
+      "magic": "En mission",
+      "tech": "En cours d'exécution"
+    },
+    "statut_libre": {
+      "magic": "Disponible",
+      "tech": "Disponible"
+    },
+    "planning_vide": {
+      "magic": "Aucun cours programmé pour l'instant.",
+      "tech": "Aucun cours planifié pour l'instant."
+    },
+    "rejoindre": {
+      "magic": "Rejoindre",
+      "tech": "Rejoindre"
+    },
+    "titre_activites": {
+      "magic": "Activités populaires",
+      "tech": "Activités populaires"
+    },
+    "titre_planning": {
+      "magic": "Planning du jour",
+      "tech": "Planning du jour"
+    },
+    "chat_moi": {
+      "magic": "Vous",
+      "tech": "Vous"
+    },
+    "chat_piece_page": {
+      "magic": "Page ouverte",
+      "tech": "Page ouverte"
+    },
+    "chat_envoye": {
+      "magic": "envoyé",
+      "tech": "envoyé"
+    },
+    "chat_lu": {
+      "magic": "lu par le sage",
+      "tech": "lu"
+    },
+    "chat_direct_passer": {
+      "magic": "clique : tout le message d’un coup, puis le suivant",
+      "tech": "clic : afficher le message en entier, puis le suivant"
+    },
+    "chat_marque": {
+      "magic": "Yamzy Magic Academy",
+      "tech": "Yamzy Magic Academy"
+    },
+    "onglet_calendrier": {
+      "magic": "Calendrier",
+      "tech": "Calendrier"
+    },
+    "onglet_kanban": {
+      "magic": "Kanban/sprint",
+      "tech": "Kanban/sprint"
+    },
+    "onglet_cours": {
+      "magic": "Cours",
+      "tech": "Cours"
+    },
+    "onglet_prof": {
+      "magic": "Prof",
+      "tech": "Prof"
+    },
+    "onglet_sorts": {
+      "magic": "Spell (Studio)",
+      "tech": "Spell (Studio)"
+    },
+    "onglet_agents": {
+      "magic": "Création de sage (Studio)",
+      "tech": "Création de sage (Studio)"
+    },
+    "onglet_room": {
+      "magic": "room",
+      "tech": "room"
+    },
+    "onglet_workshop": {
+      "magic": "Workshop",
+      "tech": "Workshop"
+    },
+    "entete_profil": {
+      "magic": "Mon profil",
+      "tech": "Mon profil"
+    },
+    "entete_reglages": {
+      "magic": "Réglages de l'œil du mage",
+      "tech": "Réglages de l'œil du mage"
+    },
+    "entete_tout": {
+      "magic": "Ouvrir la barre latérale",
+      "tech": "Ouvrir la barre latérale"
+    },
+    "rail_notifs": {
+      "magic": "Notifications ({n})",
+      "tech": "Notifications ({n})"
+    },
+    "rail_yamzy": {
+      "magic": "Yamzy, {n} tâches en cours",
+      "tech": "Yamzy, {n} tâches en cours"
+    },
+    "rail_groupe": {
+      "magic": "Conversation de groupe : {nom}, Yamétoile et toi",
+      "tech": "Conversation de groupe : {nom}, Yamétoile et toi"
+    },
+    "groupe_titre": {
+      "magic": "En groupe",
+      "tech": "En groupe"
+    },
+    "groupe_membres": {
+      "magic": "{nom}, Yamétoile et toi",
+      "tech": "{nom}, Yamétoile et toi"
+    },
+    "reglages_titre": {
+      "magic": "Réglages des sages",
+      "tech": "Réglages des sages"
+    },
+    "reglages_eveil": {
+      "magic": "Réveiller les sages",
+      "tech": "Réveil vocal des sages"
+    },
+    "reglages_micro": {
+      "magic": "Écouter le micro",
+      "tech": "Micro actif"
+    },
+    "reglages_eveil_aide": {
+      "magic": "Dis ces mots à voix haute : le chat du sage s'ouvre. Sépare-les par une virgule.",
+      "tech": "Mots déclencheurs par sage, séparés par une virgule. Le chat du sage s'ouvre."
+    },
+    "reglages_meteo": {
+      "magic": "Le temps qu'il fait",
+      "tech": "Météo"
+    },
+    "reglages_meteo_choix": {
+      "magic": "Sur le monde",
+      "tech": "État"
+    },
+    "reglages_meteo_aide": {
+      "magic": "Laisse le ciel décider, ou choisis : on le voit dehors et par les fenêtres.",
+      "tech": "Cycle automatique ou état forcé, sur le hub et en forêt."
+    },
+    "meteo_auto": {
+      "magic": "Le ciel décide",
+      "tech": "Cycle automatique"
+    },
+    "meteo_clair": {
+      "magic": "Clair",
+      "tech": "Clair"
+    },
+    "meteo_neige": {
+      "magic": "Neige",
+      "tech": "Neige"
+    },
+    "meteo_pluie": {
+      "magic": "Pluie",
+      "tech": "Pluie"
+    },
+    "meteo_orage": {
+      "magic": "Orage",
+      "tech": "Orage"
+    },
+    "meteo_mer_agitee": {
+      "magic": "Mer agitée",
+      "tech": "Mer agitée"
+    },
+    "meteo_tourbillon": {
+      "magic": "Tourbillon",
+      "tech": "Tourbillon"
+    },
+    "reglages_git": {
+      "magic": "Installer sur Git",
+      "tech": "Installation Git et intégrations"
+    },
+    "reglages_parametres": {
+      "magic": "Paramètres",
+      "tech": "Paramètres"
+    },
+    "rail_bagheera": {
+      "magic": "Les rats de Bagheera ({n})",
+      "tech": "Exceptions attrapées ({n})"
+    },
+    "rail_yametoile": {
+      "magic": "Yamétoile",
+      "tech": "Yamétoile"
+    },
+    "rail_mission": {
+      "magic": "La mission",
+      "tech": "La mission"
+    },
+    "rail_cours": {
+      "magic": "Cours ({n})",
+      "tech": "Cours ({n})"
+    },
+    "rail_timeline": {
+      "magic": "Planning d'aujourd'hui ({n})",
+      "tech": "Planning d'aujourd'hui ({n})"
+    },
+    "demander": {
+      "magic": "Demander à {nom}",
+      "tech": "Demander à {nom}"
+    },
+    "ajouter": {
+      "magic": "Ajouter",
+      "tech": "Ajouter"
+    },
+    "rail_env": {
+      "magic": "L'atelier du projet",
+      "tech": "L'atelier du projet"
+    },
+    "rail_terminal": {
+      "magic": "Le grimoire de commandes",
+      "tech": "Le grimoire de commandes"
+    },
+    "notifs_titre": {
+      "magic": "Notifications",
+      "tech": "Notifications"
+    },
+    "notifs_vide": {
+      "magic": "Aucune notification.",
+      "tech": "Aucune notification."
+    },
+    "notifs_tout_lu": {
+      "magic": "Tout lu",
+      "tech": "Tout lu"
+    },
+    "cal_titre": {
+      "magic": "Calendrier",
+      "tech": "Calendrier"
+    },
+    "cal_jour": {
+      "magic": "📅 Jour",
+      "tech": "📅 Jour"
+    },
+    "cal_mois": {
+      "magic": "🗓 Mois",
+      "tech": "🗓 Mois"
+    },
+    "cal_annee": {
+      "magic": "📆 Année",
+      "tech": "📆 Année"
+    },
+    "cal_vues_aria": {
+      "magic": "Vue du calendrier",
+      "tech": "Vue du calendrier"
+    },
+    "cal_precedent": {
+      "magic": "‹",
+      "tech": "‹"
+    },
+    "cal_aujourdhui": {
+      "magic": "Aujourd'hui",
+      "tech": "Aujourd'hui"
+    },
+    "cal_suivant": {
+      "magic": "›",
+      "tech": "›"
+    },
+    "cal_nouveau": {
+      "magic": "+ Événement",
+      "tech": "+ Événement"
+    },
+    "cal_regenerer": {
+      "magic": "🔄 Régénérer Scrum",
+      "tech": "🔄 Régénérer Scrum"
+    },
+    "cal_ical": {
+      "magic": "📥 Export iCal (.ics)",
+      "tech": "📥 Export iCal (.ics)"
+    },
+    "cal_vide_jour": {
+      "magic": "Aucun événement ce jour",
+      "tech": "Aucun événement ce jour"
+    },
+    "cal_planifier": {
+      "magic": "+ Planifier une réunion",
+      "tech": "+ Planifier une réunion"
+    },
+    "cal_chevauchement": {
+      "magic": "⚠ Chevauchement",
+      "tech": "⚠ Chevauchement"
+    },
+    "cal_detail": {
+      "magic": "Détail",
+      "tech": "Détail"
+    },
+    "cal_ajouter": {
+      "magic": "+ Ajouter",
+      "tech": "+ Ajouter"
+    },
+    "cal_legende": {
+      "magic": "Événements :",
+      "tech": "Événements :"
+    },
+    "cal_sans_projet": {
+      "magic": "Aucun royaume choisi : le calendrier ne montre que les séances du cursus.",
+      "tech": "Aucun royaume choisi : le calendrier ne montre que les séances du cursus."
+    },
+    "cal_erreur": {
+      "magic": "Le calendrier n'a pas répondu.",
+      "tech": "Le calendrier n'a pas répondu."
+    },
+    "cal_type_MEETING": {
+      "magic": "👥 Réunion",
+      "tech": "👥 Réunion"
+    },
+    "cal_type_CALL": {
+      "magic": "📞 Call",
+      "tech": "📞 Call"
+    },
+    "cal_type_DAILY": {
+      "magic": "🌅 Le Cercle des Murmures",
+      "tech": "📅 Daily Stand-up"
+    },
+    "cal_type_PLANNING": {
+      "magic": "🪐 Le Rite de Préparation",
+      "tech": "🎯 Sprint Planning"
+    },
+    "cal_type_REVIEW": {
+      "magic": "☀️ Le Miroir des Reflets",
+      "tech": "🔍 Sprint Review"
+    },
+    "cal_type_RETRO": {
+      "magic": "🌑 Le Cercle des Regrets",
+      "tech": "🔄 Rétrospective"
+    },
+    "cal_type_OTHER": {
+      "magic": "📌 Autre",
+      "tech": "📌 Autre"
+    },
+    "cal_statut_SCHEDULED": {
+      "magic": "○ Planifié",
+      "tech": "○ Planifié"
+    },
+    "cal_statut_IN_PROGRESS": {
+      "magic": "● En cours",
+      "tech": "● En cours"
+    },
+    "cal_statut_COMPLETED": {
+      "magic": "✓ Terminé",
+      "tech": "✓ Terminé"
+    },
+    "cal_statut_MISSED": {
+      "magic": "✕ Manqué",
+      "tech": "✕ Manqué"
+    },
+    "cal_statut_CANCELLED": {
+      "magic": "✕ Annulé",
+      "tech": "✕ Annulé"
+    },
+    "cal_form_titre": {
+      "magic": "+ Nouvel événement",
+      "tech": "+ Nouvel événement"
+    },
+    "cal_f_type": {
+      "magic": "Type",
+      "tech": "Type"
+    },
+    "cal_f_titre": {
+      "magic": "Titre *",
+      "tech": "Titre *"
+    },
+    "cal_f_debut": {
+      "magic": "Début",
+      "tech": "Début"
+    },
+    "cal_f_fin": {
+      "magic": "Fin",
+      "tech": "Fin"
+    },
+    "cal_f_lieu": {
+      "magic": "Lieu / Lien",
+      "tech": "Lieu / Lien"
+    },
+    "cal_f_desc": {
+      "magic": "Description",
+      "tech": "Description"
+    },
+    "cal_f_participants": {
+      "magic": "Participants ({n} sélectionnés)",
+      "tech": "Participants ({n} sélectionnés)"
+    },
+    "cal_f_aucun_membre": {
+      "magic": "Aucun membre : ajoute des membres dans la page Capacity pour pouvoir les inviter",
+      "tech": "Aucun membre : ajoute des membres dans la page Capacity pour pouvoir les inviter"
+    },
+    "cal_creer": {
+      "magic": "⚔ Créer l'événement",
+      "tech": "⚔ Créer l'événement"
+    },
+    "cal_annuler": {
+      "magic": "Annuler",
+      "tech": "Annuler"
+    },
+    "cal_notes": {
+      "magic": "📝 Notes live (Hier / Aujourd'hui / Blockers, minutes…)",
+      "tech": "📝 Notes live (Hier / Aujourd'hui / Blockers, minutes…)"
+    },
+    "cal_participants": {
+      "magic": "👥 Participants",
+      "tech": "👥 Participants"
+    },
+    "cal_demarrer": {
+      "magic": "▶ Démarrer maintenant",
+      "tech": "▶ Démarrer maintenant"
+    },
+    "cal_terminer": {
+      "magic": "⏹ Terminer (sauvegarder notes)",
+      "tech": "⏹ Terminer (sauvegarder notes)"
+    },
+    "cal_supprimer": {
+      "magic": "🗑 Supprimer",
+      "tech": "🗑 Supprimer"
+    },
+    "cal_fermer": {
+      "magic": "Fermer",
+      "tech": "Fermer"
+    },
+    "cal_tickets": {
+      "magic": "tickets",
+      "tech": "tickets"
+    },
+    "cal_type_COURS": {
+      "magic": "📚 Cours",
+      "tech": "📚 Cours"
+    },
+    "cal_statut_DONE": {
+      "magic": "✓ Réussie",
+      "tech": "✓ Réussie"
+    },
+    "cal_statut_FAILED": {
+      "magic": "✗ À rejouer",
+      "tech": "✗ À rejouer"
+    },
+    "cal_cours_salles": {
+      "magic": "Les salles de cette semaine :",
+      "tech": "Les salles de cette semaine :"
+    },
+    "cal_cours_entrer": {
+      "magic": "Entrer",
+      "tech": "Entrer"
+    },
+    "lieux_aria": {
+      "magic": "Les lieux du château",
+      "tech": "Lieux du château"
+    },
+    "lieux_groupe_coeur": {
+      "magic": "Le cœur",
+      "tech": "Corps central"
+    },
+    "lieux_groupe_tours": {
+      "magic": "Les tours",
+      "tech": "Tours"
+    },
+    "lieux_groupe_ailes": {
+      "magic": "Les ailes",
+      "tech": "Ailes"
+    },
+    "lieux_groupe_souterrain": {
+      "magic": "Le souterrain",
+      "tech": "Souterrain"
+    },
+    "lieux_groupe_dehors": {
+      "magic": "Dehors",
+      "tech": "Extérieur"
+    },
+    "lieux_etages": {
+      "magic": "{n} étages",
+      "tech": "{n} étages"
+    },
+    "lieux_salles": {
+      "magic": "{n} salles",
+      "tech": "{n} salles"
+    },
+    "salles_titre": {
+      "magic": "Les salles du château",
+      "tech": "Salles du château"
+    },
+    "salles_vide": {
+      "magic": "Aucune salle à montrer pour l'instant.",
+      "tech": "Aucune salle à afficher."
+    },
+    "salle_etat_ouverte": {
+      "magic": "ouverte",
+      "tech": "ouverte"
+    },
+    "salle_etat_en_cours": {
+      "magic": "en cours",
+      "tech": "en cours"
+    },
+    "salle_etat_finie": {
+      "magic": "finie",
+      "tech": "terminée"
+    },
+    "salle_etat_a_rejouer": {
+      "magic": "à rejouer",
+      "tech": "à rejouer"
+    },
+    "salle_etat_fermee": {
+      "magic": "fermée",
+      "tech": "verrouillée"
+    },
+    "salle_y_aller": {
+      "magic": "S'y rendre",
+      "tech": "Y aller"
+    },
+    "salle_mission": {
+      "magic": "à livrer : {quoi}",
+      "tech": "livrable : {quoi}"
+    }
+  }
+}

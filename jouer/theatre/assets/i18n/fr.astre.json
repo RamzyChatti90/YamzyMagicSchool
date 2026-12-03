@@ -1,0 +1,544 @@
+{
+  "astre": {
+    "titre": {
+      "magic": "L'Astre de la Vigie",
+      "tech": "L'Astre principal"
+    },
+    "hote_nom": {
+      "magic": "Yamétoile",
+      "tech": "Yamétoile"
+    },
+    "hud_objet_central": {
+      "magic": "l'astre",
+      "tech": "l'astre"
+    },
+    "porte_entree": {
+      "magic": "l'astre de la vigie veille sur la branche main du royaume.",
+      "tech": "l'astre principal montre la branche main du projet et sa pipeline."
+    },
+    "objectif": {
+      "magic": "lis la cascade de la branche main, et vois si l'astre brille.",
+      "tech": "lire l'état de la pipeline de main, de jenkins, de sonar et des api."
+    },
+    "coque_accueil": {
+      "magic": "Magic Academy",
+      "tech": "Magic Academy"
+    },
+    "coque_chat_contexte": {
+      "magic": "Tu es dans la salle de l'Astre de la Vigie : il montre la branche main, sa version et sa cascade. Tu réponds à partir de ce que la salle affiche.",
+      "tech": "L'élève est dans la salle de l'Astre principal : version de main, pipeline GitHub Actions, Jenkins, Swagger, Sonar. Réponds à partir de ce que la salle affiche."
+    },
+    "yametoile_accueil": {
+      "magic": "bienvenue sous l'astre de la vigie. il représente la branche main de notre royaume. s'il brille d'or, la dernière cascade a tenu. s'il rougit sous un voile, elle a cédé. gris, c'est qu'on ne sait pas, et je préfère te le dire.",
+      "tech": "bienvenue. cet astre représente la branche main du projet, avec sa version. doré : la dernière exécution de la pipeline est bonne. rouge et voilé : elle a échoué. gris : l'état n'est pas lu, et on ne fait pas semblant."
+    },
+    "yametoile_pipeline": {
+      "magic": "la cascade, c'est le chemin que suit chaque feuille avant d'entrer sur main. ici, tu vois chaque étape, sa durée, et le dernier endroit où elle a cédé.",
+      "tech": "la pipeline : chaque étape de la dernière exécution, sa durée, le dernier échec, le lien vers les journaux. elle se lit sur github actions."
+    },
+    "yametoile_jenkins": {
+      "magic": "la vigie de pierre : elle bâtit le royaume à notre demande, sur notre propre machine. si elle dort, je te donne le mot pour la réveiller.",
+      "tech": "jenkins : les jobs, leur état, la dernière exécution. s'il ne tourne pas, la salle donne la commande pour le lancer."
+    },
+    "yametoile_swagger": {
+      "magic": "le grand registre des guichets du royaume. chaque fenêtre, ce qu'elle attend et ce qu'elle rend. tu peux chercher par mot.",
+      "tech": "la carte des api du projet, lue dans le fichier openapi : chaque route, ses paramètres, ses réponses. swagger ui reste accessible à côté."
+    },
+    "yametoile_sonar": {
+      "magic": "le joaillier examine la solidité de nos formules : les failles, les épreuves qui les couvrent. il ne donne jamais de faux chiffres.",
+      "tech": "sonar : bogues, vulnérabilités, couverture. tant qu'aucune analyse n'a tourné, aucun chiffre n'est affiché."
+    },
+    "vue_pipeline": {
+      "magic": "La cascade",
+      "tech": "Pipeline"
+    },
+    "vue_jenkins": {
+      "magic": "La vigie de pierre",
+      "tech": "Jenkins"
+    },
+    "vue_swagger": {
+      "magic": "Les guichets",
+      "tech": "Swagger"
+    },
+    "vue_sonar": {
+      "magic": "Le joaillier",
+      "tech": "Sonar"
+    },
+    "fermer": {
+      "magic": "Revoir l'astre",
+      "tech": "Fermer"
+    },
+    "relire": {
+      "magic": "Relire le ciel",
+      "tech": "Relire"
+    },
+    "lu_a": {
+      "magic": "lu à {heure}",
+      "tech": "lu à {heure}"
+    },
+    "chargement": {
+      "magic": "La Yamétoile déroule le registre…",
+      "tech": "Lecture du fichier OpenAPI…"
+    },
+    "version_inconnue": {
+      "magic": "version illisible",
+      "tech": "version non lue"
+    },
+    "version_titre": {
+      "magic": "La branche main",
+      "tech": "Version de main"
+    },
+    "version_lue": {
+      "magic": "Version",
+      "tech": "Version"
+    },
+    "version_etiquette": {
+      "magic": "Dernière récolte (étiquette)",
+      "tech": "Dernière étiquette Git"
+    },
+    "version_sans_etiquette": {
+      "magic": "aucune récolte encore",
+      "tech": "aucune étiquette"
+    },
+    "version_reference": {
+      "magic": "Lue dans",
+      "tech": "Référence lue"
+    },
+    "version_commit": {
+      "magic": "Dernière feuille",
+      "tech": "Dernier commit"
+    },
+    "intro_pipeline": {
+      "magic": "La cascade de la branche main : si elle tient, l'astre brille.",
+      "tech": "L'état de main et des branches, lu sur GitHub Actions."
+    },
+    "intro_jenkins": {
+      "magic": "La vigie de pierre, sur notre machine : ses travaux, et le dernier qu'elle a menés.",
+      "tech": "Les jobs Jenkins du projet, leur état, leur dernière exécution."
+    },
+    "intro_swagger": {
+      "magic": "Le registre des guichets du royaume, tiré de son fichier OpenAPI.",
+      "tech": "La vue des API du projet, à partir du fichier OpenAPI (/v3/api-docs)."
+    },
+    "intro_sonar": {
+      "magic": "La solidité des formules, mesurée par le joaillier.",
+      "tech": "La qualité mesurée par Sonar : bogues, vulnérabilités, couverture."
+    },
+    "pipeline_main": {
+      "magic": "La cascade de main",
+      "tech": "Pipeline de main"
+    },
+    "pipeline_source": {
+      "magic": "Lu sur {depot}.",
+      "tech": "Source : GitHub Actions, {depot}."
+    },
+    "pipeline_inconnue": {
+      "magic": "La cascade n'est pas lisible d'ici",
+      "tech": "L'état de la pipeline n'est pas lu"
+    },
+    "pipeline_commande": {
+      "magic": "YAMZY_GITHUB_TOKEN=<ton jeton> (variable d'environnement du backend)",
+      "tech": "YAMZY_GITHUB_TOKEN=<jeton en lecture> (variable d'environnement du backend)"
+    },
+    "voir_journaux": {
+      "magic": "lire le journal",
+      "tech": "voir les journaux"
+    },
+    "dernier_echec": {
+      "magic": "La dernière fois qu'elle a cédé",
+      "tech": "Dernier échec sur main"
+    },
+    "branches": {
+      "magic": "Les autres branches",
+      "tech": "Les branches"
+    },
+    "etat_succes": {
+      "magic": "la cascade tient",
+      "tech": "réussie"
+    },
+    "etat_echec": {
+      "magic": "la cascade a cédé",
+      "tech": "échec"
+    },
+    "etat_en-cours": {
+      "magic": "la cascade coule",
+      "tech": "en cours"
+    },
+    "etat_annule": {
+      "magic": "interrompue",
+      "tech": "annulée"
+    },
+    "etat_inconnu": {
+      "magic": "cascade illisible",
+      "tech": "état inconnu"
+    },
+    "etat_job_succes": {
+      "magic": "tenu",
+      "tech": "succès"
+    },
+    "etat_job_echec": {
+      "magic": "cédé",
+      "tech": "échec"
+    },
+    "etat_job_en-cours": {
+      "magic": "en travaux",
+      "tech": "en cours"
+    },
+    "etat_job_instable": {
+      "magic": "fragile",
+      "tech": "instable"
+    },
+    "etat_job_aucun": {
+      "magic": "jamais lancé",
+      "tech": "aucune exécution"
+    },
+    "relancer": {
+      "magic": "Rouvrir la cascade",
+      "tech": "Relancer"
+    },
+    "relance_question": {
+      "magic": "Rouvrir la cascade de {nom} ?",
+      "tech": "Relancer {nom} ?"
+    },
+    "relance_oui": {
+      "magic": "Oui, rouvre-la",
+      "tech": "Oui, relancer"
+    },
+    "relance_non": {
+      "magic": "Non",
+      "tech": "Annuler"
+    },
+    "relance_partie": {
+      "magic": "La cascade de {nom} repart.",
+      "tech": "{nom} est relancé."
+    },
+    "relance_refusee": {
+      "magic": "La relance est refusée.",
+      "tech": "Relance refusée."
+    },
+    "service_non-demarre": {
+      "magic": "{service} dort : non démarré",
+      "tech": "{service} : non démarré"
+    },
+    "service_refuse": {
+      "magic": "{service} veille mais refuse de parler",
+      "tech": "{service} tourne, mais refuse la lecture"
+    },
+    "service_erreur": {
+      "magic": "{service} répond de travers",
+      "tech": "{service} : erreur"
+    },
+    "service_sans-analyse": {
+      "magic": "{service} n'a encore rien examiné",
+      "tech": "{service} : aucune analyse"
+    },
+    "service_desactive": {
+      "magic": "{service} est scellé",
+      "tech": "{service} : désactivé"
+    },
+    "service_adresse": {
+      "magic": "Attendu à {url}",
+      "tech": "Adresse attendue : {url}"
+    },
+    "ouvrir_outil": {
+      "magic": "Ouvrir {outil}",
+      "tech": "Ouvrir {outil}"
+    },
+    "route_absente_titre": {
+      "magic": "Le ciel ne répond pas encore",
+      "tech": "Route /api/astre injoignable"
+    },
+    "route_absente": {
+      "magic": "Le gardien du royaume tourne sans cette route : il faut le relancer.",
+      "tech": "Le backend tourne encore sans cette route (à relancer), ou la session est expirée. Aucun chiffre n'est affiché à la place."
+    },
+    "jenkins_jobs": {
+      "magic": "Travaux : {n}",
+      "tech": "Jobs : {n}"
+    },
+    "jenkins_aucun_job": {
+      "magic": "La vigie n'a encore aucun travail.",
+      "tech": "Aucun job : créer un pipeline à partir du Jenkinsfile du dépôt."
+    },
+    "colonne_etat": {
+      "magic": "État",
+      "tech": "État"
+    },
+    "colonne_job": {
+      "magic": "Travail",
+      "tech": "Job"
+    },
+    "colonne_derniere": {
+      "magic": "Dernière fois",
+      "tech": "Dernière exécution"
+    },
+    "colonne_duree": {
+      "magic": "Durée",
+      "tech": "Durée"
+    },
+    "swagger_compte": {
+      "magic": "{routes} fenêtres, {familles} guichets",
+      "tech": "{routes} routes, {familles} familles"
+    },
+    "swagger_chercher": {
+      "magic": "Chercher une fenêtre, un mot…",
+      "tech": "Filtrer : chemin, méthode, résumé…"
+    },
+    "swagger_parametres": {
+      "magic": "Il attend",
+      "tech": "Paramètres"
+    },
+    "swagger_reponses": {
+      "magic": "Il rend",
+      "tech": "Réponses"
+    },
+    "swagger_plus": {
+      "magic": "et encore {n} : affine ta recherche",
+      "tech": "+ {n} routes : affiner la recherche"
+    },
+    "swagger_absent_titre": {
+      "magic": "Le registre n'est pas ouvert",
+      "tech": "Le fichier OpenAPI n'est pas servi"
+    },
+    "swagger_absent": {
+      "magic": "Le gardien du royaume ne sert pas encore /v3/api-docs : il faut le relancer avec son nouveau registre, et relancer le proxy du jeu.",
+      "tech": "/v3/api-docs ne répond pas : relancer le backend (springdoc est nouveau) et le ng serve (proxy.conf.json)."
+    },
+    "swagger_reserve_titre": {
+      "magic": "Le registre est réservé",
+      "tech": "Swagger réservé"
+    },
+    "swagger_reserve": {
+      "magic": "Hors de l'atelier, seuls les archimages le lisent.",
+      "tech": "Hors du profil dev, /v3/api-docs est réservé au rôle ADMIN."
+    },
+    "swagger_reserve_note": {
+      "magic": "réservé aux archimages hors de l'atelier",
+      "tech": "réservé au rôle ADMIN hors du profil dev"
+    },
+    "sonar_portail": {
+      "magic": "le sceau de qualité : {etat}",
+      "tech": "Quality Gate : {etat}"
+    },
+    "sonar_bugs": {
+      "magic": "Bogues",
+      "tech": "Bogues"
+    },
+    "sonar_vulnerabilities": {
+      "magic": "Failles",
+      "tech": "Vulnérabilités"
+    },
+    "sonar_coverage": {
+      "magic": "Couvert par les épreuves",
+      "tech": "Couverture"
+    },
+    "sonar_code_smells": {
+      "magic": "Odeurs de formule",
+      "tech": "Code smells"
+    },
+    "sonar_duplicated_lines_density": {
+      "magic": "Lignes en double",
+      "tech": "Duplication"
+    },
+    "sonar_ncloc": {
+      "magic": "Lignes de formules",
+      "tech": "Lignes de code"
+    },
+    "lunette_viser": {
+      "magic": "Viser l'astre de la vigie",
+      "tech": "Viser l'astre principal"
+    },
+    "lunette_quitter": {
+      "magic": "Quitter la lunette",
+      "tech": "Quitter la lunette"
+    },
+    "lunette_aide": {
+      "magic": "L'astre de la vigie : la branche main du royaume. Clique sur lui pour y monter.",
+      "tech": "L'astre principal : la branche main, sa version, sa pipeline. Clique dessus pour ouvrir sa room."
+    },
+    "projet_choix": {
+      "magic": "Le royaume observé",
+      "tech": "Projet"
+    },
+    "projet_yamzy_world": {
+      "magic": "Yamzy World lui-même",
+      "tech": "Yamzy World lui-même"
+    },
+    "projet_titre": {
+      "magic": "Le royaume",
+      "tech": "Le projet"
+    },
+    "projet_cle": {
+      "magic": "Son nom chez la vigie et le joaillier",
+      "tech": "Clé (Sonar, job Jenkins)"
+    },
+    "projet_racine": {
+      "magic": "Ses terres",
+      "tech": "Racine sur le disque"
+    },
+    "projet_racine_absente": {
+      "magic": "aucune terre sur cette machine",
+      "tech": "aucun dossier sur ce disque"
+    },
+    "projet_pile": {
+      "magic": "Sa matière",
+      "tech": "Pile"
+    },
+    "projet_depot": {
+      "magic": "Son dépôt",
+      "tech": "Dépôt GitHub"
+    },
+    "projet_sans_depot": {
+      "magic": "aucun dépôt connu",
+      "tech": "aucun dépôt GitHub connu"
+    },
+    "projet_fichiers": {
+      "magic": "Ses parchemins",
+      "tech": "Fichiers à la racine"
+    },
+    "projet_present": {
+      "magic": "présent",
+      "tech": "présent"
+    },
+    "projet_absent": {
+      "magic": "absent",
+      "tech": "absent"
+    },
+    "yametoile_projet": {
+      "magic": "je tourne la lunette vers {nom} : sa cascade, sa vigie, ses guichets, son joaillier. ce que je ne lis pas, je ne l'invente pas.",
+      "tech": "je lis maintenant {nom} : sa pipeline, son job jenkins, sa doc openapi, sa clé sonar. ce qui n'est pas lu n'est pas inventé."
+    },
+    "intro_pipeline_projet": {
+      "magic": "La cascade du royaume {nom}, lue sur son dépôt.",
+      "tech": "La pipeline GitHub Actions du dépôt de {nom}."
+    },
+    "intro_jenkins_projet": {
+      "magic": "Le travail de la vigie pour {nom} : un travail à son nom.",
+      "tech": "Le job Jenkins de {nom} (un job par projet, nommé par sa clé)."
+    },
+    "intro_swagger_projet": {
+      "magic": "Les guichets de {nom}, tirés de son application ou d'un parchemin de son dépôt.",
+      "tech": "La doc OpenAPI de {nom} : springdoc de son application si elle tourne, sinon un fichier openapi de son dépôt."
+    },
+    "intro_sonar_projet": {
+      "magic": "Le joaillier examine {nom} sous son propre nom.",
+      "tech": "La qualité de {nom} chez Sonar, sous sa clé."
+    },
+    "jenkins_aucun_job_projet": {
+      "magic": "La vigie n'a pas de travail « {cle} » : donne-lui le parchemin Jenkinsfile de ce royaume.",
+      "tech": "Jenkins n'a pas de job « {cle} » : créer un job Pipeline from SCM sur ce dépôt, il lira son Jenkinsfile."
+    },
+    "fichier_titre": {
+      "magic": "Le parchemin {nom}",
+      "tech": "{nom}"
+    },
+    "fichier_absent": {
+      "magic": "Ce royaume n'a pas encore de {nom} : l'astre peut l'écrire sur ses terres, d'après sa matière, si tu le confirmes.",
+      "tech": "{nom} n'existe pas à la racine du projet : l'Astre peut l'écrire, adapté à la pile, après confirmation."
+    },
+    "fichier_existe_identique": {
+      "magic": "Le {nom} de ce royaume est déjà celui que l'astre propose.",
+      "tech": "{nom} existe déjà à la racine et correspond à la proposition."
+    },
+    "fichier_existe_different": {
+      "magic": "Ce royaume a déjà son {nom}, différent de la proposition : on le garde ; le remplacer est ton choix.",
+      "tech": "{nom} existe déjà, différent de la proposition : il est gardé ; le remplacer est une décision."
+    },
+    "fichier_reserve": {
+      "magic": "Seuls l'archimage et le fondateur du royaume écrivent sur ses terres.",
+      "tech": "Seuls l'admin et le créateur du projet peuvent écrire à sa racine."
+    },
+    "fichier_voir": {
+      "magic": "Lire la proposition",
+      "tech": "Voir la proposition"
+    },
+    "fichier_cacher": {
+      "magic": "Replier",
+      "tech": "Replier"
+    },
+    "fichier_ecrire": {
+      "magic": "Écrire {nom}",
+      "tech": "Écrire {nom}"
+    },
+    "fichier_remplacer": {
+      "magic": "Remplacer {nom}",
+      "tech": "Remplacer {nom}"
+    },
+    "fichier_question": {
+      "magic": "Écrire {nom} sur les terres de ce royaume ?",
+      "tech": "Écrire {nom} à la racine du projet ?"
+    },
+    "fichier_remplacer_question": {
+      "magic": "Remplacer le {nom} de ce royaume ? L'ancien sera perdu.",
+      "tech": "Remplacer {nom} à la racine du projet ? L'actuel sera écrasé."
+    },
+    "fichier_oui": {
+      "magic": "Oui, écris-le",
+      "tech": "Oui, écrire"
+    },
+    "fichier_ecrit": {
+      "magic": "{nom} est écrit sur les terres du royaume.",
+      "tech": "{nom} écrit à la racine du projet."
+    },
+    "fichier_garde": {
+      "magic": "{nom} existait : il est gardé.",
+      "tech": "{nom} existait déjà : gardé."
+    },
+    "fichier_refuse": {
+      "magic": "L'écriture est refusée.",
+      "tech": "Écriture refusée."
+    },
+    "swagger_source_springdoc": {
+      "magic": "Lu dans l'application du royaume : {url}",
+      "tech": "Source : l'application du projet, {url}"
+    },
+    "swagger_source_fichier": {
+      "magic": "Lu dans le parchemin {fichier} de son dépôt",
+      "tech": "Source : le fichier {fichier} du dépôt"
+    },
+    "swagger_non-demarre_titre": {
+      "magic": "L'application du royaume dort",
+      "tech": "L'application du projet ne tourne pas"
+    },
+    "swagger_non-demarre": {
+      "magic": "Ses guichets vivent dans son application : réveille-la, puis relis le ciel.",
+      "tech": "La doc OpenAPI est servie par l'application (springdoc) : la lancer, puis relire."
+    },
+    "swagger_erreur_titre": {
+      "magic": "Le registre est illisible",
+      "tech": "Doc OpenAPI illisible"
+    },
+    "swagger_erreur": {
+      "magic": "Ce qui a été lu n'est pas un registre de guichets.",
+      "tech": "Le document lu n'est pas un OpenAPI valide."
+    },
+    "swagger_absent_projet": {
+      "magic": "Ni application à guichets, ni parchemin openapi dans son dépôt : il n'y a rien à montrer, et on ne l'invente pas.",
+      "tech": "Ni springdoc dans le projet, ni fichier openapi.(yaml|json) dans son dépôt : rien n'est affiché à la place."
+    },
+    "repli_projet": {
+      "magic": "Les cartes du royaume « {nom} » ne sont pas encore lisibles d'ici : je lis Yamzy World lui-même.",
+      "tech": "Le backend en marche n'a pas encore les routes par projet (« {nom} ») : lecture de Yamzy World lui-même."
+    },
+    "refus_projet_absent": {
+      "magic": "Ce royaume n'existe pas.",
+      "tech": "Projet introuvable."
+    },
+    "refus_projet_interdit": {
+      "magic": "Ce royaume ne t'est pas ouvert.",
+      "tech": "Accès refusé à ce projet."
+    },
+    "refus_non_connecte": {
+      "magic": "Il faut être connecté pour lire ce royaume.",
+      "tech": "Connexion requise."
+    },
+    "refus_lecture": {
+      "magic": "Le ciel de ce royaume ne se lit pas d'ici.",
+      "tech": "Lecture du projet impossible."
+    },
+    "mode_titre": {
+      "magic": "L'Astre principal — mode Yamétoile",
+      "tech": "Astre principal — mode Yamétoile"
+    }
+  }
+}

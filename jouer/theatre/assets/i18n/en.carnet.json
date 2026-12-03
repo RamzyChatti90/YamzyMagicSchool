@@ -1,0 +1,368 @@
+{
+  "carnet": {
+    "onglet": {
+      "magic": "Book of spells",
+      "tech": "Spells book"
+    },
+    "titre": {
+      "magic": "The Book of Spells",
+      "tech": "Spells book"
+    },
+    "surtitre_gauche": {
+      "magic": "the spells of Yamzy World",
+      "tech": "the spells of Yamzy World"
+    },
+    "titre_gauche_1": {
+      "magic": "The book",
+      "tech": "The book"
+    },
+    "titre_gauche_2": {
+      "magic": "of spells",
+      "tech": "of spells"
+    },
+    "choisir_un_sort": {
+      "magic": "Pick a spell in the list: it will be written here.",
+      "tech": "Pick a spell in the list: it is written here."
+    },
+    "en_cours": {
+      "magic": "Now writing:",
+      "tech": "Current:"
+    },
+    "aucun_en_cours": {
+      "magic": "no spell",
+      "tech": "no spell"
+    },
+    "pied_gauche": {
+      "magic": "written with a quill, glyph by glyph, at the sages' pace",
+      "tech": "written letter by letter, at the pace of the sages' chat"
+    },
+    "tome": {
+      "magic": "Volume I · the collection of {collection}",
+      "tech": "Volume I · collection: {collection}"
+    },
+    "collection_tous": {
+      "magic": "every spell",
+      "tech": "all spells"
+    },
+    "titre_droite": {
+      "magic": "The spell catalogue",
+      "tech": "Spell catalogue"
+    },
+    "pied_droit": {
+      "magic": "{total} spells · page {p} of {n}",
+      "tech": "{total} spells · page {p} / {n}"
+    },
+    "accueil": {
+      "magic": "home",
+      "tech": "home"
+    },
+    "invite_livre": {
+      "magic": "read the book of spells",
+      "tech": "open the spells book"
+    },
+    "lancer": {
+      "magic": "Cast the spell",
+      "tech": "Cast"
+    },
+    "voir_trace": {
+      "magic": "See its trace",
+      "tech": "Trace"
+    },
+    "composer": {
+      "magic": "Compose it with the wand",
+      "tech": "Trace with the wand"
+    },
+    "trace_titre": {
+      "magic": "What this spell has done",
+      "tech": "Spell trace"
+    },
+    "trace_lancements": {
+      "magic": "cast {n} times",
+      "tech": "{n} cast(s)"
+    },
+    "trace_jamais": {
+      "magic": "never cast",
+      "tech": "0 casts"
+    },
+    "trace_dernier": {
+      "magic": "last cast: {origine}, {verdict}, at {heure}",
+      "tech": "last: {origine} · {verdict} · {heure}"
+    },
+    "trace_pas_le_dernier": {
+      "magic": "not the last spell cast",
+      "tech": "not the last one cast"
+    },
+    "trace_recharge": {
+      "magic": "still recharging for {s} s",
+      "tech": "recharge: {s} s"
+    },
+    "trace_pret": {
+      "magic": "ready to cast here",
+      "tech": "castable here"
+    },
+    "trace_pas_ici": {
+      "magic": "cannot be cast from here",
+      "tech": "not castable here"
+    },
+    "origine_trace": {
+      "magic": "with the wand",
+      "tech": "traced"
+    },
+    "origine_roue": {
+      "magic": "from the wheel",
+      "tech": "wheel"
+    },
+    "origine_voix": {
+      "magic": "by voice",
+      "tech": "voice"
+    },
+    "origine_catalogue": {
+      "magic": "from the book",
+      "tech": "catalogue"
+    },
+    "origine_script": {
+      "magic": "by a script",
+      "tech": "script"
+    },
+    "verdict_lance": {
+      "magic": "cast",
+      "tech": "cast"
+    },
+    "verdict_recharge": {
+      "magic": "recharging",
+      "tech": "recharge"
+    },
+    "verdict_interdit": {
+      "magic": "refused",
+      "tech": "forbidden"
+    },
+    "verdict_indisponible": {
+      "magic": "not available here",
+      "tech": "unavailable"
+    },
+    "verdict_inconnu": {
+      "magic": "unknown",
+      "tech": "unknown"
+    },
+    "cout_usages": {
+      "magic": "×{n}",
+      "tech": "×{n}"
+    },
+    "cout_recharge": {
+      "magic": "{s} s",
+      "tech": "{s} s"
+    },
+    "sage": {
+      "magic": "sage {nom}",
+      "tech": "{nom}"
+    },
+    "chercher": {
+      "magic": "Find a spell: name, word, place, family",
+      "tech": "Search: name, voice word, place, family"
+    },
+    "filtre_lieu": {
+      "magic": "Filter by place",
+      "tech": "Filter by place"
+    },
+    "filtre_famille": {
+      "magic": "Filter by family",
+      "tech": "Filter by family"
+    },
+    "tous_lieux": {
+      "magic": "All places",
+      "tech": "All places"
+    },
+    "toutes": {
+      "magic": "All",
+      "tech": "All"
+    },
+    "famille_spell": {
+      "magic": "Spell",
+      "tech": "Spell"
+    },
+    "famille_attaque": {
+      "magic": "Attack",
+      "tech": "Attack"
+    },
+    "famille_pouvoir": {
+      "magic": "Power",
+      "tech": "Power"
+    },
+    "famille_potion": {
+      "magic": "Potion",
+      "tech": "Potion"
+    },
+    "famille_avatar": {
+      "magic": "Avatar with powers",
+      "tech": "Avatar with powers"
+    },
+    "famille_rune": {
+      "magic": "Rune",
+      "tech": "Rune"
+    },
+    "famille_a_part": {
+      "magic": "Apart",
+      "tech": "Apart"
+    },
+    "groupe_partout": {
+      "magic": "Everywhere",
+      "tech": "Everywhere"
+    },
+    "groupe_chateau": {
+      "magic": "In the castle",
+      "tech": "Castle"
+    },
+    "groupe_room": {
+      "magic": "In the rooms",
+      "tech": "Rooms"
+    },
+    "groupe_cours": {
+      "magic": "In class",
+      "tech": "Classes"
+    },
+    "groupe_agent": {
+      "magic": "With the sages",
+      "tech": "Sages"
+    },
+    "groupe_foret": {
+      "magic": "In the forest",
+      "tech": "Forest"
+    },
+    "groupe_lac": {
+      "magic": "At the lake",
+      "tech": "Lake"
+    },
+    "groupe_contre_chateau": {
+      "magic": "In the Counter-Castle",
+      "tech": "Counter-Castle"
+    },
+    "groupe_annonce": {
+      "magic": "Announced",
+      "tech": "Announced"
+    },
+    "preuve_code": {
+      "magic": "wired into the game",
+      "tech": "wired by the code"
+    },
+    "preuve_consigne": {
+      "magic": "only named by the class",
+      "tech": "named by a class text"
+    },
+    "preuve_annonce": {
+      "magic": "not in the game yet",
+      "tech": "not delivered yet"
+    },
+    "annonce": {
+      "magic": "announced",
+      "tech": "announced"
+    },
+    "retour": {
+      "magic": "Back to the notebook",
+      "tech": "Back to the list"
+    },
+    "trace_aria": {
+      "magic": "The tracing of {nom}",
+      "tech": "Tracing of {nom}"
+    },
+    "sans_trace": {
+      "magic": "This spell cannot be traced yet.",
+      "tech": "No pattern for this spell."
+    },
+    "sens": {
+      "magic": "Start at the solid dot, follow the bead without lifting your wand.",
+      "tech": "Start at the solid dot, a single stroke."
+    },
+    "entrainer": {
+      "magic": "Practise tracing it",
+      "tech": "Try the tracing"
+    },
+    "aide_tablette": {
+      "magic": "Trace it here in one stroke: nothing is cast.",
+      "tech": "One stroke; nothing is cast."
+    },
+    "verdict_reussi": {
+      "magic": "Well traced: the game recognises it.",
+      "tech": "Recognised."
+    },
+    "verdict_rate": {
+      "magic": "Not yet: follow the guide and try again.",
+      "tech": "Not recognised."
+    },
+    "tracer_lancer": {
+      "magic": "Trace it to cast it",
+      "tech": "Trace to cast"
+    },
+    "aide_lancer": {
+      "magic": "Trace it here in one stroke: traced right, it goes off as from the wand.",
+      "tech": "One stroke; once recognised, the spell is cast, as from the wheel."
+    },
+    "verdict_autre": {
+      "magic": "Your stroke draws {nom}, not this spell: nothing went off. Follow the glowing tracing and try again.",
+      "tech": "Recognised as {nom}: nothing cast. Follow the guide and try again."
+    },
+    "verdict_rien": {
+      "magic": "Not yet: the wand does not recognise this stroke. Follow the glowing tracing and try again.",
+      "tech": "Not recognised: nothing cast. Follow the guide and try again."
+    },
+    "verdict_pas_parti": {
+      "magic": "Well traced! But the spell did not go off: {raison}.",
+      "tech": "Recognised; not cast: {raison}."
+    },
+    "forme": {
+      "magic": "To trace",
+      "tech": "Shape"
+    },
+    "voix": {
+      "magic": "To say",
+      "tech": "Voice words"
+    },
+    "touche": {
+      "magic": "Key",
+      "tech": "Key"
+    },
+    "aucun": {
+      "magic": "none",
+      "tech": "none"
+    },
+    "aucune": {
+      "magic": "none",
+      "tech": "none"
+    },
+    "lieux": {
+      "magic": "Where to cast it",
+      "tech": "Places"
+    },
+    "y_aller": {
+      "magic": "Go there",
+      "tech": "Go there"
+    },
+    "sans_lieu": {
+      "magic": "No place is linked to this spell.",
+      "tech": "No linked place."
+    },
+    "erreur": {
+      "magic": "The notebook cannot be read right now.",
+      "tech": "Could not read the notebook."
+    },
+    "rien": {
+      "magic": "No spell matches this search.",
+      "tech": "No result."
+    },
+    "nb_lieux": {
+      "magic": "{n} places",
+      "tech": "{n} places"
+    },
+    "page": {
+      "magic": "Page {p} of {n} · {total} spells",
+      "tech": "Page {p} / {n} · {total} spells"
+    },
+    "precedente": {
+      "magic": "Previous",
+      "tech": "Previous"
+    },
+    "suivante": {
+      "magic": "Next",
+      "tech": "Next"
+    }
+  }
+}

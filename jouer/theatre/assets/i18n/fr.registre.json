@@ -1,0 +1,470 @@
+{
+  "registre": {
+    "titre": {
+      "magic": "le registre de données",
+      "tech": "la base de données"
+    },
+    "sous_titre": {
+      "magic": "{projet} : {n} armoires du royaume, {b} au bac à sable",
+      "tech": "{projet} : {n} tables du projet, {b} au bac à sable"
+    },
+    "sans_projet": {
+      "magic": "choisis un royaume dans la coque : ses archives s'ouvriront ici",
+      "tech": "choisis un projet dans la coque : ses tables s'afficheront ici"
+    },
+    "conclave": {
+      "magic": "conclave {code}",
+      "tech": "planning {code}"
+    },
+    "chargement": {
+      "magic": "les archives s'ouvrent…",
+      "tech": "chargement…"
+    },
+    "onglet_armoires": {
+      "magic": "les armoires",
+      "tech": "les tables"
+    },
+    "onglet_formules": {
+      "magic": "les formules",
+      "tech": "les requêtes"
+    },
+    "onglet_atelier": {
+      "magic": "l'atelier",
+      "tech": "le bac à sable"
+    },
+    "reels": {
+      "magic": "les archives du royaume",
+      "tech": "les données du projet"
+    },
+    "reels_aide": {
+      "magic": "contre le mur de la rotonde. on les lit ; un ticket se change par sa fiche, son retrait se signe.",
+      "tech": "lecture seule. un ticket se modifie par l'api du jeu ; un retrait demande la signature."
+    },
+    "compte": {
+      "magic": "{t} tiroirs · {f} fiches",
+      "tech": "{t} champs · {f} lignes"
+    },
+    "bac": {
+      "magic": "le bac à sable",
+      "tech": "le bac à sable"
+    },
+    "bac_aide": {
+      "magic": "en cercle autour du puits : ton atelier pour ce royaume. crée, remplis, retire librement.",
+      "tech": "ton schéma à toi pour ce projet : create, insert, update, delete, drop."
+    },
+    "bac_vide": {
+      "magic": "aucune armoire encore : crée-en une à l'atelier, ou importes-y une archive.",
+      "tech": "aucune table : crée-en une, ou importe une table du projet."
+    },
+    "tiroirs": {
+      "magic": "{n} tiroirs",
+      "tech": "{n} champs"
+    },
+    "fiches": {
+      "magic": "{n} fiches",
+      "tech": "{n} lignes"
+    },
+    "mode_api": {
+      "magic": "fiche par l'api",
+      "tech": "modifiable par l'api"
+    },
+    "mode_sql": {
+      "magic": "atelier libre",
+      "tech": "modifiable"
+    },
+    "mode_lecture": {
+      "magic": "lecture seule",
+      "tech": "lecture seule"
+    },
+    "fermer": {
+      "magic": "refermer",
+      "tech": "fermer"
+    },
+    "fils": {
+      "magic": "les fils",
+      "tech": "les clés étrangères"
+    },
+    "nouveau_tiroir": {
+      "magic": "nom du tiroir",
+      "tech": "nom du champ"
+    },
+    "type_texte": {
+      "magic": "texte",
+      "tech": "text"
+    },
+    "type_entier": {
+      "magic": "entier",
+      "tech": "bigint"
+    },
+    "type_nombre": {
+      "magic": "nombre",
+      "tech": "numeric"
+    },
+    "type_booleen": {
+      "magic": "oui ou non",
+      "tech": "boolean"
+    },
+    "type_date": {
+      "magic": "date",
+      "tech": "date"
+    },
+    "type_instant": {
+      "magic": "instant",
+      "tech": "timestamptz"
+    },
+    "type_json": {
+      "magic": "grimoire json",
+      "tech": "jsonb"
+    },
+    "ajouter_tiroir": {
+      "magic": "ajouter un tiroir",
+      "tech": "ajouter un champ"
+    },
+    "retirer_tiroir": {
+      "magic": "retirer le tiroir {champ}",
+      "tech": "supprimer le champ {champ}"
+    },
+    "confirmer_retrait_tiroir": {
+      "magic": "oui, retirer {champ} et ses fiches",
+      "tech": "confirmer : supprimer {champ}"
+    },
+    "retirer_armoire": {
+      "magic": "retirer l'armoire",
+      "tech": "supprimer la table"
+    },
+    "confirmer_retrait_armoire": {
+      "magic": "oui, retirer {table} et toutes ses fiches",
+      "tech": "confirmer : drop table {table}"
+    },
+    "les_fiches": {
+      "magic": "les fiches",
+      "tech": "les lignes"
+    },
+    "chercher": {
+      "magic": "chercher dans les fiches",
+      "tech": "rechercher"
+    },
+    "ajouter_fiche": {
+      "magic": "nouvelle fiche",
+      "tech": "nouvelle ligne"
+    },
+    "page": {
+      "magic": "page {n} sur {sur} · {total} fiches",
+      "tech": "page {n}/{sur} · {total} lignes"
+    },
+    "la_fiche": {
+      "magic": "la fiche {id}",
+      "tech": "la ligne {id}"
+    },
+    "modifier": {
+      "magic": "modifier",
+      "tech": "modifier"
+    },
+    "retirer": {
+      "magic": "retirer",
+      "tech": "supprimer"
+    },
+    "retirer_signe": {
+      "magic": "retirer (signé)",
+      "tech": "supprimer (signature)"
+    },
+    "par_api": {
+      "magic": "une archive réelle : la fiche se change par l'api du jeu, son retrait demande ta signature.",
+      "tech": "donnée réelle : modification par l'api du jeu, suppression signée."
+    },
+    "enregistrer": {
+      "magic": "graver",
+      "tech": "enregistrer"
+    },
+    "annuler": {
+      "magic": "laisser",
+      "tech": "annuler"
+    },
+    "choisir_titre": {
+      "magic": "choisis une armoire",
+      "tech": "choisis une table"
+    },
+    "choisir_aide": {
+      "magic": "dans la liste ou dans la rotonde : vise une armoire, clique ; un tiroir sort, ses fiches s'y lisent.",
+      "tech": "dans la liste ou en 3d : une table, puis un champ, puis une ligne."
+    },
+    "base_du_projet_absente": {
+      "magic": "ce royaume n'a pas de base à lui : aucun connecteur de base n'existe encore. le registre montre ce que yamzy world garde du royaume.",
+      "tech": "aucune base propre au projet : aucun connecteur de base de données n'existe. le registre montre les données que yamzy world garde du projet."
+    },
+    "formule_titre": {
+      "magic": "la formule du pupitre",
+      "tech": "la console"
+    },
+    "formule_aide": {
+      "magic": "une seule formule à la fois. sur les archives réelles : lire seulement. au bac : tout le sql permis. {n} fiches au plus, {s} s au plus.",
+      "tech": "une seule instruction. réel : select seulement. bac : ddl et dml. {n} lignes et {s} s au plus."
+    },
+    "cible": {
+      "magic": "où",
+      "tech": "cible"
+    },
+    "cible_reel": {
+      "magic": "les archives réelles",
+      "tech": "données réelles"
+    },
+    "cible_bac": {
+      "magic": "le bac à sable",
+      "tech": "bac à sable"
+    },
+    "lancer": {
+      "magic": "lancer la formule",
+      "tech": "exécuter"
+    },
+    "confirmer": {
+      "magic": "confirmer : cette formule retire",
+      "tech": "confirmer l'instruction destructive"
+    },
+    "en_cours": {
+      "magic": "la formule court…",
+      "tech": "exécution…"
+    },
+    "exemples": {
+      "magic": "formules",
+      "tech": "exemples"
+    },
+    "resultat": {
+      "magic": "sur la table de lecture",
+      "tech": "résultat"
+    },
+    "resultat_fiches": {
+      "magic": "{n} fiches",
+      "tech": "{n} lignes"
+    },
+    "resultat_touchees": {
+      "magic": "{n} fiches touchées",
+      "tech": "{n} lignes touchées"
+    },
+    "tronque": {
+      "magic": "la table est pleine : la suite n'est pas posée",
+      "tech": "résultat tronqué"
+    },
+    "en_cartes": {
+      "magic": "en fiches",
+      "tech": "en cartes"
+    },
+    "en_table": {
+      "magic": "en registre",
+      "tech": "en table"
+    },
+    "creer_armoire": {
+      "magic": "forger une armoire",
+      "tech": "créer une table"
+    },
+    "atelier_aide": {
+      "magic": "au plus {t} armoires et {c} tiroirs par armoire. une armoire neuve reçoit son numéro (id).",
+      "tech": "au plus {t} tables et {c} champs par table. une colonne id (clé primaire) est ajoutée."
+    },
+    "nom_armoire": {
+      "magic": "nom de l'armoire (minuscules)",
+      "tech": "nom de la table"
+    },
+    "nom_tiroir": {
+      "magic": "tiroir",
+      "tech": "champ"
+    },
+    "un_tiroir": {
+      "magic": "un tiroir",
+      "tech": "un champ"
+    },
+    "creer": {
+      "magic": "forger",
+      "tech": "créer"
+    },
+    "importer_titre": {
+      "magic": "copier une archive au bac",
+      "tech": "importer une table au bac"
+    },
+    "importer_aide": {
+      "magic": "les fiches de ce royaume seulement, sans leurs secrets : pour essayer sans rien abîmer.",
+      "tech": "les lignes du projet seulement, colonnes secrètes exclues."
+    },
+    "importer": {
+      "magic": "copier",
+      "tech": "importer"
+    },
+    "motif_retrait": {
+      "magic": "retirer la fiche {fiche} de l'armoire {armoire}",
+      "tech": "supprimer la ligne {fiche} de {armoire}"
+    },
+    "refus_indisponible": {
+      "magic": "le registre dort : la base n'est pas là",
+      "tech": "registre indisponible"
+    },
+    "refus_projet_interdit": {
+      "magic": "ce royaume n'est pas le tien",
+      "tech": "projet introuvable ou non autorisé"
+    },
+    "refus_registre_inconnu": {
+      "magic": "cette armoire n'existe pas ici",
+      "tech": "table inconnue"
+    },
+    "refus_requete_vide": {
+      "magic": "la formule est vide",
+      "tech": "requête vide"
+    },
+    "refus_requete_trop_longue": {
+      "magic": "la formule est trop longue",
+      "tech": "requête trop longue"
+    },
+    "refus_plusieurs_instructions": {
+      "magic": "une seule formule à la fois",
+      "tech": "une seule instruction à la fois"
+    },
+    "refus_lecture_seule": {
+      "magic": "les archives réelles se lisent seulement",
+      "tech": "lecture seule sur les données réelles"
+    },
+    "refus_instruction_interdite": {
+      "magic": "cette formule n'existe pas au registre",
+      "tech": "instruction interdite"
+    },
+    "refus_fonction_interdite": {
+      "magic": "ce sort est interdit au registre",
+      "tech": "fonction interdite"
+    },
+    "refus_schema_interdit": {
+      "magic": "cette réserve est fermée",
+      "tech": "schéma interdit"
+    },
+    "refus_interdit": {
+      "magic": "la base elle-même refuse",
+      "tech": "refusé par la base"
+    },
+    "refus_confirmation_requise": {
+      "magic": "cette formule retire : confirme-la",
+      "tech": "instruction destructive : confirmation requise"
+    },
+    "refus_delai_depasse": {
+      "magic": "la formule a duré trop longtemps",
+      "tech": "délai dépassé"
+    },
+    "refus_quota_depasse": {
+      "magic": "le bac est plein",
+      "tech": "quota dépassé"
+    },
+    "refus_nom_invalide": {
+      "magic": "nom invalide : minuscules, chiffres et _",
+      "tech": "nom invalide"
+    },
+    "refus_type_invalide": {
+      "magic": "type inconnu",
+      "tech": "type inconnu"
+    },
+    "refus_fiche_inconnue": {
+      "magic": "cette fiche n'est pas (ou plus) là",
+      "tech": "ligne introuvable"
+    },
+    "refus_erreur_sql": {
+      "magic": "la formule ne se lit pas",
+      "tech": "erreur sql"
+    },
+    "refus_signature_requise": {
+      "magic": "il faut ta signature",
+      "tech": "signature requise"
+    },
+    "refus_erreur": {
+      "magic": "le registre a buté",
+      "tech": "erreur"
+    },
+    "inspection_armoire": {
+      "magic": "une armoire du registre : une table. ses tiroirs sont ses champs, ses fiches ses lignes ; la jauge dit combien.",
+      "tech": "une table : chaque tiroir est un champ, chaque fiche une ligne ; la jauge montre le nombre de lignes."
+    },
+    "inspection_tiroir": {
+      "magic": "un tiroir : un champ de l'armoire. il sort, ses fiches s'y lisent.",
+      "tech": "un champ de la table : ouvert, il montre sa valeur sur chaque ligne."
+    },
+    "inspection_fiche": {
+      "magic": "une fiche : une ligne de l'armoire.",
+      "tech": "une ligne de la table."
+    },
+    "inspection_pupitre": {
+      "magic": "le pupitre des formules : la console du registre.",
+      "tech": "la console : les requêtes partent d'ici."
+    },
+    "inspection_table": {
+      "magic": "la table de lecture : les fiches du résultat s'y posent.",
+      "tech": "le résultat de la dernière requête."
+    },
+    "inspection_fil": {
+      "magic": "un fil : une clé étrangère, d'un tiroir vers une autre armoire.",
+      "tech": "une clé étrangère."
+    },
+    "i_tiroirs": {
+      "magic": "{n} tiroirs",
+      "tech": "{n} champs"
+    },
+    "i_fiches": {
+      "magic": "{n} fiches",
+      "tech": "{n} lignes"
+    },
+    "i_liens": {
+      "magic": "fils : {liste}",
+      "tech": "clés étrangères : {liste}"
+    },
+    "i_type": {
+      "magic": "type : {type}",
+      "tech": "type : {type}"
+    },
+    "i_cle": {
+      "magic": "clé de l'armoire (primaire)",
+      "tech": "clé primaire"
+    },
+    "i_lien": {
+      "magic": "fil vers {vers}",
+      "tech": "clé étrangère vers {vers}"
+    },
+    "i_masque": {
+      "magic": "secret : masqué",
+      "tech": "secret masqué"
+    },
+    "i_reel": {
+      "magic": "archive réelle du royaume (lecture seule)",
+      "tech": "donnée réelle (lecture seule)"
+    },
+    "i_bac": {
+      "magic": "armoire du bac à sable",
+      "tech": "table du bac à sable"
+    },
+    "i_resultat": {
+      "magic": "{n} fiches sur la table",
+      "tech": "{n} lignes de résultat"
+    }
+  },
+  "atelier": {
+    "inspection_genre_armoire": {
+      "magic": "armoire",
+      "tech": "table"
+    },
+    "inspection_genre_tiroir": {
+      "magic": "tiroir",
+      "tech": "champ"
+    },
+    "inspection_genre_fiche": {
+      "magic": "fiche",
+      "tech": "ligne"
+    },
+    "inspection_genre_pupitre": {
+      "magic": "pupitre des formules",
+      "tech": "console"
+    },
+    "inspection_genre_table_lecture": {
+      "magic": "table de lecture",
+      "tech": "résultat"
+    },
+    "inspection_genre_fil_registre": {
+      "magic": "fil",
+      "tech": "clé étrangère"
+    },
+    "inspection_lieu_registre": {
+      "magic": "le registre de données",
+      "tech": "la base de données"
+    }
+  }
+}

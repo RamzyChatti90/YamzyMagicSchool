@@ -1,0 +1,372 @@
+{
+  "studioapi": {
+    "titre_observatoire": {
+      "magic": "the api observatory",
+      "tech": "the api studio"
+    },
+    "titre_telescope": {
+      "magic": "the api telescope",
+      "tech": "the api requests"
+    },
+    "sous_titre": {
+      "magic": "{n} distant stars: every connector, every forged api",
+      "tech": "{n} apis: the catalog connectors and the studio apis"
+    },
+    "api_ouverte": {
+      "magic": "open star",
+      "tech": "open api"
+    },
+    "aucune": {
+      "magic": "none",
+      "tech": "none"
+    },
+    "onglet_ciel": {
+      "magic": "the sky",
+      "tech": "apis"
+    },
+    "onglet_studio": {
+      "magic": "the forge",
+      "tech": "studio"
+    },
+    "onglet_yaml": {
+      "magic": "yaml",
+      "tech": "yaml"
+    },
+    "onglet_requetes": {
+      "magic": "requests",
+      "tech": "requests"
+    },
+    "onglet_code": {
+      "magic": "code",
+      "tech": "code"
+    },
+    "ciel_titre": {
+      "magic": "the distant stars",
+      "tech": "the studio apis"
+    },
+    "ciel_aide": {
+      "magic": "every api shines at the edge of the castle sky. aim the telescope at it, open its yaml, try its requests.",
+      "tech": "every api is a star at the edge of the project sky. telescope, yaml, requests and code from here."
+    },
+    "nouvelle": {
+      "magic": "forge an api",
+      "tech": "new api"
+    },
+    "importer_yamzy": {
+      "magic": "import yamzy world",
+      "tech": "import /v3/api-docs"
+    },
+    "url_openapi": {
+      "magic": "openapi url (json)",
+      "tech": "openapi url (json)"
+    },
+    "importer": {
+      "magic": "import",
+      "tech": "import"
+    },
+    "import_echec": {
+      "magic": "no readable openapi at this address",
+      "tech": "import failed: no readable openapi"
+    },
+    "catalogue_vide": {
+      "magic": "the connector catalog does not answer",
+      "tech": "GET /api/integrations/catalog does not answer"
+    },
+    "origine_connecteur": {
+      "magic": "connector",
+      "tech": "connector"
+    },
+    "origine_studio": {
+      "magic": "forged",
+      "tech": "studio"
+    },
+    "origine_import": {
+      "magic": "imported",
+      "tech": "import"
+    },
+    "origine_systeme": {
+      "magic": "neighbouring realm",
+      "tech": "external system"
+    },
+    "revenir_code": {
+      "magic": "back to the contract read in the code",
+      "tech": "restore the contract read in the code"
+    },
+    "routes": {
+      "magic": "{n} paths",
+      "tech": "{n} routes"
+    },
+    "retouchee": {
+      "magic": "retouched",
+      "tech": "edited"
+    },
+    "ouvrir": {
+      "magic": "open",
+      "tech": "open"
+    },
+    "essayer": {
+      "magic": "try",
+      "tech": "requests"
+    },
+    "viser": {
+      "magic": "aim",
+      "tech": "telescope"
+    },
+    "rendre_lunette": {
+      "magic": "lower the telescope",
+      "tech": "close the telescope"
+    },
+    "choisir_api": {
+      "magic": "pick a star in the sky, or forge one",
+      "tech": "pick an api (apis tab) or create one"
+    },
+    "identite": {
+      "magic": "identity",
+      "tech": "identity"
+    },
+    "nom": {
+      "magic": "name",
+      "tech": "name"
+    },
+    "adresse": {
+      "magic": "base url",
+      "tech": "base url"
+    },
+    "version": {
+      "magic": "version",
+      "tech": "version"
+    },
+    "description": {
+      "magic": "description",
+      "tech": "description"
+    },
+    "couleur": {
+      "magic": "star color",
+      "tech": "color"
+    },
+    "auth": {
+      "magic": "the seal",
+      "tech": "authentication"
+    },
+    "auth_aucune": {
+      "magic": "none",
+      "tech": "none"
+    },
+    "auth_cle": {
+      "magic": "header key",
+      "tech": "api key (header)"
+    },
+    "auth_entete": {
+      "magic": "key header",
+      "tech": "header name"
+    },
+    "routes_titre": {
+      "magic": "{n} paths",
+      "tech": "{n} routes"
+    },
+    "resume": {
+      "magic": "what it does",
+      "tech": "summary"
+    },
+    "corps": {
+      "magic": "what is sent",
+      "tech": "body"
+    },
+    "sans_corps": {
+      "magic": "nothing sent",
+      "tech": "no body"
+    },
+    "reponse": {
+      "magic": "what comes back",
+      "tech": "response"
+    },
+    "reponse_libre": {
+      "magic": "free response",
+      "tech": "free response"
+    },
+    "au_chateau": {
+      "magic": "castle",
+      "tech": "yamzy"
+    },
+    "retirer": {
+      "magic": "remove",
+      "tech": "remove"
+    },
+    "modeles_titre": {
+      "magic": "{n} models",
+      "tech": "{n} models"
+    },
+    "champ": {
+      "magic": "field",
+      "tech": "field"
+    },
+    "requis": {
+      "magic": "required",
+      "tech": "required"
+    },
+    "forger": {
+      "magic": "forge",
+      "tech": "generate the openapi"
+    },
+    "forgee": {
+      "magic": "forged: its yaml and its star are up to date",
+      "tech": "openapi generated, yaml and star up to date"
+    },
+    "revenir_catalogue": {
+      "magic": "back to the catalog",
+      "tech": "reset to catalog"
+    },
+    "oublier": {
+      "magic": "forget this api",
+      "tech": "delete"
+    },
+    "appliquer": {
+      "magic": "apply the yaml",
+      "tech": "apply"
+    },
+    "copier": {
+      "magic": "copy",
+      "tech": "copy"
+    },
+    "copie": {
+      "magic": "copied",
+      "tech": "copied"
+    },
+    "telecharger": {
+      "magic": "download .yaml",
+      "tech": "download .yaml"
+    },
+    "vers_requetes": {
+      "magic": "its requests",
+      "tech": "requests"
+    },
+    "yaml_lignes": {
+      "magic": "{n} lines",
+      "tech": "{n} lines"
+    },
+    "yaml_applique": {
+      "magic": "applied: requests, code and star follow",
+      "tech": "applied"
+    },
+    "yaml_pas-un-objet": {
+      "magic": "this yaml is not an object",
+      "tech": "this yaml is not an object"
+    },
+    "yaml_sans-version": {
+      "magic": "« openapi: 3.0.3 » is missing",
+      "tech": "missing openapi field"
+    },
+    "yaml_sans-chemins": {
+      "magic": "« paths: » is missing",
+      "tech": "missing paths field"
+    },
+    "filtrer": {
+      "magic": "search {n} requests",
+      "tech": "filter {n} operations"
+    },
+    "variable": {
+      "magic": "variable",
+      "tech": "variable"
+    },
+    "jeton": {
+      "magic": "token",
+      "tech": "token"
+    },
+    "jetons_memoire": {
+      "magic": "tokens stay in this page: never in the yaml, the code or storage",
+      "tech": "tokens in memory only (never in yaml, code or storage)"
+    },
+    "envoi": {
+      "magic": "sending…",
+      "tech": "sending…"
+    },
+    "envoyer": {
+      "magic": "send",
+      "tech": "send"
+    },
+    "cible_chateau": {
+      "magic": "to the castle",
+      "tech": "same origin"
+    },
+    "cible_externe": {
+      "magic": "to the provider, through the castle relay",
+      "tech": "external, through the relay"
+    },
+    "adresse_incomplete": {
+      "magic": "the address still has gaps",
+      "tech": "incomplete url"
+    },
+    "vers_code": {
+      "magic": "its code",
+      "tech": "code"
+    },
+    "duree": {
+      "magic": "{n} ms",
+      "tech": "{n} ms"
+    },
+    "erreur_reseau": {
+      "magic": "nothing came back",
+      "tech": "network error (cors?)"
+    },
+    "code_curl": {
+      "magic": "curl",
+      "tech": "curl"
+    },
+    "code_fetch": {
+      "magic": "typescript fetch",
+      "tech": "typescript fetch"
+    },
+    "code_spring": {
+      "magic": "java spring",
+      "tech": "java spring"
+    },
+    "code_client": {
+      "magic": "api client",
+      "tech": "typescript client"
+    },
+    "code_aide": {
+      "magic": "tokens are parameters: their value is never written",
+      "tech": "tokens passed as parameters, no value written"
+    },
+    "lunette_aide": {
+      "magic": "the star is in the middle, through the dome",
+      "tech": "the aimed star is at the center of the screen"
+    },
+    "par_relais": {
+      "magic": "through the castle relay",
+      "tech": "via the relay"
+    },
+    "tronque": {
+      "magic": "answer too long: cut",
+      "tech": "response truncated (1 MiB)"
+    },
+    "refus_adresse-privee": {
+      "magic": "refused: this address is on a private network",
+      "tech": "refused: private or internal address (ssrf guard)"
+    },
+    "refus_hote-non-autorise": {
+      "magic": "refused: this host belongs to no studio api",
+      "tech": "refused: host outside the studio apis"
+    },
+    "refus_hote-inconnu": {
+      "magic": "refused: this host does not exist",
+      "tech": "refused: unknown host"
+    },
+    "refus_url": {
+      "magic": "refused: the address still has gaps",
+      "tech": "refused: incomplete or unreadable url"
+    },
+    "refus_schema": {
+      "magic": "refused: only http and https",
+      "tech": "refused: non http(s) scheme"
+    },
+    "refus_methode": {
+      "magic": "refused: unknown method",
+      "tech": "refused: method not allowed"
+    },
+    "refus_entete": {
+      "magic": "refused: a header is malformed",
+      "tech": "refused: invalid header"
+    }
+  }
+}

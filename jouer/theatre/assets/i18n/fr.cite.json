@@ -1,0 +1,17 @@
+{
+ "cite": {
+  "invite_ecouter": { "magic": "Écouter le petit nuage", "tech": "Lire l'énigme" },
+  "invite_monter": { "magic": "Entrer dans la colonne de nuage", "tech": "Monter à la Cité" },
+  "invite_descendre": { "magic": "Redescendre vers le château", "tech": "Quitter la Cité" },
+  "panneau_essais": { "magic": "{ouverts} sceaux sur {total} · le ciel écoutera encore {n} réponses cette heure-ci", "tech": "Étape {ouverts} sur {total} · {n} essais restants cette heure-ci" },
+  "panneau_attente": { "magic": "Le ciel se tait. Reviens dans {minutes} minutes.", "tech": "Trop d'essais : réessaie dans {minutes} minutes." },
+  "panneau_eyebrow": { "magic": "Une voix dans le petit nuage", "tech": "L'énigme ultime" },
+  "mot_plafond": { "magic": "Un vent doux te repousse : plus haut, le ciel est fermé.", "tech": "Altitude maximale du vol atteinte." },
+  "mot_ciel_ferme": { "magic": "Le ciel reste fermé.", "tech": "Le serveur n'a pas répondu, ou l'accès est refusé." },
+  "mot_passage": { "magic": "La colonne de nuage descend sur la terrasse. Le ciel s'est ouvert.", "tech": "Énigme résolue : le passage est ouvert sur la terrasse." },
+  "mot_montee": { "magic": "Les nuages te portent…", "tech": "Montée vers la Cité…" },
+  "mot_arrivee": { "magic": "La Cité de l'Envol. Personne ne t'a dit qu'elle existait.", "tech": "Vous êtes dans la Cité de l'Envol." },
+  "mot_descente": { "magic": "Le château t'attend en bas…", "tech": "Retour au château…" },
+  "mot_vent_ramene": { "magic": "Le vent te ramène à la cité.", "tech": "Trop loin : retour au Perron." }
+ }
+}

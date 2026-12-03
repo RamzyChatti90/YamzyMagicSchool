@@ -1,0 +1,281 @@
+{
+  "_lisez_moi": "The rune workshop (features/ecriture-runique, 6 Nov 2026): the notebook, the slate and the code. Every text has its magic register (child's words) and its technical one.",
+  "ecriture": {
+    "titre": {
+      "magic": "the rune workshop",
+      "tech": "runic writing"
+    },
+    "sous_titre": {
+      "magic": "learn to write the runes of the code, stroke by stroke, like at school",
+      "tech": "trace the runes of the code font, then write code in runes"
+    },
+    "lieu": {
+      "magic": "the writing workshop of wing B",
+      "tech": "writing workshop, wing B, ground floor"
+    },
+    "bilan": {
+      "magic": "{r} / {n} runes won · {e} ★",
+      "tech": "{r} / {n} runes passed · {e} stars"
+    },
+    "police": {
+      "magic": "quill: {police}",
+      "tech": "font: {police}"
+    },
+    "hors_ligne": {
+      "magic": "the notebook is kept here, the castle does not answer",
+      "tech": "local save only (server unreachable)"
+    },
+    "onglet_cahier": {
+      "magic": "the notebook",
+      "tech": "guided tracing"
+    },
+    "onglet_ardoise": {
+      "magic": "the slate",
+      "tech": "free writing"
+    },
+    "onglet_code": {
+      "magic": "the code",
+      "tech": "the code"
+    },
+    "chargement": {
+      "magic": "the quill is reading the runes of the font…",
+      "tech": "extracting the strokes from the font…"
+    },
+    "erreur": {
+      "magic": "the notebook won't open: {erreur}",
+      "tech": "error: {erreur}"
+    },
+    "consigne": {
+      "magic": "trace over “{nom}” following the numbers and the arrows (strokes: {n})",
+      "tech": "trace the rune “{nom}” in stroke order and direction ({n})"
+    },
+    "montre_moi": {
+      "magic": "show me",
+      "tech": "show stroke order"
+    },
+    "efface": {
+      "magic": "rub out",
+      "tech": "clear"
+    },
+    "noter": {
+      "magic": "I'm done",
+      "tech": "grade"
+    },
+    "suivante": {
+      "magic": "next rune",
+      "tech": "next"
+    },
+    "etoiles": {
+      "magic": "{n} stars out of 3",
+      "tech": "{n} / 3"
+    },
+    "note_0": {
+      "magic": "let's start again together: watch “show me”",
+      "tech": "0 stars: try again"
+    },
+    "note_1": {
+      "magic": "that's a start! one more try",
+      "tech": "1 star: try again"
+    },
+    "note_2": {
+      "magic": "well done! the rune is won",
+      "tech": "2 stars: passed"
+    },
+    "note_3": {
+      "magic": "perfect, like a real carver!",
+      "tech": "3 stars: perfect"
+    },
+    "conseil_manque": {
+      "magic": "stroke {n} is missing: find its number and trace it",
+      "tech": "stroke {n} was not traced"
+    },
+    "conseil_sens": {
+      "magic": "stroke {n} goes {sens}: follow its arrow",
+      "tech": "stroke {n} is traced {sens}"
+    },
+    "conseil_ordre": {
+      "magic": "trace the strokes in the order of the numbers, from 1 to {n}",
+      "tech": "stroke order not followed (1 to {n})"
+    },
+    "conseil_en_trop": {
+      "magic": "there is one stroke too many",
+      "tech": "1 extra stroke"
+    },
+    "conseil_en_trop_n": {
+      "magic": "there are {n} strokes too many",
+      "tech": "{n} extra strokes"
+    },
+    "conseil_hors_trait": {
+      "magic": "stay on the grey rune: your quill leaves the path",
+      "tech": "the trace leaves the model"
+    },
+    "sens_bas": {
+      "magic": "from top to bottom",
+      "tech": "from top to bottom"
+    },
+    "sens_haut": {
+      "magic": "from bottom to top",
+      "tech": "from bottom to top"
+    },
+    "sens_droite": {
+      "magic": "from left to right",
+      "tech": "from left to right"
+    },
+    "sens_gauche": {
+      "magic": "from right to left",
+      "tech": "from right to left"
+    },
+    "sens_bas_droite": {
+      "magic": "going down to the right",
+      "tech": "diagonally, down and right"
+    },
+    "sens_bas_gauche": {
+      "magic": "going down to the left",
+      "tech": "diagonally, down and left"
+    },
+    "sens_haut_droite": {
+      "magic": "going up to the right",
+      "tech": "diagonally, up and right"
+    },
+    "sens_haut_gauche": {
+      "magic": "going up to the left",
+      "tech": "diagonally, up and left"
+    },
+    "sens_point": {
+      "magic": "with a little tap",
+      "tech": "with a tap"
+    },
+    "famille_lettre": {
+      "magic": "the letters",
+      "tech": "letters (a → z)"
+    },
+    "famille_chiffre": {
+      "magic": "the numbers",
+      "tech": "digits (0 → 9)"
+    },
+    "famille_signe": {
+      "magic": "the signs",
+      "tech": "signs"
+    },
+    "signe_point": {
+      "magic": "the runic dot, between two words",
+      "tech": "the runic dot (separator, “_”)"
+    },
+    "signe_deux_points": {
+      "magic": "the two dots, the dot of the code",
+      "tech": "the two dots (“.”)"
+    },
+    "signe_croix": {
+      "magic": "the runic cross, for an unknown sign",
+      "tech": "the runic cross (any other sign)"
+    },
+    "ardoise_choix": {
+      "magic": "a name from the real code of Yamzy",
+      "tech": "an identifier from the repository"
+    },
+    "ardoise_consigne": {
+      "magic": "write “{mot}” in runes, one rune per box (boxes: {n})",
+      "tech": "write “{mot}” in runes, one rune per box ({n})"
+    },
+    "ardoise_source": {
+      "magic": "taken from {fichier}",
+      "tech": "source: {fichier}"
+    },
+    "ardoise_indice": {
+      "magic": "a hint",
+      "tech": "show the runes"
+    },
+    "ardoise_cacher": {
+      "magic": "hide the hint",
+      "tech": "hide the runes"
+    },
+    "ardoise_corriger": {
+      "magic": "fix this box",
+      "tech": "fix the recognition"
+    },
+    "ardoise_illisible": {
+      "magic": "I can't read it",
+      "tech": "not recognised"
+    },
+    "ardoise_correction": {
+      "magic": "box {n}: which rune did you want to write?",
+      "tech": "box {n}: fix the recognition"
+    },
+    "ardoise_autre": {
+      "magic": "another one…",
+      "tech": "other rune"
+    },
+    "ardoise_juste": {
+      "magic": "that's “{mot}” indeed!",
+      "tech": "“{mot}”: correct"
+    },
+    "ardoise_presque": {
+      "magic": "almost: look at the boxes read back",
+      "tech": "differs from the expected word"
+    },
+    "relecture": {
+      "magic": "what your quill wrote",
+      "tech": "Latin reading"
+    },
+    "code_ecrire": {
+      "magic": "write a line of code in runes",
+      "tech": "write code in runes"
+    },
+    "code_consigne": {
+      "magic": "try “{ligne}”, a real line of the writing engine:",
+      "tech": "real example “{ligne}”:"
+    },
+    "code_vers_latin": {
+      "magic": "send to the code",
+      "tech": "copy to the input"
+    },
+    "code_taper": {
+      "magic": "or type in letters, and see the runes",
+      "tech": "Latin input → runes"
+    },
+    "code_exemple": {
+      "magic": "const mana = 12",
+      "tech": "const mana = 12"
+    },
+    "aimant_aligne": {
+      "magic": "stroke {n} aligned! {r} to go",
+      "tech": "stroke {n} aligned; {r} left"
+    },
+    "aimant_bout": {
+      "magic": "go to the end of stroke {n}, staying on the dots",
+      "tech": "stroke {n} lifted too early: erased"
+    },
+    "aimant_pastille": {
+      "magic": "put the quill on dot {n} and follow the dotted line",
+      "tech": "start outside the dots: begin at point {n}"
+    },
+    "famille_moteur": {
+      "magic": "the engine spells",
+      "tech": "engine spells"
+    },
+    "famille_pouvoir": {
+      "magic": "the powers",
+      "tech": "grimoire powers"
+    },
+    "famille_formule": {
+      "magic": "the formulas",
+      "tech": "wand formulas"
+    },
+    "famille_action": {
+      "magic": "the actions",
+      "tech": "action spells"
+    },
+    "famille_metier": {
+      "magic": "the spells of the Seven",
+      "tech": "spells of the seven trades"
+    },
+    "famille_chaudron": {
+      "magic": "the Cauldron runes",
+      "tech": "Cauldron operations"
+    },
+    "famille_decret": {
+      "magic": "the decrees",
+      "tech": "decrees (create, read, update, delete)"
+    }
+  }
+}

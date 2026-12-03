@@ -1,0 +1,20 @@
+{
+  "gittree": {
+    "intro_crystal_title": {
+      "magic": "Le chêne des lignées",
+      "tech": "L'arbre du dépôt"
+    },
+    "intro_crystal_text": {
+      "magic": "Bienvenue dans mon verger. Cet arbre, c'est le travail du royaume, en vrai : chaque branche est un décret en vol, chaque feuille un commit posé dessus, chaque fruit un incrément prêt à sortir. Les champignons du pied, ce sont les travaux qu'on a mis de côté. Rien n'est décoratif : quand le projet bouge, l'arbre repousse tout seul.",
+      "tech": "Bienvenue dans la vue du dépôt. Cet arbre montre l'état réel du travail : chaque branche est un ticket ouvert, chaque feuille un commit posé dessus, chaque fruit un incrément livrable. Les champignons du pied sont les travaux mis de côté. Rien n'est décoratif : quand le projet bouge, l'arbre se reconstruit tout seul."
+    },
+    "intro_avatar_title": {
+      "magic": "Ce que je sais faire ici",
+      "tech": "Ce que je fais ici"
+    },
+    "intro_avatar_text": {
+      "magic": "Je suis Forge, le magicien qui bâtit. Ici je te montre ce qui pousse et ce qui sèche, je fusionne une branche quand son fruit est mûr, et je te dis pourquoi un fruit reste vert : tant que le sceau d'achèvement est incomplet, sentinel refuse de le laisser sortir. Approche une branche pour la lire, ou demande-moi.",
+      "tech": "Je suis Forge, le développeur de l'équipe. Ici je montre ce qui avance et ce qui stagne, je fusionne une branche quand son incrément est prêt, et j'explique pourquoi un incrément ne sort pas : tant que la definition of done est incomplète, sentinel bloque la livraison. Approche une branche pour la lire, ou demande-moi."
+    }
+  }
+}

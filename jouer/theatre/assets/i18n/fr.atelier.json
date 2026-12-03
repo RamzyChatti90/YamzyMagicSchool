@@ -1,0 +1,968 @@
+{
+  "atelier": {
+    "emploi_ouvrir": {
+      "magic": "Le livre d'emploi du labo",
+      "tech": "Mode d'emploi du labo"
+    },
+    "emploi_titre": {
+      "magic": "Le livre d'emploi du labo",
+      "tech": "Mode d'emploi du labo"
+    },
+    "emploi_sous_titre": {
+      "magic": "Chaque page se joue dans la salle",
+      "tech": "Chaque page lance sa démonstration"
+    },
+    "emploi_porteur": {
+      "magic": "Salle du Chaudron",
+      "tech": "Salle du Chaudron"
+    },
+    "emploi_reprendre": {
+      "magic": "Reprendre le livre",
+      "tech": "Revenir au mode d'emploi"
+    },
+    "emploi_voir_flacon": {
+      "magic": "Voir : choisir un flacon",
+      "tech": "Démo : choisir un fichier"
+    },
+    "emploi_voir_poser": {
+      "magic": "Voir : le poser",
+      "tech": "Démo : ouvrir au labo"
+    },
+    "emploi_voir_portions": {
+      "magic": "Voir : les portions",
+      "tech": "Démo : les variables"
+    },
+    "emploi_voir_tubes": {
+      "magic": "Voir : les tubes",
+      "tech": "Démo : les conditions"
+    },
+    "emploi_voir_fils": {
+      "magic": "Voir : les fils",
+      "tech": "Démo : les appels"
+    },
+    "emploi_voir_jarres": {
+      "magic": "Voir : les jarres",
+      "tech": "Démo : les dépendances"
+    },
+    "emploi_voir_rune": {
+      "magic": "Voir : la rune",
+      "tech": "Démo : le résultat"
+    },
+    "emploi_page_flacon_titre": {
+      "magic": "Choisir un flacon",
+      "tech": "Choisir un fichier"
+    },
+    "emploi_page_flacon": {
+      "magic": "Chaque flacon de la salle est une partie du code.\nPasse la souris dessus : il dit son nom et son nombre de Spells.\nClic droit : sa recette s'ouvre.",
+      "tech": "Chaque flacon est un dossier du projet.\nAu survol : son nom et son nombre de fichiers.\nClic droit : la recette du fichier s'ouvre."
+    },
+    "emploi_page_poser_titre": {
+      "magic": "Le poser sur le plan",
+      "tech": "L'ouvrir au labo"
+    },
+    "emploi_page_poser": {
+      "magic": "Dans la recette, le bouton du labo pose la Spell sur le plan de travail.\nToi, tu es mené au poste, et la page s'efface pour que tu voies tout.",
+      "tech": "Le bouton du labo envoie la classe sur le plan de travail.\nLa page s'efface ; Échap la rappelle."
+    },
+    "emploi_page_portions_titre": {
+      "magic": "Lire les portions",
+      "tech": "Lire les variables"
+    },
+    "emploi_page_portions": {
+      "magic": "Une fiole qui se pose, c'est une portion : une chose que le sort garde.\nSon nom est écrit au-dessus.",
+      "tech": "Chaque fiole posée est une variable.\nSon nom est affiché au-dessus."
+    },
+    "emploi_page_tubes_titre": {
+      "magic": "Suivre les tubes",
+      "tech": "Suivre les conditions"
+    },
+    "emploi_page_tubes": {
+      "magic": "Quand le sort hésite, le flux se sépare en deux tubes.\nChaque tube a sa suite, puis ils se rejoignent.",
+      "tech": "Un if et un else : le flux se sépare en deux branches, qui se rejoignent ensuite."
+    },
+    "emploi_page_fils_titre": {
+      "magic": "Suivre les fils",
+      "tech": "Suivre les appels"
+    },
+    "emploi_page_fils": {
+      "magic": "La plume quitte son encrier et trace un fil vers un autre sort.\nC'est le sort qui en appelle un autre.",
+      "tech": "La plume trace un fil vers la méthode appelée."
+    },
+    "emploi_page_jarres_titre": {
+      "magic": "Regarder les jarres",
+      "tech": "Regarder les dépendances"
+    },
+    "emploi_page_jarres": {
+      "magic": "Une jarre, c'est une réserve de sorts écrits par d'autres.\nElle s'allume sur son étagère quand le sort s'en sert.",
+      "tech": "Chaque jarre est une bibliothèque du projet.\nElle s'allume quand le code l'utilise."
+    },
+    "emploi_page_rune_titre": {
+      "magic": "Attendre la rune",
+      "tech": "Voir le résultat"
+    },
+    "emploi_page_rune": {
+      "magic": "Au bout du chemin, les éclats s'envolent des étapes et la rune se forme au-dessus du chaudron.\nC'est ce que le sort rend.",
+      "tech": "À la fin, la rune se forme au-dessus du socle : c'est la valeur de retour."
+    },
+    "emploi_prof_flacon": {
+      "magic": "regarde ce flacon. c'est une partie du code du château.",
+      "tech": "ce flacon est un dossier du projet."
+    },
+    "emploi_prof_poser": {
+      "magic": "je pose la spell sur le plan.",
+      "tech": "la classe part sur le plan de travail."
+    },
+    "emploi_prof_portions": {
+      "magic": "chaque fiole est une portion.",
+      "tech": "chaque fiole est une variable."
+    },
+    "emploi_prof_tubes": {
+      "magic": "là, le sort hésite. deux tubes.",
+      "tech": "un if, deux branches."
+    },
+    "emploi_prof_fils": {
+      "magic": "la plume trace un fil vers un autre sort.",
+      "tech": "un fil, c'est un appel de méthode."
+    },
+    "emploi_prof_jarres": {
+      "magic": "regarde l'étagère. une jarre s'allume.",
+      "tech": "la dépendance utilisée s'allume."
+    },
+    "emploi_prof_rune": {
+      "magic": "et voilà la rune.",
+      "tech": "voici la valeur de retour."
+    },
+    "flacon_rayon": {
+      "magic": "Rayon {langage}",
+      "tech": "{langage}"
+    },
+    "flacon_numero": {
+      "magic": "Flacon n° {n} / {t}",
+      "tech": "Partie {n} / {t}"
+    },
+    "flacon_titre": {
+      "magic": "{partie} · {n} Spell(s)",
+      "tech": "{partie} · {n} fichier(s)"
+    },
+    "flacon_aide": {
+      "magic": "Clic droit pour lire sa recette",
+      "tech": "Clic droit : ouvrir"
+    },
+    "flacon_retour": {
+      "magic": "Reposer le flacon",
+      "tech": "Fermer"
+    },
+    "flacon_compte": {
+      "magic": "{n} Spell(s)",
+      "tech": "{n} fichier(s)"
+    },
+    "spell": {
+      "magic": "Spell",
+      "tech": "Classe"
+    },
+    "machine_aucune": { "magic": "Ce parchemin n'a aucun sort : pas de machine à montrer.", "tech": "Ce fichier n'a aucune méthode : pas de machine." },
+    "machine_de_la_spell": { "magic": "La machine de la Spell {nom}", "tech": "La machine de la classe {nom}" },
+    "machine_du_sort": { "magic": "La machine du sort {nom}", "tech": "La machine de la méthode {nom}" },
+    "machine_toute": { "magic": "toute la Spell", "tech": "toute la classe" },
+    "machine_ce_sort": { "magic": "le sort {nom}", "tech": "la méthode {nom}" },
+    "machine_flacons": "{n} flacons rendus",
+    "machine_en_plus": "et encore {ecrans} écrans, {serveurs} serveurs, comptés dans la recette",
+    "machine_reserve": { "magic": "la réserve : les jarres où la Spell puise", "tech": "la réserve : les dépendances" },
+    "machine_serveur": { "magic": "un serveur : une Spell voisine, un assistant", "tech": "un serveur : un service appelé" },
+    "machine_aiguillage": { "magic": "un aiguillage : les tubes, le flux se sépare", "tech": "un aiguillage : un if, un switch, un try" },
+    "machine_ecran": { "magic": "un écran : un sort (clic : on le choisit)", "tech": "un écran : une méthode (clic : on la choisit)" },
+    "machine_injecteur": { "magic": "l'injecteur : les portions que la Spell garde", "tech": "l'injecteur : les champs et variables" },
+    "machine_diagramme": { "magic": "le diagramme : les rondes, ce qui tourne", "tech": "le diagramme : les boucles" },
+    "machine_tapis": { "magic": "le tapis : un flacon par chose rendue", "tech": "le tapis : une valeur rendue par méthode" },
+    "inspection_genre_machine": {"magic": "la machine", "tech": "la machine"},
+    "inspection_genre_reserve": {"magic": "la réserve", "tech": "les dépendances"},
+    "inspection_genre_serveur": {"magic": "un serveur", "tech": "un service"},
+    "inspection_genre_aiguillage": {"magic": "un aiguillage", "tech": "une condition"},
+    "inspection_genre_ecran": {"magic": "un écran de sort", "tech": "une méthode"},
+    "inspection_genre_injecteur": {"magic": "l'injecteur", "tech": "les champs"},
+    "inspection_genre_diagramme": {"magic": "le diagramme", "tech": "les boucles"},
+    "inspection_genre_tapis": {"magic": "le tapis", "tech": "les retours"},
+    "inspection_genre_flacon": {"magic": "un flacon", "tech": "une valeur rendue"},
+    "inspection_genre_portion": {"magic": "une fiole", "tech": "une variable"},
+    "inspection_genre_fil": {"magic": "un fil magique", "tech": "un appel"},
+    "inspection_genre_tubes": {"magic": "des tubes", "tech": "un if"},
+    "inspection_genre_ronde": {"magic": "une ronde", "tech": "une boucle"},
+    "inspection_genre_rune": {"magic": "une rune", "tech": "un return"},
+    "inspection_genre_rune_brisee": {"magic": "une rune brisée", "tech": "un throw"},
+    "inspection_genre_rune_finale": {"magic": "la rune du sort", "tech": "le résultat"},
+    "inspection_genre_plan": {"magic": "le plan de travail", "tech": "l'espace de travail"},
+    "inspection_genre_ratelier": {"magic": "le râtelier de tubes", "tech": "les conditions"},
+    "inspection_genre_plume": {"magic": "la plume", "tech": "l'éditeur"},
+    "inspection_genre_encrier": {"magic": "l'encrier", "tech": "l'encre du code"},
+    "inspection_genre_etagere": {"magic": "l'étagère des jarres", "tech": "les dépendances"},
+    "inspection_genre_jarre": {"magic": "une jarre", "tech": "une dépendance"},
+    "inspection_genre_socle": {"magic": "le socle de la rune", "tech": "la sortie"},
+    "inspection_genre_chaudron": {"magic": "le chaudron", "tech": "le build"},
+    "inspection_genre_chaise": {"magic": "la chaise du labo", "tech": "le poste"},
+    "inspection_lieu_machine": {"magic": "machine du sort", "tech": "schéma"},
+    "inspection_lieu_labo": {"magic": "labo", "tech": "exécution"},
+    "inspection_machine_spell": {"magic": "la machine de toute la Spell : chaque pièce est une part de son code, chaque fil un chemin du flux", "tech": "le schéma de la classe : une pièce par élément du code, un fil par flux"},
+    "inspection_machine_sort": {"magic": "la machine d'un seul sort : ce qu'il prend, ce qu'il appelle, ce qu'il rend", "tech": "le schéma d'une méthode : entrées, appels, retour"},
+    "inspection_flacon": {"magic": "un flacon : ce que la machine rend quand le sort a fini", "tech": "une valeur retournée par une méthode"},
+    "inspection_ecran_choisi": {"magic": "clic : le sort « {sort} » se joue au labo", "tech": "clic : la méthode {sort}() est exécutée"},
+    "inspection_portion": {"magic": "une portion : une chose que le sort garde sous la main", "tech": "une variable affectée"},
+    "inspection_portion_remplie": {"magic": "une portion remplie à nouveau", "tech": "une variable réaffectée"},
+    "inspection_fil": {"magic": "un fil magique : ce sort en appelle un autre", "tech": "un appel de méthode"},
+    "inspection_fil_nouveau": {"magic": "un fil qui fabrique une chose toute neuve", "tech": "une instanciation (new)"},
+    "inspection_fil_jarre": {"magic": "un fil qui passe par une jarre : une bibliothèque de l'étagère", "tech": "un appel vers une dépendance"},
+    "inspection_tubes": {"magic": "des tubes : le flux choisit sa branche", "tech": "une condition : le flux se sépare"},
+    "inspection_ronde": {"magic": "une ronde : le flux tourne tant qu'il reste de quoi tourner", "tech": "une boucle"},
+    "inspection_rune": {"magic": "une rune au milieu du chemin : le sort peut rendre ici", "tech": "un retour anticipé"},
+    "inspection_rune_brisee": {"magic": "une rune brisée : le sort s'arrête net", "tech": "une exception levée"},
+    "inspection_rune_finale": {"magic": "la rune du sort : ce que le build a donné", "tech": "le résultat du build"},
+    "inspection_rune_finale_brisee": {"magic": "la rune s'est brisée : le build a échoué", "tech": "le build a échoué : une exception"},
+    "inspection_plan": {"magic": "le plan de travail : le sort s'y construit pièce par pièce", "tech": "l'espace où la méthode s'exécute pas à pas"},
+    "inspection_plan_sort": {"magic": "le plan de travail : le sort s'y construit pièce par pièce", "tech": "l'espace où la méthode s'exécute pas à pas"},
+    "inspection_ratelier": {"magic": "le râtelier de tubes : de quoi séparer le flux", "tech": "les conditions disponibles"},
+    "inspection_plume": {"magic": "la plume : elle trace les fils d'un sort à l'autre", "tech": "elle dessine les appels"},
+    "inspection_encrier": {"magic": "l'encrier de la plume", "tech": "l'encre des appels"},
+    "inspection_etagere": {"magic": "l'étagère des jarres : les bibliothèques de la Spell", "tech": "les dépendances importées"},
+    "inspection_jarre": {"magic": "une jarre : une bibliothèque où la Spell puise", "tech": "une dépendance importée"},
+    "inspection_jarre_libre": {"magic": "une jarre vide : aucune bibliothèque pour cette Spell", "tech": "aucune dépendance ici"},
+    "inspection_socle": {"magic": "le socle : la rune du sort s'y pose à la fin du build", "tech": "la sortie du build"},
+    "inspection_chaudron": {"magic": "le chaudron : on y mélange tout pour le build", "tech": "le build : tout est assemblé ici"},
+    "inspection_chaise": {"magic": "la chaise haute du labo : pour atteindre la table", "tech": "le poste de travail"},
+    "onglet_machine": { "magic": "La machine", "tech": "Machine" },
+    "onglet_recette": {
+      "magic": "La recette",
+      "tech": "Recette"
+    },
+    "onglet_runes": {
+      "magic": "Runes détaillées",
+      "tech": "Code en runes"
+    },
+    "onglet_formule": {
+      "magic": "La formule d'origine",
+      "tech": "Code source"
+    },
+    "compte": {
+      "magic": "{s} sorts · {p} portions · {j} jarres",
+      "tech": "{s} méthodes · {p} champs · {j} dépendances"
+    },
+    "chargement": {
+      "magic": "Le cristal lit la recette de la Spell…",
+      "tech": "Lecture du fichier…"
+    },
+    "erreur": {
+      "magic": "Le parchemin ne s'ouvre pas",
+      "tech": "Lecture du fichier impossible"
+    },
+    "parchemin": {
+      "magic": "Ce parchemin n'a pas de sorts : c'est un décor, un texte ou des données. Regarde ses runes ou sa formule d'origine.",
+      "tech": "Aucune fonction détectée dans ce fichier (style, texte, données). Voir le code en runes ou le code source."
+    },
+    "sorts": {
+      "magic": "Les sorts",
+      "tech": "Méthodes"
+    },
+    "aucun_sort": {
+      "magic": "Cette Spell n'a pas encore de sort.",
+      "tech": "Aucune méthode."
+    },
+    "lancement": {
+      "magic": "Au lancement",
+      "tech": "Code de premier niveau"
+    },
+    "dans": {
+      "magic": "dans {nom}",
+      "tech": "classe {nom}"
+    },
+    "cle_or": {
+      "magic": "Clé d'or : ouverte à tous",
+      "tech": "public"
+    },
+    "cle_fer": {
+      "magic": "Clé de fer : gardée par la Spell",
+      "tech": "privé"
+    },
+    "legende_portion": {
+      "magic": "portion",
+      "tech": "variable"
+    },
+    "legende_tubes": {
+      "magic": "tubes",
+      "tech": "condition"
+    },
+    "legende_ronde": {
+      "magic": "ronde",
+      "tech": "boucle"
+    },
+    "legende_fil": {
+      "magic": "fil",
+      "tech": "appel"
+    },
+    "legende_rune": {
+      "magic": "rune",
+      "tech": "retour"
+    },
+    "depart": {
+      "magic": "le sort commence",
+      "tech": "début de la méthode"
+    },
+    "sort_vide": {
+      "magic": "Ce sort ne fait rien de visible : l'IA décidera.",
+      "tech": "Corps vide (ou uniquement de la plomberie masquée)."
+    },
+    "coupe": {
+      "magic": "Le flux est très long : la suite est coupée.",
+      "tech": "Flux tronqué."
+    },
+    "rune_rend": {
+      "magic": "La rune se forme : le sort rend « {quoi} »",
+      "tech": "Retourne {quoi}"
+    },
+    "rune_resultat": {
+      "magic": "La rune se forme : le sort rend son résultat",
+      "tech": "Retourne une valeur"
+    },
+    "rune_agit": {
+      "magic": "Le sort agit : il ne rend rien, il change le monde",
+      "tech": "Ne retourne rien (void)"
+    },
+    "rune_brisee": {
+      "magic": "La rune peut se briser : le sort s'arrête sur une erreur",
+      "tech": "Lève une erreur"
+    },
+    "choisir_sort": {
+      "magic": "Choisis un sort pour voir sa recette.",
+      "tech": "Choisir une méthode."
+    },
+    "portions": {
+      "magic": "Portions de la Spell",
+      "tech": "Champs"
+    },
+    "etagere": {
+      "magic": "L'étagère des jarres",
+      "tech": "Dépendances"
+    },
+    "etagere_projet": {
+      "magic": "L'étagère du projet",
+      "tech": "Dépendances du projet"
+    },
+    "aucune_jarre": {
+      "magic": "Aucune jarre : tout vient de la Spell elle-même.",
+      "tech": "Aucune dépendance externe."
+    },
+    "jarre_sorts": {
+      "magic": "{n} sorts pris",
+      "tech": "{n} imports"
+    },
+    "jarre_standard": {
+      "magic": "vient avec le langage",
+      "tech": "bibliothèque standard"
+    },
+    "voisines": {
+      "magic": "Spells voisines",
+      "tech": "Imports du projet"
+    },
+    "caches": {
+      "magic": "{n} détails cachés (imports, types, annotations) : l'IA s'en occupe.",
+      "tech": "{n} éléments masqués (imports, types, annotations)."
+    },
+    "pose": {
+      "magic": "pose",
+      "tech": "déclare"
+    },
+    "remplit": {
+      "magic": "remplit",
+      "tech": "affecte"
+    },
+    "de_la_spell": {
+      "magic": "(de la Spell)",
+      "tech": "(champ)"
+    },
+    "fil_vers": {
+      "magic": "fil vers",
+      "tech": "appelle"
+    },
+    "fabrique": {
+      "magic": "fabrique",
+      "tech": "new"
+    },
+    "via": {
+      "magic": "par {via}",
+      "tech": "via {via}"
+    },
+    "suivre_fil": {
+      "magic": "Suivre le fil jusqu'à ce sort",
+      "tech": "Aller à la méthode"
+    },
+    "nature_si": {
+      "magic": "Le flux se sépare en {n} tubes",
+      "tech": "Condition ({n} branches)"
+    },
+    "nature_choix": {
+      "magic": "Le flux se sépare en {n} tubes",
+      "tech": "switch ({n} cas)"
+    },
+    "nature_secours": {
+      "magic": "Un tube de secours si quelque chose rate",
+      "tech": "try / catch"
+    },
+    "tube_passe": {
+      "magic": "le flux passe sans rien faire",
+      "tech": "(vide)"
+    },
+    "labo": {
+      "magic": "Voir dans le labo 3D",
+      "tech": "Animation 3D du flux"
+    },
+    "ecrire": {
+      "magic": "Écrire une spell",
+      "tech": "Générer du code avec l'IA"
+    },
+    "suite": {
+      "magic": "Dérouler {n} lignes de plus",
+      "tech": "Afficher {n} lignes de plus"
+    },
+    "lire_recette": {
+      "magic": "Lire la recette",
+      "tech": "Voir le code"
+    },
+    "chambre_titre": {
+      "magic": "La Chambre de Crystal",
+      "tech": "Fichiers du projet"
+    },
+    "chambre_invite": {
+      "magic": "Clique sur le grand cristal : les Spells du projet vont flotter autour de lui. Clique sur l'une d'elles pour lire sa recette.",
+      "tech": "Cliquez sur le cristal pour afficher les fichiers du projet en 3D ; un clic sur un fichier ouvre sa recette."
+    },
+    "chambre_deplie": {
+      "magic": "Les Spells flottent autour du cristal : un dossier s'ouvre d'un clic, une Spell se lit d'un clic. Échap replie tout.",
+      "tech": "Fichiers affichés autour du cristal : clic sur un dossier pour l'ouvrir, sur un fichier pour sa recette. Échap replie."
+    },
+    "chambre_arbre_route": {
+      "magic": "Le cristal lit le projet…",
+      "tech": "Lecture de l'arborescence…"
+    },
+    "chambre_arbre_pret": {
+      "magic": "{f} Spells dans {d} dossiers",
+      "tech": "{f} fichiers, {d} dossiers"
+    },
+    "chambre_arbre_erreur": {
+      "magic": "Le cristal n'a pas pu lire le projet",
+      "tech": "Arborescence illisible"
+    },
+    "chambre_arbre_vide": {
+      "magic": "Aucun projet n'est posé sur le cristal.",
+      "tech": "Aucun projet sélectionné."
+    },
+    "chambre_deplier": {
+      "magic": "Déplier les Spells",
+      "tech": "Afficher les fichiers"
+    },
+    "chambre_replier": {
+      "magic": "Replier",
+      "tech": "Masquer"
+    },
+    "chambre_relire": {
+      "magic": "Relire",
+      "tech": "Recharger"
+    },
+    "chambre_recherche": {
+      "magic": "chercher une Spell ou un dossier…",
+      "tech": "rechercher un fichier…"
+    },
+    "chambre_retour": {
+      "magic": "Retour au cristal",
+      "tech": "Retour"
+    },
+    "eclat_dossier": {
+      "magic": "{nom} — {f} Spells, {d} dossiers",
+      "tech": "{nom}/ — {f} fichiers, {d} dossiers"
+    },
+    "eclat_fichier": {
+      "magic": "Spell {nom} ({langage})",
+      "tech": "{nom} ({langage})"
+    },
+    "eclat_ouvrir": {
+      "magic": "Clique pour ouvrir",
+      "tech": "Cliquer pour ouvrir"
+    },
+    "eclat_cristal_deplier": {
+      "magic": "Le cristal du projet — clique pour voir ses {f} Spells",
+      "tech": "Projet — cliquer pour afficher {f} fichiers"
+    },
+    "eclat_cristal_replier": {
+      "magic": "Clique pour replier les Spells (ou Échap)",
+      "tech": "Cliquer pour masquer (ou Échap)"
+    },
+    "eclat_cristal_route": {
+      "magic": "Le cristal lit le projet…",
+      "tech": "Lecture de l'arborescence…"
+    },
+    "eclat_plus": {
+      "magic": "+{n} cachés",
+      "tech": "+{n}"
+    },
+    "labo_titre": {
+      "magic": "Labo des Spells",
+      "tech": "Labo 3D du code"
+    },
+    "labo_aide": {
+      "magic": "Choisis une Spell de ton royaume : sa recette se joue sur le plan de travail, sort par sort, et le professeur raconte.",
+      "tech": "Choisis un fichier du projet : le flux de ses méthodes est animé en 3D sur le plan de travail."
+    },
+    "labo_chercher": {
+      "magic": "chercher une Spell du royaume…",
+      "tech": "chercher un fichier du projet…"
+    },
+    "labo_sans_projet": {
+      "magic": "Ouvre d'abord un royaume chez Aura : le labo joue les Spells de ton projet.",
+      "tech": "Aucun projet sélectionné : choisis-en un chez Aura."
+    },
+    "labo_aucun": {
+      "magic": "Aucune Spell ne porte ce nom.",
+      "tech": "Aucun fichier de code ne correspond."
+    },
+    "labo_lecture": {
+      "magic": "Le cristal lit la Spell…",
+      "tech": "Lecture du fichier…"
+    },
+    "labo_erreur": {
+      "magic": "Cette Spell ne s'ouvre pas.",
+      "tech": "Lecture impossible."
+    },
+    "labo_arbre_route": {
+      "magic": "Le cristal lit le royaume…",
+      "tech": "Lecture de l'arborescence…"
+    },
+    "labo_arbre_erreur": {
+      "magic": "Le royaume ne se lit pas : {erreur}",
+      "tech": "Arborescence illisible : {erreur}"
+    },
+    "labo_ouverte": {
+      "magic": "Spell {nom}",
+      "tech": "Classe {nom}"
+    },
+    "labo_sorts": {
+      "magic": "Les sorts : choisis celui qui se joue",
+      "tech": "Méthodes : choisis celle qui s'anime"
+    },
+    "labo_etapes": {
+      "magic": "étapes",
+      "tech": "étapes"
+    },
+    "labo_rejouer": {
+      "magic": "Rejouer",
+      "tech": "Rejouer"
+    },
+    "labo_fermer": {
+      "magic": "Ranger la Spell",
+      "tech": "Fermer"
+    },
+    "labo_prof_debut": {
+      "magic": "Regarde bien : la Spell {spell}, le sort « {sort} », {n} étapes. Les portions vont voler.",
+      "tech": "{spell}.{sort}() : {n} étapes animées."
+    },
+    "labo_prof_portion": {
+      "magic": "Une portion : {nom}. Une fiole posée sur le plan, c'est une chose qu'on garde sous la main.",
+      "tech": "Variable {nom} : une affectation."
+    },
+    "labo_prof_portion_remplie": {
+      "magic": "On remplit à nouveau la portion {nom}.",
+      "tech": "Réaffectation de {nom}."
+    },
+    "labo_prof_tubes": {
+      "magic": "Deux tubes : le flux choisit sa branche selon ce qu'il trouve.",
+      "tech": "Condition : le flux se sépare en {n} branches."
+    },
+    "labo_prof_ronde": {
+      "magic": "Une ronde : le flux tourne tant qu'il reste de quoi tourner.",
+      "tech": "Boucle : le flux tourne."
+    },
+    "labo_prof_fil": {
+      "magic": "Un fil magique vers « {vers} » : ce sort en appelle un autre.",
+      "tech": "Appel de {vers}()."
+    },
+    "labo_prof_nouveau": {
+      "magic": "On fabrique un {vers} tout neuf.",
+      "tech": "Instanciation : new {vers}."
+    },
+    "labo_prof_jarre": {
+      "magic": "Ce fil passe par la jarre {jarre} : une bibliothèque posée sur l'étagère, pas la nôtre.",
+      "tech": "Dépendance {jarre} : appel de {vers}."
+    },
+    "labo_prof_rune": {
+      "magic": "Une rune au milieu du chemin : le sort peut rendre sa réponse ici.",
+      "tech": "Retour anticipé."
+    },
+    "labo_prof_rune_brisee": {
+      "magic": "Ici la rune se brise : le sort s'arrête net.",
+      "tech": "Exception levée."
+    },
+    "labo_prof_fin_rend": {
+      "magic": "Et la rune se forme : le sort rend {quoi}.",
+      "tech": "Fin : retourne {quoi}."
+    },
+    "labo_prof_fin_resultat": {
+      "magic": "Et la rune se forme : le sort rend sa réponse.",
+      "tech": "Fin : une valeur est retournée."
+    },
+    "labo_prof_fin_agit": {
+      "magic": "La rune se forme : ce sort agit sans rien rendre.",
+      "tech": "Fin : void."
+    },
+    "labo_prof_fin_brisee": {
+      "magic": "La rune s'est brisée : ce sort peut s'arrêter sur une erreur.",
+      "tech": "Fin : peut lever une exception."
+    },
+    "labo_prof_melange": {"magic": "Tout tombe dans le chaudron : {n} ingrédients. On mélange, c'est le build !", "tech": "Build : {n} éléments assemblés."},
+    "lot_titre": "Écrire plusieurs Spells ensemble",
+    "lot_aide": "Décris tout ce que tu veux, en une phrase. Yamzy Arcanum prépare un plan, écrit chaque fichier, et rien n'arrive sur le disque sans ton clic.",
+    "lot_place": "En tant qu'utilisateur je peux ajouter, lire, modifier et supprimer un livre",
+    "lot_plan": "Préparer le plan",
+    "lot_plan_aide": "Voici les fichiers prévus, dans l'ordre. Retire ceux que tu ne veux pas.",
+    "lot_generer": "Faire écrire ces {{n}} fichiers",
+    "lot_generation": "Yamzy Arcanum écrit le fichier {{n}} sur {{total}} : chacun lit les précédents.",
+    "lot_relis": "Relis chaque fichier, corrige-le si besoin, coche-le. Rien n'est encore écrit.",
+    "lot_relu": "relu",
+    "lot_tout_relu": "Tout est relu",
+    "lot_ecrire": "Écrire les {{n}} fichiers",
+    "lot_remplacer": "Remplacer les fichiers existants et écrire",
+    "lot_bilan": "{{n}} fichier(s) écrit(s) sur {{total}}.",
+    "lot_arret": "Arrêté sur {{nom}} : les suivants n'ont pas été écrits.",
+    "lot_reprendre": "Reprendre à ce fichier",
+    "ecrire_titre": {
+      "magic": "Écrire une Spell",
+      "tech": "Générer une classe"
+    },
+    "ecrire_aide": {
+      "magic": "Dis en mots simples ce que tu veux. Yamzy Arcanum écrit le code, et rien ne rejoint ton royaume sans ton accord.",
+      "tech": "Décris le besoin en français. Yamzy Arcanum génère le code ; rien n'est écrit sans ta validation."
+    },
+    "ecrire_pas_spring": {
+      "magic": "Ce royaume n'a pas de pom.xml à sa racine : pour l'instant, on écrit seulement des Spells Java Spring Boot.",
+      "tech": "Pas de pom.xml à la racine : seuls les projets Java Spring Boot sont pris en charge pour l'instant."
+    },
+    "ecrire_genre_entite": {
+      "magic": "Entité",
+      "tech": "Entité"
+    },
+    "ecrire_genre_service": {
+      "magic": "Service",
+      "tech": "Service"
+    },
+    "ecrire_genre_controleur": {
+      "magic": "Contrôleur",
+      "tech": "Contrôleur"
+    },
+    "ecrire_genre_donnees": {
+      "magic": "Données initiales",
+      "tech": "Données initiales"
+    },
+    "ecrire_place_entite": {
+      "magic": "Une potion : un nom et un stock.",
+      "tech": "Une potion : un nom et un stock."
+    },
+    "ecrire_place_service": {
+      "magic": "Liste les potions encore en stock, et en crée une nouvelle si elle a un nom.",
+      "tech": "Liste les potions encore en stock, et en crée une nouvelle si elle a un nom."
+    },
+    "ecrire_place_controleur": {
+      "magic": "L'API des potions : les lister et en créer une.",
+      "tech": "L'API des potions : les lister et en créer une."
+    },
+    "ecrire_place_donnees": {
+      "magic": "Deux potions pour commencer : la fiole de besoin (12) et l'élixir de valeur (0).",
+      "tech": "Deux potions pour commencer : la fiole de besoin (12) et l'élixir de valeur (0)."
+    },
+    "ecrire_demander": {
+      "magic": "Demander à Yamzy Arcanum",
+      "tech": "Demander à Yamzy Arcanum"
+    },
+    "ecrire_attente": {
+      "magic": "Yamzy Arcanum écrit…",
+      "tech": "Yamzy Arcanum écrit…"
+    },
+    "ecrire_relis": {
+      "magic": "Relis, corrige si besoin. Le labo 3D peut jouer sa recette sur le plan de travail.",
+      "tech": "Relis et corrige le code si besoin. Le labo 3D peut jouer le flux sur le plan de travail."
+    },
+    "ecrire_sorts": {
+      "magic": "sorts",
+      "tech": "méthodes"
+    },
+    "ecrire_portions": {
+      "magic": "portions",
+      "tech": "champs"
+    },
+    "ecrire_valider": {
+      "magic": "Valider et écrire dans le royaume",
+      "tech": "Valider et écrire le fichier"
+    },
+    "ecrire_remplacer": {
+      "magic": "Remplacer le fichier existant",
+      "tech": "Remplacer le fichier existant"
+    },
+    "ecrire_refuser": {
+      "magic": "Refuser",
+      "tech": "Refuser"
+    },
+    "ecrire_existe": {
+      "magic": "Ce fichier existe déjà. Un second clic le remplace.",
+      "tech": "Ce fichier existe déjà. Un second clic le remplace."
+    },
+    "ecrire_ecriture": {
+      "magic": "La Spell rejoint le royaume…",
+      "tech": "Écriture du fichier…"
+    },
+    "ecrire_compilation": {
+      "magic": "Le royaume compile…",
+      "tech": "Compilation…"
+    },
+    "ecrire_compile_ok": {
+      "magic": "Écrit, et le royaume compile.",
+      "tech": "Fichier écrit, compilation réussie."
+    },
+    "ecrire_compile_ko": {
+      "magic": "Écrit, mais le royaume ne compile plus : voici ce qui casse.",
+      "tech": "Fichier écrit, mais la compilation échoue :"
+    },
+    "ecrire_suivante": {
+      "magic": "Écrire la Spell suivante",
+      "tech": "Générer la classe suivante"
+    },
+    "ecrire_probleme": {
+      "magic": "Ça n'a pas marché.",
+      "tech": "Échec."
+    },
+    "ecrire_err_vide": {
+      "magic": "Le code est vide.",
+      "tech": "Le code est vide."
+    },
+    "ecrire_err_classe": {
+      "magic": "Aucune classe dans ce code.",
+      "tech": "Aucune classe dans ce code."
+    },
+    "ecrire_err_paquet": {
+      "magic": "Ce code ne dit pas son paquet.",
+      "tech": "Déclaration package absente."
+    },
+    "ecrire_err_paquet_hors": {
+      "magic": "Ce paquet est hors du royaume : Spring ne trouverait pas la Spell.",
+      "tech": "Paquet hors du paquet de base : Spring ne la scannerait pas."
+    },
+    "ecrire_err_sql": {
+      "magic": "Ce script ne pose aucune donnée (pas d'INSERT INTO).",
+      "tech": "Aucun INSERT INTO dans ce script."
+    },
+    "ecrire_err_sql_danger": {
+      "magic": "Ce script détruit ou modifie des données : refusé. Des données initiales ne font qu'ajouter.",
+      "tech": "DROP, DELETE, UPDATE… refusés : un script de données initiales ne fait qu'ajouter."
+    },
+    "ecrire_genre_depot": {
+      "magic": "Dépôt",
+      "tech": "Dépôt"
+    },
+    "ecrire_place_depot": {
+      "magic": "Le dépôt des potions.",
+      "tech": "Le dépôt des potions."
+    },
+    "etage_titre": {
+      "magic": "Le labo · {nom}",
+      "tech": "Labo · {nom}"
+    },
+    "etage_hall_titre": {
+      "magic": "Le labo des spécialités",
+      "tech": "Labo des spécialités, rez du donjon"
+    },
+    "etage_hall_aide": {
+      "magic": "Le pied du monte-charge : choisis un étage, une spécialité t'y attend.",
+      "tech": "Rez du donjon : choisir un étage, une spécialité par étage."
+    },
+    "etage_n": {
+      "magic": "Étage {n}",
+      "tech": "Étage {n}"
+    },
+    "etage_hauteur": {
+      "magic": "à {z} pas au-dessus du dallage",
+      "tech": "z = {z}"
+    },
+    "etage_monte_charge": {
+      "magic": "Le monte-charge",
+      "tech": "Ascenseur"
+    },
+    "etage_rez": {
+      "magic": "0 · le hall",
+      "tech": "0 · rez"
+    },
+    "etage_etageres": {
+      "magic": "Les étagères · {n} rayons de Spells",
+      "tech": "Étagères · {n} groupes de fichiers"
+    },
+    "etage_etageres_vides": {
+      "magic": "Les flacons attendent les Spells du royaume : ouvre ton projet.",
+      "tech": "Aucun fichier de cette spécialité : arbre du projet non lu, ou vide."
+    },
+    "etage_lecture": {
+      "magic": "La Spell se pose sur le plan…",
+      "tech": "Lecture du fichier…"
+    },
+    "etage_sur_le_plan": {
+      "magic": "Sur le plan : {nom}",
+      "tech": "Ouvert au labo : {nom}"
+    },
+    "etage_rejouer": {
+      "magic": "Rejouer",
+      "tech": "Rejouer"
+    },
+    "etage_ranger": {
+      "magic": "Ranger",
+      "tech": "Fermer"
+    },
+    "etage_essai_titre": {
+      "magic": "Le lieu d'essai",
+      "tech": "Banc de test"
+    },
+    "etage_eprouver": {
+      "magic": "Éprouver la Spell",
+      "tech": "Tester le fichier"
+    },
+    "etage_essai_sans_spell": {
+      "magic": "Pose d'abord une Spell sur le plan : un flacon des étagères.",
+      "tech": "Ouvrir d'abord un fichier : un flacon des étagères."
+    },
+    "etage_verdict_tient": {
+      "magic": "{spell} tient : aucun de ses {n} sorts ne se brise",
+      "tech": "{spell} : {n} fonctions, aucune exception levée"
+    },
+    "etage_verdict_fragile": {
+      "magic": "{spell} est fragile : {n} sorts peuvent se briser",
+      "tech": "{spell} : {n} fonctions peuvent lever une exception"
+    },
+    "etage_verdict_compte": {
+      "magic": "{tubes} tubes · {rondes} rondes · {fils} fils",
+      "tech": "{tubes} conditions · {rondes} boucles · {fils} appels"
+    },
+    "etage_dit_tient": {
+      "magic": "Ta Spell {spell} a tenu au lieu d'essai.",
+      "tech": "Test passé : {spell}, aucune exception."
+    },
+    "etage_dit_fragile": {
+      "magic": "Attention : {spell} se brise dans {sorts}.",
+      "tech": "Exceptions possibles dans {spell} : {sorts}."
+    },
+    "etage_paysage_titre": {
+      "magic": "Le paysage",
+      "tech": "Décor"
+    },
+    "etage_paysage_AR": {
+      "magic": "Le Royaume sans Roi et la Place de la Review : une cité de tours et de bannières.",
+      "tech": "Décor : la cité des rituels Scrum (AR-01, AR-04)."
+    },
+    "etage_paysage_EA": {
+      "magic": "L'Étang des Voix et les Deux Courants : vagues, rochers des sirènes et la lune.",
+      "tech": "Décor : le lac des requêtes (EA-01, EA-04)."
+    },
+    "etage_paysage_EL": {
+      "magic": "La Ville des Objets et le Marché des API : des maisons et des halles.",
+      "tech": "Décor : la ville du domaine (EL-03, EL-06)."
+    },
+    "etage_paysage_KA": {
+      "magic": "La Place des Marchands et le Royaume des Métriques : des tentes et des tours sur les collines.",
+      "tech": "Décor : le marché de la valeur (KA-01, KA-02)."
+    },
+    "etage_paysage_LY": {
+      "magic": "La Cité des Utilisateurs : ses maisons, ses gens, ses chemins.",
+      "tech": "Décor : la ville des utilisateurs (LY-01, LY-02)."
+    },
+    "etage_paysage_MO": {
+      "magic": "Le Musée des Code Smells et le Temple de la Composition : des colonnes et un golem.",
+      "tech": "Décor : le musée des patterns (MO-01, MO-05)."
+    },
+    "etage_paysage_NY": {
+      "magic": "Le Laboratoire des Expériences : des fioles géantes et des cristaux au pied des montagnes.",
+      "tech": "Décor : le laboratoire de test (NY-01, NY-05)."
+    },
+    "etage_paysage_OR": {
+      "magic": "La Forteresse, la Tour des Portes et la Tour d'Observation.",
+      "tech": "Décor : la forteresse modulaire (OR-02, OR-03, OR-05)."
+    },
+    "etage_paysage_RH": {
+      "magic": "La Forge de la Simplicité : des cheminées, des enclumes et des braises.",
+      "tech": "Décor : la forge du code propre (RH-05)."
+    },
+    "etage_paysage_SM": {
+      "magic": "Les sept tours des Sept Métiers.",
+      "tech": "Décor : les sept métiers du pipeline (SM-01 à SM-07)."
+    },
+    "etage_paysage_SY": {
+      "magic": "La Tour des Logs, les tours de serveurs et leurs fumées.",
+      "tech": "Décor : la production (SY-01, SY-02)."
+    },
+    "etage_paysage_TH": {
+      "magic": "Les Archives et la Bibliothèque des API : des falaises de rayonnages.",
+      "tech": "Décor : les archives de la documentation (TH-01, TH-03)."
+    },
+    "etage_paysage_VG": {
+      "magic": "Le Carrefour des Branches et le Pont du Rebase : une forêt d'arbres qui bifurquent.",
+      "tech": "Décor : l'arbre des branches (VG-02, VG-04)."
+    },
+    "etage_paysage_YZ": {
+      "magic": "La Cascade et la Chambre de l'IA : des cascades et des cristaux.",
+      "tech": "Décor : la forge des spells (YZ-05, YZ-06)."
+    },
+    "etage_essai_AR": {
+      "magic": "La Salle du Sprint : le sablier tourne, le tableau à trois colonnes s'allume.",
+      "tech": "AR-03 : le sprint, sablier et tableau à trois colonnes."
+    },
+    "etage_essai_EA": {
+      "magic": "La Perle de la Demande : la perle du bassin répond.",
+      "tech": "EA-02 : la demande claire, la perle s'allume."
+    },
+    "etage_essai_EL": {
+      "magic": "Le Musée des États : les trois objets sous cloche répondent.",
+      "tech": "EL-02 : les états, une sphère, un cube, un prisme."
+    },
+    "etage_essai_KA": {
+      "magic": "Le Marché des Trade-offs : la balance penche.",
+      "tech": "KA-04 : les compromis, la balance."
+    },
+    "etage_essai_LY": {
+      "magic": "Le Labyrinthe du Parcours : la maquette de la cité s'allume.",
+      "tech": "LY-02 : le parcours utilisateur sur la maquette."
+    },
+    "etage_essai_MO": {
+      "magic": "Le Golem aux Mille Responsabilités : ses yeux et son anneau répondent.",
+      "tech": "MO-03 : les responsabilités, le golem."
+    },
+    "etage_essai_NY": {
+      "magic": "Le banc d'essai : cinq tubes et leurs voyants.",
+      "tech": "NY-01 : le banc de test, cinq voyants."
+    },
+    "etage_essai_OR": {
+      "magic": "La Tempête : la forteresse en maquette et ses quatre tours.",
+      "tech": "OR-04 : la résilience, la maquette."
+    },
+    "etage_essai_RH": {
+      "magic": "La Forge de la Simplicité : l'enclume, et le Miroir du Code.",
+      "tech": "RH-05 et RH-03 : l'enclume et le miroir."
+    },
+    "etage_essai_SM": {
+      "magic": "Les sept postes en cercle, un par métier.",
+      "tech": "SM : sept postes, un par métier du pipeline."
+    },
+    "etage_essai_SY": {
+      "magic": "La salle des pannes : les armoires, la cloche d'alerte, le levier du rollback.",
+      "tech": "SY-04 et SY-06 : les alertes et le rollback."
+    },
+    "etage_essai_TH": {
+      "magic": "Les Archives : le lutrin et le grand livre.",
+      "tech": "TH-01 : le README sur son lutrin."
+    },
+    "etage_essai_VG": {
+      "magic": "La branche qui pousse, sur son tertre.",
+      "tech": "VG-02 : la branche."
+    },
+    "etage_essai_YZ": {
+      "magic": "Le champ de tir des sorts : trois cibles.",
+      "tech": "YZ-03 : la forge des spells, trois cibles."
+    }
+  }
+}

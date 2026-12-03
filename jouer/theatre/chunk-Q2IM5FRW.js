@@ -1,0 +1,1 @@
+var u="Idle_Mage",n="Idle";function i(e){return e.includes(u)?u:e.includes(n)||e.some(t=>o.includes(t))?n:e.find(t=>/(^|[^a-z])idle([^a-z]|$)/i.test(t))??e[0]??n}var o=["Walk","Run","Jump","HitReact","Wave","Yes","No","Punch","Death","Duck"];export{i as a};

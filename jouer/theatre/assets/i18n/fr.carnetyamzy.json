@@ -1,0 +1,26 @@
+{
+  "carnetyamzy": {
+    "bouton": { "magic": "le carnet de Yamzy", "tech": "journal de Yamzy" },
+    "nouvelles": { "magic": "{n} pages nouvelles", "tech": "{n} entrées non lues" },
+    "titre": { "magic": "Le carnet de Yamzy", "tech": "Journal de Yamzy" },
+    "garde_1": { "magic": "Ce carnet appartient à Yamzy.", "tech": "Ce journal appartient à Yamzy." },
+    "garde_2": { "magic": "J'y écris chaque pas de mon aventure : les lieux que je découvre, les énigmes que je résous, les cours que je termine.", "tech": "Chaque étape de l'aventure y est notée : lieux découverts, énigmes résolues, cours terminés." },
+    "garde_3": { "magic": "Si tu le trouves, rends-le-moi au château.", "tech": "Mis à jour automatiquement à chaque étape." },
+    "vide": { "magic": "Les pages attendent mes premiers pas…", "tech": "Aucune étape encore : le journal se remplit en jouant." },
+    "lieu_1": { "magic": "Aujourd'hui, j'ai découvert {nom}. Je n'y étais jamais venu !", "tech": "Lieu découvert : {nom}." },
+    "lieu_2": { "magic": "Je suis entré dans {nom}. J'en garde le chemin dans ma tête.", "tech": "Première visite : {nom}." },
+    "lieu_3": { "magic": "Mes pas m'ont mené jusqu'à {nom}. Quel endroit !", "tech": "Nouveau lieu exploré : {nom}." },
+    "lieu_4": { "magic": "J'ai trouvé {nom}. Je le note vite, avant d'oublier.", "tech": "Lieu ajouté à l'exploration : {nom}." },
+    "enigme_1": { "magic": "J'ai résolu l'énigme de {nom} ! Ce n'était pas facile.", "tech": "Énigme résolue : {nom}." },
+    "enigme_2": { "magic": "{nom} gardait un secret. Je l'ai percé.", "tech": "Énigme terminée : {nom}." },
+    "enigme_3": { "magic": "Enfin ! L'énigme de {nom} m'a livré sa réponse.", "tech": "Réponse trouvée : {nom}." },
+    "cours_1": { "magic": "J'ai terminé le cours « {nom} ». Une magie de plus dans ma baguette.", "tech": "Cours terminé : {nom}." },
+    "cours_2": { "magic": "Le cours « {nom} » est fini. J'ai appris quelque chose de vrai.", "tech": "Séance validée : {nom}." },
+    "cours_3": { "magic": "« {nom} » : c'est fait ! Mes professeurs seraient fiers.", "tech": "Cours accompli : {nom}." },
+    "precedente": { "magic": "page précédente", "tech": "page précédente" },
+    "suivante": { "magic": "page suivante", "tech": "page suivante" },
+    "fermer": { "magic": "fermer le carnet", "tech": "fermer" },
+    "page_n": { "magic": "pages {a} et {b} sur {n}", "tech": "pages {a}–{b} / {n}" },
+    "page_une": { "magic": "page {a} sur {n}", "tech": "page {a} / {n}" }
+  }
+}

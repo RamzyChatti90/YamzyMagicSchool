@@ -1,0 +1,58 @@
+{
+  "palet": {
+    "titre": "The Puck Table",
+    "choix_titre": {
+      "magic": "Choose your champion",
+      "tech": "Choose your avatar"
+    },
+    "choix_sous": {
+      "magic": "{magicien} is waiting on the far side of the table.",
+      "tech": "{magicien} plays against you."
+    },
+    "commencer": "Start",
+    "quitter": "Leave",
+    "abandonner": "Give up the match",
+    "premier_a": {
+      "magic": "first to {points} shards",
+      "tech": "first to {points} points"
+    },
+    "balle_de_match": "match point",
+    "stat_serie": "streak",
+    "stat_vitesse": "top speed",
+    "stat_puissantes": "power shots",
+    "pilote_modele": {
+      "magic": "{magicien} calls his own strategy",
+      "tech": "{magicien} is driven by the model"
+    },
+    "pilote_repli": {
+      "magic": "{magicien} plays on instinct, his voice does not reach us",
+      "tech": "{magicien} runs on the local fallback (model unavailable)"
+    },
+    "consigne": "orders: {action}, {zone} zone",
+    "action_tir": "power shot",
+    "action_defense": "defence",
+    "zone_haut": "high",
+    "zone_centre": "centre",
+    "zone_bas": "low",
+    "victoire_titre": {
+      "magic": "The table is yours",
+      "tech": "You won"
+    },
+    "victoire_detail": "You beat {magicien} {moi} to {lui}. Best streak {serie}, top speed {vitesse}, {puissantes} power shots.",
+    "defaite_titre": {
+      "magic": "{magicien} keeps the table",
+      "tech": "You lost"
+    },
+    "defaite_detail": "{magicien} wins {lui} to {moi}. Better luck next time: best streak {serie}, top speed {vitesse}, {puissantes} power shots.",
+    "intro_titre": "The Puck Table",
+    "intro_texte": {
+      "magic": "This is my table. One puck, two mallets, nowhere to hide: first to seven shards keeps the room. Pick your champion, I take the other end.",
+      "tech": "This is the puck table. One puck, two mallets, first to seven points. Pick your avatar, I play against you."
+    },
+    "intro_mission_titre": "What is at stake",
+    "intro_mission_texte": {
+      "magic": "I am no automaton: I read the score and call my strategy out loud every few seconds. Read it before I use it.",
+      "tech": "I am not scripted: the model picks my aggression, my target zone and what I say. Anticipate me."
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "_lisez_moi": "Noms magiques des salles et des objets (lexique magique du 22 oct. 2026, docs/flyers/editions/LEXIQUE_MAGIQUE.md) : mêmes clés que les originaux (fr.salles.json, fr.studio.json, dico principal), { magic : le nom magique, tech : le nom technique d'origine }. Chargé en DERNIER par I18nService.SURCHARGES : il l'emporte. corrections_magiques : substitutions corrigées à l'affichage (I18nService.corrigerMagique).",
+  "salles": {
+    "ka01_obj_etal_appli_mobile": {
+      "magic": "l'étal du grimoire de poche",
+      "tech": "application mobile"
+    },
+    "ka04_obj_etal_appli_mobile": {
+      "magic": "l'étal du grimoire de poche",
+      "tech": "application mobile"
+    },
+    "ka01_obj_etal_correctif": {
+      "magic": "l'étal du remède",
+      "tech": "correctif de bug"
+    },
+    "ka04_obj_etal_correctif": {
+      "magic": "l'étal du remède",
+      "tech": "correctif de bug"
+    },
+    "ka01_obj_etal_ia": {
+      "magic": "l'étal de l'esprit savant",
+      "tech": "recommandation par ia"
+    },
+    "ka04_obj_etal_ia": {
+      "magic": "l'étal de l'esprit savant",
+      "tech": "recommandation par ia"
+    },
+    "ka01_obj_etal_palais": {
+      "magic": "le palais de la merveille inutile",
+      "tech": "fonctionnalité inutile"
+    },
+    "ka04_obj_etal_palais": {
+      "magic": "le palais de la merveille inutile",
+      "tech": "fonctionnalité inutile"
+    },
+    "ka01_obj_etal_prototype": {
+      "magic": "l'étal de la maquette",
+      "tech": "prototype"
+    },
+    "ka04_obj_etal_prototype": {
+      "magic": "l'étal de la maquette",
+      "tech": "prototype"
+    },
+    "ka01_obj_etal_statistiques": {
+      "magic": "l'étal des comptes du royaume",
+      "tech": "tableau de statistiques"
+    },
+    "ka04_obj_etal_statistiques": {
+      "magic": "l'étal des comptes du royaume",
+      "tech": "tableau de statistiques"
+    },
+    "ka02_obj_metrique_fonctionnalites": {
+      "magic": "l'étoile des merveilles",
+      "tech": "nombre de fonctionnalités livrées"
+    },
+    "ka03_obj_opinion_appli_mobile": {
+      "magic": "l'opinion sur le grimoire de poche",
+      "tech": "opinion : application mobile"
+    },
+    "ka03_obj_opinion_ia": {
+      "magic": "l'opinion sur l'esprit savant",
+      "tech": "opinion : ia"
+    },
+    "ka03_obj_opinion_statistiques": {
+      "magic": "l'opinion sur les comptes du royaume",
+      "tech": "opinion : statistiques"
+    },
+    "ly01_hud_objet_central": {
+      "magic": "le carnet des habitants imaginés",
+      "tech": "le carnet"
+    },
+    "ly01_obj_carnet": {
+      "magic": "le carnet des habitants imaginés",
+      "tech": "carnet"
+    },
+    "ly01_obj_persona_developpeur": {
+      "magic": "l'apprenti des formules",
+      "tech": "persona développeur"
+    },
+    "ly03_obj_persona_developpeur": {
+      "magic": "l'apprenti des formules",
+      "tech": "persona développeur"
+    },
+    "ly04_obj_persona_developpeur": {
+      "magic": "l'apprenti des formules",
+      "tech": "persona développeur"
+    },
+    "ly01_obj_persona_presse": {
+      "magic": "le visiteur pressé",
+      "tech": "persona pressé"
+    },
+    "ly03_obj_persona_presse": {
+      "magic": "le visiteur pressé",
+      "tech": "persona pressé"
+    },
+    "ly04_obj_persona_presse": {
+      "magic": "le visiteur pressé",
+      "tech": "persona pressé"
+    },
+    "el01_obj_objet_notification": {
+      "magic": "le hibou suspendu",
+      "tech": "concept : notification"
+    },
+    "yz02_hud_objet_central": {
+      "magic": "le pupitre des incantations",
+      "tech": "le terminal"
+    },
+    "yz02_obj_terminal": {
+      "magic": "le pupitre des incantations",
+      "tech": "terminal"
+    },
+    "yz02_saisie_titre_spell": {
+      "magic": "Le pupitre des incantations",
+      "tech": "Terminal"
+    },
+    "or02_obj_table": {
+      "magic": "la table des visions",
+      "tech": "table du système"
+    },
+    "or01_hud_objet_central": {
+      "magic": "la table des visions",
+      "tech": "le graphe des services"
+    },
+    "or01_obj_table": {
+      "magic": "la table des visions",
+      "tech": "table du système"
+    },
+    "ny01_obj_pupitre": {
+      "magic": "le pupitre des épreuves",
+      "tech": "les tests"
+    },
+    "th01_obj_pupitre_readme": {
+      "magic": "le pupitre du Livre d'Accueil",
+      "tech": "le readme (à écrire)"
+    },
+    "ar03_hud_objet_central": {
+      "magic": "le cadran du Cycle",
+      "tech": "le sprint"
+    },
+    "ar03_obj_cadran": {
+      "magic": "le cadran du Cycle",
+      "tech": "Horloge du sprint"
+    },
+    "ar03_obj_cristal_goal": {
+      "magic": "le cristal du Cap",
+      "tech": "Sprint Goal"
+    },
+    "ar03_obj_tableau": {
+      "magic": "le tableau du Cycle",
+      "tech": "Tableau kanban"
+    },
+    "ar03_obj_plan_index": {
+      "magic": "le plan du sommaire",
+      "tech": "Conception de l'index"
+    },
+    "sy01_hud_objet_central": {
+      "magic": "le cristal de la panne",
+      "tech": "l'incident"
+    },
+    "sy01_obj_incident": {
+      "magic": "le cristal de la panne",
+      "tech": "incident"
+    },
+    "sy01_obj_registre": {
+      "magic": "le registre des lanternes",
+      "tech": "registre des logs"
+    },
+    "ka05_obj_conseiller_sprint": {
+      "magic": "le gardien du Cycle",
+      "tech": "responsable du sprint"
+    },
+    "ka05_obj_conseiller_testeuse": {
+      "magic": "l'essayeuse",
+      "tech": "responsable qualité"
+    },
+    "ka05_obj_proposition_prototype": {
+      "magic": "la proposition de la maquette",
+      "tech": "option : prototype testé avec dix élèves"
+    },
+    "or03_obj_attaque_admin": {
+      "magic": "le geste du grand intendant",
+      "tech": "attaque : action administrative"
+    },
+    "or03_obj_attaque_donnee": {
+      "magic": "le secret précieux",
+      "tech": "attaque : donnée sensible"
+    },
+    "or03_obj_attaque_exces": {
+      "magic": "la clé trop puissante",
+      "tech": "attaque : accès excessif"
+    },
+    "or03_obj_attaque_intrus": {
+      "magic": "l'intrus sans sceau",
+      "tech": "attaque : utilisateur non autorisé"
+    },
+    "rh02_hud_objet_central": {
+      "magic": "le rouage géant",
+      "tech": "traiterRetour"
+    },
+    "rh02_obj_fonction_geante": {
+      "magic": "Le rouage géant",
+      "tech": "traiterRetour()"
+    },
+    "rh03_obj_miroir": {
+      "magic": "Le miroir des formules",
+      "tech": "Le code (amende)"
+    },
+    "yz05_obj_plateforme_2": {
+      "magic": "La deuxième plateforme : le Tamis",
+      "tech": "Étape 2 : Filtrage"
+    },
+    "yz05_obj_plateforme_4": {
+      "magic": "La quatrième plateforme : la Métamorphose",
+      "tech": "Étape 4 : Transformation"
+    },
+    "rh04_obj_cloche_tests": {
+      "magic": "La cloche des épreuves",
+      "tech": "Les tests"
+    },
+    "rh04_hud_objet_central": {
+      "magic": "le plan des liens",
+      "tech": "le graphe de dépendances"
+    },
+    "rh04_obj_plan_dependances": {
+      "magic": "Le plan des liens",
+      "tech": "Le graphe de dépendances"
+    },
+    "rh04_obj_fil_3": {
+      "magic": "Le fil de la volière aux comptes",
+      "tech": "Dépendance messagerie → comptes"
+    },
+    "rh05_obj_balance_tests": {
+      "magic": "La balance des épreuves",
+      "tech": "Les tests"
+    },
+    "rh07_obj_balance_tests": {
+      "magic": "La balance des épreuves",
+      "tech": "Les tests"
+    },
+    "rh05_obj_rouage_2": {
+      "magic": "Le coffre-réserve",
+      "tech": "Composant 2"
+    },
+    "sy03_obj_span_messagerie": {
+      "magic": "La volière des hiboux",
+      "tech": "Span : la messagerie"
+    },
+    "sy04_obj_cloche_latence": {
+      "magic": "La cloche de la lenteur",
+      "tech": "Alerte : latence p95"
+    },
+    "vg05_obj_branche_release": {
+      "magic": "L'autel de la récolte",
+      "tech": "La branche release"
+    },
+    "sy06_obj_registre_incident": {
+      "magic": "Le registre des pannes",
+      "tech": "Le post-mortem"
+    },
+    "sy07_obj_registre_incident": {
+      "magic": "Le registre des pannes",
+      "tech": "Le post-mortem"
+    },
+    "sy07_obj_console_remedes": {
+      "magic": "Le pupitre des remèdes",
+      "tech": "Les actions de remédiation"
+    },
+    "sy07_obj_service_prets": {
+      "magic": "Le bâtiment des prêts",
+      "tech": "Service prêts"
+    },
+    "vg05_hud_objet_central": {
+      "magic": "la frise du tronc",
+      "tech": "la branche main"
+    },
+    "vg07_obj_frise_main": {
+      "magic": "La frise du tronc",
+      "tech": "main"
+    },
+    "sy01_titre": {
+      "magic": "La Tour des Lanternes",
+      "tech": "SY-01 — écrire des logs utiles"
+    },
+    "mo01_titre": {
+      "magic": "Le Musée des Formules qui sentent mauvais",
+      "tech": "MO-01 — reconnaître les code smells"
+    },
+    "rh03_titre": {
+      "magic": "Le Miroir des Formules",
+      "tech": "RH-03 · Lisibilité"
+    },
+    "sy02_titre": {
+      "magic": "La Salle des Mesures",
+      "tech": "SY-02 · Metrics"
+    },
+    "sy05_titre": {
+      "magic": "La Porte de l'Envol",
+      "tech": "SY-05 · CI/CD"
+    },
+    "yz06_titre": {
+      "magic": "La Chambre de l'Esprit Savant",
+      "tech": "YZ-06 · Vérifier l'IA"
+    },
+    "sy06_titre": {
+      "magic": "La Salle du Retour en arrière",
+      "tech": "SY-06 · Rollback et incident"
+    },
+    "rh07_titre": {
+      "magic": "L'Examen des Vieilles Formules",
+      "tech": "RH-07 · Examen Clean Code"
+    }
+  },
+  "studio": {
+    "marque": {
+      "magic": "Atelier des Pages",
+      "tech": "Studio HTML"
+    }
+  },
+  "delivery_hub": {
+    "tut3_title": {
+      "magic": "L'Arbre aux Mille Branches",
+      "tech": "Git Tree"
+    }
+  },
+  "corrections_magiques": {
+    "Cycle d'Harmonie Goal": "Cap du Cycle"
+  }
+}

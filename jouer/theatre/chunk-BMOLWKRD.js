@@ -1,0 +1,1 @@
+function E(t){try{t&&(t.volume=.8)}catch{}}var c=.27,n=.1*c,e=new Set,o=0;function U(t){return e.add(t),t(o>0?n:.1),()=>{e.delete(t)}}function r(){o++,o===1&&e.forEach(t=>{try{t(n)}catch{}})}function i(){o=Math.max(0,o-1),o===0&&e.forEach(t=>{try{t(.1)}catch{}})}export{E as a,U as b,r as c,i as d};

@@ -1,0 +1,17 @@
+{
+ "cite": {
+  "invite_ecouter": { "magic": "Listen to the little cloud", "tech": "Read the riddle" },
+  "invite_monter": { "magic": "Step into the cloud column", "tech": "Go up to the City" },
+  "invite_descendre": { "magic": "Go back down to the castle", "tech": "Leave the City" },
+  "panneau_essais": { "magic": "{ouverts} seals of {total} · the sky will hear {n} more answers this hour", "tech": "Step {ouverts} of {total} · {n} attempts left this hour" },
+  "panneau_attente": { "magic": "The sky falls silent. Come back in {minutes} minutes.", "tech": "Too many attempts: try again in {minutes} minutes." },
+  "panneau_eyebrow": { "magic": "A voice in the little cloud", "tech": "The ultimate riddle" },
+  "mot_plafond": { "magic": "A gentle wind pushes you back: higher up, the sky is closed.", "tech": "Maximum flight altitude reached." },
+  "mot_ciel_ferme": { "magic": "The sky stays closed.", "tech": "The server did not answer, or access was refused." },
+  "mot_passage": { "magic": "The cloud column comes down on the terrace. The sky has opened.", "tech": "Riddle solved: the passage is open on the terrace." },
+  "mot_montee": { "magic": "The clouds carry you…", "tech": "Going up to the City…" },
+  "mot_arrivee": { "magic": "The City of Flight. No one told you it existed.", "tech": "You are in the City of Flight." },
+  "mot_descente": { "magic": "The castle waits below…", "tech": "Back to the castle…" },
+  "mot_vent_ramene": { "magic": "The wind brings you back to the city.", "tech": "Too far: back to the Perron." }
+ }
+}

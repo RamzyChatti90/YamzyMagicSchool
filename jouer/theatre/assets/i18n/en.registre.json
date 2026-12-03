@@ -1,0 +1,470 @@
+{
+  "registre": {
+    "titre": {
+      "magic": "the data register",
+      "tech": "the database"
+    },
+    "sous_titre": {
+      "magic": "{projet}: {n} cabinets of the realm, {b} in the sandbox",
+      "tech": "{projet}: {n} project tables, {b} in the sandbox"
+    },
+    "sans_projet": {
+      "magic": "pick a realm in the shell: its archives will open here",
+      "tech": "pick a project in the shell: its tables will show here"
+    },
+    "conclave": {
+      "magic": "conclave {code}",
+      "tech": "planning {code}"
+    },
+    "chargement": {
+      "magic": "opening the archives…",
+      "tech": "loading…"
+    },
+    "onglet_armoires": {
+      "magic": "the cabinets",
+      "tech": "tables"
+    },
+    "onglet_formules": {
+      "magic": "the formulae",
+      "tech": "queries"
+    },
+    "onglet_atelier": {
+      "magic": "the workshop",
+      "tech": "sandbox"
+    },
+    "reels": {
+      "magic": "the realm's archives",
+      "tech": "project data"
+    },
+    "reels_aide": {
+      "magic": "against the rotunda wall. you read them; a ticket changes through its card, removing one is signed.",
+      "tech": "read-only. a ticket is edited through the game api; removing one needs your signature."
+    },
+    "compte": {
+      "magic": "{t} drawers · {f} cards",
+      "tech": "{t} fields · {f} rows"
+    },
+    "bac": {
+      "magic": "the sandbox",
+      "tech": "the sandbox"
+    },
+    "bac_aide": {
+      "magic": "in a ring around the well: your workshop for this realm. create, fill, remove freely.",
+      "tech": "your own schema for this project: create, insert, update, delete, drop."
+    },
+    "bac_vide": {
+      "magic": "no cabinet yet: craft one in the workshop, or import an archive.",
+      "tech": "no table yet: create one, or import a project table."
+    },
+    "tiroirs": {
+      "magic": "{n} drawers",
+      "tech": "{n} fields"
+    },
+    "fiches": {
+      "magic": "{n} cards",
+      "tech": "{n} rows"
+    },
+    "mode_api": {
+      "magic": "card via the api",
+      "tech": "editable via api"
+    },
+    "mode_sql": {
+      "magic": "free workshop",
+      "tech": "editable"
+    },
+    "mode_lecture": {
+      "magic": "read-only",
+      "tech": "read-only"
+    },
+    "fermer": {
+      "magic": "close",
+      "tech": "close"
+    },
+    "fils": {
+      "magic": "threads",
+      "tech": "foreign keys"
+    },
+    "nouveau_tiroir": {
+      "magic": "drawer name",
+      "tech": "field name"
+    },
+    "type_texte": {
+      "magic": "text",
+      "tech": "text"
+    },
+    "type_entier": {
+      "magic": "whole number",
+      "tech": "bigint"
+    },
+    "type_nombre": {
+      "magic": "number",
+      "tech": "numeric"
+    },
+    "type_booleen": {
+      "magic": "yes or no",
+      "tech": "boolean"
+    },
+    "type_date": {
+      "magic": "date",
+      "tech": "date"
+    },
+    "type_instant": {
+      "magic": "instant",
+      "tech": "timestamptz"
+    },
+    "type_json": {
+      "magic": "json grimoire",
+      "tech": "jsonb"
+    },
+    "ajouter_tiroir": {
+      "magic": "add a drawer",
+      "tech": "add a field"
+    },
+    "retirer_tiroir": {
+      "magic": "remove drawer {champ}",
+      "tech": "drop field {champ}"
+    },
+    "confirmer_retrait_tiroir": {
+      "magic": "yes, remove {champ} and its cards",
+      "tech": "confirm: drop {champ}"
+    },
+    "retirer_armoire": {
+      "magic": "remove the cabinet",
+      "tech": "drop the table"
+    },
+    "confirmer_retrait_armoire": {
+      "magic": "yes, remove {table} and all its cards",
+      "tech": "confirm: drop table {table}"
+    },
+    "les_fiches": {
+      "magic": "the cards",
+      "tech": "rows"
+    },
+    "chercher": {
+      "magic": "search the cards",
+      "tech": "search"
+    },
+    "ajouter_fiche": {
+      "magic": "new card",
+      "tech": "new row"
+    },
+    "page": {
+      "magic": "page {n} of {sur} · {total} cards",
+      "tech": "page {n}/{sur} · {total} rows"
+    },
+    "la_fiche": {
+      "magic": "card {id}",
+      "tech": "row {id}"
+    },
+    "modifier": {
+      "magic": "edit",
+      "tech": "edit"
+    },
+    "retirer": {
+      "magic": "remove",
+      "tech": "delete"
+    },
+    "retirer_signe": {
+      "magic": "remove (signed)",
+      "tech": "delete (signature)"
+    },
+    "par_api": {
+      "magic": "a real archive: the card changes through the game api, removing it needs your signature.",
+      "tech": "real data: edits go through the game api, deletes are signed."
+    },
+    "enregistrer": {
+      "magic": "engrave",
+      "tech": "save"
+    },
+    "annuler": {
+      "magic": "leave it",
+      "tech": "cancel"
+    },
+    "choisir_titre": {
+      "magic": "pick a cabinet",
+      "tech": "pick a table"
+    },
+    "choisir_aide": {
+      "magic": "in the list or in the rotunda: aim at a cabinet, click; a drawer slides out, its cards read inside.",
+      "tech": "in the list or in 3d: a table, then a field, then a row."
+    },
+    "base_du_projet_absente": {
+      "magic": "this realm has no database of its own: no database connector exists yet. the register shows what yamzy world keeps of the realm.",
+      "tech": "no project-specific database: no database connector exists. the register shows the data yamzy world stores for the project."
+    },
+    "formule_titre": {
+      "magic": "the lectern formula",
+      "tech": "the console"
+    },
+    "formule_aide": {
+      "magic": "one formula at a time. on the real archives: read only. in the sandbox: all permitted sql. at most {n} cards and {s} s.",
+      "tech": "one statement. real: select only. sandbox: ddl and dml. at most {n} rows and {s} s."
+    },
+    "cible": {
+      "magic": "where",
+      "tech": "target"
+    },
+    "cible_reel": {
+      "magic": "real archives",
+      "tech": "real data"
+    },
+    "cible_bac": {
+      "magic": "the sandbox",
+      "tech": "sandbox"
+    },
+    "lancer": {
+      "magic": "cast the formula",
+      "tech": "run"
+    },
+    "confirmer": {
+      "magic": "confirm: this formula removes",
+      "tech": "confirm the destructive statement"
+    },
+    "en_cours": {
+      "magic": "the formula runs…",
+      "tech": "running…"
+    },
+    "exemples": {
+      "magic": "formulae",
+      "tech": "examples"
+    },
+    "resultat": {
+      "magic": "on the reading table",
+      "tech": "result"
+    },
+    "resultat_fiches": {
+      "magic": "{n} cards",
+      "tech": "{n} rows"
+    },
+    "resultat_touchees": {
+      "magic": "{n} cards touched",
+      "tech": "{n} rows affected"
+    },
+    "tronque": {
+      "magic": "the table is full: the rest is not laid out",
+      "tech": "result truncated"
+    },
+    "en_cartes": {
+      "magic": "as cards",
+      "tech": "cards"
+    },
+    "en_table": {
+      "magic": "as a ledger",
+      "tech": "table"
+    },
+    "creer_armoire": {
+      "magic": "forge a cabinet",
+      "tech": "create a table"
+    },
+    "atelier_aide": {
+      "magic": "at most {t} cabinets and {c} drawers each. a new cabinet gets its number (id).",
+      "tech": "at most {t} tables and {c} fields per table. an id primary key is added."
+    },
+    "nom_armoire": {
+      "magic": "cabinet name (lowercase)",
+      "tech": "table name"
+    },
+    "nom_tiroir": {
+      "magic": "drawer",
+      "tech": "field"
+    },
+    "un_tiroir": {
+      "magic": "a drawer",
+      "tech": "a field"
+    },
+    "creer": {
+      "magic": "forge",
+      "tech": "create"
+    },
+    "importer_titre": {
+      "magic": "copy an archive into the sandbox",
+      "tech": "import a table into the sandbox"
+    },
+    "importer_aide": {
+      "magic": "this realm's cards only, without their secrets: to try without breaking anything.",
+      "tech": "project rows only, secret columns excluded."
+    },
+    "importer": {
+      "magic": "copy",
+      "tech": "import"
+    },
+    "motif_retrait": {
+      "magic": "remove card {fiche} from cabinet {armoire}",
+      "tech": "delete row {fiche} from {armoire}"
+    },
+    "refus_indisponible": {
+      "magic": "the register is asleep: the database is away",
+      "tech": "register unavailable"
+    },
+    "refus_projet_interdit": {
+      "magic": "this realm is not yours",
+      "tech": "project not found or not allowed"
+    },
+    "refus_registre_inconnu": {
+      "magic": "no such cabinet here",
+      "tech": "unknown table"
+    },
+    "refus_requete_vide": {
+      "magic": "the formula is empty",
+      "tech": "empty query"
+    },
+    "refus_requete_trop_longue": {
+      "magic": "the formula is too long",
+      "tech": "query too long"
+    },
+    "refus_plusieurs_instructions": {
+      "magic": "one formula at a time",
+      "tech": "one statement at a time"
+    },
+    "refus_lecture_seule": {
+      "magic": "the real archives are read-only",
+      "tech": "real data is read-only"
+    },
+    "refus_instruction_interdite": {
+      "magic": "this formula does not exist in the register",
+      "tech": "forbidden statement"
+    },
+    "refus_fonction_interdite": {
+      "magic": "this spell is forbidden in the register",
+      "tech": "forbidden function"
+    },
+    "refus_schema_interdit": {
+      "magic": "this vault is sealed",
+      "tech": "forbidden schema"
+    },
+    "refus_interdit": {
+      "magic": "the database itself refuses",
+      "tech": "denied by the database"
+    },
+    "refus_confirmation_requise": {
+      "magic": "this formula removes: confirm it",
+      "tech": "destructive statement: confirmation required"
+    },
+    "refus_delai_depasse": {
+      "magic": "the formula ran too long",
+      "tech": "timeout"
+    },
+    "refus_quota_depasse": {
+      "magic": "the sandbox is full",
+      "tech": "quota exceeded"
+    },
+    "refus_nom_invalide": {
+      "magic": "invalid name: lowercase, digits and _",
+      "tech": "invalid name"
+    },
+    "refus_type_invalide": {
+      "magic": "unknown type",
+      "tech": "unknown type"
+    },
+    "refus_fiche_inconnue": {
+      "magic": "this card is not (or no longer) here",
+      "tech": "row not found"
+    },
+    "refus_erreur_sql": {
+      "magic": "the formula does not read",
+      "tech": "sql error"
+    },
+    "refus_signature_requise": {
+      "magic": "your signature is required",
+      "tech": "signature required"
+    },
+    "refus_erreur": {
+      "magic": "the register stumbled",
+      "tech": "error"
+    },
+    "inspection_armoire": {
+      "magic": "a register cabinet: a table. its drawers are its fields, its cards its rows; the gauge tells how many.",
+      "tech": "a table: each drawer is a field, each card a row; the gauge shows the row count."
+    },
+    "inspection_tiroir": {
+      "magic": "a drawer: one field of the cabinet. it slides out, its cards read inside.",
+      "tech": "a field of the table: open, it shows its value on each row."
+    },
+    "inspection_fiche": {
+      "magic": "a card: one row of the cabinet.",
+      "tech": "a row of the table."
+    },
+    "inspection_pupitre": {
+      "magic": "the formula lectern: the register's console.",
+      "tech": "the console: queries start here."
+    },
+    "inspection_table": {
+      "magic": "the reading table: the result's cards land here.",
+      "tech": "the last query's result."
+    },
+    "inspection_fil": {
+      "magic": "a thread: a foreign key, from a drawer to another cabinet.",
+      "tech": "a foreign key."
+    },
+    "i_tiroirs": {
+      "magic": "{n} drawers",
+      "tech": "{n} fields"
+    },
+    "i_fiches": {
+      "magic": "{n} cards",
+      "tech": "{n} rows"
+    },
+    "i_liens": {
+      "magic": "threads: {liste}",
+      "tech": "foreign keys: {liste}"
+    },
+    "i_type": {
+      "magic": "type: {type}",
+      "tech": "type: {type}"
+    },
+    "i_cle": {
+      "magic": "cabinet key (primary)",
+      "tech": "primary key"
+    },
+    "i_lien": {
+      "magic": "thread to {vers}",
+      "tech": "foreign key to {vers}"
+    },
+    "i_masque": {
+      "magic": "secret: masked",
+      "tech": "masked secret"
+    },
+    "i_reel": {
+      "magic": "real realm archive (read-only)",
+      "tech": "real data (read-only)"
+    },
+    "i_bac": {
+      "magic": "sandbox cabinet",
+      "tech": "sandbox table"
+    },
+    "i_resultat": {
+      "magic": "{n} cards on the table",
+      "tech": "{n} result rows"
+    }
+  },
+  "atelier": {
+    "inspection_genre_armoire": {
+      "magic": "cabinet",
+      "tech": "table"
+    },
+    "inspection_genre_tiroir": {
+      "magic": "drawer",
+      "tech": "field"
+    },
+    "inspection_genre_fiche": {
+      "magic": "card",
+      "tech": "row"
+    },
+    "inspection_genre_pupitre": {
+      "magic": "formula lectern",
+      "tech": "console"
+    },
+    "inspection_genre_table_lecture": {
+      "magic": "reading table",
+      "tech": "result"
+    },
+    "inspection_genre_fil_registre": {
+      "magic": "thread",
+      "tech": "foreign key"
+    },
+    "inspection_lieu_registre": {
+      "magic": "the data register",
+      "tech": "the database"
+    }
+  }
+}

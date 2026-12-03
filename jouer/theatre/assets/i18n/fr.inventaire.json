@@ -1,0 +1,136 @@
+{
+  "inventaire": {
+    "ouvrir": {
+      "magic": "ouvrir l'inventaire",
+      "tech": "ouvrir l'inventaire"
+    },
+    "titre": {
+      "magic": "l'inventaire",
+      "tech": "l'inventaire"
+    },
+    "fermer": {
+      "magic": "fermer",
+      "tech": "fermer"
+    },
+    "total": {
+      "magic": "{n} choses ramenées du monde",
+      "tech": "{n} choses ramenées du monde"
+    },
+    "vide": {
+      "magic": "tu n'as encore rien ramené du monde",
+      "tech": "tu n'as encore rien ramené du monde"
+    },
+    "famille_pierres": {
+      "magic": "les pierres et les runes",
+      "tech": "les pierres et les runes"
+    },
+    "famille_plantes": {
+      "magic": "les plantes et les graines",
+      "tech": "les plantes et les graines"
+    },
+    "famille_potions": {
+      "magic": "les potions",
+      "tech": "les potions"
+    },
+    "famille_indices": {
+      "magic": "les indices et les cartes",
+      "tech": "les indices et les cartes"
+    },
+    "famille_objets": {
+      "magic": "les objets",
+      "tech": "les objets"
+    },
+    "famille_sorts": {
+      "magic": "les sorts appris",
+      "tech": "les sorts appris"
+    },
+    "famille_livres": {
+      "magic": "les livres lus",
+      "tech": "les livres lus"
+    },
+    "famille_images": {
+      "magic": "les images",
+      "tech": "les images"
+    },
+    "rien_pierres": {
+      "magic": "aucune pierre : les runes se gagnent au domaine des mages",
+      "tech": "aucune pierre : les runes se gagnent au domaine des mages"
+    },
+    "rien_plantes": {
+      "magic": "aucune plante : cueille-les au jardin des dépendances",
+      "tech": "aucune plante : cueille-les au jardin des dépendances"
+    },
+    "rien_potions": {
+      "magic": "aucune potion : celle de sirène se boit au bord du lac",
+      "tech": "aucune potion : celle de sirène se boit au bord du lac"
+    },
+    "rien_indices": {
+      "magic": "aucun indice : le corbeau et le bureau du gardien en gardent",
+      "tech": "aucun indice : le corbeau et le bureau du gardien en gardent"
+    },
+    "rien_objets": {
+      "magic": "aucun objet : le train, le sous-lac et le domaine en cachent",
+      "tech": "aucun objet : le train, le sous-lac et le domaine en cachent"
+    },
+    "rien_sorts": {
+      "magic": "aucun sort : chaque lieu de la forêt des arcanes en enseigne un",
+      "tech": "aucun sort : chaque lieu de la forêt des arcanes en enseigne un"
+    },
+    "rien_livres": {
+      "magic": "aucun livre lu : ouvre-en un à la bibliothèque",
+      "tech": "aucun livre lu : ouvre-en un à la bibliothèque"
+    },
+    "rien_images": {
+      "magic": "aucune image : le sort imago et le bouton photo les rangent ici",
+      "tech": "aucune image : le sort imago et le bouton photo les rangent ici"
+    },
+    "vient_domaine": {
+      "magic": "du domaine des mages",
+      "tech": "du domaine des mages"
+    },
+    "vient_jardin": {
+      "magic": "du jardin des dépendances",
+      "tech": "du jardin des dépendances"
+    },
+    "vient_sous_lac": {
+      "magic": "du sous-lac",
+      "tech": "du sous-lac"
+    },
+    "vient_train": {
+      "magic": "du train de la forêt",
+      "tech": "du train de la forêt"
+    },
+    "vient_foret": {
+      "magic": "de la forêt des arcanes",
+      "tech": "de la forêt des arcanes"
+    },
+    "vient_lac": {
+      "magic": "du lac",
+      "tech": "du lac"
+    },
+    "vient_bibliotheque": {
+      "magic": "de la bibliothèque",
+      "tech": "de la bibliothèque"
+    },
+    "vient_galerie": {
+      "magic": "de la galerie",
+      "tech": "de la galerie"
+    },
+    "reste": {
+      "magic": "encore {reste}",
+      "tech": "encore {reste}"
+    },
+    "objet_potion_de_sirene": {
+      "magic": "la potion de sirène",
+      "tech": "la potion de sirène"
+    },
+    "objet_photos": {
+      "magic": "les photos",
+      "tech": "les photos"
+    },
+    "objet_videos": {
+      "magic": "les vidéos",
+      "tech": "les vidéos"
+    }
+  }
+}

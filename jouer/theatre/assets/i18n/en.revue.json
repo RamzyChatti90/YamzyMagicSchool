@@ -1,0 +1,104 @@
+{
+  "revue": {
+    "titre": {
+      "magic": "the decrees awaiting your seal",
+      "tech": "tickets in review"
+    },
+    "aide": {
+      "magic": "every ticket written by the sages stops here: it is done only with your signature. read, then sign or send it back.",
+      "tech": "a sages' ticket only goes DONE with your signature. sign: done; refuse: back to todo, with your reason."
+    },
+    "n_attendent": {
+      "magic": "{n} await your seal",
+      "tech": "{n} in review"
+    },
+    "relire": {
+      "magic": "reread",
+      "tech": "refresh"
+    },
+    "chercher": {
+      "magic": "search a decree",
+      "tech": "search a ticket"
+    },
+    "tous": {
+      "magic": "all",
+      "tech": "all"
+    },
+    "tout_cocher": {
+      "magic": "the {n} shown",
+      "tech": "select all ({n})"
+    },
+    "signer_lot": {
+      "magic": "seal the selection ({n})",
+      "tech": "sign selection ({n})"
+    },
+    "signer": {
+      "magic": "seal",
+      "tech": "sign"
+    },
+    "refuser": {
+      "magic": "send back to the sages",
+      "tech": "refuse"
+    },
+    "raison": {
+      "magic": "why? (left as a comment)",
+      "tech": "reason (comment)"
+    },
+    "description": {
+      "magic": "the request",
+      "tech": "description"
+    },
+    "criteres": {
+      "magic": "what must be true",
+      "tech": "acceptance criteria"
+    },
+    "analyse": {
+      "magic": "architect's analysis",
+      "tech": "architect analysis"
+    },
+    "doc": {
+      "magic": "the doc",
+      "tech": "documentation"
+    },
+    "manque": {
+      "magic": "missing",
+      "tech": "missing"
+    },
+    "commentaires": {
+      "magic": "{n} words",
+      "tech": "{n} comments"
+    },
+    "points": {
+      "magic": "{n} magic points",
+      "tech": "{n} points"
+    },
+    "vide": {
+      "magic": "nothing awaits your seal",
+      "tech": "no ticket in review"
+    },
+    "choisir": {
+      "magic": "pick a decree",
+      "tech": "pick a ticket"
+    },
+    "erreur": {
+      "magic": "the decrees cannot be read",
+      "tech": "tickets unreadable"
+    },
+    "bilan_signes": {
+      "magic": "{n} sealed",
+      "tech": "{n} signed"
+    },
+    "bilan_refuses": {
+      "magic": "{n} sent back",
+      "tech": "{n} refused"
+    },
+    "bilan_echecs": {
+      "magic": "{n} failed",
+      "tech": "{n} failed"
+    },
+    "bilan_renonce": {
+      "magic": "no signature, nothing changed",
+      "tech": "signature cancelled: nothing changed"
+    }
+  }
+}

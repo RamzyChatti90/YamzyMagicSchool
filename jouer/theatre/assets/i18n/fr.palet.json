@@ -1,0 +1,58 @@
+{
+  "palet": {
+    "titre": "La Table de Palets",
+    "choix_titre": {
+      "magic": "Choisis ton champion",
+      "tech": "Choisis ton avatar"
+    },
+    "choix_sous": {
+      "magic": "{magicien} t'attend de l'autre cote de la table.",
+      "tech": "{magicien} joue en face de toi."
+    },
+    "commencer": "Commencer",
+    "quitter": "Quitter",
+    "abandonner": "Abandonner la partie",
+    "premier_a": {
+      "magic": "premier a {points} eclats",
+      "tech": "premier a {points} points"
+    },
+    "balle_de_match": "balle de match",
+    "stat_serie": "serie",
+    "stat_vitesse": "vitesse max",
+    "stat_puissantes": "frappes puissantes",
+    "pilote_modele": {
+      "magic": "{magicien} decide lui-meme de sa strategie",
+      "tech": "{magicien} est pilote par le modele"
+    },
+    "pilote_repli": {
+      "magic": "{magicien} joue d'instinct, sa voix ne porte pas jusqu'ici",
+      "tech": "{magicien} joue en repli local (modele indisponible)"
+    },
+    "consigne": "consigne : {action}, zone {zone}",
+    "action_tir": "tir puissant",
+    "action_defense": "defense",
+    "zone_haut": "haute",
+    "zone_centre": "centrale",
+    "zone_bas": "basse",
+    "victoire_titre": {
+      "magic": "La table est a toi",
+      "tech": "Partie gagnee"
+    },
+    "victoire_detail": "Tu bats {magicien} {moi} a {lui}. Meilleure serie {serie}, vitesse max {vitesse}, {puissantes} frappes puissantes.",
+    "defaite_titre": {
+      "magic": "{magicien} garde la table",
+      "tech": "Partie perdue"
+    },
+    "defaite_detail": "{magicien} l'emporte {lui} a {moi}. Meilleure chance la prochaine fois : meilleure serie {serie}, vitesse max {vitesse}, {puissantes} frappes puissantes.",
+    "intro_titre": "La Table de Palets",
+    "intro_texte": {
+      "magic": "Voici ma table. Un palet, deux maillets, et rien pour se cacher : le premier a sept eclats garde la salle. Choisis ton champion, je prends l'autre bout.",
+      "tech": "Voici la table de palets. Un palet, deux maillets, premier a sept points. Choisis ton avatar, je joue en face."
+    },
+    "intro_mission_titre": "Ce qui se joue ici",
+    "intro_mission_texte": {
+      "magic": "Je ne suis pas un automate : je regarde le score et je decide de ma strategie a voix haute, toutes les quelques secondes. A toi de la lire avant moi.",
+      "tech": "Je ne suis pas scripte : c'est le modele qui choisit mon agressivite, ma zone de tir et ce que je dis. A toi d'anticiper."
+    }
+  }
+}

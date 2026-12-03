@@ -1,0 +1,233 @@
+{
+  "runescode": {
+    "titre": {
+      "magic": "Les runes du fichier",
+      "tech": "Code en runes"
+    },
+    "bascule": {
+      "magic": "Runes ou formule d'origine",
+      "tech": "Affichage runes / code"
+    },
+    "mode_runes": {
+      "magic": "Runes",
+      "tech": "Runes"
+    },
+    "mode_code": {
+      "magic": "Formule d'origine",
+      "tech": "Code"
+    },
+    "grimoire": {
+      "magic": "Grimoire",
+      "tech": "Légende"
+    },
+    "chargement": {
+      "magic": "Le cristal déchiffre le fichier…",
+      "tech": "Chargement du fichier…"
+    },
+    "erreur": {
+      "magic": "Le parchemin ne s'ouvre pas",
+      "tech": "Lecture du fichier impossible"
+    },
+    "vide": {
+      "magic": "Ce parchemin est vierge.",
+      "tech": "Fichier vide."
+    },
+    "suite": {
+      "magic": "Dérouler {n} lignes de plus",
+      "tech": "Afficher {n} lignes de plus"
+    },
+    "tronque": {
+      "magic": "Parchemin coupé : {n} lignes sur {total}",
+      "tech": "Fichier tronqué : {n} lignes sur {total}"
+    },
+    "survol_aide": {
+      "magic": "Survole une rune pour lire la formule d'origine ; un clic l'épingle.",
+      "tech": "Survolez un symbole pour voir le code source ; un clic l'épingle."
+    },
+    "place": "L{l} · C{c}",
+    "compte": {
+      "magic": "{l} lignes · {s} runes",
+      "tech": "{l} lignes · {s} symboles"
+    },
+    "lire_runes": {
+      "magic": "Lire les runes",
+      "tech": "Voir le code (runes)"
+    },
+    "fermer": {
+      "magic": "Refermer le parchemin",
+      "tech": "Fermer"
+    },
+    "groupe_runes": {
+      "magic": "Runes (gestes)",
+      "tech": "Opérations"
+    },
+    "groupe_sorts": {
+      "magic": "Sorts (structures)",
+      "tech": "Structures"
+    },
+    "groupe_ecritures": {
+      "magic": "Écritures",
+      "tech": "Autres symboles"
+    },
+    "genre_nom": {
+      "magic": "Nom runique",
+      "tech": "Identifiant"
+    },
+    "genre_mot": {
+      "magic": "Mot de la langue",
+      "tech": "Mot-clé"
+    },
+    "genre_texte": {
+      "magic": "Paroles",
+      "tech": "Chaîne"
+    },
+    "genre_nombre": {
+      "magic": "Nombre runique",
+      "tech": "Nombre"
+    },
+    "genre_litteral": {
+      "magic": "Soleil, lune, vide",
+      "tech": "Vrai / faux / nul"
+    },
+    "genre_parchemin": {
+      "magic": "Parchemin (note)",
+      "tech": "Commentaire"
+    },
+    "genre_balise": {
+      "magic": "Pierre de page",
+      "tech": "Balise"
+    },
+    "genre_prose": {
+      "magic": "Texte de la page",
+      "tech": "Texte"
+    },
+    "genre_signe": {
+      "magic": "Signe",
+      "tech": "Ponctuation"
+    },
+    "role_classe": {
+      "magic": "un plan qui porte toute une famille d'objets",
+      "tech": "classe, interface, enum"
+    },
+    "role_module": {
+      "magic": "la fondation où vit le fichier",
+      "tech": "paquet, module, namespace"
+    },
+    "role_import": {
+      "magic": "un fil vers un autre grimoire",
+      "tech": "import, dépendance"
+    },
+    "role_source": {
+      "magic": "où l'on va chercher",
+      "tech": "source (FROM)"
+    },
+    "role_erreur": {
+      "magic": "un bouclier contre la tempête",
+      "tech": "gestion d'erreur (try / catch / throw)"
+    },
+    "role_nouveau": {
+      "magic": "fait naître un nouvel objet",
+      "tech": "instanciation (new)"
+    },
+    "role_effacer": {
+      "magic": "fait disparaître",
+      "tech": "suppression"
+    },
+    "role_attente": {
+      "magic": "une veille : on attend la réponse",
+      "tech": "asynchrone (async / await)"
+    },
+    "role_test": {
+      "magic": "la preuve que ça marche",
+      "tech": "test, assertion"
+    },
+    "role_type": {
+      "magic": "lit la nature d'une chose",
+      "tech": "test de type"
+    },
+    "role_annotation": {
+      "magic": "le vrai nom posé sur un objet",
+      "tech": "annotation, décorateur"
+    },
+    "role_reference": {
+      "magic": "un nom posé sur une pierre de page",
+      "tech": "référence de gabarit (#ref)"
+    },
+    "role_requete": {
+      "magic": "on regarde dans le coffre",
+      "tech": "requête (SELECT)"
+    },
+    "role_jointure": {
+      "magic": "deux coffres réunis",
+      "tech": "jointure"
+    },
+    "role_modifier": {
+      "magic": "change ce qui est rangé",
+      "tech": "mise à jour"
+    },
+    "role_definition": {
+      "magic": "un sort qu'on écrit pour le relancer",
+      "tech": "définition de fonction / méthode"
+    },
+    "role_appel": {
+      "magic": "on lance un sort déjà écrit",
+      "tech": "appel de fonction"
+    },
+    "role_commande": {
+      "magic": "un ordre donné au terminal",
+      "tech": "commande shell"
+    },
+    "role_affichage": {
+      "magic": "fait apparaître un message",
+      "tech": "affichage, journal"
+    },
+    "role_interpolation": {
+      "magic": "la valeur apparaît dans la page",
+      "tech": "interpolation {{ }}"
+    },
+    "role_methode": {
+      "magic": "un geste de la liste",
+      "tech": "méthode"
+    },
+    "role_evenement": {
+      "magic": "quand on touche",
+      "tech": "événement (click…)"
+    },
+    "role_animation": {
+      "magic": "une danse",
+      "tech": "animation (@keyframes)"
+    },
+    "role_cle": {
+      "magic": "le nom d'un tiroir",
+      "tech": "clé"
+    },
+    "role_propriete": {
+      "magic": "une qualité de l'apparence",
+      "tech": "propriété CSS"
+    },
+    "role_selecteur": {
+      "magic": "à qui s'applique l'apparence",
+      "tech": "sélecteur CSS"
+    },
+    "role_attribut": {
+      "magic": "une qualité de la pierre de page",
+      "tech": "attribut"
+    },
+    "role_balise": {
+      "magic": "une pierre de la page",
+      "tech": "élément HTML"
+    },
+    "role_titre": {
+      "magic": "un titre de chapitre",
+      "tech": "titre"
+    },
+    "role_option": {
+      "magic": "un réglage de l'ordre",
+      "tech": "option de commande"
+    },
+    "role_commentaire": {
+      "magic": "une note laissée au lecteur",
+      "tech": "commentaire"
+    }
+  }
+}

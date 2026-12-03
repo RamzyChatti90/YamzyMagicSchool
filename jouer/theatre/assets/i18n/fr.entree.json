@@ -1,0 +1,212 @@
+{
+  "entree": {
+    "clan": {
+      "sur_titre": "Première promo — ton arrivée",
+      "titre": {
+        "magic": "Choisis ton clan",
+        "tech": "Choix du clan"
+      },
+      "texte": "Deux clans vivent au château. Choisis le tien : il décide de ta résidence, de ta chambre et de tes professeurs.",
+      "texte_prenom": "{prenom}, deux clans vivent au château. Choisis le tien : il décide de ta résidence, de ta chambre et de tes professeurs.",
+      "connus": {
+        "nom": "Les Connus",
+        "devise": "« Signe ce que tu fais, et porte-le comme une lanterne. »",
+        "porte": "Ton nom est écrit sur ta porte.",
+        "residence": "Résidence A, derrière l'aile ouest",
+        "profs": "Professeurs : Aura, Architect, Tempo",
+        "choisir": "Rejoindre les Connus",
+        "embleme": {
+          "magic": "L'écu de l'Académie à la torche des Connus",
+          "tech": "Emblème des Connus : l'écu de l'Académie, quartier de la torche"
+        }
+      },
+      "inconnus": {
+        "nom": "Les Inconnus",
+        "devise": "« Un travail bien fait n'a pas besoin d'un visage. »",
+        "porte": "Aucun nom : un numéro et un écusson.",
+        "residence": "Résidence B, derrière l'aile est",
+        "profs": "Professeurs : Forge, Sentinel, Bug Hunter",
+        "choisir": "Rejoindre les Inconnus",
+        "embleme": {
+          "magic": "L'écu de l'Académie à la lune creuse des Inconnus",
+          "tech": "Emblème des Inconnus : l'écu de l'Académie, quartier du croissant de lune"
+        }
+      },
+      "places": "{n} place(s) sur {total}",
+      "complet": "Clan complet",
+      "definitif": "Ton choix est définitif : réfléchis bien.",
+      "en_cours": "Le registre de l'Académie note ton choix…",
+      "erreur": {
+        "CLAN_COMPLET": "Ce clan vient d'être complété : choisis l'autre.",
+        "CLAN_DEJA_CHOISI": "Ton clan est déjà choisi.",
+        "PAS_DANS_LA_PROMO": "Tu n'as pas de place dans cette promo.",
+        "CLAN_INCONNU": "Ce clan n'existe pas.",
+        "INJOIGNABLE": "Le registre ne répond pas. Réessaie dans un instant."
+      }
+    },
+    "titre": "Gare de l'Académie Yamzy",
+    "sous_titre": {
+      "magic": "Billet d'invitation — train du soir",
+      "tech": "Inscription par code d'invitation"
+    },
+    "tableau": "L'Étoile du soir » Académie Yamzy — Quai des Lumières — à l'heure",
+    "depart_libelle": "Départ",
+    "depart_valeur": "Quai des Lumières",
+    "destination_libelle": "Destination",
+    "destination_valeur": "Académie Yamzy",
+    "train_libelle": "Train",
+    "train_valeur": "L'Étoile du soir",
+    "classe_libelle": "Classe",
+    "classe_valeur": "Élève",
+    "prix_libelle": "Prix",
+    "prix_valeur": "Garder le secret",
+    "departs": "Départs",
+    "heure_valeur": "20 h",
+    "heure_jour": "Ce soir",
+    "heure_libelle": "Départ du train",
+    "aller_simple": "Aller simple",
+    "nom": "Nom du voyageur",
+    "nom_aide": "Le nom qui figurera sur ton billet.",
+    "email": "Ton adresse email",
+    "email_aide": "Ton code d'invitation y sera envoyé.",
+    "consentement": "J'accepte de recevoir mon code d'invitation par email.",
+    "mentions": "Ton adresse sert seulement à t'envoyer tes codes, à retrouver ton compte et à te connecter.",
+    "reserver": {
+      "magic": "Réserver ma place",
+      "tech": "Recevoir mon code"
+    },
+    "envoi": "Le chef de gare imprime ton billet…",
+    "verification": "Le contrôleur vérifie ton billet…",
+    "envoye_titre": "Ton billet est parti !",
+    "envoye_texte": "Regarde ta boîte mail ({email}), et les indésirables. Le code est valable {minutes} minutes.",
+    "limite_jour": "Rien reçu ? Demande un nouveau code : 5 par jour au plus, ensuite le guichet ferme jusqu'à demain.",
+    "talon_titre": "Talon de compostage",
+    "code": {
+      "magic": "Code de compostage",
+      "tech": "Code d'invitation"
+    },
+    "code_aide": "8 caractères, comme ABCD-\u2060EFGH.",
+    "composter": {
+      "magic": "Composter mon billet",
+      "tech": "Valider le code"
+    },
+    "compostage": "Compostage…",
+    "composte": "Composté",
+    "numero_billet": "Billet n° {numero}",
+    "voyageur": "Voyageur : {nom}",
+    "entree_en_gare": "Le train entre en gare…",
+    "renvoyer": "Renvoyer un code",
+    "renvoyer_dans": "Nouveau code possible dans {s} s",
+    "changer_adresse": "Changer d'adresse",
+    "deja_eleve": "Déjà élève ?",
+    "deja_eleve_titre": "Retour à l'Académie",
+    "deja_eleve_texte": "Donne l'adresse de ton inscription : si elle est connue, un nouveau code part tout de suite.",
+    "envoyer_code": "M'envoyer un code",
+    "retour_reservation": "Je n'ai pas encore de billet",
+    "session_titre": "Ton billet est valide, {nom}.",
+    "monter": "Monter dans le train",
+    "pas_moi": "Ce n'est pas moi",
+    "dev_bandeau": "DEV — code reçu du backend : {code}",
+    "dev_remplir": "Remplir",
+    "erreur": {
+      "EMAIL_INVALIDE": "Cette adresse email ne semble pas valide.",
+      "NOM_INVALIDE": "Indique un nom de 2 à 40 caractères.",
+      "CONSENTEMENT_REQUIS": "Coche la case pour recevoir ton code.",
+      "CODE_INVALIDE": "Ce code ne correspond pas à ton billet.",
+      "CODE_EXPIRE": "Ce code a expiré. Demande un nouveau code.",
+      "TROP_D_ESSAIS": "Trop d'essais : ce code est annulé. Demande un nouveau code.",
+      "TROP_DE_DEMANDES": "Le guichet est débordé. Réessaie dans quelques minutes.",
+      "LICENCE_SUSPENDUE": "Ton accès à l'Académie est suspendu.",
+      "GUICHET_FERME": "Le guichet est fermé : le serveur ne répond pas.",
+      "MOT_DE_PASSE_INVALIDE": "Choisis un mot de passe de 10 à 64 caractères (moins s'il y a beaucoup d'accents ou d'emojis), sans retour à la ligne.",
+      "CONNEXION_REFUSEE": "Adresse ou mot de passe incorrect. Pas encore de mot de passe ? Reçois un code."
+    },
+    "arrivee": {
+      "approche": "Le train approche de la gare…",
+      "monde_absent_titre": "Le train ne peut pas partir",
+      "monde_absent_texte": "Le monde de l'Académie n'est pas disponible sur ce poste.",
+      "monde_absent_dev": "Lance le serveur des mondes (port 4390), ou donne YAMZY_MONDE_GLB à l'appli de bureau, puis recharge.",
+      "entrer_sans_train": "Entrer à l'Académie sans le train",
+      "bloque_titre": "Le train est bloqué en gare",
+      "bloque_texte": "Clique sur Continuer pour reprendre le départ.",
+      "continuer": "Continuer"
+    },
+    "jump": {
+      "aria": "Entrée de Yamzy World",
+      "titre": {
+        "magic": "WELCOME",
+        "tech": "BIENVENUE"
+      },
+      "sous_titre": {
+        "magic": "READY TO JUMP IN",
+        "tech": "Prêt à commencer"
+      },
+      "phrases": {
+        "magic": "WELCOME|JUMP IN|PRESS START|NEW GAME|READY?",
+        "tech": "BIENVENUE|ACADÉMIE YAMZY|INSCRIPTION|CONNEXION|PRÊT ?"
+      },
+      "choix_aria": "Entrer dans Yamzy World",
+      "jump_in": {
+        "magic": "Jump in",
+        "tech": "Première visite"
+      },
+      "aide_jump_in": {
+        "magic": "Première fois ? Réserve ton billet : ton code d'invitation arrive par mail.",
+        "tech": "Première fois : demande ton code d'invitation, il arrive par mail."
+      },
+      "connexion": {
+        "magic": "Connexion",
+        "tech": "Se connecter"
+      },
+      "aide_connexion": {
+        "magic": "Déjà élève ? Reprends ta place avec ton compte GitHub.",
+        "tech": "Déjà inscrit : connexion avec ton compte GitHub."
+      },
+      "connexion_mdp": {
+        "magic": "ou par mot de passe",
+        "tech": "ou par email et mot de passe"
+      }
+    },
+    "connexion": {
+      "titre": {
+        "magic": "Retour à bord",
+        "tech": "Connexion"
+      },
+      "texte": {
+        "magic": "Ton adresse et ton mot de passe : le conducteur te reconnaîtra, et le train te ramène.",
+        "tech": "Connecte-toi avec l'adresse de ton inscription et ton mot de passe."
+      },
+      "se_connecter": {
+        "magic": "Monter à bord",
+        "tech": "Se connecter"
+      },
+      "en_cours": "Le conducteur cherche ton nom sur la liste…",
+      "reussie": "Content de te revoir, {nom} !",
+      "sans_mot_de_passe": "Pas de mot de passe, ou oublié ? Reçois un code",
+      "avec_mot_de_passe": "J'ai un mot de passe"
+    },
+    "mot_de_passe": {
+      "libelle": "Ton mot de passe",
+      "choisir": "Choisis ton mot de passe",
+      "choisir_aide": "Facultatif : 10 caractères ou plus, pour revenir sans code.",
+      "afficher": "Afficher le mot de passe",
+      "masquer": "Masquer le mot de passe"
+    },
+    "conducteur": {
+      "voix_couper": "Couper la voix de Célestin",
+      "voix_remettre": "Remettre la voix de Célestin"
+    },
+    "generique": {
+      "sous_titre": "le monde de Yamzy",
+      "voir": "Voir le générique",
+      "passer": "Passer",
+      "revoir": "Revoir le générique"
+    }
+  },
+  "toneswitch": {
+    "title": "Registre de ton",
+    "magic": "Magique",
+    "tech": "Technique",
+    "both": "Les deux"
+  }
+}

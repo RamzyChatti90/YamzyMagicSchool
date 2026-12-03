@@ -1,0 +1,588 @@
+{
+  "foret": {
+    "activer": {
+      "magic": "Activer",
+      "tech": "Interagir"
+    },
+    "etape": {
+      "magic": "Étape {k} sur {n}",
+      "tech": "Étape {k} / {n}"
+    },
+    "attendu": {
+      "magic": "Le lieu attend : {quoi}",
+      "tech": "Attendu : {quoi}"
+    },
+    "erreurs": {
+      "magic": "{n} faux pas",
+      "tech": "{n} erreur(s)"
+    },
+    "etat_actif": {
+      "magic": "À découvrir",
+      "tech": "Non commencé"
+    },
+    "etat_en_cours": {
+      "magic": "En cours",
+      "tech": "En cours"
+    },
+    "etat_resolu": {
+      "magic": "Résolu",
+      "tech": "Terminé"
+    },
+    "verdict_avance": {
+      "magic": "Le lieu frémit : c'était le bon geste.",
+      "tech": "Étape validée."
+    },
+    "verdict_hors_ordre": {
+      "magic": "Pas encore. Le lieu attend d'abord : {quoi}.",
+      "tech": "Hors séquence : l'étape attendue est « {quoi} »."
+    },
+    "verdict_resolu": {
+      "magic": "Le lieu s'incline : énigme résolue !",
+      "tech": "Séquence complète : lieu résolu."
+    },
+    "verdict_deja_resolu": {
+      "magic": "Ce lieu a déjà livré son secret.",
+      "tech": "Lieu déjà résolu."
+    },
+    "verdict_deja_consomme": {
+      "magic": "Ce geste est déjà fait ; un autre, maintenant.",
+      "tech": "Déclencheur déjà utilisé dans cette tentative."
+    },
+    "recompenses": {
+      "magic": "Récompenses",
+      "tech": "Récompenses"
+    },
+    "decouverts": {
+      "magic": "Lieux découverts",
+      "tech": "Lieux visités"
+    },
+    "pouvoir_requis": {
+      "magic": "Il faut lancer le sort {quoi}",
+      "tech": "Le pouvoir {quoi} est requis"
+    },
+    "recommencer": {
+      "magic": "Recommencer ce lieu",
+      "tech": "Réinitialiser"
+    },
+    "enigme_feed": {
+      "magic": "Énigme — {lieu} : {texte}",
+      "tech": "{lieu} : {texte}"
+    },
+    "resolu_feed": {
+      "magic": "{lieu} résolu ! Récompenses : {quoi}",
+      "tech": "{lieu} terminé. Récompenses : {quoi}"
+    },
+    "mission1_hud": {
+      "magic": "Château sans mourir · chutes : {n}",
+      "tech": "Mission 1 : château · morts : {n}"
+    },
+    "mission1_hud_resolu": {
+      "magic": "Château atteint ✓",
+      "tech": "Mission 1 terminée ✓"
+    },
+    "mission1_depart": {
+      "magic": "Gardien, le château t’attend de l’autre côté du lac. Un seul chemin est sûr : libère l’esprit du Village des Esprits, la première énigme — sa bénédiction tient les monstres à distance et le passeur t’ouvrira sa barque. Sans elle, la route à pied traverse les monstres.",
+      "tech": "Mission 1 : aller de la gare au château sans mourir. Seul passage sûr : résoudre la première énigme (Village des Esprits) — immunité aux monstres jusqu’au château et accès à la barque. Sinon : à pied, monstres hostiles."
+    },
+    "mission1_traversee": {
+      "magic": "La barque t’emporte sur le lac… et te dépose au cœur du bastion, devant les dix baguettes.",
+      "tech": "Traversée : arrivée au centre du bastion (présentoir aux 10 baguettes)."
+    },
+    "mission1_mort": {
+      "magic": "Tu es tombé. La forêt te rend au quai — chute n° {n}.",
+      "tech": "Vie à 0 : retour au quai (mort n° {n})."
+    },
+    "mission1_gagne": {
+      "magic": "Les portes du château s'ouvrent : tu es arrivé vivant !",
+      "tech": "Mission 1 terminée : château atteint."
+    },
+    "mission1_detail": {
+      "magic": "{morts} chute(s), {tues} monstre(s) chassé(s).",
+      "tech": "{morts} mort(s), {tues} monstre(s) tué(s)."
+    },
+    "monstre_mort": {
+      "magic": "Un {nom} s'évanouit en fumée.",
+      "tech": "{nom} : tué."
+    },
+    "pouvoirs_titre": {
+      "magic": "Pouvoirs connus",
+      "tech": "Pouvoirs acquis"
+    },
+    "pouvoir_appris": {
+      "magic": "Tu apprends {quoi} : {effet}",
+      "tech": "Pouvoir acquis : {quoi} — {effet}"
+    },
+    "pouvoir_appris_court": {
+      "magic": "Nouveau pouvoir : {quoi}",
+      "tech": "Pouvoir acquis : {quoi}"
+    },
+    "pouvoir_inconnu": {
+      "magic": "Tu ne connais pas encore {quoi} : un lieu de la forêt te l'enseignera.",
+      "tech": "Pouvoir {quoi} non acquis : il s'apprend dans un lieu."
+    },
+    "pouvoir_sans_lieu": {
+      "magic": "{quoi} part dans le vide : aucun lieu ne répond ici.",
+      "tech": "{quoi} lancé hors d'un lieu : sans effet."
+    },
+    "pouvoir_lumos": {
+      "magic": "Révèle les éléments cachés : ce qui dort dans l'ombre s'éclaire.",
+      "tech": "Rendre visible ce qui est caché : logs, flags, états muets."
+    },
+    "pouvoir_revelio": {
+      "magic": "Détecte l'information invisible : runes, traces, souffles.",
+      "tech": "Détecter l'information invisible : métriques, traces, signaux faibles."
+    },
+    "pouvoir_inspecta": {
+      "magic": "Lit l'état d'une chose : la pierre dit si elle est verrouillée, rouillée, vivante.",
+      "tech": "Lire l'état d'un objet : inspection, débogueur, introspection."
+    },
+    "pouvoir_mutare": {
+      "magic": "Modifie une chose d'un seul geste, et le monde en garde la trace.",
+      "tech": "Modifier un état : une mutation contrôlée, jamais deux à la fois."
+    },
+    "pouvoir_componere": {
+      "magic": "Combine deux choses en une troisième qui tient.",
+      "tech": "Combiner des composants : la composition avant l'invention."
+    },
+    "pouvoir_debugga": {
+      "magic": "Montre POURQUOI une chose échoue : le fil rouge jusqu'à la cause.",
+      "tech": "Trouver pourquoi ça échoue : reproduire, isoler, corriger la cause."
+    },
+    "pouvoir_resilienta": {
+      "magic": "Résiste à la tempête : ce qui est protégé plie sans rompre.",
+      "tech": "Résister aux perturbations : résilience, reprise, limites de charge."
+    },
+    "pouvoir_clonare": {
+      "magic": "Crée une copie passagère : on essaie sur le double, pas sur l'original.",
+      "tech": "Une copie temporaire : branche, environnement jetable, bac à sable."
+    },
+    "pouvoir_temporis": {
+      "magic": "Ramène une chose à un état d'avant, sans effacer ce qui fut.",
+      "tech": "Revenir à un état précédent : rollback, restauration, historique."
+    },
+    "pouvoir_simulacra": {
+      "magic": "Simule le geste avant de le faire : la fumée dit ce qui arriverait.",
+      "tech": "Simuler avant d'agir : test, dry-run, maquette."
+    },
+    "pouvoir_architecta": {
+      "magic": "Construit ou refait une structure qui porte.",
+      "tech": "Construire ou modifier une structure : l'architecture qui tient la charge."
+    },
+    "pouvoir_observa": {
+      "magic": "Observe les événements du monde : ce qui bouge, ce qui se répète.",
+      "tech": "Observer les événements : observabilité, journaux, ce qui se répète."
+    },
+    "pouvoir_limitare_wip": {
+      "magic": "Fait disparaître les loups du WIP : moins de travail en cours, plus de travail fini.",
+      "tech": "Limiter le travail en cours : la limite WIP du Kanban."
+    },
+    "pouvoir_echo": {
+      "magic": "Rejoue les derniers événements d'un lieu : des fantômes lumineux pour observer à nouveau.",
+      "tech": "Reproduire un bug avant de le corriger."
+    },
+    "pouvoir_nomina": {
+      "magic": "Donne son VRAI nom à une chose : le panneau, la pierre ou la créature révèle ce qu'elle est.",
+      "tech": "Nommer juste : clean code, langage du domaine."
+    },
+    "pouvoir_fractura": {
+      "magic": "Fend un problème trop gros en morceaux qu'on peut traiter un par un.",
+      "tech": "Découper : stories, tâches, fonctions."
+    },
+    "pouvoir_testimonium": {
+      "magic": "Fait apparaître la PREUVE : un témoin de lumière montre ce qui marche vraiment.",
+      "tech": "Un test est une preuve, pas une opinion."
+    },
+    "pouvoir_cartographia": {
+      "magic": "Tend des fils de lumière entre les choses qui dépendent l'une de l'autre.",
+      "tech": "Voir les dépendances avant de toucher."
+    },
+    "pouvoir_silentium": {
+      "magic": "Éteint le bruit : les fausses pistes se taisent, le vrai signal reste.",
+      "tech": "Signal contre bruit : incidents, métriques utiles."
+    },
+    "pouvoir_purgo": {
+      "magic": "Nettoie ce qui ne sert plus : la rustine, le code mort, la dette.",
+      "tech": "Rembourser la dette : supprimer plutôt qu'empiler."
+    },
+    "pouvoir_vigilia": {
+      "magic": "Pose une veille : une lanterne qui change de couleur quand quelque chose dérive.",
+      "tech": "Monitoring et alerte utile."
+    },
+    "pouvoir_revertio": {
+      "magic": "Revient en arrière SANS effacer l'histoire : le pas d'avant reste écrit.",
+      "tech": "Revert, pas rewrite : l'historique est public."
+    },
+    "pouvoir_epine": {
+      "magic": "Fait pousser une épine qui coupe ce qui s'accroche : agir sur un système vivant, puis regarder comment il réagit.",
+      "tech": "Une action ciblée sur un système vivant, pour observer sa réaction."
+    },
+    "pouvoir_boules_de_feu": {
+      "magic": "Lance une boule de feu sur une cible : on s'exerce, on mesure, on compare.",
+      "tech": "Tir d'essai sur une cible : s'exercer, mesurer, comparer sans risque."
+    },
+    "pouvoir_eclair": {
+      "magic": "Frappe d'un éclair ce que l'orage désigne : on guide la perturbation au lieu de la combattre.",
+      "tech": "Provoque une perturbation contrôlée : on la guide au lieu de la combattre."
+    },
+    "pouvoir_fundamenta": {
+      "magic": "Pose une fondation sous ce qui doit tenir ; sans elle, tout ce qu'on bâtit dessus tombe.",
+      "tech": "Les fondations d'une architecture."
+    },
+    "ouvrir": {
+      "magic": "Ouvrir",
+      "tech": "Ouvrir"
+    },
+    "fermer": {
+      "magic": "Fermer",
+      "tech": "Fermer"
+    },
+    "fenetre_ouvrir": {
+      "magic": "Ouvrir la fenêtre",
+      "tech": "Ouvrir la fenêtre"
+    },
+    "fenetre_fermer": {
+      "magic": "Fermer la fenêtre",
+      "tech": "Fermer la fenêtre"
+    },
+    "chargement": {
+      "magic": "le monde s’éveille — l’académie, la forêt, le pont, le lac, le ciel",
+      "tech": "chargement du monde — académie, forêt et gare, pont, lac, ciel"
+    },
+    "embarquer": {
+      "magic": "Embarquer : la barque te mène au château",
+      "tech": "Embarquer (traversée vers le château)"
+    },
+    "loup_apparu": {
+      "magic": "Un loup sort de la souche. Ne frappe pas : observe d'où ils viennent.",
+      "tech": "Loup du WIP : 1. Un coup = un loup de plus ; cherche la source."
+    },
+    "loup_de_plus": {
+      "magic": "Un loup de plus ! Ils sont {n} : la limite se pose sur la source, pas sur l’effet.",
+      "tech": "Loups du WIP : {n}. Frapper en crée un autre ; pose la limite sur la source."
+    },
+    "loups_disparus": {
+      "magic": "Limitare-WIP ! Les {n} loups se dissipent : la source est bornée.",
+      "tech": "Limite WIP posée : {n} loups dissipés."
+    },
+    "baguette_invite": {
+      "magic": "Choisir ta baguette",
+      "tech": "Choisir une baguette"
+    },
+    "baguette_titre": {
+      "magic": "Le présentoir aux dix baguettes",
+      "tech": "Choix de la baguette (10)"
+    },
+    "baguette_sous_titre": {
+      "magic": "Dix baguettes, dix étudiants : prends celle qui t’appelle. Une baguette déjà prise ne se reprend pas.",
+      "tech": "Une baguette par étudiant ; les grisées sont déjà attribuées."
+    },
+    "baguette_choisie": {
+      "magic": "La baguette n° {n} t’a choisi : {nom}.",
+      "tech": "Baguette n° {n} attribuée : {nom}."
+    },
+    "baguette_prise": {
+      "magic": "La baguette n° {n} appartient déjà à un autre étudiant.",
+      "tech": "Baguette n° {n} déjà attribuée."
+    },
+    "baguette_deja": {
+      "magic": "Tu as déjà ta baguette : une seule par étudiant.",
+      "tech": "Une seule baguette par étudiant."
+    },
+    "code_invite": {
+      "magic": "Lire et signer le Code de l’Académie",
+      "tech": "Lire et signer le code de conduite"
+    },
+    "code_titre": {
+      "magic": "Code de conduite",
+      "tech": "Code de conduite"
+    },
+    "code_sous_titre": {
+      "magic": "Yamzy Magic Academy",
+      "tech": "Yamzy Magic Academy"
+    },
+    "yametoile_accueil": {
+      "magic": "Bienvenue à la Yamzy Magic Academy ! Avant de prendre ta baguette, lis le Code de l’Académie dans le grimoire ouvert, au sud de la tour, puis signe-le… ou refuse-le.",
+      "tech": "Accueil : lire et signer le code de conduite (grimoire, sud de la tour) avant de choisir une baguette."
+    },
+    "code_signe": {
+      "magic": "Ton nom brille sur la page d’admission : te voici élève de l’Académie. Choisis ta baguette !",
+      "tech": "Code signé : le choix de la baguette est débloqué."
+    },
+    "code_refuse": {
+      "magic": "Tu as refusé de signer : sans engagement, aucune baguette ne t’obéira. Le grimoire t’attend si tu changes d’avis.",
+      "tech": "Code refusé : pas de baguette tant qu’il n’est pas signé."
+    },
+    "code_plus_tard": {
+      "magic": "Le grimoire se referme. Reviens le lire quand tu veux : sans signature, pas de baguette.",
+      "tech": "Lecture interrompue : le code reste à signer."
+    },
+    "code_requis": {
+      "magic": "Signe d’abord le Code de l’Académie dans le grimoire : aucune baguette sans engagement.",
+      "tech": "Code de conduite à signer avant de choisir une baguette."
+    },
+    "eleve_anonyme": {
+      "magic": "Élève",
+      "tech": "Élève"
+    },
+    "benediction": {
+      "magic": "L’esprit libéré te bénit : aucun monstre ne te chassera jusqu’au château, et le passeur t’attend au ponton.",
+      "tech": "Première énigme résolue : immunité aux monstres jusqu’au château, barque débloquée."
+    },
+    "barque_fermee": {
+      "magic": "Le passeur attend la bénédiction des esprits",
+      "tech": "Barque : résoudre d’abord la première énigme"
+    },
+    "barque_refus": {
+      "magic": "Le passeur secoue la tête : il ne prend que ceux que les esprits ont bénis. Libère l’esprit du Village des Esprits, la première énigme.",
+      "tech": "Traversée refusée : résoudre la première énigme (Village des Esprits)."
+    },
+    "directrice": {
+      "magic": "Yamétoile · directrice de l’Académie",
+      "tech": "Yamétoile · directrice"
+    },
+    "continuer": {
+      "magic": "Continuer",
+      "tech": "Continuer"
+    },
+    "trop_loin": {
+      "magic": "Approche-toi pour le toucher.",
+      "tech": "Trop loin : rapproche-toi de l’objet."
+    },
+    "yametoile_au_revoir": {
+      "magic": "Ta baguette t’a choisi : file à ton premier cours, élève !",
+      "tech": "Baguette choisie : prochain objectif, le premier cours."
+    },
+    "visite_depart_1": {
+      "magic": "ta baguette est en main. les autres élèves arrivent : je veux vous accueillir tous ensemble.",
+      "tech": "baguette en main. les autres élèves arrivent : accueil de toute la promo, puis visite de l’académie."
+    },
+    "scene_accueil_1": {
+      "magic": "Bienvenue à la Yamzy Magic Academy, jeune élève. Je suis Yamétoile, la directrice de cette école.",
+      "tech": "Bienvenue à la Yamzy Magic Academy. Je suis Yamétoile, la directrice."
+    },
+    "scene_accueil_2": {
+      "magic": "Avant de recevoir ta baguette, tu dois lire notre Code de conduite, puis choisir : le signer… ou le refuser.",
+      "tech": "Avant de choisir une baguette, il faut lire le code de conduite, puis l’accepter ou le refuser."
+    },
+    "scene_accueil_didascalie": {
+      "magic": "Yamétoile s’envole jusqu’au grimoire ouvert, au sud de la tour.",
+      "tech": "Yamétoile se place près du grimoire, au sud de la tour."
+    },
+    "scene_accueil_3": {
+      "magic": "Approche-toi et touche le grimoire : il s’ouvrira, page après page.",
+      "tech": "Approche-toi du grimoire et touche-le (clic ou E) pour lire le code."
+    },
+    "stade_invite": {
+      "magic": "Entrer dans l’arène des Gardiens de la Source",
+      "tech": "Ouvrir le jeu « Les Gardiens de la Source »"
+    },
+    "stade_trop_loin": {
+      "magic": "Approche-toi du stade : son parvis t’ouvrira l’arène.",
+      "tech": "Va sur le parvis du stade pour ouvrir le jeu."
+    },
+    "arrivee_loin": {
+      "magic": "Le train de la rentrée traverse le lac…",
+      "tech": "Arrivée : le train traverse le viaduc du lac"
+    },
+    "arrivee_gare": {
+      "magic": "Arrivée en gare de la Forêt des Arcanes",
+      "tech": "Arrivée en gare : point de départ de la mission 1"
+    },
+    "arrivee_passer": {
+      "magic": "Passer",
+      "tech": "Passer la cinématique"
+    },
+    "lettre_crow": {
+      "magic": "Cher élève, si tu lis ces lignes, c'est que le train t'emporte déjà vers mon monde. Ici, chaque sort que tu apprendras est un vrai geste de création : on code comme on enchante. Le château que tu vois par la fenêtre sera ta maison, la forêt ton terrain d'essai, et tu ne seras jamais seul : Yamzy, Bagheera et le Crow veilleront sur toi. Prends ton temps, pose tes questions, ose te tromper : c'est comme ça qu'on devient mage. Bienvenue à l'Académie. — Ramzi",
+      "tech": "Cher élève, si tu lis ces lignes, c'est que le train t'emporte déjà vers mon monde. Ici, chaque sort que tu apprendras est un vrai geste de création : on code comme on enchante. Le château que tu vois par la fenêtre sera ta maison, la forêt ton terrain d'essai, et tu ne seras jamais seul : Yamzy, Bagheera et le Crow veilleront sur toi. Prends ton temps, pose tes questions, ose te tromper : c'est comme ça qu'on devient mage. Bienvenue à l'Académie. — Ramzi"
+    },
+    "lettre_crow_entete": {
+      "magic": "Yamzy Magic Academy",
+      "tech": "Yamzy Magic Academy"
+    },
+    "lettre_crow_qui": {
+      "magic": "Le Crow · messager de l’Académie",
+      "tech": "Le Crow · notifications"
+    },
+    "lettre_de_pres": {
+      "magic": "Clique sur la lettre pour la lire de près",
+      "tech": "Clic sur la lettre : lecture rapprochée"
+    },
+    "lettre_rendre": {
+      "magic": "Clique encore sur la lettre pour la rendre au Crow",
+      "tech": "Clic sur la lettre : refermer"
+    },
+    "chateau_ouverture": {
+      "magic": "Les portes de l’Académie s’ouvrent : le château s’éveille autour de toi.",
+      "tech": "Intérieurs du château chargés ; forêt et gare passées en coque."
+    },
+    "foret_reveillee": {
+      "magic": "La barque te rend à la forêt : les arbres et la gare se réveillent.",
+      "tech": "Retour en voyage : forêt et gare chargées, château repassé en coque."
+    },
+    "retour_invite": {
+      "magic": "Reprendre la barque vers la forêt",
+      "tech": "Retour en forêt (barque vers la gare)"
+    },
+    "mode_voyage": {
+      "magic": "Voyage : la forêt et la gare sont réelles",
+      "tech": "Mode voyage (château en coque)"
+    },
+    "mode_academie": {
+      "magic": "Académie : le château est ouvert",
+      "tech": "Mode académie (forêt et gare en coque)"
+    },
+    "mode_attente": {
+      "magic": "Le monde attend ton projet",
+      "tech": "Mode non décidé (aucune tuile chargée)"
+    },
+    "gardien_nom": {
+      "magic": "Orvald — le gardien de la forêt",
+      "tech": "Orvald — gardien de la forêt"
+    },
+    "cabane_nom": {
+      "magic": "La Cabane du Gardien",
+      "tech": "La cabane du gardien"
+    },
+    "cabane_accueil_1": {
+      "magic": "holà, jeune mage. je suis orvald, le gardien. cette forêt est à moi, de la gare au château, et je n'y ai jamais chassé personne.",
+      "tech": "bienvenue. je suis orvald, le gardien de la forêt des arcanes : ce domaine est à moi, de la gare jusqu'au château."
+    },
+    "cabane_accueil_2": {
+      "magic": "ce sont les énigmes qui trient, pas les monstres. la première t'attend tout près : le village des esprits. je marche devant, suis-moi.",
+      "tech": "ici, ce sont les énigmes qui trient. la première est tout près : le village des esprits. suis-moi, je te montre le chemin ; la résoudre, c'est toi."
+    },
+    "cabane_indice_1": {
+      "magic": "premier indice : l'anneau d'arbres du village ne s'ouvre que d'un seul côté. cherche la trouée, elle regarde vers ma cabane.",
+      "tech": "indice un : l'entrée du village est une seule ouverture dans l'anneau d'arbres, côté nord, face à la cabane."
+    },
+    "cabane_indice_2": {
+      "magic": "deuxième indice : là-dedans, un esprit est enfermé dans une cage de fer. il n'a pas de voix. regarde ce qu'il fait quand tu approches, avant de toucher quoi que ce soit.",
+      "tech": "indice deux : dans le village, un esprit dans une cage. il ne parle pas : observe ses signaux avant d'agir. lire d'abord, écrire ensuite."
+    },
+    "cabane_indice_3": {
+      "magic": "troisième indice : l'esprit répond à qui l'écoute. chaque lueur a un sens, et on lui répond dans sa langue, pas avec les mains. le reste, c'est à toi.",
+      "tech": "indice trois : chaque lueur de l'esprit a un sens, c'est un protocole. on lui répond dans son langage, jamais en forçant. je ne dirai rien de plus."
+    },
+    "cabane_attend": {
+      "magic": "je t'attends. prends ton temps, la forêt n'a pas d'horloge.",
+      "tech": "je t'attends ici. rejoins-moi quand tu veux."
+    },
+    "cabane_arrive": {
+      "magic": "voilà l'entrée. je m'arrête ici : un gardien montre le chemin, il ne le fait pas à ta place. va.",
+      "tech": "c'est ici. je n'entre pas : à toi de résoudre. je reste à portée de voix."
+    },
+    "cabane_bravo": {
+      "magic": "l'esprit est libre, et il te bénit. tu as lu avant d'agir : la forêt se souviendra de toi, jeune mage.",
+      "tech": "énigme résolue. tu as observé avant d'agir : c'est la règle de cette forêt. bravo."
+    },
+    "cabane_decouverte": {
+      "magic": "Tu découvres la Cabane du Gardien : le vieil Orvald, propriétaire de la forêt, t'ouvre la route de ta première énigme.",
+      "tech": "Lieu découvert : la Cabane du Gardien (accueil). Orvald guide vers la première énigme, sans donner la réponse."
+    },
+    "cabane_credit": {
+      "magic": "Cabane du gardien : forme recréée d'après « Baba Yaga's Hut » d'Inuciian (Sketchfab, CC-BY-4.0), aucun élément d'origine.",
+      "tech": "Cabane du gardien : forme recréée d'après « Baba Yaga's Hut » d'Inuciian (Sketchfab, CC-BY-4.0), aucun élément d'origine."
+    },
+    "voyage_vol": {
+      "magic": "Le Crow quitte l'Académie avec ta lettre…",
+      "tech": "Notification en route : le Crow vole vers ton train"
+    },
+    "voyage_arrivee_dans": {
+      "magic": "Arrivée en gare dans {temps}",
+      "tech": "Arrivée en gare : {temps}"
+    },
+    "voyage_en_gare": {
+      "magic": "Le train est en gare",
+      "tech": "Train arrivé en gare"
+    },
+    "voyage_aide": {
+      "magic": "Explore le compartiment : des objets t'attendent",
+      "tech": "Déplace-toi dans le compartiment et cherche les objets"
+    },
+    "objet_cliquer": {
+      "magic": "Clique pour examiner cet objet",
+      "tech": "Clic : ouvrir la fiche de l'objet"
+    },
+    "objet_fermer": {
+      "magic": "Reposer",
+      "tech": "Fermer"
+    },
+    "voyage_descendre": {
+      "magic": "Descendre du train",
+      "tech": "Descendre sur le quai"
+    },
+    "objets_trouves": {
+      "magic": "Objets trouvés {n}/{total}",
+      "tech": "Objets trouvés : {n}/{total}"
+    },
+    "objet_malle_titre": {
+      "magic": "La malle de l'élève",
+      "tech": "La malle (ton inventaire)"
+    },
+    "objet_malle_texte": {
+      "magic": "Cuir sombre, coins de laiton, sangles scellées à la cire mauve : tout ce qu'un mage emporte pour la rentrée y dort, robe, carnet de sorts et baguette encore muette. Bagheera s'est installé à côté : il la garde.",
+      "tech": "Ta malle contient ce que tu emportes : ton inventaire. Ce que tu gagneras dans la forêt et au château viendra s'y ranger. Bagheera veille dessus."
+    },
+    "objet_grimoires_titre": {
+      "magic": "Les grimoires de première année",
+      "tech": "Les manuels de première année"
+    },
+    "objet_grimoires_texte": {
+      "magic": "Trois volumes reliés, dos dorés à la main. Chacun enseigne un geste : nommer les choses, répéter un sort, décider entre deux chemins. Ce sont les trois premiers sorts du code, et tu les lanceras bientôt pour de vrai.",
+      "tech": "Trois manuels : les variables (nommer), les boucles (répéter), les conditions (décider). Ce sont les trois premières notions de code que tu pratiqueras à l'Académie."
+    },
+    "objet_cage_titre": {
+      "magic": "La cage du messager",
+      "tech": "La cage du Crow"
+    },
+    "objet_cage_texte": {
+      "magic": "Une cage de laiton, porte ouverte, une plume noire oubliée sur le perchoir. C'est là que voyage le Crow quand il ne vole pas. Ce soir, il est sorti : il t'apportait ta lettre.",
+      "tech": "La cage du Crow, le messager des notifications. Sa porte est ouverte : il vient de te livrer ta lettre d'admission."
+    },
+    "objet_lanterne_titre": {
+      "magic": "La lanterne de voyage",
+      "tech": "La lanterne"
+    },
+    "objet_lanterne_texte": {
+      "magic": "Sa flamme mauve ne brûle rien et ne s'éteint jamais. On dit qu'elle brille plus fort quand un mage cherche une erreur cachée : garde-la près de toi les soirs de débogage.",
+      "tech": "Une lanterne à flamme mauve. À l'Académie, elle symbolise le débogage : éclairer le code pour trouver l'erreur cachée."
+    },
+    "objet_plume_titre": {
+      "magic": "La plume et l'encrier",
+      "tech": "La plume"
+    },
+    "objet_plume_texte": {
+      "magic": "Une longue plume d'argent et son encrier de verre fumé. C'est avec elle que tu signeras le Code de l'Académie, à la tour des baguettes : ta première promesse de mage.",
+      "tech": "La plume servira à signer le Code de l'Académie, à la tour des baguettes : l'engagement qui ouvre le château."
+    },
+    "objet_billet_titre": {
+      "magic": "Ton billet composté",
+      "tech": "Ton billet"
+    },
+    "objet_billet_texte": {
+      "magic": "Le billet de la rentrée, poinçonné à la gare du départ, ton nom écrit à l'encre d'or. Garde-le : il prouve que tu es monté dans le train de l'Académie.",
+      "tech": "Le billet de ta réservation, composté au départ : c'est ton invitation, ton compte et ta licence réunis."
+    },
+    "bagheera_monte": {
+      "magic": "Mrrr. Je garde ta malle. Toi, explore le compartiment.",
+      "tech": "Bagheera garde la malle : explore le compartiment."
+    },
+    "bagheera_trouve": {
+      "magic": "Mrrrow ! Tu l'as trouvé.",
+      "tech": "Objet trouvé : Bagheera approuve."
+    },
+    "bagheera_gare": {
+      "magic": "On arrive en gare. Je descends avec toi.",
+      "tech": "Arrivée en gare : Bagheera descend avec toi."
+    },
+    "compartiment_credit": {
+      "magic": "Compartiment et objets : formes recréées d'après « 1930s Train Cabin » de thomas.rynne et un modèle de Kate Abaeva (Sketchfab, CC-BY-4.0), aucun élément d'origine.",
+      "tech": "Compartiment et objets : formes recréées d'après « 1930s Train Cabin » de thomas.rynne et un modèle de Kate Abaeva (Sketchfab, CC-BY-4.0), aucun élément d'origine."
+    },
+    "train_credit": {
+      "magic": "Train : forme recréée d'après « Low Poly Locomotion » de James Truhlar (Sketchfab, CC-BY-4.0), aucun élément d'origine.",
+      "tech": "Train : forme recréée d'après « Low Poly Locomotion » de James Truhlar (Sketchfab, CC-BY-4.0), aucun élément d'origine."
+    }
+  }
+}

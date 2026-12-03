@@ -1,0 +1,544 @@
+{
+  "astre": {
+    "titre": {
+      "magic": "The Star of the Watch",
+      "tech": "The Main Star"
+    },
+    "hote_nom": {
+      "magic": "Yamétoile",
+      "tech": "Yamétoile"
+    },
+    "hud_objet_central": {
+      "magic": "the star",
+      "tech": "the star"
+    },
+    "porte_entree": {
+      "magic": "the star of the watch keeps vigil over the kingdom's main branch.",
+      "tech": "the main star shows the project's main branch and its pipeline."
+    },
+    "objectif": {
+      "magic": "read the cascade of the main branch, and see whether the star shines.",
+      "tech": "read the state of the main pipeline, jenkins, sonar and the apis."
+    },
+    "coque_accueil": {
+      "magic": "Magic Academy",
+      "tech": "Magic Academy"
+    },
+    "coque_chat_contexte": {
+      "magic": "You are in the room of the Star of the Watch: it shows the main branch, its version and its cascade. Answer from what the room displays.",
+      "tech": "The student is in the Main Star room: main's version, GitHub Actions pipeline, Jenkins, Swagger, Sonar. Answer from what the room displays."
+    },
+    "yametoile_accueil": {
+      "magic": "welcome beneath the star of the watch. it stands for our kingdom's main branch. if it shines gold, the last cascade held. if it reddens under a veil, it gave way. grey means we do not know, and i would rather tell you so.",
+      "tech": "welcome. this star stands for the project's main branch, with its version. gold: the last pipeline run is good. red and veiled: it failed. grey: the state was not read, and we do not pretend."
+    },
+    "yametoile_pipeline": {
+      "magic": "the cascade is the path each leaf follows before it enters main. here you see each stage, how long it took, and where it last gave way.",
+      "tech": "the pipeline: each stage of the last run, its duration, the last failure, the link to the logs. it is read from github actions."
+    },
+    "yametoile_jenkins": {
+      "magic": "the stone watchtower: it builds the kingdom on request, on our own machine. if it sleeps, i give you the word to wake it.",
+      "tech": "jenkins: the jobs, their state, the last run. if it is not running, the room gives the command to start it."
+    },
+    "yametoile_swagger": {
+      "magic": "the great register of the kingdom's counters. each window, what it expects and what it returns. you can search by word.",
+      "tech": "the map of the project's apis, read from the openapi file: each route, its parameters, its responses. swagger ui stays one click away."
+    },
+    "yametoile_sonar": {
+      "magic": "the jeweller inspects how solid our formulas are: the flaws, the trials that cover them. he never gives false figures.",
+      "tech": "sonar: bugs, vulnerabilities, coverage. as long as no analysis has run, no figure is shown."
+    },
+    "vue_pipeline": {
+      "magic": "The cascade",
+      "tech": "Pipeline"
+    },
+    "vue_jenkins": {
+      "magic": "The stone watchtower",
+      "tech": "Jenkins"
+    },
+    "vue_swagger": {
+      "magic": "The counters",
+      "tech": "Swagger"
+    },
+    "vue_sonar": {
+      "magic": "The jeweller",
+      "tech": "Sonar"
+    },
+    "fermer": {
+      "magic": "See the star again",
+      "tech": "Close"
+    },
+    "relire": {
+      "magic": "Read the sky again",
+      "tech": "Reload"
+    },
+    "lu_a": {
+      "magic": "read at {heure}",
+      "tech": "read at {heure}"
+    },
+    "chargement": {
+      "magic": "Yamétoile unrolls the register…",
+      "tech": "Reading the OpenAPI file…"
+    },
+    "version_inconnue": {
+      "magic": "unreadable version",
+      "tech": "version not read"
+    },
+    "version_titre": {
+      "magic": "The main branch",
+      "tech": "Main's version"
+    },
+    "version_lue": {
+      "magic": "Version",
+      "tech": "Version"
+    },
+    "version_etiquette": {
+      "magic": "Last harvest (tag)",
+      "tech": "Last Git tag"
+    },
+    "version_sans_etiquette": {
+      "magic": "no harvest yet",
+      "tech": "no tag"
+    },
+    "version_reference": {
+      "magic": "Read from",
+      "tech": "Reference read"
+    },
+    "version_commit": {
+      "magic": "Last leaf",
+      "tech": "Last commit"
+    },
+    "intro_pipeline": {
+      "magic": "The cascade of the main branch: if it holds, the star shines.",
+      "tech": "The state of main and the branches, read from GitHub Actions."
+    },
+    "intro_jenkins": {
+      "magic": "The stone watchtower, on our machine: its works, and the last it led.",
+      "tech": "The project's Jenkins jobs, their state, their last run."
+    },
+    "intro_swagger": {
+      "magic": "The register of the kingdom's counters, drawn from its OpenAPI file.",
+      "tech": "The view of the project's APIs, from the OpenAPI file (/v3/api-docs)."
+    },
+    "intro_sonar": {
+      "magic": "How solid the formulas are, measured by the jeweller.",
+      "tech": "Quality measured by Sonar: bugs, vulnerabilities, coverage."
+    },
+    "pipeline_main": {
+      "magic": "The cascade of main",
+      "tech": "Main's pipeline"
+    },
+    "pipeline_source": {
+      "magic": "Read on {depot}.",
+      "tech": "Source: GitHub Actions, {depot}."
+    },
+    "pipeline_inconnue": {
+      "magic": "The cascade cannot be read from here",
+      "tech": "The pipeline state was not read"
+    },
+    "pipeline_commande": {
+      "magic": "YAMZY_GITHUB_TOKEN=<your token> (backend environment variable)",
+      "tech": "YAMZY_GITHUB_TOKEN=<read token> (backend environment variable)"
+    },
+    "voir_journaux": {
+      "magic": "read the journal",
+      "tech": "see the logs"
+    },
+    "dernier_echec": {
+      "magic": "The last time it gave way",
+      "tech": "Last failure on main"
+    },
+    "branches": {
+      "magic": "The other branches",
+      "tech": "Branches"
+    },
+    "etat_succes": {
+      "magic": "the cascade holds",
+      "tech": "passed"
+    },
+    "etat_echec": {
+      "magic": "the cascade gave way",
+      "tech": "failed"
+    },
+    "etat_en-cours": {
+      "magic": "the cascade flows",
+      "tech": "running"
+    },
+    "etat_annule": {
+      "magic": "interrupted",
+      "tech": "cancelled"
+    },
+    "etat_inconnu": {
+      "magic": "unreadable cascade",
+      "tech": "unknown state"
+    },
+    "etat_job_succes": {
+      "magic": "held",
+      "tech": "success"
+    },
+    "etat_job_echec": {
+      "magic": "gave way",
+      "tech": "failed"
+    },
+    "etat_job_en-cours": {
+      "magic": "at work",
+      "tech": "running"
+    },
+    "etat_job_instable": {
+      "magic": "fragile",
+      "tech": "unstable"
+    },
+    "etat_job_aucun": {
+      "magic": "never started",
+      "tech": "no run"
+    },
+    "relancer": {
+      "magic": "Reopen the cascade",
+      "tech": "Rerun"
+    },
+    "relance_question": {
+      "magic": "Reopen the cascade of {nom}?",
+      "tech": "Rerun {nom}?"
+    },
+    "relance_oui": {
+      "magic": "Yes, reopen it",
+      "tech": "Yes, rerun"
+    },
+    "relance_non": {
+      "magic": "No",
+      "tech": "Cancel"
+    },
+    "relance_partie": {
+      "magic": "The cascade of {nom} flows again.",
+      "tech": "{nom} was rerun."
+    },
+    "relance_refusee": {
+      "magic": "The rerun is refused.",
+      "tech": "Rerun refused."
+    },
+    "service_non-demarre": {
+      "magic": "{service} sleeps: not started",
+      "tech": "{service}: not started"
+    },
+    "service_refuse": {
+      "magic": "{service} is awake but refuses to speak",
+      "tech": "{service} is running but refuses to be read"
+    },
+    "service_erreur": {
+      "magic": "{service} answers crookedly",
+      "tech": "{service}: error"
+    },
+    "service_sans-analyse": {
+      "magic": "{service} has inspected nothing yet",
+      "tech": "{service}: no analysis"
+    },
+    "service_desactive": {
+      "magic": "{service} is sealed",
+      "tech": "{service}: disabled"
+    },
+    "service_adresse": {
+      "magic": "Expected at {url}",
+      "tech": "Expected address: {url}"
+    },
+    "ouvrir_outil": {
+      "magic": "Open {outil}",
+      "tech": "Open {outil}"
+    },
+    "route_absente_titre": {
+      "magic": "The sky does not answer yet",
+      "tech": "Route /api/astre unreachable"
+    },
+    "route_absente": {
+      "magic": "The kingdom's keeper runs without this route: it must be restarted.",
+      "tech": "The backend still runs without this route (to be restarted), or the session expired. No figure is shown instead."
+    },
+    "jenkins_jobs": {
+      "magic": "Works: {n}",
+      "tech": "Jobs: {n}"
+    },
+    "jenkins_aucun_job": {
+      "magic": "The watchtower has no work yet.",
+      "tech": "No job: create a pipeline from the repository's Jenkinsfile."
+    },
+    "colonne_etat": {
+      "magic": "State",
+      "tech": "State"
+    },
+    "colonne_job": {
+      "magic": "Work",
+      "tech": "Job"
+    },
+    "colonne_derniere": {
+      "magic": "Last time",
+      "tech": "Last run"
+    },
+    "colonne_duree": {
+      "magic": "Duration",
+      "tech": "Duration"
+    },
+    "swagger_compte": {
+      "magic": "{routes} windows, {familles} counters",
+      "tech": "{routes} routes, {familles} families"
+    },
+    "swagger_chercher": {
+      "magic": "Look for a window, a word…",
+      "tech": "Filter: path, method, summary…"
+    },
+    "swagger_parametres": {
+      "magic": "It expects",
+      "tech": "Parameters"
+    },
+    "swagger_reponses": {
+      "magic": "It returns",
+      "tech": "Responses"
+    },
+    "swagger_plus": {
+      "magic": "and {n} more: refine your search",
+      "tech": "+ {n} routes: refine the search"
+    },
+    "swagger_absent_titre": {
+      "magic": "The register is not open",
+      "tech": "The OpenAPI file is not served"
+    },
+    "swagger_absent": {
+      "magic": "The kingdom's keeper does not serve /v3/api-docs yet: restart it with its new register, and restart the game's proxy.",
+      "tech": "/v3/api-docs does not answer: restart the backend (springdoc is new) and ng serve (proxy.conf.json)."
+    },
+    "swagger_reserve_titre": {
+      "magic": "The register is reserved",
+      "tech": "Swagger is reserved"
+    },
+    "swagger_reserve": {
+      "magic": "Outside the workshop, only archmages read it.",
+      "tech": "Outside the dev profile, /v3/api-docs is reserved for the ADMIN role."
+    },
+    "swagger_reserve_note": {
+      "magic": "reserved for archmages outside the workshop",
+      "tech": "reserved for the ADMIN role outside the dev profile"
+    },
+    "sonar_portail": {
+      "magic": "the seal of quality: {etat}",
+      "tech": "Quality Gate: {etat}"
+    },
+    "sonar_bugs": {
+      "magic": "Bugs",
+      "tech": "Bugs"
+    },
+    "sonar_vulnerabilities": {
+      "magic": "Flaws",
+      "tech": "Vulnerabilities"
+    },
+    "sonar_coverage": {
+      "magic": "Covered by trials",
+      "tech": "Coverage"
+    },
+    "sonar_code_smells": {
+      "magic": "Formula smells",
+      "tech": "Code smells"
+    },
+    "sonar_duplicated_lines_density": {
+      "magic": "Doubled lines",
+      "tech": "Duplication"
+    },
+    "sonar_ncloc": {
+      "magic": "Lines of formulas",
+      "tech": "Lines of code"
+    },
+    "lunette_viser": {
+      "magic": "Aim at the star of the watch",
+      "tech": "Aim at the main star"
+    },
+    "lunette_quitter": {
+      "magic": "Leave the telescope",
+      "tech": "Leave the telescope"
+    },
+    "lunette_aide": {
+      "magic": "The star of the watch: the kingdom's main branch. Click it to climb there.",
+      "tech": "The main star: the main branch, its version, its pipeline. Click it to open its room."
+    },
+    "projet_choix": {
+      "magic": "The kingdom watched",
+      "tech": "Project"
+    },
+    "projet_yamzy_world": {
+      "magic": "Yamzy World itself",
+      "tech": "Yamzy World itself"
+    },
+    "projet_titre": {
+      "magic": "The kingdom",
+      "tech": "The project"
+    },
+    "projet_cle": {
+      "magic": "Its name with the watchtower and the jeweller",
+      "tech": "Key (Sonar, Jenkins job)"
+    },
+    "projet_racine": {
+      "magic": "Its lands",
+      "tech": "Root on disk"
+    },
+    "projet_racine_absente": {
+      "magic": "no land on this machine",
+      "tech": "no folder on this disk"
+    },
+    "projet_pile": {
+      "magic": "Its matter",
+      "tech": "Stack"
+    },
+    "projet_depot": {
+      "magic": "Its repository",
+      "tech": "GitHub repository"
+    },
+    "projet_sans_depot": {
+      "magic": "no known repository",
+      "tech": "no known GitHub repository"
+    },
+    "projet_fichiers": {
+      "magic": "Its scrolls",
+      "tech": "Files at the root"
+    },
+    "projet_present": {
+      "magic": "present",
+      "tech": "present"
+    },
+    "projet_absent": {
+      "magic": "absent",
+      "tech": "absent"
+    },
+    "yametoile_projet": {
+      "magic": "i turn the telescope to {nom}: its cascade, its watchtower, its counters, its jeweller. what i cannot read, i do not invent.",
+      "tech": "now reading {nom}: its pipeline, its jenkins job, its openapi doc, its sonar key. what is not read is not invented."
+    },
+    "intro_pipeline_projet": {
+      "magic": "The cascade of the kingdom {nom}, read on its repository.",
+      "tech": "The GitHub Actions pipeline of the repository of {nom}."
+    },
+    "intro_jenkins_projet": {
+      "magic": "The watchtower's work for {nom}: one work in its name.",
+      "tech": "The Jenkins job of {nom} (one job per project, named by its key)."
+    },
+    "intro_swagger_projet": {
+      "magic": "The counters of {nom}, drawn from its application or a scroll of its repository.",
+      "tech": "The OpenAPI doc of {nom}: springdoc of its application when it runs, otherwise an openapi file of its repository."
+    },
+    "intro_sonar_projet": {
+      "magic": "The jeweller inspects {nom} under its own name.",
+      "tech": "The quality of {nom} in Sonar, under its key."
+    },
+    "jenkins_aucun_job_projet": {
+      "magic": "The watchtower has no work « {cle} »: hand it this kingdom's Jenkinsfile scroll.",
+      "tech": "Jenkins has no job « {cle} »: create a Pipeline from SCM job on this repository, it will read its Jenkinsfile."
+    },
+    "fichier_titre": {
+      "magic": "The scroll {nom}",
+      "tech": "{nom}"
+    },
+    "fichier_absent": {
+      "magic": "This kingdom has no {nom} yet: the star can write it on its lands, after its matter, if you confirm.",
+      "tech": "{nom} does not exist at the project root: the Star can write it, fitted to the stack, after confirmation."
+    },
+    "fichier_existe_identique": {
+      "magic": "This kingdom's {nom} is already the one the star proposes.",
+      "tech": "{nom} already exists at the root and matches the proposal."
+    },
+    "fichier_existe_different": {
+      "magic": "This kingdom already has its {nom}, different from the proposal: it is kept; replacing it is your call.",
+      "tech": "{nom} already exists, different from the proposal: it is kept; replacing it is a decision."
+    },
+    "fichier_reserve": {
+      "magic": "Only the archmage and the kingdom's founder write on its lands.",
+      "tech": "Only the admin and the project's creator can write at its root."
+    },
+    "fichier_voir": {
+      "magic": "Read the proposal",
+      "tech": "See the proposal"
+    },
+    "fichier_cacher": {
+      "magic": "Fold",
+      "tech": "Fold"
+    },
+    "fichier_ecrire": {
+      "magic": "Write {nom}",
+      "tech": "Write {nom}"
+    },
+    "fichier_remplacer": {
+      "magic": "Replace {nom}",
+      "tech": "Replace {nom}"
+    },
+    "fichier_question": {
+      "magic": "Write {nom} on this kingdom's lands?",
+      "tech": "Write {nom} at the project root?"
+    },
+    "fichier_remplacer_question": {
+      "magic": "Replace this kingdom's {nom}? The old one will be lost.",
+      "tech": "Replace {nom} at the project root? The current one will be overwritten."
+    },
+    "fichier_oui": {
+      "magic": "Yes, write it",
+      "tech": "Yes, write"
+    },
+    "fichier_ecrit": {
+      "magic": "{nom} is written on the kingdom's lands.",
+      "tech": "{nom} written at the project root."
+    },
+    "fichier_garde": {
+      "magic": "{nom} existed: it is kept.",
+      "tech": "{nom} already existed: kept."
+    },
+    "fichier_refuse": {
+      "magic": "The writing is refused.",
+      "tech": "Write refused."
+    },
+    "swagger_source_springdoc": {
+      "magic": "Read in the kingdom's application: {url}",
+      "tech": "Source: the project's application, {url}"
+    },
+    "swagger_source_fichier": {
+      "magic": "Read in the scroll {fichier} of its repository",
+      "tech": "Source: the file {fichier} of the repository"
+    },
+    "swagger_non-demarre_titre": {
+      "magic": "The kingdom's application sleeps",
+      "tech": "The project's application is not running"
+    },
+    "swagger_non-demarre": {
+      "magic": "Its counters live in its application: wake it, then read the sky again.",
+      "tech": "The OpenAPI doc is served by the application (springdoc): start it, then reload."
+    },
+    "swagger_erreur_titre": {
+      "magic": "The register is unreadable",
+      "tech": "Unreadable OpenAPI doc"
+    },
+    "swagger_erreur": {
+      "magic": "What was read is not a register of counters.",
+      "tech": "The document read is not a valid OpenAPI."
+    },
+    "swagger_absent_projet": {
+      "magic": "Neither an application with counters, nor an openapi scroll in its repository: nothing to show, and we do not invent it.",
+      "tech": "Neither springdoc in the project, nor an openapi.(yaml|json) file in its repository: nothing is shown instead."
+    },
+    "repli_projet": {
+      "magic": "The maps of the realm “{nom}” cannot be read from here yet: I am reading Yamzy World itself.",
+      "tech": "The running backend does not have the per-project routes yet (“{nom}”): reading Yamzy World itself."
+    },
+    "refus_projet_absent": {
+      "magic": "This kingdom does not exist.",
+      "tech": "Project not found."
+    },
+    "refus_projet_interdit": {
+      "magic": "This kingdom is not open to you.",
+      "tech": "Access to this project refused."
+    },
+    "refus_non_connecte": {
+      "magic": "You must be signed in to read this kingdom.",
+      "tech": "Sign-in required."
+    },
+    "refus_lecture": {
+      "magic": "This kingdom's sky cannot be read from here.",
+      "tech": "The project could not be read."
+    },
+    "mode_titre": {
+      "magic": "The Main Star — Yamétoile mode",
+      "tech": "Main Star — Yamétoile mode"
+    }
+  }
+}

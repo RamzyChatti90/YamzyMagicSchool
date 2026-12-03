@@ -1,0 +1,1760 @@
+{
+  "game": {
+    "back_world": {
+      "magic": "Retourner à Yamzy World",
+      "tech": "Retour à Yamzy World"
+    },
+    "change_realm": {
+      "magic": "Changer de royaume",
+      "tech": "Changer de projet"
+    },
+    "create_realm": {
+      "magic": "Créer ton royaume avec Aura",
+      "tech": "Créer ton projet avec Aura"
+    },
+    "map": {
+      "magic": "Carte du Royaume (M)",
+      "tech": "Carte des lieux (M)"
+    },
+    "travel": {
+      "magic": "Voyager",
+      "tech": "Se déplacer"
+    },
+    "circle": {
+      "magic": "Cercle",
+      "tech": "Équipe"
+    },
+    "close": "Fermer",
+    "logout": "Se déconnecter",
+    "login": "Se connecter",
+    "endless": {
+      "magic": "Mode infini",
+      "tech": "Mode libre"
+    },
+    "paused": {
+      "magic": "En pause — glissez pour tourner autour de la scène",
+      "tech": "En pause — glissez pour tourner autour de la scène"
+    },
+    "loading": "Chargement…",
+    "load_error": {
+      "magic": "Le passage ne s'ouvre pas",
+      "tech": "Erreur de chargement"
+    },
+    "pick_realm": {
+      "magic": "Choisis un royaume pour ouvrir « Commencer ».",
+      "tech": "Sélectionne un projet pour activer « Commencer »."
+    },
+    "start": {
+      "magic": "Commencer",
+      "tech": "Commencer"
+    },
+    "skip_intro": {
+      "magic": "Passer l'intro",
+      "tech": "Passer l'intro"
+    },
+    "simple": {
+      "magic": "Simple",
+      "tech": "Simple"
+    },
+    "mage_ability": {
+      "magic": "Pouvoir de mage",
+      "tech": "Pouvoir de mage"
+    },
+    "back": "Retour",
+    "next": "Suivant",
+    "resume": {
+      "magic": "Reprendre",
+      "tech": "Reprendre"
+    },
+    "back_menu": {
+      "magic": "Retour au menu",
+      "tech": "Retour au menu"
+    },
+    "retry": {
+      "magic": "Réessayer",
+      "tech": "Réessayer"
+    },
+    "replay": {
+      "magic": "Rejouer",
+      "tech": "Relancer"
+    },
+    "instructions": {
+      "magic": "Instructions",
+      "tech": "Instructions"
+    },
+    "missions": {
+      "magic": "Missions",
+      "tech": "Missions"
+    },
+    "missions_sub": {
+      "magic": "{attente} en attente · {rendues} rendues",
+      "tech": "{attente} en attente · {rendues} rendues"
+    },
+    "launch": {
+      "magic": "Lancer",
+      "tech": "Lancer"
+    },
+    "relaunch": {
+      "magic": "Relancer",
+      "tech": "Relancer"
+    },
+    "on_mission": {
+      "magic": "En mission…",
+      "tech": "En cours…"
+    },
+    "intro_week_mission": {
+      "magic": "Semaine {sem} — ta mission",
+      "tech": "Semaine {sem} — ton objectif"
+    },
+    "intro_atelier": {
+      "magic": "Ton atelier t'attend",
+      "tech": "Ton espace de travail t'attend"
+    },
+    "intro_welcome_room": {
+      "magic": "{nom} t'accueille dans {salle}.",
+      "tech": "{nom} t'accueille dans {salle}."
+    },
+    "intro_aura_crystal": {
+      "magic": "Voici l'élément central de mon atelier : ma boule de cristal. C'est en elle que je lis la vision d'un projet — approche, et protège-la comme ton propre royaume.",
+      "tech": "Voici la pièce maîtresse de mon atelier : ma boule de cristal. J'y lis la vision d'un projet — approche, et protège-la comme ton propre projet."
+    },
+    "sr_lang": "Langue",
+    "sr_register": "Registre",
+    "sr_conclave": "Conclave",
+    "lang_title": "Langue : {lang} (cliquer pour changer)",
+    "reg_title": "Registre : {reg}",
+    "reg_magic": "Magique",
+    "reg_tech": "Technique",
+    "reg_both": "Les deux",
+    "guide_on": {
+      "magic": "Silence, Yamétoile",
+      "tech": "Silence, Yamétoile"
+    },
+    "guide_off": {
+      "magic": "La Yamétoile explique ce jeu",
+      "tech": "Yamétoile explique ce jeu"
+    },
+    "conclave_open": {
+      "magic": "Ouvrir la Conclave (C)",
+      "tech": "Ouvrir la Conclave (C)"
+    },
+    "conclave_close": {
+      "magic": "Fermer la Conclave (C)",
+      "tech": "Fermer la Conclave (C)"
+    },
+    "logged_as": "Connecté : {nom}",
+    "sounds_state": "Sons : $$state.",
+    "mission_ARCHITECT_title": "Cartographier l'architecture du projet",
+    "mission_ARCHITECT_summary": "Lire l'arborescence, les modules et les dépendances pour bâtir la connaissance d'architecture, puis déposer les documents du projet dans la bibliothèque.",
+    "mission_NEXUS_title": "Dépouiller les branches git",
+    "mission_NEXUS_summary": "Relever branches, auteurs et historique récent pour alimenter l'arbre du projet.",
+    "mission_FORGE_title": "Parcourir le code du projet",
+    "mission_FORGE_summary": "Lire les sources principales pour comprendre les conventions, les entités et les points d'entrée avant tout développement.",
+    "mission_SENTINEL_title": "Relever les API exposées",
+    "mission_SENTINEL_summary": "Inventorier les endpoints (contrôleurs, RAML, specs) pour que le Studio propose des API prêtes à tester.",
+    "mission_AURA_title": "Dresser le planning du projet",
+    "mission_AURA_summary": "Assembler les rapports des autres sages en un planning de cycles exploitable.",
+    "chat_placeholder": {
+      "magic": "Parle-lui…",
+      "tech": "Écris ton message…"
+    },
+    "chat_placeholder_groupe": {
+      "magic": "Parle-leur…",
+      "tech": "Écris au groupe…"
+    },
+    "livre_cat_cours": {
+      "magic": "Cours",
+      "tech": "Cours"
+    },
+    "livre_cat_manuel": {
+      "magic": "Manuel",
+      "tech": "Manuel"
+    },
+    "livre_cat_plan": {
+      "magic": "Plans d'études",
+      "tech": "Plans d'études"
+    },
+    "livre_cat_kit": {
+      "magic": "Kits",
+      "tech": "Kits"
+    },
+    "livre_cat_lieu": {
+      "magic": "Lieux",
+      "tech": "Lieux"
+    },
+    "livre_cat_agents": {
+      "magic": "Sages",
+      "tech": "Sages"
+    },
+    "livre_cat_support": {
+      "magic": "Supports de séance",
+      "tech": "Supports de cours"
+    },
+    "livre_cat_scene": {
+      "magic": "Scènes des sages",
+      "tech": "Scènes de présentation"
+    },
+    "livre_numero": {
+      "magic": "n° {n} / {t}",
+      "tech": "n° {n} / {t}"
+    },
+    "livre_lire": {
+      "magic": "clic droit pour le lire",
+      "tech": "clic droit pour le lire"
+    },
+    "chat_cancel": {
+      "magic": "renoncer",
+      "tech": "annuler"
+    },
+    "chat_send": {
+      "magic": "envoyer",
+      "tech": "envoyer"
+    },
+    "chat_doc": {
+      "magic": "grimoire",
+      "tech": "doc"
+    },
+    "chat_doc_title": {
+      "magic": "Son grimoire — ce qu'il fait, ses outils, ses limites (narré)",
+      "tech": "Sa doc — ce qu'il fait, ses outils, ses limites (narrée)"
+    },
+    "chat_clear": {
+      "magic": "oublier",
+      "tech": "historique"
+    },
+    "chat_clear_title": {
+      "magic": "Effacer cette conversation — sans retour",
+      "tech": "Effacer l'historique de cette conversation — sans retour"
+    },
+    "orb_humeur_idle": { "magic": "prêt", "tech": "prêt" },
+    "orb_humeur_listening": { "magic": "à l’écoute", "tech": "écoute" },
+    "orb_humeur_thinking": { "magic": "réfléchit", "tech": "réflexion" },
+    "orb_humeur_speaking": { "magic": "parle", "tech": "réponse" },
+    "orb_toi": { "magic": "toi", "tech": "toi" },
+    "orb_texte": { "magic": "écrire", "tech": "texte" },
+    "orb_texte_aide": { "magic": "passer à l’écrit (Ctrl+Y)", "tech": "mode texte (Ctrl+Y)" },
+    "orb_parler": { "magic": "parler", "tech": "parler" },
+    "orb_fermer": { "magic": "fermer", "tech": "fermer" },
+    "orb_fermer_aide": { "magic": "fermer (Échap)", "tech": "fermer (Échap)" },
+    "orb_voix": { "magic": "passer à la voix", "tech": "mode vocal" },
+    "orb_vide": { "magic": "À l’écoute.", "tech": "Aucun message." },
+    "orb_vide_aide": { "magic": "Écris ta question, ou dis « hi yamzy » pour lui parler.", "tech": "Tape ta question, ou dis « hi yamzy » pour le mode vocal." },
+    "orb_attente": { "magic": "la réponse se prépare…", "tech": "réponse en cours…" },
+    "orb_saisie": { "magic": "parle à {agent}…", "tech": "message à {agent}…" },
+    "orb_envoyer": { "magic": "envoyer", "tech": "envoyer" },
+    "chat_connecteurs": {
+      "magic": "connecteurs",
+      "tech": "connecteurs"
+    },
+    "chat_connecteurs_title": {
+      "magic": "Les connecteurs du mage : Gmail, WhatsApp… à brancher et à tester",
+      "tech": "Les connecteurs : Gmail, WhatsApp… configuration et test d'envoi"
+    },
+    "chat_sure": {
+      "magic": "sûr ?",
+      "tech": "sûr ?"
+    },
+    "chat_emotion": {
+      "magic": "Son humeur : le ton de sa voix et ses yeux (gardée)",
+      "tech": "Émotion de ce sage : sa voix et ses yeux (persistée)"
+    },
+    "next_mission": {
+      "magic": "Rejoindre {magicien}",
+      "tech": "Aller chez {magicien}"
+    },
+    "chat_skills": {
+      "magic": "talents",
+      "tech": "competences"
+    },
+    "chat_skills_title": {
+      "magic": "Ce que le registre a releve de son travail",
+      "tech": "Ses chiffres releves : missions, reussite, duree"
+    },
+    "chat_agent_title": {
+      "magic": "À qui tu parles : choisis un autre magicien, chacun garde sa conversation",
+      "tech": "À quel sage tu écris : chacun garde sa conversation"
+    },
+    "chat_actions": {
+      "magic": "actions",
+      "tech": "actions"
+    },
+    "chat_actions_title": {
+      "magic": "Ce que ce magicien sait faire en un geste",
+      "tech": "Les actions prédéfinies de ce sage"
+    },
+    "page_recharger": {
+      "magic": "Rejouer la page depuis le début",
+      "tech": "Recharger la page"
+    },
+    "page_copier": {
+      "magic": "Copier le texte de la page",
+      "tech": "Copier le HTML"
+    },
+    "page_code": {
+      "magic": "Voir ce qui est écrit derrière la page",
+      "tech": "Voir le HTML"
+    },
+    "page_fermer": {
+      "magic": "Fermer la page",
+      "tech": "Fermer la page"
+    },
+    "page_plein": {
+      "magic": "La page dans toute la fenêtre",
+      "tech": "La page en plein écran"
+    },
+    "page_reduire": {
+      "magic": "Réduire la page",
+      "tech": "Réduire la page"
+    },
+    "action_aura_prioriser": {
+      "magic": "Prioriser",
+      "tech": "Prioriser"
+    },
+    "action_aura_prioriser_p": {
+      "magic": "Priorise le Book of Decrees du royaume : classe les prophecies par valeur et urgence, et explique ton ordre.",
+      "tech": "Priorise le backlog du projet : classe les tickets par valeur et urgence, et explique ton ordre."
+    },
+    "action_aura_doublons": {
+      "magic": "Doublons",
+      "tech": "Doublons"
+    },
+    "action_aura_doublons_p": {
+      "magic": "Détecte les doublons dans le Book of Decrees et propose lesquels fusionner.",
+      "tech": "Détecte les doublons dans le backlog et propose lesquels fusionner."
+    },
+    "action_aura_decouper": {
+      "magic": "Découper",
+      "tech": "Découper"
+    },
+    "action_aura_decouper_p": {
+      "magic": "Repère les prophecies trop grosses du Book of Decrees et propose un découpage en stories livrables.",
+      "tech": "Repère les tickets trop gros du backlog et propose un découpage en stories livrables."
+    },
+    "action_aura_sprint": {
+      "magic": "Prochain sprint",
+      "tech": "Prochain sprint"
+    },
+    "action_aura_sprint_p": {
+      "magic": "Propose les prophecies à embarquer dans le prochain sprint, selon leur priorité et la capacité.",
+      "tech": "Propose les tickets à embarquer dans le prochain sprint, selon leur priorité et la capacité."
+    },
+    "action_tempo_daily": {
+      "magic": "Daily",
+      "tech": "Daily"
+    },
+    "action_tempo_daily_p": {
+      "magic": "Prépare le daily de l'équipage : qui fait quoi aujourd'hui, et ce qui risque de coincer.",
+      "tech": "Prépare le daily de l'équipe : qui fait quoi aujourd'hui, et ce qui risque de coincer."
+    },
+    "action_tempo_blocages": {
+      "magic": "Blocages",
+      "tech": "Blocages"
+    },
+    "action_tempo_blocages_p": {
+      "magic": "Liste ce qui bloque l'équipage en ce moment et propose la conversation qui libère chaque blocage.",
+      "tech": "Liste les blocages de l'équipe en ce moment et propose la conversation qui libère chacun."
+    },
+    "action_tempo_sprint": {
+      "magic": "État du sprint",
+      "tech": "État du sprint"
+    },
+    "action_tempo_sprint_p": {
+      "magic": "Fais le point sur le sprint en cours : ce qui est fini, ce qui reste, et si l'objectif tient.",
+      "tech": "Fais le point sur le sprint en cours : ce qui est fini, ce qui reste, et si l'objectif tient."
+    },
+    "action_tempo_retro": {
+      "magic": "Rétrospective",
+      "tech": "Rétrospective"
+    },
+    "action_tempo_retro_p": {
+      "magic": "Prépare la rétrospective : ce qui a bien marché, ce qui a coincé, et une amélioration à essayer.",
+      "tech": "Prépare la rétrospective : ce qui a bien marché, ce qui a coincé, et une amélioration à essayer."
+    },
+    "action_forge_increment": {
+      "magic": "Prochain incrément",
+      "tech": "Prochain incrément"
+    },
+    "action_forge_increment_p": {
+      "magic": "Dis-moi quel incrément forger maintenant dans ce royaume, et par où tu commencerais.",
+      "tech": "Dis-moi quel incrément développer maintenant dans ce projet, et par où tu commencerais."
+    },
+    "action_forge_decouper": {
+      "magic": "Découper la tâche",
+      "tech": "Découper la tâche"
+    },
+    "action_forge_decouper_p": {
+      "magic": "Découpe le travail en cours en petites étapes que tu peux forger et vérifier une à une.",
+      "tech": "Découpe le travail en cours en petites étapes que tu peux coder et vérifier une à une."
+    },
+    "action_forge_build": {
+      "magic": "Le build",
+      "tech": "Le build"
+    },
+    "action_forge_build_p": {
+      "magic": "Dis-moi où en est le build du royaume, et ce que tu corrigerais d'abord s'il casse.",
+      "tech": "Dis-moi où en est le build du projet, et ce que tu corrigerais d'abord s'il casse."
+    },
+    "action_forge_dette": {
+      "magic": "Dette",
+      "tech": "Dette"
+    },
+    "action_forge_dette_p": {
+      "magic": "Repère ce qui mérite d'être reforgé dans le royaume, sans changer ce que ça fait, et dis pourquoi.",
+      "tech": "Repère la dette technique du projet qui mérite un refactoring, et dis pourquoi."
+    },
+    "action_archi_decision": {
+      "magic": "Décision",
+      "tech": "Décision"
+    },
+    "action_archi_decision_p": {
+      "magic": "Quelle décision structurante le royaume doit-il prendre maintenant ? Dis-moi laquelle et pourquoi.",
+      "tech": "Quelle décision d'architecture le projet doit-il prendre maintenant ? Dis-moi laquelle et pourquoi."
+    },
+    "action_archi_decrets": {
+      "magic": "Décrets",
+      "tech": "Liste des changements"
+    },
+    "action_archi_decrets_p": {
+      "magic": "Écris les décrets du prochain travail : la liste précise des changements à faire, dans l'ordre.",
+      "tech": "Écris la liste précise des changements du prochain ticket, dans l'ordre."
+    },
+    "action_archi_options": {
+      "magic": "Options",
+      "tech": "Options"
+    },
+    "action_archi_options_p": {
+      "magic": "Compare deux chemins possibles pour le prochain travail, avec ce que chacun coûte et rapporte.",
+      "tech": "Compare deux options pour le prochain ticket, avec le coût et le gain de chacune."
+    },
+    "action_archi_risques": {
+      "magic": "Risques",
+      "tech": "Risques"
+    },
+    "action_archi_risques_p": {
+      "magic": "Quels sont les plus gros risques de ce royaume en ce moment, et comment les réduire ?",
+      "tech": "Quels sont les plus gros risques techniques du projet en ce moment, et comment les réduire ?"
+    },
+    "action_sentinel_diff": {
+      "magic": "Relire",
+      "tech": "Relire le diff"
+    },
+    "action_sentinel_diff_p": {
+      "magic": "Relis le dernier travail ligne par ligne et dis-moi ce que tu y vois, preuves à l'appui.",
+      "tech": "Relis le dernier diff ligne par ligne et dis-moi ce que tu y vois, preuves à l'appui."
+    },
+    "action_sentinel_plan": {
+      "magic": "Plan d'épreuves",
+      "tech": "Plan de test"
+    },
+    "action_sentinel_plan_p": {
+      "magic": "Écris le plan d'épreuves du travail en cours : ce qu'il faut vérifier, et comment.",
+      "tech": "Écris le plan de test du ticket en cours : ce qu'il faut vérifier, et comment."
+    },
+    "action_sentinel_limites": {
+      "magic": "Cas limites",
+      "tech": "Cas limites"
+    },
+    "action_sentinel_limites_p": {
+      "magic": "Quels cas limites risquent de casser le travail en cours ?",
+      "tech": "Quels cas limites risquent de casser le ticket en cours ?"
+    },
+    "action_sentinel_verdict": {
+      "magic": "Verdict",
+      "tech": "Verdict"
+    },
+    "action_sentinel_verdict_p": {
+      "magic": "Donne ton verdict sur le dernier travail : validé ou non, et sur quelles preuves.",
+      "tech": "Donne ton verdict sur le dernier ticket : validé ou non, et sur quelles preuves."
+    },
+    "action_bug_traquer": {
+      "magic": "Traquer",
+      "tech": "Traquer"
+    },
+    "action_bug_traquer_p": {
+      "magic": "Quel est le bug le plus urgent à traquer dans ce royaume, et par où tu commences ?",
+      "tech": "Quel est le bug le plus urgent du projet, et par où tu commences ?"
+    },
+    "action_bug_reproduire": {
+      "magic": "Reproduire",
+      "tech": "Reproduire"
+    },
+    "action_bug_reproduire_p": {
+      "magic": "Dis-moi comment reproduire le dernier échec, pas à pas.",
+      "tech": "Dis-moi comment reproduire le dernier échec, pas à pas."
+    },
+    "action_bug_racine": {
+      "magic": "Cause réelle",
+      "tech": "Cause racine"
+    },
+    "action_bug_racine_p": {
+      "magic": "Remonte à la vraie cause du dernier échec en lisant les journaux, et écris ton diagnostic.",
+      "tech": "Remonte à la cause racine du dernier échec en lisant les logs, et écris ton diagnostic."
+    },
+    "action_bug_rats": {
+      "magic": "Exceptions avalées",
+      "tech": "Exceptions avalées"
+    },
+    "action_bug_rats_p": {
+      "magic": "Cherche les erreurs avalées en silence dans le royaume, et dis où elles se cachent.",
+      "tech": "Cherche les exceptions avalées en silence dans le projet, et dis où elles se cachent."
+    },
+    "action_yametoile_ou": {
+      "magic": "Où j'en suis",
+      "tech": "Où j'en suis"
+    },
+    "action_yametoile_ou_p": {
+      "magic": "Où j'en suis dans mon parcours à l'Académie ?",
+      "tech": "Où j'en suis dans mon cursus ?"
+    },
+    "action_yametoile_suite": {
+      "magic": "Et ensuite",
+      "tech": "Étape suivante"
+    },
+    "action_yametoile_suite_p": {
+      "magic": "Que dois-je faire maintenant, et où dois-je aller ?",
+      "tech": "Quelle est ma prochaine étape ?"
+    },
+    "action_yametoile_qui": {
+      "magic": "Qui peut m'aider",
+      "tech": "Quel sage contacter"
+    },
+    "action_yametoile_qui_p": {
+      "magic": "Quel magicien de l'équipage peut m'aider pour ce que je fais en ce moment ?",
+      "tech": "Quel agent de l'équipe peut m'aider pour ce que je fais en ce moment ?"
+    },
+    "wb_gate_call": {
+      "magic": "à valider avant de partir",
+      "tech": "à valider avant l'appel"
+    },
+    "wb_gate_plan": {
+      "magic": "son plan, à valider avant qu'il parte",
+      "tech": "son plan, à valider avant le départ"
+    },
+    "wb_ok": {
+      "magic": "valider",
+      "tech": "valider"
+    },
+    "wb_ko": {
+      "magic": "refuser",
+      "tech": "refuser"
+    },
+    "wb_note_call": {
+      "magic": "sans décision, l'appel est refusé au bout de cinq minutes.",
+      "tech": "sans décision, l'appel est refusé au bout de cinq minutes."
+    },
+    "wb_note_plan": {
+      "magic": "sans décision, il ne part pas au bout de cinq minutes.",
+      "tech": "sans décision, il ne part pas au bout de cinq minutes."
+    },
+    "ya_verdict_flou": "je passe derrière {nom} : {detail}. je ne peux donc pas dire que la mission est acquise.",
+    "ya_verdict_ok": "je passe derrière {nom} : {detail}. la mission tient.",
+    "ya_verdict_ko": "je passe derrière {nom} : {detail}. la mission ne tient pas.",
+    "ya_sans_royaume": "je ne sais pas sur quel royaume vérifier ce travail.",
+    "ya_bravo_gain": "bien joué. cette mission te vaut {gain} étoiles de plus, tu en as {total}.",
+    "ya_bravo_total": "bien joué. {nom} a tenu sa parole, et tu comptes maintenant {total} étoiles.",
+    "chat_registre_muet": "je n'arrive pas à lire le registre : je ne peux pas te montrer mes chiffres.",
+    "chat_mes_chiffres": "voici ce que le registre a relevé de mon travail : {n} mission(s), {taux} pour cent de réussite.",
+    "chat_rien_releve": "le registre n'a encore rien relevé de moi sur ce royaume.",
+    "plan_veut_partir": "{nom} veut partir en mission : {titre}",
+    "plan_montre": "{nom} te montre son plan avant de partir. relis-le, puis tranche.",
+    "plan_mot": "mon plan",
+    "plan_etapes": "etapes",
+    "plan_faites": "faites",
+    "plan_restent": "restent",
+    "plan_avancement": "avancement",
+    "plan_juge": "yametoile vérifiera : {quoi}",
+    "plan_refus": "je ne pars pas : tu n'as pas validé mon plan.",
+    "critere_ARCHITECT": "des documents déposés dans la bibliothèque du projet",
+    "critere_FORGE": "une arborescence de code lisible par le studio",
+    "critere_NEXUS": "des branches réelles du dépôt",
+    "critere_SENTINEL": "un inventaire des points d entrée exposés",
+    "critere_AURA": "un planning de cycles exploitable",
+    "frise_titre": {
+      "magic": "Quêtes · {n} séances",
+      "tech": "Programme · {n} séances"
+    },
+    "frise_sous": {
+      "magic": "1 h par semaine · 4 trimestres · semaine {sem}",
+      "tech": "1 h par semaine · 4 trimestres · semaine {sem}"
+    },
+    "statut_LOCKED": {
+      "magic": "Verrouillée",
+      "tech": "Verrouillée"
+    },
+    "statut_PLANNED": {
+      "magic": "Programmée",
+      "tech": "Planifiée"
+    },
+    "statut_DONE": {
+      "magic": "Réussie",
+      "tech": "Validée"
+    },
+    "statut_FAILED": {
+      "magic": "À rejouer",
+      "tech": "À refaire"
+    },
+    "fiche_examen": {
+      "magic": "Évaluation",
+      "tech": "Évaluation"
+    },
+    "fiche_niv": {
+      "magic": "Niv. {n}",
+      "tech": "Niv. {n}"
+    },
+    "fiche_rang_max": {
+      "magic": "Rang maximal atteint",
+      "tech": "Niveau maximal atteint"
+    },
+    "fiche_verrou_t": {
+      "magic": "Séance verrouillée",
+      "tech": "Séance verrouillée"
+    },
+    "fiche_verrou_1": {
+      "magic": "il te faut le rang",
+      "tech": "il te faut le niveau"
+    },
+    "fiche_verrou_2": {
+      "magic": "(niveau {niv}) : encore",
+      "tech": "(niveau {niv}) : encore"
+    },
+    "fiche_verrou_3": {
+      "magic": "Tu es",
+      "tech": "Tu es"
+    },
+    "fiche_verrou_note": {
+      "magic": "Le rang ne monte que par les missions validées — rejoue celles restées en Test failed.",
+      "tech": "Le niveau ne monte que par les missions validées — refais celles restées en Test failed."
+    },
+    "fiche_ok_t": {
+      "magic": "Mission validée",
+      "tech": "Mission validée"
+    },
+    "fiche_ok_suite": {
+      "magic": "tu es",
+      "tech": "tu es"
+    },
+    "fiche_ok_prochain": {
+      "magic": "Prochain rang",
+      "tech": "Prochain niveau"
+    },
+    "fiche_ok_dans": {
+      "magic": "dans {xp} XP.",
+      "tech": "dans {xp} XP."
+    },
+    "fiche_ko_t": {
+      "magic": "Test failed",
+      "tech": "Test failed"
+    },
+    "fiche_ko_txt": {
+      "magic": "la mission retourne à ton backlog et se rejoue la semaine suivante. Elle ne bloque pas le cursus, mais tant qu'elle n'est pas Done elle ne rapporte aucun XP.",
+      "tech": "la mission retourne à ton backlog et se refait la semaine suivante. Elle ne bloque pas le cursus, mais tant qu'elle n'est pas Done elle ne rapporte aucun XP."
+    },
+    "fiche_objectif": {
+      "magic": "Objectif du trimestre",
+      "tech": "Objectif du trimestre"
+    },
+    "fiche_livrable": {
+      "magic": "Livrable attendu",
+      "tech": "Livrable attendu"
+    },
+    "fiche_deroule": {
+      "magic": "Déroulé de l'heure",
+      "tech": "Déroulé de l'heure"
+    },
+    "fiche_plus_tard": {
+      "magic": "Plus tard",
+      "tech": "Plus tard"
+    },
+    "deroule_appel": {
+      "magic": "Appel",
+      "tech": "Ouverture"
+    },
+    "deroule_lecon": {
+      "magic": "Leçon",
+      "tech": "Apport"
+    },
+    "deroule_atelier": {
+      "magic": "Atelier",
+      "tech": "Atelier"
+    },
+    "deroule_mission": {
+      "magic": "Mission",
+      "tech": "Livrable"
+    },
+    "deroule_verdict": {
+      "magic": "Verdict",
+      "tech": "Verdict"
+    },
+    "deroule_appel_q": {
+      "magic": "la Yamétoile ouvre la salle et énonce la mission de la semaine",
+      "tech": "Yamétoile ouvre la séance et énonce l'objectif de la semaine"
+    },
+    "deroule_lecon_q": {
+      "magic": "le prof-sage apparaît et pose son apport sur la table",
+      "tech": "le formateur présente son apport"
+    },
+    "deroule_atelier_q": {
+      "magic": "tu manipules dans la room — c'est le gameplay, pas un diaporama",
+      "tech": "tu manipules dans la salle — c'est de la pratique, pas un diaporama"
+    },
+    "deroule_mission_q": {
+      "magic": "tu produis le livrable et tu le soumets",
+      "tech": "tu produis le livrable et tu le soumets"
+    },
+    "deroule_verdict_q": {
+      "magic": "le prof rend DONE ou TEST_FAILED",
+      "tech": "le formateur rend DONE ou TEST_FAILED"
+    },
+    "decision_ok": "j'accepte",
+    "decision_ko": "j'annule",
+    "fin_suite": {
+      "magic": "Rejoindre {magicien}",
+      "tech": "Aller chez {magicien}"
+    },
+    "fil_reprise": {
+      "magic": "reprise — {quand}",
+      "tech": "nouvelle conversation — {quand}"
+    },
+    "fil_aujourdhui": "aujourd'hui",
+    "fil_hier": "hier",
+    "hdr_conclave": {
+      "magic": "Ouvrir la Conclave",
+      "tech": "Ouvrir la Conclave"
+    },
+    "hdr_atelier": {
+      "magic": "Son atelier en grand",
+      "tech": "Son atelier en plein écran"
+    },
+    "hdr_guide": {
+      "magic": "Yamétoile explique",
+      "tech": "Yamétoile explique"
+    },
+    "hdr_cercle": {
+      "magic": "Le Cercle des Murmures",
+      "tech": "La réunion d'équipe"
+    },
+    "guide_titre": {
+      "magic": "Ta premiere mission, pas a pas",
+      "tech": "Ta premiere mission, pas a pas"
+    },
+    "guide_sous": {
+      "magic": "Six etapes, dans l'ordre ou tu les vivras. Ce qui se copie se copie en un clic.",
+      "tech": "Six etapes, dans l'ordre ou tu les vivras. Ce qui se copie se copie en un clic."
+    },
+    "guide_preuve": {
+      "magic": "Tu sauras que c'est fait quand :",
+      "tech": "Critere de reussite :"
+    },
+    "guide_envoyer": { "magic": "demander au prof", "tech": "demander au professeur" },
+    "guide_envoye": { "magic": "envoyé ✓", "tech": "envoyé ✓" },
+    "guide_copier": {
+      "magic": "copier",
+      "tech": "copier"
+    },
+    "guide_copie": {
+      "magic": "copie",
+      "tech": "copie"
+    },
+    "guide_pied": {
+      "magic": "Chaque atelier est un jeu : on n'y lit pas un diaporama, on y fait le geste. Si une etape ne se passe pas comme ecrit ici, c'est un defaut, pas ta faute.",
+      "tech": "Chaque atelier est un exercice pratique : on n'y lit pas un diaporama, on y fait le geste. Si une etape ne se passe pas comme ecrit ici, c'est un defaut, pas ta faute."
+    },
+    "guide_e1_t": {
+      "magic": "Entre dans le chateau",
+      "tech": "Ouvre l'Academie"
+    },
+    "guide_e1_g": {
+      "magic": "Depuis l'ecran-titre, clique Commencer. Passer l'intro t'y emmene directement.",
+      "tech": "Depuis l'ecran-titre, clique Commencer. Passer l'intro t'y emmene directement."
+    },
+    "guide_e1_p": {
+      "magic": "tu marches dans le hall, et la frise des quetes apparait a droite.",
+      "tech": "tu es dans le hall, et le planning apparait a droite."
+    },
+    "guide_e2_t": {
+      "magic": "Donne un royaume a Aura",
+      "tech": "Cree ou importe ton projet"
+    },
+    "guide_e2_g": {
+      "magic": "Clique le + du bandeau, choisis Import, colle le chemin d'un dossier de code, puis valide.",
+      "tech": "Clique le + du bandeau, choisis Import, colle le chemin d'un dossier de code, puis valide."
+    },
+    "guide_e2_p": {
+      "magic": "Aura annonce ton royaume et cinq magiciens apparaissent dans le tableau des missions.",
+      "tech": "le projet est cree et cinq missions de reconnaissance apparaissent."
+    },
+    "guide_e3_t": {
+      "magic": "Relis la fiche de ton royaume",
+      "tech": "Relis la fiche du projet"
+    },
+    "guide_e3_g": {
+      "magic": "Aura te lit le nom, la description et la vision qu'elle a ecrits, et te les montre dans son volet. Corrige ce que tu veux, puis tranche.",
+      "tech": "Aura lit le nom, la description et la vision qu'elle a ecrits, et les affiche dans son volet. Corrige ce que tu veux, puis valide."
+    },
+    "guide_e3_p": {
+      "magic": "tu as clique valider, et Aura dit que ton royaume est pret.",
+      "tech": "tu as clique valider, et Aura confirme que le projet est pret."
+    },
+    "guide_e4_t": {
+      "magic": "Envoie ton premier magicien",
+      "tech": "Lance ta premiere mission"
+    },
+    "guide_e4_g": {
+      "magic": "Dans le tableau des missions, clique Lancer sur Architect. Son volet s'ouvre et il te montre son plan.",
+      "tech": "Dans le tableau des missions, clique Lancer sur Architect. Son volet s'ouvre et affiche son plan."
+    },
+    "guide_e4_p": {
+      "magic": "tu vois son plan, avec le critere sur lequel Yametoile le jugera.",
+      "tech": "le plan s'affiche, avec le critere de verification."
+    },
+    "guide_e5_t": {
+      "magic": "Tranche : rien ne part sans toi",
+      "tech": "Valide le plan"
+    },
+    "guide_e5_g": {
+      "magic": "Lis le plan, puis clique valider. Sans ton accord, le magicien ne part pas.",
+      "tech": "Lis le plan, puis clique valider. Sans accord, la mission ne part pas."
+    },
+    "guide_e5_p": {
+      "magic": "le magicien rend son rapport dans son volet, avec de vrais chiffres du projet.",
+      "tech": "la mission rend son rapport, avec les chiffres reels du projet."
+    },
+    "guide_e6_t": {
+      "magic": "Ecoute le verdict, puis avance",
+      "tech": "Lis le verdict, puis avance"
+    },
+    "guide_e6_g": {
+      "magic": "Yametoile passe derriere lui et verifie en base. Si la mission tient, le bouton de la carte t'emmene au magicien suivant.",
+      "tech": "Yametoile verifie le travail en base. Si la mission tient, le bouton de la carte mene a la suivante."
+    },
+    "guide_e6_p": {
+      "magic": "elle te felicite, tes etoiles montent, et la carte devient verte.",
+      "tech": "le verdict est positif, ton XP monte, et la carte passe au vert."
+    },
+    "guide_bouton": {
+      "magic": "Pas a pas",
+      "tech": "Pas a pas"
+    },
+    "video_cours": {
+      "magic": "Le cours filmé",
+      "tech": "Vidéo du cours"
+    },
+    "fin_gagne": "Vous avez reussi !",
+    "fin_perdu": "Partie perdue",
+    "sort_recharge_1": "Le sort",
+    "sort_recharge_2": "est encore en recharge.",
+    "salut_AURA": {
+      "magic": "Salut ! Ici Aura, ta Product Owner. Sur quoi veux-tu qu'on priorise aujourd'hui ?",
+      "tech": "Bonjour, Aura, Product Owner. Sur quoi veux-tu qu'on priorise aujourd'hui ?"
+    },
+    "salut_NEXUS": {
+      "magic": "Hey ! Tempo, ton Scrum Master. Un blocage a lever ou on prepare le daily ?",
+      "tech": "Bonjour, Tempo, Scrum Master. Un blocage a lever ou on prepare le point du jour ?"
+    },
+    "salut_FORGE": {
+      "magic": "Yo ! Forge a la forge. Quel increment on build aujourd'hui ?",
+      "tech": "Bonjour, Forge, developpeur. Quel increment on construit aujourd'hui ?"
+    },
+    "salut_ARCHITECT": {
+      "magic": "Bonjour. Architect, l'Oracle. Quelle decision structurante veux-tu explorer ?",
+      "tech": "Bonjour, Architect, stakeholder. Quelle decision structurante veux-tu explorer ?"
+    },
+    "salut_SENTINEL": {
+      "magic": "Salut. Sentinel, QA. Quel ticket veux-tu que je passe en revue ?",
+      "tech": "Bonjour, Sentinel, QA. Quel ticket veux-tu que je passe en revue ?"
+    },
+    "salut_BUG_HUNTER": {
+      "magic": "Salut ! Bug Hunter. Un bug a traquer ? Donne-moi les details.",
+      "tech": "Bonjour, Bug Hunter, test. Un bug a analyser ? Donne-moi les details."
+    },
+    "salut_ORACLE": {
+      "magic": "Bienvenue, mage. Oracle, l'ordre du sprint. Quel sprint veux-tu que je lise ?",
+      "tech": "Bonjour, Oracle, priorisation. Quel sprint veux-tu que j'ordonne ?"
+    },
+    "salut_MIRROR": {
+      "magic": "Salut. Mirror, le reflet du code. Quel code veux-tu que je regarde en face ?",
+      "tech": "Bonjour, Mirror, revue critique. Quel code veux-tu que je relise ?"
+    },
+    "salut_FORGE_SECURITY": {
+      "magic": "Salut. Forge Security, les serrures. Quel endpoint veux-tu que je ferme ?",
+      "tech": "Bonjour, Forge Security, securite. Quel endpoint veux-tu que j'audite ?"
+    },
+    "salut_FORGE_PERF": {
+      "magic": "Salut ! Forge Perf, la vitesse. On mesure d'abord : quelle page ?",
+      "tech": "Bonjour, Forge Perf, performance. Quelle page ou requete veux-tu mesurer ?"
+    },
+    "salut_FORGE_DATA": {
+      "magic": "Bienvenue. Forge Data, les registres. Quel schema veux-tu faire evoluer ?",
+      "tech": "Bonjour, Forge Data, base de donnees. Quel schema veux-tu faire evoluer ?"
+    },
+    "salut_TESTER_LOAD": {
+      "magic": "Salut ! Tester Load, la tempete. Quel endpoint veux-tu mettre sous charge ?",
+      "tech": "Bonjour, Tester Load, tests de charge. Quel endpoint veux-tu stresser ?"
+    },
+    "salut_CHRONICLE": {
+      "magic": "Bienvenue. Chronicle, la memoire du chateau. Quel sprint veux-tu que je raconte ?",
+      "tech": "Bonjour, Chronicle, historique. Quel sprint veux-tu que je resume ?"
+    },
+    "salut_REGISSEUR": {
+      "magic": "Bienvenue au théâtre. Cintrel, le régisseur. Quelle scène veux-tu monter ?",
+      "tech": "Bonjour, Cintrel, régisseur du Théâtre. Quelle scène veux-tu créer ?"
+    },
+    "salut_CADREUR": {
+      "magic": "Manivel, le cadreur. Dis-moi qui parle, je le garde dans le cadre.",
+      "tech": "Bonjour, Manivel, cadreur du Théâtre. Quelle scène veux-tu filmer ?"
+    },
+    "salut_SCENARISTE": {
+      "magic": "Didascal, le scénariste. Donne-moi une idée, je te rends une scène.",
+      "tech": "Bonjour, Didascal, scénariste du Théâtre. Quel script veux-tu écrire ?"
+    },
+    "salut_SCRIPTE": {
+      "magic": "Pagine, la scripte. Ici, aucune page ne se perd. Quel script cherches-tu ?",
+      "tech": "Bonjour, Pagine, scripte du Théâtre. Quel script veux-tu ouvrir, dupliquer ou ranger ?"
+    },
+    "salut_INGENIEUR_SON": {
+      "magic": "Perchel, l'ingénieur du son. Quelle scène veux-tu faire sonner ?",
+      "tech": "Bonjour, Perchel, ingénieur du son du Théâtre. Sur quelle scène règle-t-on les niveaux ?"
+    },
+    "salut_MONTEUR_SON": {
+      "magic": "Ciselin, le monteur son. Apporte-moi un son, je le taille à la mesure de ta scène.",
+      "tech": "Bonjour, Ciselin, monteur son du Théâtre. Quel son veux-tu importer et caler ?"
+    },
+    "salut_DIRECTRICE_ECOLE": {
+      "magic": "Bonjour ! Ardoisine, la directrice de la Magic School. On apprend ensemble ?",
+      "tech": "Bonjour, Ardoisine, directrice de la Magic School. Quelle leçon veux-tu ouvrir ?"
+    },
+    "salut_MEDECIN_FOU": {
+      "magic": "Ah ! Un visiteur ! Docteur Fulgurin, faiseur de sages. Volteron et moi attendions l'orage : que fait-on naître aujourd'hui ?",
+      "tech": "Bonjour, docteur Fulgurin, création des agents. Quel agent veux-tu créer ou modifier ?"
+    },
+    "salut_YAMETOILE": {
+      "magic": "Bienvenue, mage. Yametoile, l'accueil de l'equipage. Par quoi commence-t-on ?",
+      "tech": "Bonjour, Yametoile, guide. Par quoi commence-t-on ?"
+    },
+    "fiche_trimestre": {
+      "magic": "Trimestre {n}",
+      "tech": "Trimestre {n}"
+    },
+    "fiche_semaine": {
+      "magic": "semaine {n}/{total}",
+      "tech": "semaine {n}/{total}"
+    },
+    "frise_trimestre": {
+      "magic": "T{n}",
+      "tech": "T{n}"
+    },
+    "frise_doyen": {
+      "magic": "doyen",
+      "tech": "référent"
+    },
+    "frise_date_aria": {
+      "magic": "Date de la séance {n}",
+      "tech": "Date de la séance {n}"
+    },
+    "frise_vide": {
+      "magic": "Le cursus n’est pas encore chargé.",
+      "tech": "Le cursus n’est pas encore chargé."
+    },
+    "entree_aria": {
+      "magic": "Séance {n}",
+      "tech": "Séance {n}"
+    },
+    "entree_semaine": {
+      "magic": "Semaine {n}",
+      "tech": "Semaine {n}"
+    },
+    "entree_cours_de": {
+      "magic": "Cours de",
+      "tech": "Animé par"
+    },
+    "entree_entrer": {
+      "magic": "Entrer",
+      "tech": "Entrer"
+    },
+    "entree_passer": {
+      "magic": "Passer l’intro",
+      "tech": "Passer l’intro"
+    },
+    "entree_ouvre": {
+      "magic": "{qui} ouvre la séance",
+      "tech": "{qui} ouvre la session"
+    },
+    "entree_mission": {
+      "magic": "Mission :",
+      "tech": "Livrable :"
+    },
+    "entree_voir_sorts": {
+      "magic": "Voir les sorts",
+      "tech": "Voir les actions"
+    },
+    "entree_passer_sorts": {
+      "magic": "Passer aux sorts",
+      "tech": "Passer aux actions"
+    },
+    "entree_a_toi": {
+      "magic": "À toi de jouer",
+      "tech": "À toi de jouer"
+    },
+    "entree_dit_bonjour": {
+      "magic": "Semaine {n}, {salle}. Je suis {qui}, {role}.",
+      "tech": "Semaine {n}, {salle}. Je suis {qui}, {role}."
+    },
+    "entree_dit_retenir": {
+      "magic": "Ce que tu dois retenir de cette heure :",
+      "tech": "Ce que tu dois retenir de cette heure :"
+    },
+    "entree_dit_ici": {
+      "magic": "Ici, sur le drone-chocolatine,",
+      "tech": "Ici, sur le drone-chocolatine,"
+    },
+    "entree_dit_mission": {
+      "magic": "Ta mission de la semaine :",
+      "tech": "Ton livrable de la semaine :"
+    },
+    "entree_dit_livrer": {
+      "magic": "Tu me la livres à la sortie.",
+      "tech": "Tu me le livres à la sortie."
+    },
+    "entree_sort_tracer": {
+      "magic": "Trace sa forme dans l’air pour le lancer ; il faut ensuite le laisser recharger.",
+      "tech": "Trace sa forme dans l’air pour le lancer ; il faut ensuite le laisser recharger."
+    },
+    "entree_reste_mission": {
+      "magic": "Tu as les sorts. Reste la mission :",
+      "tech": "Tu as les actions. Reste le livrable :"
+    },
+    "entree_fermer": {
+      "magic": "Ferme ce grimoire pour entrer en séance.",
+      "tech": "Ferme ce guide pour entrer en session."
+    },
+    "quete_semaine": {
+      "magic": "Quête · Semaine {n}",
+      "tech": "Tâche · Semaine {n}"
+    },
+    "quete_regarde": {
+      "magic": "… LA MAGIE REGARDE",
+      "tech": "… CONTRÔLE EN COURS"
+    },
+    "quete_accompli": {
+      "magic": "J’AI ACCOMPLI MA MISSION",
+      "tech": "J’AI TERMINÉ"
+    },
+    "quete_verifier": {
+      "magic": "⚡ VÉRIFIER MA MISSION",
+      "tech": "⚡ VÉRIFIER"
+    },
+    "quete_backend": {
+      "magic": "la magie n’atteint pas le backend — est-il allumé (:8088) ?",
+      "tech": "le backend ne répond pas — est-il allumé (:8088) ?"
+    },
+    "action_creer_projet": {
+      "magic": "Créer mon projet",
+      "tech": "Créer mon projet"
+    },
+    "action_creer_ticket": {
+      "magic": "Créer le ticket de ma mission",
+      "tech": "Créer le ticket de ma tâche"
+    },
+    "action_consigne_projet": {
+      "magic": "Ta mission : {mission}. Choisis ta vision et génère ton projet — ou importe un dépôt existant. Je t’écoute.",
+      "tech": "Ta tâche : {mission}. Définis ta vision et génère ton projet — ou importe un dépôt existant. Je t’écoute."
+    },
+    "action_consigne_ticket": {
+      "magic": "Ta mission : {mission}. Lance l’action — je consigne ton livrable en ticket, enregistré dans ton projet.",
+      "tech": "Ta tâche : {mission}. Lance l’action — j’enregistre ton livrable en ticket dans ton projet."
+    },
+    "action_projet_cree": {
+      "magic": "Projet « {nom} » créé (numéro {id}). Il est en base.",
+      "tech": "Projet « {nom} » créé (numéro {id}). Il est en base."
+    },
+    "action_projet_deja": {
+      "magic": "Ton projet existait déjà — mission validée.",
+      "tech": "Ton projet existait déjà — tâche validée."
+    },
+    "action_projet_echec": {
+      "magic": "La création du projet a échoué. Le backend est-il lancé ? Réessaie.",
+      "tech": "La création du projet a échoué. Le backend est-il lancé ? Réessaie."
+    },
+    "action_ticket_cree": {
+      "magic": "Ticket « {titre} » créé ({id}). Il est en base.",
+      "tech": "Ticket « {titre} » créé ({id}). Il est en base."
+    },
+    "action_ticket_deja": {
+      "magic": "Ce livrable était déjà consigné — mission validée.",
+      "tech": "Ce livrable était déjà enregistré — tâche validée."
+    },
+    "action_ticket_echec": {
+      "magic": "La création du ticket a échoué. Le backend est-il lancé ? Réessaie.",
+      "tech": "La création du ticket a échoué. Le backend est-il lancé ? Réessaie."
+    },
+    "lecon_ouverture": {
+      "magic": "Ouverture de la salle…",
+      "tech": "Ouverture de la salle…"
+    },
+    "lecon_quitter": {
+      "magic": "Quitter",
+      "tech": "Quitter"
+    },
+    "lecon_ta_mission": {
+      "magic": "Ta mission",
+      "tech": "Ta tâche"
+    },
+    "lecon_envoi": {
+      "magic": "Envoi…",
+      "tech": "Envoi…"
+    },
+    "lecon_projet_ok": {
+      "magic": "Bravo — ton projet est créé et enregistré. Mission accomplie.",
+      "tech": "Bravo — ton projet est créé et enregistré. Tâche accomplie."
+    },
+    "lecon_mission_ok": {
+      "magic": "Mission accomplie :",
+      "tech": "Tâche accomplie :"
+    },
+    "mage_eveils": {
+      "magic": "Éveils",
+      "tech": "Paliers"
+    },
+    "mage_sorts": {
+      "magic": "Sorts",
+      "tech": "Actions"
+    },
+    "mage_artefact": {
+      "magic": "Artefact",
+      "tech": "Outil"
+    },
+    "mage_famille": {
+      "magic": "Famille",
+      "tech": "Équipe"
+    },
+    "mage_progression": {
+      "magic": "Progression",
+      "tech": "Progression"
+    },
+    "mage_complete": {
+      "magic": "{pct} % accompli",
+      "tech": "{pct} % accompli"
+    },
+    "mage_fermer": {
+      "magic": "Fermer",
+      "tech": "Fermer"
+    },
+    "mage_source": {
+      "magic": "* Les fiches viennent de la doc de l’équipage — curée, vérifiable",
+      "tech": "* Les fiches viennent de la doc de l’équipe — curée, vérifiable"
+    },
+    "sort_arcane_nom": {
+      "magic": "Arcane",
+      "tech": "Arcane"
+    },
+    "sort_arcane_txt": {
+      "magic": "Le sort Arcane, fiable, décoche un éclair de magie qui repousse un ennemi. Recharge rapide.",
+      "tech": "Le sort Arcane, fiable, décoche un éclair de magie qui repousse un ennemi. Recharge rapide."
+    },
+    "sort_feu_nom": {
+      "magic": "Feu",
+      "tech": "Feu"
+    },
+    "sort_feu_txt": {
+      "magic": "Le sort de Feu lâche deux boules de feu et repousse deux ennemis !",
+      "tech": "Le sort de Feu lâche deux boules de feu et repousse deux ennemis !"
+    },
+    "sort_vortex_nom": {
+      "magic": "Vortex",
+      "tech": "Vortex"
+    },
+    "sort_vortex_txt": {
+      "magic": "Ouvre un vortex qui aspire tous les ennemis de la pièce. Long à charger : choisis bien ton moment !",
+      "tech": "Ouvre un vortex qui aspire tous les ennemis de la pièce. Long à charger : choisis bien ton moment !"
+    },
+    "aura_gardien": {
+      "magic": "Gardien",
+      "tech": "Gardien"
+    },
+    "aura_salut": {
+      "magic": "Salut {nom}, moi c’est Aura",
+      "tech": "Salut {nom}, moi c’est Aura"
+    },
+    "aura_rebonjour": {
+      "magic": "Re-bonjour {nom} !",
+      "tech": "Re-bonjour {nom} !"
+    },
+    "aura_sans_projet": {
+      "magic": "Je suis ta Product Owner : je porte la vision — je transforme un besoin en user stories claires, j’écris les critères d’acceptation et je décide de ce qui passe en premier. Tu n’as pas encore de projet ici : créons-le ensemble, ou importe celui que tu as déjà.",
+      "tech": "Je suis ta Product Owner : je porte la vision — je transforme un besoin en user stories claires, j’écris les critères d’acceptation et je décide de ce qui passe en premier. Tu n’as pas encore de projet ici : créons-le ensemble, ou importe celui que tu as déjà."
+    },
+    "aura_avec_projet": {
+      "magic": "Aura, ta Product Owner. Ton projet est en route — on peut affiner sa vision ensemble, ou en lancer un nouveau. Choisis ton mode : création guidée, projet simple, ou import de l’existant.",
+      "tech": "Aura, ta Product Owner. Ton projet est en route — on peut affiner sa vision ensemble, ou en lancer un nouveau. Choisis ton mode : création guidée, projet simple, ou import de l’existant."
+    },
+    "fin_suite_seance": {
+      "magic": "Séance {n} — {salle}",
+      "tech": "Séance {n} — {salle}"
+    },
+    "fiche_royaume_dit": {
+      "magic": "Voici la fiche de ton royaume. Relis-la, corrige ce que tu veux, puis valide.",
+      "tech": "Voici la fiche de ton projet. Relis-la, corrige ce que tu veux, puis valide."
+    },
+    "fiche_royaume_titre": {
+      "magic": "ta fiche de royaume",
+      "tech": "ta fiche de projet"
+    },
+    "fiche_royaume_avalider": {
+      "magic": "a valider",
+      "tech": "a valider"
+    },
+    "fiche_royaume_nom": {
+      "magic": "nom du royaume",
+      "tech": "nom du projet"
+    },
+    "fiche_royaume_desc": {
+      "magic": "description",
+      "tech": "description"
+    },
+    "fiche_royaume_vision": {
+      "magic": "vision — ce que ce royaume doit devenir",
+      "tech": "vision — ce que ce projet doit devenir"
+    },
+    "fiche_royaume_bouton": {
+      "magic": "enregistrer ma fiche",
+      "tech": "enregistrer ma fiche"
+    },
+    "fiche_royaume_intitule": {
+      "magic": "enregistrer la fiche du royaume (nom, description, vision)",
+      "tech": "enregistrer la fiche du projet (nom, description, vision)"
+    },
+    "fiche_royaume_attente": {
+      "magic": "en attente de ton accord...",
+      "tech": "en attente de ton accord..."
+    },
+    "fiche_royaume_ok": {
+      "magic": "fiche enregistree.",
+      "tech": "fiche enregistree."
+    },
+    "fiche_royaume_ko": {
+      "magic": "non enregistree :",
+      "tech": "non enregistree :"
+    },
+    "aura_choix_naissance": {
+      "magic": "Choisis la naissance de ton royaume : from scratch avec ta description, projet simple, ou importer un projet existant.",
+      "tech": "Choisis la naissance de ton projet : from scratch avec ta description, projet simple, ou importer un projet existant."
+    },
+    "aura_plan_scratch": {
+      "magic": "**Mon plan** : 1. je lis ta description · 2. je génère la vision du projet · 3. je le sauvegarde · 4. je te le confie dans mon atelier.",
+      "tech": "**Mon plan** : 1. je lis ta description · 2. je génère la vision du projet · 3. je le sauvegarde · 4. je te le confie dans mon atelier."
+    },
+    "aura_etape_vision": {
+      "magic": "Étape 1-2 — je génère la vision à partir de ta description. C’est mon sort le plus long : compte une à deux minutes, je te tiens au courant.",
+      "tech": "Étape 1-2 — je génère la vision à partir de ta description. C’est mon traitement le plus long : compte une à deux minutes, je te tiens au courant."
+    },
+    "aura_etape_sauvegarde": {
+      "magic": "Étape 3 — sauvegarde du projet…",
+      "tech": "Étape 3 — sauvegarde du projet…"
+    },
+    "aura_plan_simple": {
+      "magic": "**Mon plan** : 1. je crée « {nom} » · 2. je pose sa description · 3. je te le confie dans mon atelier.",
+      "tech": "**Mon plan** : 1. je crée « {nom} » · 2. je pose sa description · 3. je te le confie dans mon atelier."
+    },
+    "aura_chemin_manquant": {
+      "magic": "Donne-moi d’abord le chemin du dossier sur la page de choix — je ne peux pas importer le vide.",
+      "tech": "Donne-moi d’abord le chemin du dossier sur la page de choix — je ne peux pas importer le vide."
+    },
+    "aura_plan_import_titre": {
+      "magic": "importer ton royaume",
+      "tech": "importer ton projet"
+    },
+    "aura_import_depart": {
+      "magic": "Je pars de {chemin}. Voici mes trois temps.",
+      "tech": "Je pars de {chemin}. Voici mes trois étapes."
+    },
+    "aura_import_t1": {
+      "magic": "je scanne {chemin}",
+      "tech": "je scanne {chemin}"
+    },
+    "aura_import_t2": {
+      "magic": "j’importe la structure",
+      "tech": "j’importe la structure"
+    },
+    "aura_import_t3": {
+      "magic": "je te le confie dans mon atelier",
+      "tech": "je te le confie dans mon atelier"
+    },
+    "aura_scan_echoue": {
+      "magic": "Scan échoué : {erreur}",
+      "tech": "Scan échoué : {erreur}"
+    },
+    "aura_tickets_crees": {
+      "magic": "{n} tickets créés dans le Sprint 1.",
+      "tech": "{n} tickets créés dans le Sprint 1."
+    },
+    "aura_echec": {
+      "magic": "Échec : {erreur}. Réessaie — ton choix est gardé.",
+      "tech": "Échec : {erreur}. Réessaie — ton choix est gardé."
+    },
+    "aura_backend_muet": {
+      "magic": "le backend n’a pas répondu",
+      "tech": "le backend n’a pas répondu"
+    },
+    "aura_job_trop_long": {
+      "magic": "Le traitement met trop de temps — regarde les logs du backend.",
+      "tech": "Le traitement met trop de temps — regarde les logs du backend."
+    },
+    "aura_importe": {
+      "magic": "« {nom} » est importé ! Sa vision est entre mes mains — ouvre mon atelier, on édite et on valide ensemble.",
+      "tech": "« {nom} » est importé ! Sa vision est entre mes mains — ouvre mon atelier, on édite et on valide ensemble."
+    },
+    "aura_ne": {
+      "magic": "« {nom} » est né ! La vision est posée — ouvre mon atelier, on édite et on valide ensemble.",
+      "tech": "« {nom} » est créé ! La vision est posée — ouvre mon atelier, on édite et on valide ensemble."
+    },
+    "aura_ton_projet": {
+      "magic": "ton projet",
+      "tech": "ton projet"
+    },
+    "aura_public": {
+      "magic": "Ton royaume est public : il apparaîtra dans le hub des royaumes.",
+      "tech": "Ton projet est public : il apparaîtra dans le hub des projets."
+    },
+    "aura_fiche_lu": {
+      "magic": "voici ce que j’ai écrit pour ton royaume. il s’appelle {nom}.",
+      "tech": "voici ce que j’ai écrit pour ton projet. il s’appelle {nom}."
+    },
+    "aura_fiche_desc": {
+      "magic": "sa description : {desc}",
+      "tech": "sa description : {desc}"
+    },
+    "aura_fiche_sans_desc": {
+      "magic": "je n’ai pas de description à te lire.",
+      "tech": "je n’ai pas de description à te lire."
+    },
+    "aura_fiche_vision": {
+      "magic": "sa vision : {vision}",
+      "tech": "sa vision : {vision}"
+    },
+    "aura_relis": {
+      "magic": "relis la fiche de {nom} dans mon volet : corrige ce que tu veux, puis dis-moi si elle est juste.",
+      "tech": "relis la fiche de {nom} dans mon volet : corrige ce que tu veux, puis dis-moi si elle est juste."
+    },
+    "aura_aucune_desc": {
+      "magic": "(aucune description)",
+      "tech": "(aucune description)"
+    },
+    "aura_laisse_ouverte": {
+      "magic": "d’accord, je la laisse ouverte. reprends-la quand tu veux, rien n’est figé.",
+      "tech": "d’accord, je la laisse ouverte. reprends-la quand tu veux, rien n’est figé."
+    },
+    "aura_pret": {
+      "magic": "c’est noté. ton royaume est prêt.",
+      "tech": "c’est noté. ton projet est prêt."
+    },
+    "aura_recon": {
+      "magic": "J’envoie {n} magiciens en reconnaissance sur ton projet.",
+      "tech": "J’envoie {n} magiciens en reconnaissance sur ton projet."
+    },
+    "cours_appel": {
+      "magic": "Semaine {n} sur 32, trimestre {tri}{titreTri}. Salle : {salle}. La mission de la semaine : {mission}.",
+      "tech": "Semaine {n} sur 32, trimestre {tri}{titreTri}. Salle : {salle}. Le livrable de la semaine : {mission}."
+    },
+    "cours_lecon": {
+      "magic": "Trente minutes d’atelier dans la salle, puis dix minutes pour me livrer : {mission}. Au bout, je rends mon verdict.",
+      "tech": "Trente minutes d’atelier dans la salle, puis dix minutes pour me livrer : {mission}. Au bout, je rends mon verdict."
+    },
+    "cours_verrou": {
+      "magic": "Pas cette heure-ci. Il te faut le rang {rang} pour entrer : il te manque {xp} points d’expérience. Tu es {actuel}. Le rang ne monte que par les missions validées — va en finir, puis reviens.",
+      "tech": "Pas cette heure-ci. Il te faut le niveau {rang} pour entrer : il te manque {xp} points d’expérience. Tu es {actuel}. Le niveau ne monte que par les tâches validées — va en finir, puis reviens."
+    },
+    "cours_verdict_ok": {
+      "magic": "Verdict : Done. Ta mission te rapporte {xp} points d’expérience. Te voilà {rang}, niveau {niv}.",
+      "tech": "Verdict : Done. Ta tâche te rapporte {xp} points d’expérience. Te voilà {rang}, niveau {niv}."
+    },
+    "cours_verdict_ko": {
+      "magic": "Verdict : Test failed. Ta mission retourne à ton backlog et se rejoue la semaine prochaine. Elle ne te coûte pas ton rang — mais elle ne t’en fait pas gagner non plus.",
+      "tech": "Verdict : Test failed. Ta tâche retourne à ton backlog et se refait la semaine prochaine. Elle ne te coûte pas ton niveau — mais elle ne t’en fait pas gagner non plus."
+    },
+    "cours_contexte": {
+      "magic": "Contexte — Académie de Yamzy",
+      "tech": "Contexte — Académie de Yamzy"
+    },
+    "mission_echouee": {
+      "magic": "la mission a échoué",
+      "tech": "la tâche a échoué"
+    },
+    "backend_muet": {
+      "magic": "le backend n’a pas répondu",
+      "tech": "le backend n’a pas répondu"
+    },
+    "mission_jemymets": {
+      "magic": "Je m’y mets : {mission}. Je te dis ce que je trouve.",
+      "tech": "Je m’y mets : {mission}. Je te dis ce que je trouve."
+    },
+    "mission_terminee": {
+      "magic": "Mission terminée.",
+      "tech": "Tâche terminée."
+    },
+    "accord_recu": {
+      "magic": "accord reçu, je lance.",
+      "tech": "accord reçu, je lance."
+    },
+    "appel_refuse": {
+      "magic": "appel non validé : {raison}. rien n’a été envoyé.",
+      "tech": "appel non validé : {raison}. rien n’a été envoyé."
+    },
+    "ex_titre": {
+      "magic": "Examen final",
+      "tech": "Examen final"
+    },
+    "ex_sous": {
+      "magic": "L’épreuve du Théâtre · {qui} examine · {n} questions",
+      "tech": "L’épreuve du Théâtre · {qui} examine · {n} questions"
+    },
+    "ex_refus": {
+      "magic": "Tu ne peux pas te présenter.",
+      "tech": "Tu ne peux pas te présenter."
+    },
+    "ex_refus_note": {
+      "magic": "Les 4 trimestres doivent être terminés — le rang ne monte que par les missions validées.",
+      "tech": "Les 4 trimestres doivent être terminés — le niveau ne monte que par les tâches validées."
+    },
+    "ex_tri_ok": {
+      "magic": "Trimestre validé.",
+      "tech": "Trimestre validé."
+    },
+    "ex_tous_ok": {
+      "magic": "Les 4 trimestres sont validés.",
+      "tech": "Les 4 trimestres sont validés."
+    },
+    "ex_rendre": {
+      "magic": "Rendre ma copie",
+      "tech": "Rendre ma copie"
+    },
+    "ex_precedent": {
+      "magic": "Précédent",
+      "tech": "Précédent"
+    },
+    "ex_suivant": {
+      "magic": "Suivant",
+      "tech": "Suivant"
+    },
+    "ex_correction": {
+      "magic": "Correction — ce que chaque question vérifiait",
+      "tech": "Correction — ce que chaque question vérifiait"
+    },
+    "ex_ta_reponse": {
+      "magic": "Ta réponse :",
+      "tech": "Ta réponse :"
+    },
+    "ex_reponse": {
+      "magic": "Réponse :",
+      "tech": "Réponse :"
+    },
+    "ex_rdv": {
+      "magic": "Rendez-vous semaine 32 : la cérémonie de remise du rang.",
+      "tech": "Rendez-vous semaine 32 : la cérémonie de remise du niveau."
+    },
+    "ex_repasse": {
+      "magic": "L’épreuve se repasse : rejoue les révisions de la semaine 30, puis reviens.",
+      "tech": "L’épreuve se repasse : refais les révisions de la semaine 30, puis reviens."
+    },
+    "ex_commencer": {
+      "magic": "Commencer l’épreuve",
+      "tech": "Commencer l’épreuve"
+    },
+    "ex_repasser": {
+      "magic": "Repasser l’épreuve",
+      "tech": "Repasser l’épreuve"
+    },
+    "ex_fermer": {
+      "magic": "Fermer",
+      "tech": "Fermer"
+    },
+    "ex_livrees": {
+      "magic": "{n} séances livrées, {n} verdicts rendus.",
+      "tech": "{n} séances livrées, {n} verdicts rendus."
+    },
+    "ex_brief": {
+      "magic": "L’épreuve reprend l’examen blanc du Théâtre : {n} questions du cursus,",
+      "tech": "L’épreuve reprend l’examen blanc du Théâtre : {n} questions du cursus,"
+    },
+    "ex_brief_seuil": {
+      "magic": "bonnes réponses pour être reçu ({pct} %).",
+      "tech": "bonnes réponses pour être reçu ({pct} %)."
+    },
+    "ex_pour_recu": {
+      "magic": "pour être reçu",
+      "tech": "pour être reçu"
+    },
+    "ex_xp_si_recu": {
+      "magic": "XP si reçu",
+      "tech": "XP si reçu"
+    },
+    "ex_a_la_cle": {
+      "magic": "{rang} à la clé",
+      "tech": "{rang} à la clé"
+    },
+    "ex_repondues": {
+      "magic": "{n} répondue(s)",
+      "tech": "{n} répondue(s)"
+    },
+    "ex_dit_regles": {
+      "magic": "{n} questions tirées des séances, {seuil} bonnes réponses pour être reçu.",
+      "tech": "{n} questions tirées des séances, {seuil} bonnes réponses pour être reçu."
+    },
+    "ex_dit_seuil": {
+      "magic": "{seuil} bonnes réponses pour être reçu. Prends ton temps : chaque question porte sur",
+      "tech": "{seuil} bonnes réponses pour être reçu. Prends ton temps : chaque question porte sur"
+    },
+    "fiche_aucune_seance": {
+      "magic": "Aucune séance ouverte pour cette salle.",
+      "tech": "Aucune séance ouverte pour cette salle."
+    },
+    "entree_commencer": {
+      "magic": "Commencer la séance",
+      "tech": "Commencer la session"
+    },
+    "hero_velocite": {
+      "magic": "vélocité",
+      "tech": "vélocité"
+    },
+    "hero_velocite_sprint": {
+      "magic": "Vélocité du cycle",
+      "tech": "Vélocité du sprint"
+    },
+    "hero_termines": {
+      "magic": "Terminés",
+      "tech": "Terminés"
+    },
+    "hero_bloques": {
+      "magic": "Bloqués",
+      "tech": "Bloqués"
+    },
+    "hero_retour": {
+      "magic": "Bon retour",
+      "tech": "Bon retour"
+    },
+    "hero_sous": {
+      "magic": "Reprends ta quête, ou pars en découvrir une autre.",
+      "tech": "Reprends ton travail, ou ouvre un autre projet."
+    },
+    "hero_royaume_actif": {
+      "magic": "Royaume actif",
+      "tech": "Projet actif"
+    },
+    "hero_raccourcis": {
+      "magic": "Les portes du royaume",
+      "tech": "Raccourcis du projet"
+    },
+    "hero_tuile_revue": {
+      "magic": "Les décrets à sceller",
+      "tech": "Tickets à signer"
+    },
+    "hero_tuile_board": {
+      "magic": "Tableau du cycle",
+      "tech": "Tableau du sprint"
+    },
+    "hero_tuile_board_sens": {
+      "magic": "Les décrets en vol, colonne par colonne.",
+      "tech": "Les tickets du sprint, colonne par colonne."
+    },
+    "hero_tuile_rite": {
+      "magic": "Rite de préparation",
+      "tech": "Sprint planning"
+    },
+    "hero_tuile_rite_sens": {
+      "magic": "Choisis les décrets du prochain cycle.",
+      "tech": "Choisis les tickets du prochain sprint."
+    },
+    "hero_tuile_arene": {
+      "magic": "Arène",
+      "tech": "Arène"
+    },
+    "hero_tuile_arene_sens": {
+      "magic": "Les Gardiens de la Source : cinq mages contre cinq.",
+      "tech": "Le jeu d'arène à cinq contre cinq : Les Gardiens de la Source."
+    },
+    "hero_tuile_feed": {
+      "magic": "Fil du royaume",
+      "tech": "Fil du projet"
+    },
+    "hero_tuile_feed_sens": {
+      "magic": "Ce qui vient de se passer chez toi.",
+      "tech": "L'activité récente du projet."
+    },
+    "hero_tuile_discover": {
+      "magic": "Explorer",
+      "tech": "Explorer"
+    },
+    "hero_tuile_discover_sens": {
+      "magic": "Les royaumes ouverts à la visite.",
+      "tech": "Les projets publics."
+    },
+    "hero_tuile_missions": {
+      "magic": "Mes missions",
+      "tech": "Mes missions"
+    },
+    "hero_tuile_missions_sens": {
+      "magic": "Celles en cours, celles accomplies.",
+      "tech": "En cours et terminées."
+    },
+    "hero_tuile_marketplace": {
+      "magic": "Marché",
+      "tech": "Marketplace"
+    },
+    "hero_tuile_marketplace_sens": {
+      "magic": "Des sages et des sorts à adopter.",
+      "tech": "Sages et automatisations à installer."
+    },
+    "hero_tuile_leaderboard": {
+      "magic": "Classement",
+      "tech": "Classement"
+    },
+    "hero_tuile_leaderboard_sens": {
+      "magic": "Les mages les plus vaillants.",
+      "tech": "Par XP, missions ou badges."
+    },
+    "hero_tuile_connections": {
+      "magic": "Connexions",
+      "tech": "Connexions"
+    },
+    "hero_tuile_connections_sens": {
+      "magic": "Tes alliés et leurs demandes.",
+      "tech": "Contacts et demandes en attente."
+    },
+    "hero_accueil": {
+      "magic": "Accueil",
+      "tech": "Accueil"
+    },
+    "hero_sans_royaume": {
+      "magic": "Aucun royaume n'est ouvert : crée-le avec Aura, ou choisis-en un.",
+      "tech": "Aucun projet n'est ouvert : crée-le ou choisis-en un."
+    },
+    "hero_points": {
+      "magic": "Points",
+      "tech": "Story points"
+    },
+    "hero_points_faits": {
+      "magic": "Points gagnés",
+      "tech": "Points terminés"
+    },
+    "hero_en_revue": {
+      "magic": "En revue",
+      "tech": "En revue"
+    },
+    "hero_tickets": {
+      "magic": "Décrets",
+      "tech": "Tickets"
+    },
+    "hero_en_cours": {
+      "magic": "En cours",
+      "tech": "En cours"
+    },
+    "ex_sans_reponse": {
+      "magic": "{n} question(s) sans réponse — elles comptent comme fausses.",
+      "tech": "{n} question(s) sans réponse — elles comptent comme fausses."
+    },
+    "ex_rang_sortie": {
+      "magic": "Rang à la sortie :",
+      "tech": "Niveau à la sortie :"
+    },
+    "ex_contexte_rendu": {
+      "magic": "examen final rendu. Score :",
+      "tech": "examen final rendu. Score :"
+    },
+    "indice_echap": {
+      "magic": "Échap — revoir l’interface",
+      "tech": "Échap — revoir l’interface"
+    },
+    "score_aria": {
+      "magic": "Ton score à l’Académie",
+      "tech": "Ton score à l’Académie"
+    },
+    "score_seances": {
+      "magic": "{faites}/{total} séances",
+      "tech": "{faites}/{total} séances"
+    },
+    "score_a_rejouer": {
+      "magic": "· {n} à rejouer",
+      "tech": "· {n} à refaire"
+    },
+    "bagheeraExplorer": "Explorer le château",
+    "defaire_titre": {
+      "magic": "Défaire un royaume",
+      "tech": "Supprimer un projet"
+    },
+    "defaire_aide": {
+      "magic": "Défaire « {nom} »",
+      "tech": "Supprimer « {nom} »"
+    },
+    "defaire_en_cours": {
+      "magic": "…",
+      "tech": "…"
+    },
+    "defaire_demande": {
+      "magic": "défaire le royaume « {nom} »",
+      "tech": "supprimer le projet « {nom} »"
+    },
+    "defaire_detail": {
+      "magic": "« {nom} » disparaît, et avec lui ses tickets, ses sprints et tout ce que les magiciens y ont consigné. C’est sans retour.",
+      "tech": "« {nom} » disparaît, et avec lui ses tickets, ses sprints et tout ce qui y a été enregistré. C’est sans retour."
+    },
+    "defaire_annule": {
+      "magic": "je laisse « {nom} » où il est.",
+      "tech": "je laisse « {nom} » où il est."
+    },
+    "defaire_fait": {
+      "magic": "c’est fait, « {nom} » n’existe plus.",
+      "tech": "c’est fait, « {nom} » n’existe plus."
+    },
+    "defaire_echec": {
+      "magic": "je n’ai pas pu défaire « {nom} ». Le backend est-il lancé ?",
+      "tech": "je n’ai pas pu supprimer « {nom} ». Le backend est-il lancé ?"
+    },
+    "defaire_page_dit": {
+      "magic": "Voici tes royaumes. Tu peux en défaire un — je te demanderai confirmation.",
+      "tech": "Voici tes projets. Tu peux en supprimer un — je te demanderai confirmation."
+    },
+    "defaire_page_titre": {
+      "magic": "tes royaumes",
+      "tech": "tes projets"
+    },
+    "defaire_page_ok": {
+      "magic": "c’est défait.",
+      "tech": "c’est supprimé."
+    },
+    "defaire_page_ko": {
+      "magic": "je n’ai pas pu :",
+      "tech": "je n’ai pas pu :"
+    },
+    "compte_royaumes": {
+      "magic": "royaumes : {n}",
+      "tech": "projets : {n}"
+    },
+    "compte_propheties": {
+      "magic": "prophéties : {n}",
+      "tech": "tickets : {n}"
+    },
+    "compte_evenements": {
+      "magic": "présages : {n}",
+      "tech": "événements : {n}"
+    },
+    "compte_branches": {
+      "magic": "rameaux : {n}",
+      "tech": "branches : {n}"
+    },
+    "compte_fichiers": {
+      "magic": "cristaux : {n}",
+      "tech": "fichiers : {n}"
+    },
+    "compte_documents": {
+      "magic": "grimoires : {n}",
+      "tech": "documents : {n}"
+    },
+    "compte_messages": {
+      "magic": "murmures : {n}",
+      "tech": "messages : {n}"
+    },
+    "credits_modeles": {
+      "magic": "Crédits des modèles 3D",
+      "tech": "Crédits des modèles 3D"
+    }
+  }
+}     

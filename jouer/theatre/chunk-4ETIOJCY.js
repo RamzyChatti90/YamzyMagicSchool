@@ -1,0 +1,1 @@
+function c(e){return String(e??"").normalize("NFC").replace(/\s+/g," ").trim()}function l(e,o,i){let n=new TextEncoder().encode(e+"|"+o+"|"+c(i)),t=2166136261;for(let r=0;r<n.length;r++)t^=n[r],t=Math.imul(t,16777619);return(t>>>0).toString(16).padStart(8,"0")}export{c as a,l as b};

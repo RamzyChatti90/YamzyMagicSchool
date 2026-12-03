@@ -1,0 +1,10 @@
+{
+  "langue": {
+    "reglages": { "magic": "Futhark settings", "tech": "Runic language settings" },
+    "source_titre": "The runes are read from: {lang}",
+    "pur_titre": { "magic": "Purely magical: even the data in runes (never what you type)", "tech": "Full mode: parameters in runes too (never input fields)" },
+    "lu_depuis_fr": "read in French",
+    "lu_depuis_en": "read in English",
+    "bouton_titre": "Language: {lang} (FR, EN, Futhark)"
+  }
+}

@@ -1,0 +1,2290 @@
+{
+ "salles": {
+  "mt01_titre": {
+   "magic": "laws without time",
+   "tech": "MT-01 · where time hides in a law"
+  },
+  "mt01_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt01_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “laws without time”.",
+   "tech": "mt-01: the course practice, at the fulminary."
+  },
+  "mt01_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt01_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt01_badge_titre": {
+   "magic": "Fulminary · laws without time",
+   "tech": "mt-01 passed"
+  },
+  "mt01_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt01_verdict_ok": {
+   "magic": "laws without time: experiment passed, {xp} experience points.",
+   "tech": "mt-01 passed: {xp} xp."
+  },
+  "mt01_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-01 not passed: the proof was not written."
+  },
+  "mt01_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-01: no verdict."
+  },
+  "mt01_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-01 not simulated: exit."
+  },
+  "mt01_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt01_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt01_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt01_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt01_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt01_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt01_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt01_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt01_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt01_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt01_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt01_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt01_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt01_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt01_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt01_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt01_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt01_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt01_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt01_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt01_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt01_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt01_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt01_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-01."
+  },
+  "mt01_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt01_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt01_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt01_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt01_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt01_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt01_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt01_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt01_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt01_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt01_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt01_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt01_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt01_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt01_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt01_prop_paillasse": {
+   "magic": "a 2 kg ball rolls on the bench; its position follows x(t) = 3t² (metres, seconds).",
+   "tech": "a 2 kg ball rolls on the bench; its position follows x(t) = 3t² (metres, seconds)."
+  },
+  "mt01_prop_orgue": {
+   "magic": "mass: 2 kg · position: x(t) = 3t² · wanted: the force pushing it, in newtons.",
+   "tech": "mass: 2 kg · position: x(t) = 3t² · wanted: the force pushing it, in newtons."
+  },
+  "mt01_saisie_demontrer": {
+   "magic": "Write the force, in newtons",
+   "tech": "Write the force, in newtons"
+  },
+  "mt01_invite_demontrer": {
+   "magic": "a number: F = m·a, in newtons",
+   "tech": "a number: F = m·a, in newtons"
+  },
+  "mt01_aide_h4": {
+   "magic": "differentiate x(t) twice to get the acceleration, then multiply by the mass: F = m·a.",
+   "tech": "differentiate x(t) twice to get the acceleration, then multiply by the mass: F = m·a."
+  },
+  "mt01_aide_h5": {
+   "magic": "v(t) = 6t, then a = 6 m/s², then F = 2 × 6 = …",
+   "tech": "v(t) = 6t, then a = 6 m/s², then F = 2 × 6 = …"
+  },
+  "mt01_transfert": {
+   "magic": "time was hiding in the second derivative: no t, no acceleration, no force.",
+   "tech": "time was hiding in the second derivative: no t, no acceleration, no force."
+  },
+  "mt02_titre": {
+   "magic": "the universe without a clock",
+   "tech": "MT-02 · an evolution relative to another quantity"
+  },
+  "mt02_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt02_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “the universe without a clock”.",
+   "tech": "mt-02: the course practice, at the fulminary."
+  },
+  "mt02_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt02_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt02_badge_titre": {
+   "magic": "Fulminary · the universe without a clock",
+   "tech": "mt-02 passed"
+  },
+  "mt02_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt02_verdict_ok": {
+   "magic": "the universe without a clock: experiment passed, {xp} experience points.",
+   "tech": "mt-02 passed: {xp} xp."
+  },
+  "mt02_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-02 not passed: the proof was not written."
+  },
+  "mt02_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-02: no verdict."
+  },
+  "mt02_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-02 not simulated: exit."
+  },
+  "mt02_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt02_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt02_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt02_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt02_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt02_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt02_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt02_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt02_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt02_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt02_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt02_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt02_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt02_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt02_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt02_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt02_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt02_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt02_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt02_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt02_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt02_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt02_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt02_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-02."
+  },
+  "mt02_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt02_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt02_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt02_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt02_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt02_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt02_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt02_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt02_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt02_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt02_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt02_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt02_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt02_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt02_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt02_prop_paillasse": {
+   "magic": "two particles race on the bench: X, and Y used as a clock; both start at zero.",
+   "tech": "two particles race on the bench: X, and Y used as a clock; both start at zero."
+  },
+  "mt02_prop_orgue": {
+   "magic": "v_x = 3 · v_y = 1.5 · clock Y reads 4 · wanted: the position of X.",
+   "tech": "v_x = 3 · v_y = 1.5 · clock Y reads 4 · wanted: the position of X."
+  },
+  "mt02_saisie_demontrer": {
+   "magic": "Write the position of X",
+   "tech": "Write the position of X"
+  },
+  "mt02_invite_demontrer": {
+   "magic": "a number: x(y) = x₀ + (v_x / v_y)(y − y₀)",
+   "tech": "a number: x(y) = x₀ + (v_x / v_y)(y − y₀)"
+  },
+  "mt02_aide_h4": {
+   "magic": "eliminate t: x(y) = x₀ + (v_x / v_y)(y − y₀), provided v_y ≠ 0.",
+   "tech": "eliminate t: x(y) = x₀ + (v_x / v_y)(y − y₀), provided v_y ≠ 0."
+  },
+  "mt02_aide_h5": {
+   "magic": "x = 0 + (3 / 1.5) × (4 − 0) = …",
+   "tech": "x = 0 + (3 / 1.5) × (4 − 0) = …"
+  },
+  "mt02_transfert": {
+   "magic": "time was replaced by a clock from the same universe, not removed.",
+   "tech": "time was replaced by a clock from the same universe, not removed."
+  },
+  "mt03_titre": {
+   "magic": "the arrow and the traces",
+   "tech": "MT-03 · entropy and the direction of phenomena"
+  },
+  "mt03_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt03_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “the arrow and the traces”.",
+   "tech": "mt-03: the course practice, at the fulminary."
+  },
+  "mt03_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt03_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt03_badge_titre": {
+   "magic": "Fulminary · the arrow and the traces",
+   "tech": "mt-03 passed"
+  },
+  "mt03_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt03_verdict_ok": {
+   "magic": "the arrow and the traces: experiment passed, {xp} experience points.",
+   "tech": "mt-03 passed: {xp} xp."
+  },
+  "mt03_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-03 not passed: the proof was not written."
+  },
+  "mt03_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-03: no verdict."
+  },
+  "mt03_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-03 not simulated: exit."
+  },
+  "mt03_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt03_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt03_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt03_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt03_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt03_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt03_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt03_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt03_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt03_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt03_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt03_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt03_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt03_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt03_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt03_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt03_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt03_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt03_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt03_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt03_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt03_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt03_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt03_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-03."
+  },
+  "mt03_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt03_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt03_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt03_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt03_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt03_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt03_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt03_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt03_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt03_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt03_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt03_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt03_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt03_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt03_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt03_prop_paillasse": {
+   "magic": "10 gas particles are released from half a box into the whole box.",
+   "tech": "10 gas particles are released from half a box into the whole box."
+  },
+  "mt03_prop_orgue": {
+   "magic": "N = 10 · volume multiplied by 2 · wanted: ΔS / k_B, two decimals.",
+   "tech": "N = 10 · volume multiplied by 2 · wanted: ΔS / k_B, two decimals."
+  },
+  "mt03_saisie_demontrer": {
+   "magic": "Write ΔS / k_B",
+   "tech": "Write ΔS / k_B"
+  },
+  "mt03_invite_demontrer": {
+   "magic": "a number, two decimals",
+   "tech": "a number, two decimals"
+  },
+  "mt03_aide_h4": {
+   "magic": "ΔS = N k_B ln(V_after / V_before).",
+   "tech": "ΔS = N k_B ln(V_after / V_before)."
+  },
+  "mt03_aide_h5": {
+   "magic": "ΔS / k_B = 10 × ln 2 = …",
+   "tech": "ΔS / k_B = 10 × ln 2 = …"
+  },
+  "mt03_transfert": {
+   "magic": "the arrow of time is in no microscopic equation: it is in the number of arrangements.",
+   "tech": "the arrow of time is in no microscopic equation: it is in the number of arrangements."
+  },
+  "mt04_titre": {
+   "magic": "the present that moves",
+   "tech": "MT-04 · conceptions of the present"
+  },
+  "mt04_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt04_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “the present that moves”.",
+   "tech": "mt-04: the course practice, at the fulminary."
+  },
+  "mt04_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt04_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt04_badge_titre": {
+   "magic": "Fulminary · the present that moves",
+   "tech": "mt-04 passed"
+  },
+  "mt04_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt04_verdict_ok": {
+   "magic": "the present that moves: experiment passed, {xp} experience points.",
+   "tech": "mt-04 passed: {xp} xp."
+  },
+  "mt04_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-04 not passed: the proof was not written."
+  },
+  "mt04_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-04: no verdict."
+  },
+  "mt04_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-04 not simulated: exit."
+  },
+  "mt04_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt04_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt04_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt04_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt04_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt04_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt04_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt04_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt04_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt04_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt04_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt04_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt04_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt04_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt04_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt04_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt04_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt04_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt04_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt04_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt04_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt04_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt04_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt04_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-04."
+  },
+  "mt04_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt04_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt04_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt04_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt04_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt04_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt04_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt04_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt04_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt04_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt04_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt04_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt04_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt04_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt04_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt04_prop_paillasse": {
+   "magic": "carved on the bench: “each new event is added to what is real; what happened stays real; tomorrow is nothing yet.”",
+   "tech": "carved on the bench: “each new event is added to what is real; what happened stays real; tomorrow is nothing yet.”"
+  },
+  "mt04_prop_orgue": {
+   "magic": "presentism: only the present exists · eternalism: past, present and future belong to spacetime · growing block: past and present exist, the future not yet.",
+   "tech": "presentism: only the present exists · eternalism: past, present and future belong to spacetime · growing block: past and present exist, the future not yet."
+  },
+  "mt04_saisie_demontrer": {
+   "magic": "Write the name of the conception",
+   "tech": "Write the name of the conception"
+  },
+  "mt04_invite_demontrer": {
+   "magic": "presentism, eternalism or growing block",
+   "tech": "presentism, eternalism or growing block"
+  },
+  "mt04_aide_h4": {
+   "magic": "compare what exists according to the sentence: the past? the present? the future?",
+   "tech": "compare what exists according to the sentence: the past? the present? the future?"
+  },
+  "mt04_aide_h5": {
+   "magic": "past: yes; present: yes; future: no. only one conception says exactly that.",
+   "tech": "past: yes; present: yes; future: no. only one conception says exactly that."
+  },
+  "mt04_transfert": {
+   "magic": "one second per second measures nothing: no second time is needed to move the first.",
+   "tech": "one second per second measures nothing: no second time is needed to move the first."
+  },
+  "mt05_titre": {
+   "magic": "the relativity test",
+   "tech": "MT-05 · proper time"
+  },
+  "mt05_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt05_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “the relativity test”.",
+   "tech": "mt-05: the course practice, at the fulminary."
+  },
+  "mt05_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt05_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt05_badge_titre": {
+   "magic": "Fulminary · the relativity test",
+   "tech": "mt-05 passed"
+  },
+  "mt05_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt05_verdict_ok": {
+   "magic": "the relativity test: experiment passed, {xp} experience points.",
+   "tech": "mt-05 passed: {xp} xp."
+  },
+  "mt05_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-05 not passed: the proof was not written."
+  },
+  "mt05_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-05: no verdict."
+  },
+  "mt05_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-05 not simulated: exit."
+  },
+  "mt05_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt05_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt05_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt05_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt05_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt05_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt05_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt05_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt05_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt05_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt05_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt05_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt05_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt05_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt05_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt05_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt05_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt05_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt05_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt05_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt05_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt05_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt05_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt05_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-05."
+  },
+  "mt05_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt05_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt05_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt05_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt05_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt05_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt05_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt05_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt05_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt05_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt05_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt05_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt05_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt05_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt05_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt05_prop_paillasse": {
+   "magic": "a clock is thrown across the lab at 0.8 c.",
+   "tech": "a clock is thrown across the lab at 0.8 c."
+  },
+  "mt05_prop_orgue": {
+   "magic": "speed: 0.8 c · duration in the lab frame: 25 s · wanted: its proper time, in seconds.",
+   "tech": "speed: 0.8 c · duration in the lab frame: 25 s · wanted: its proper time, in seconds."
+  },
+  "mt05_saisie_demontrer": {
+   "magic": "Write the proper time, in seconds",
+   "tech": "Write the proper time, in seconds"
+  },
+  "mt05_invite_demontrer": {
+   "magic": "a number: Δτ = Δt √(1 − v²/c²)",
+   "tech": "a number: Δτ = Δt √(1 − v²/c²)"
+  },
+  "mt05_aide_h4": {
+   "magic": "Δτ = Δt √(1 − v²/c²): do not forget the square.",
+   "tech": "Δτ = Δt √(1 − v²/c²): do not forget the square."
+  },
+  "mt05_aide_h5": {
+   "magic": "√(1 − 0.64) = √0.36 = 0.6, then Δτ = 25 × 0.6 = …",
+   "tech": "√(1 − 0.64) = √0.36 = 0.6, then Δτ = 25 × 0.6 = …"
+  },
+  "mt05_transfert": {
+   "magic": "time dilation is physical: it exists without any conscious observer.",
+   "tech": "time dilation is physical: it exists without any conscious observer."
+  },
+  "mt06_titre": {
+   "magic": "eliminate t, then decide",
+   "tech": "MT-06 · a law without explicit time"
+  },
+  "mt06_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt06_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “eliminate t, then decide”.",
+   "tech": "mt-06: the course practice, at the fulminary."
+  },
+  "mt06_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt06_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt06_badge_titre": {
+   "magic": "Fulminary · eliminate t, then decide",
+   "tech": "mt-06 passed"
+  },
+  "mt06_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt06_verdict_ok": {
+   "magic": "eliminate t, then decide: experiment passed, {xp} experience points.",
+   "tech": "mt-06 passed: {xp} xp."
+  },
+  "mt06_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-06 not passed: the proof was not written."
+  },
+  "mt06_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-06: no verdict."
+  },
+  "mt06_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-06 not simulated: exit."
+  },
+  "mt06_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt06_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt06_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt06_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt06_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt06_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt06_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt06_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt06_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt06_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt06_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt06_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt06_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt06_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt06_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt06_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt06_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt06_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt06_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt06_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt06_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt06_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt06_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt06_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-06."
+  },
+  "mt06_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt06_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt06_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt06_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt06_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt06_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt06_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt06_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt06_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt06_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt06_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt06_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt06_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt06_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt06_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt06_prop_paillasse": {
+   "magic": "two jars cool down in the lab; we read B's thermometer, never the clock.",
+   "tech": "two jars cool down in the lab; we read B's thermometer, never the clock."
+  },
+  "mt06_prop_orgue": {
+   "magic": "T_amb = 20 °C · T_A0 = 60 °C · T_B0 = 40 °C · k_A / k_B = 2 · we read T_B = 30 °C · wanted: T_A, in degrees.",
+   "tech": "T_amb = 20 °C · T_A0 = 60 °C · T_B0 = 40 °C · k_A / k_B = 2 · we read T_B = 30 °C · wanted: T_A, in degrees."
+  },
+  "mt06_saisie_demontrer": {
+   "magic": "Write the temperature of A, in degrees",
+   "tech": "Write the temperature of A, in degrees"
+  },
+  "mt06_invite_demontrer": {
+   "magic": "a number, in °C",
+   "tech": "a number, in °C"
+  },
+  "mt06_aide_h4": {
+   "magic": "T_A = T_amb + (T_A0 − T_amb)((T_B − T_amb)/(T_B0 − T_amb))^(k_A/k_B).",
+   "tech": "T_A = T_amb + (T_A0 − T_amb)((T_B − T_amb)/(T_B0 − T_amb))^(k_A/k_B)."
+  },
+  "mt06_aide_h5": {
+   "magic": "T_A = 20 + 40 × ((30 − 20) / 20)² = 20 + 40 × 0.25 = …",
+   "tech": "T_A = 20 + 40 × ((30 − 20) / 20)² = 20 + 40 × 0.25 = …"
+  },
+  "mt06_transfert": {
+   "magic": "we can describe without a clock; but the relation comes from a time dynamics: it does not prove time is absent.",
+   "tech": "we can describe without a clock; but the relation comes from a time dynamics: it does not prove time is absent."
+  },
+  "mt07_titre": {
+   "magic": "predicting without the whole past",
+   "tech": "MT-07 · Markov chain and decision"
+  },
+  "mt07_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt07_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “predicting without the whole past”.",
+   "tech": "mt-07: the course practice, at the fulminary."
+  },
+  "mt07_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt07_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt07_badge_titre": {
+   "magic": "Fulminary · predicting without the whole past",
+   "tech": "mt-07 passed"
+  },
+  "mt07_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt07_verdict_ok": {
+   "magic": "predicting without the whole past: experiment passed, {xp} experience points.",
+   "tech": "mt-07 passed: {xp} xp."
+  },
+  "mt07_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-07 not passed: the proof was not written."
+  },
+  "mt07_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-07: no verdict."
+  },
+  "mt07_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-07 not simulated: exit."
+  },
+  "mt07_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt07_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt07_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt07_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt07_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt07_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt07_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt07_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt07_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt07_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt07_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt07_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt07_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt07_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt07_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt07_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt07_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt07_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt07_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt07_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt07_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt07_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt07_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt07_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-07."
+  },
+  "mt07_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt07_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt07_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt07_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt07_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt07_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt07_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt07_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt07_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt07_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt07_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt07_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt07_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt07_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt07_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt07_prop_paillasse": {
+   "magic": "a two-state chain, A and B, starts in A; we look two steps ahead.",
+   "tech": "a two-state chain, A and B, starts in A; we look two steps ahead."
+  },
+  "mt07_prop_orgue": {
+   "magic": "P(A→A) = 0.9 · P(A→B) = 0.1 · P(B→A) = 0.4 · P(B→B) = 0.6 · wanted: P(X_n+2 = A | X_n = A).",
+   "tech": "P(A→A) = 0.9 · P(A→B) = 0.1 · P(B→A) = 0.4 · P(B→B) = 0.6 · wanted: P(X_n+2 = A | X_n = A)."
+  },
+  "mt07_saisie_demontrer": {
+   "magic": "Write the probability",
+   "tech": "Write the probability"
+  },
+  "mt07_invite_demontrer": {
+   "magic": "a number (0.85 or 85 %)",
+   "tech": "a number (0.85 or 85 %)"
+  },
+  "mt07_aide_h4": {
+   "magic": "add the probabilities of every two-step path ending in A.",
+   "tech": "add the probabilities of every two-step path ending in A."
+  },
+  "mt07_aide_h5": {
+   "magic": "A→A→A: 0.9 × 0.9; A→B→A: 0.1 × 0.4; total = …",
+   "tech": "A→A→A: 0.9 × 0.9; A→B→A: 0.1 × 0.4; total = …"
+  },
+  "mt07_transfert": {
+   "magic": "we predict a distribution, not the event: the future is still to be drawn.",
+   "tech": "we predict a distribution, not the event: the future is still to be drawn."
+  },
+  "mt08_titre": {
+   "magic": "the totality and its projections",
+   "tech": "MT-08 · partial perception and a noisy trace"
+  },
+  "mt08_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt08_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “the totality and its projections”.",
+   "tech": "mt-08: the course practice, at the fulminary."
+  },
+  "mt08_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt08_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt08_badge_titre": {
+   "magic": "Fulminary · the totality and its projections",
+   "tech": "mt-08 passed"
+  },
+  "mt08_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt08_verdict_ok": {
+   "magic": "the totality and its projections: experiment passed, {xp} experience points.",
+   "tech": "mt-08 passed: {xp} xp."
+  },
+  "mt08_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-08 not passed: the proof was not written."
+  },
+  "mt08_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-08: no verdict."
+  },
+  "mt08_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-08 not simulated: exit."
+  },
+  "mt08_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt08_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt08_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt08_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt08_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt08_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt08_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt08_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt08_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt08_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt08_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt08_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt08_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt08_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt08_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt08_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt08_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt08_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt08_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt08_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt08_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt08_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt08_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt08_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-08."
+  },
+  "mt08_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt08_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt08_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt08_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt08_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt08_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt08_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt08_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt08_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt08_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt08_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt08_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt08_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt08_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt08_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt08_prop_paillasse": {
+   "magic": "a memory goes through a sensory channel, then through memory; each channel may flip the bit.",
+   "tech": "a memory goes through a sensory channel, then through memory; each channel may flip the bit."
+  },
+  "mt08_prop_orgue": {
+   "magic": "sensory channel error: p = 0.05 · memory error: q = 0.1 · wanted: the trace error r.",
+   "tech": "sensory channel error: p = 0.05 · memory error: q = 0.1 · wanted: the trace error r."
+  },
+  "mt08_saisie_demontrer": {
+   "magic": "Write the trace error",
+   "tech": "Write the trace error"
+  },
+  "mt08_invite_demontrer": {
+   "magic": "a number (0.14 or 14 %)",
+   "tech": "a number (0.14 or 14 %)"
+  },
+  "mt08_aide_h4": {
+   "magic": "r = p + q − 2pq: two successive errors cancel out.",
+   "tech": "r = p + q − 2pq: two successive errors cancel out."
+  },
+  "mt08_aide_h5": {
+   "magic": "r = 0.05 + 0.1 − 2 × 0.05 × 0.1 = …",
+   "tech": "r = 0.05 + 0.1 − 2 × 0.05 × 0.1 = …"
+  },
+  "mt08_transfert": {
+   "magic": "the trace knows less than the signal: a projection loses information.",
+   "tech": "the trace knows less than the signal: a projection loses information."
+  },
+  "mt09_titre": {
+   "magic": "can the totality be proven?",
+   "tech": "MT-09 · observational equivalence"
+  },
+  "mt09_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt09_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “can the totality be proven?”.",
+   "tech": "mt-09: the course practice, at the fulminary."
+  },
+  "mt09_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt09_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt09_badge_titre": {
+   "magic": "Fulminary · can the totality be proven?",
+   "tech": "mt-09 passed"
+  },
+  "mt09_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt09_verdict_ok": {
+   "magic": "can the totality be proven?: experiment passed, {xp} experience points.",
+   "tech": "mt-09 passed: {xp} xp."
+  },
+  "mt09_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-09 not passed: the proof was not written."
+  },
+  "mt09_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-09: no verdict."
+  },
+  "mt09_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-09 not simulated: exit."
+  },
+  "mt09_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt09_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt09_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt09_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt09_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt09_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt09_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt09_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt09_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt09_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt09_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt09_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt09_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt09_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt09_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt09_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt09_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt09_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt09_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt09_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt09_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt09_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt09_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt09_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-09."
+  },
+  "mt09_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt09_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt09_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt09_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt09_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt09_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt09_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt09_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt09_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt09_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt09_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt09_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt09_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt09_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt09_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt09_prop_paillasse": {
+   "magic": "two chests, two models of the world; we want to tell them apart as well as possible.",
+   "tech": "two chests, two models of the world; we want to tell them apart as well as possible."
+  },
+  "mt09_prop_orgue": {
+   "magic": "total variation distance between their observation laws: TV = 0.4 · equally likely hypotheses · wanted: the best success probability.",
+   "tech": "total variation distance between their observation laws: TV = 0.4 · equally likely hypotheses · wanted: the best success probability."
+  },
+  "mt09_saisie_demontrer": {
+   "magic": "Write the best success probability",
+   "tech": "Write the best success probability"
+  },
+  "mt09_invite_demontrer": {
+   "magic": "a number (0.7 or 70 %)",
+   "tech": "a number (0.7 or 70 %)"
+  },
+  "mt09_aide_h4": {
+   "magic": "P_success = (1 + TV) / 2.",
+   "tech": "P_success = (1 + TV) / 2."
+  },
+  "mt09_aide_h5": {
+   "magic": "P_success = (1 + 0.4) / 2 = …",
+   "tech": "P_success = (1 + 0.4) / 2 = …"
+  },
+  "mt09_transfert": {
+   "magic": "without a difference in predictions, there is no test: the totality is still to be earned.",
+   "tech": "without a difference in predictions, there is no test: the totality is still to be earned."
+  },
+  "mt10_titre": {
+   "magic": "memories and an arrow without a clock",
+   "tech": "MT-10 · statistical arrow of time"
+  },
+  "mt10_chargement": {
+   "magic": "the coils of the fulminary are charging…",
+   "tech": "loading the practice…"
+  },
+  "mt10_porte_entree": {
+   "magic": "the fulminary, on the cliff: the practice of the course “memories and an arrow without a clock”.",
+   "tech": "mt-10: the course practice, at the fulminary."
+  },
+  "mt10_objectif": {
+   "magic": "read the bench and the organ of measures, then write your proof in the grimoire, with your wand.",
+   "tech": "read the experiment and the measures, compute, write the result in the grimoire."
+  },
+  "mt10_hud_objet_central": {
+   "magic": "the doctor's bench",
+   "tech": "the experiment"
+  },
+  "mt10_badge_titre": {
+   "magic": "Fulminary · memories and an arrow without a clock",
+   "tech": "mt-10 passed"
+  },
+  "mt10_badge": {
+   "magic": "the right result, and the method that goes with it.",
+   "tech": "right result, method followed: experiment, measures, proof."
+  },
+  "mt10_verdict_ok": {
+   "magic": "memories and an arrow without a clock: experiment passed, {xp} experience points.",
+   "tech": "mt-10 passed: {xp} xp."
+  },
+  "mt10_verdict_ko": {
+   "magic": "you left before the proof. the grimoire is waiting for you.",
+   "tech": "mt-10 not passed: the proof was not written."
+  },
+  "mt10_verdict_absent": {
+   "magic": "no verdict yet for this experiment.",
+   "tech": "mt-10: no verdict."
+  },
+  "mt10_sim_sortie": {
+   "magic": "the fulminary is not played by the back-to-school run: leaving.",
+   "tech": "mt-10 not simulated: exit."
+  },
+  "mt10_obj_paillasse": {
+   "magic": "the bench",
+   "tech": "the experiment"
+  },
+  "mt10_obj_orgue": {
+   "magic": "the organ of measures",
+   "tech": "the measures"
+  },
+  "mt10_obj_grimoire": {
+   "magic": "the grimoire",
+   "tech": "the proof"
+  },
+  "mt10_obj_porte": {
+   "magic": "the lab door",
+   "tech": "the exit"
+  },
+  "mt10_obj_repere_prof": {
+   "magic": "the doctor's place",
+   "tech": "the host's place"
+  },
+  "mt10_obj_repere_yametoile": {
+   "magic": "the yametoile's place",
+   "tech": "the guide's place"
+  },
+  "mt10_texte_paillasse": {
+   "magic": "the doctor's bench: today's experiment is set on it.",
+   "tech": "the statement of the experiment."
+  },
+  "mt10_texte_orgue": {
+   "magic": "the organ of measures: each pipe carries a value.",
+   "tech": "the experiment's data."
+  },
+  "mt10_texte_grimoire": {
+   "magic": "the grimoire: the proof is written here, with the wand.",
+   "tech": "the answer field."
+  },
+  "mt10_texte_porte": {
+   "magic": "the lab door: it opens once the proof is written.",
+   "tech": "the exit, open once the practice is passed."
+  },
+  "mt10_prop_grimoire": {
+   "magic": "write the proof here, with your wand",
+   "tech": "answer expected in the grimoire"
+  },
+  "mt10_action_demontrer": {
+   "magic": "write the proof",
+   "tech": "answer"
+  },
+  "mt10_etat_a_lire": {
+   "magic": "to read",
+   "tech": "to read"
+  },
+  "mt10_etat_lu": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "mt10_etat_attend": {
+   "magic": "waiting for the proof",
+   "tech": "waiting for the answer"
+  },
+  "mt10_etat_ecrit": {
+   "magic": "proof written",
+   "tech": "answered"
+  },
+  "mt10_toast_preuve": {
+   "magic": "the proof is right: the coils are singing.",
+   "tech": "right answer."
+  },
+  "mt10_hud_paillasse_lue": {
+   "magic": "🧪 bench: read",
+   "tech": "experiment: read"
+  },
+  "mt10_hud_paillasse_a_lire": {
+   "magic": "🧪 bench: to read",
+   "tech": "experiment: to read"
+  },
+  "mt10_hud_orgue_lu": {
+   "magic": "🎹 organ: read",
+   "tech": "measures: read"
+  },
+  "mt10_hud_orgue_a_lire": {
+   "magic": "🎹 organ: to read",
+   "tech": "measures: to read"
+  },
+  "mt10_hud_preuve_attendue": {
+   "magic": "📜 the proof: to write in the grimoire",
+   "tech": "answer: to write"
+  },
+  "mt10_hud_preuve_faite": {
+   "magic": "📜 the proof: right",
+   "tech": "answer: right"
+  },
+  "mt10_yametoile_accueil": {
+   "magic": "welcome to the fulminary, doctor fulgurin's lab. here, what you saw on the board becomes an experiment.",
+   "tech": "welcome to the fulminary: the practice of course mt-10."
+  },
+  "mt10_presentation": {
+   "magic": "ah, there you are. come in, come in, the sky is rumbling, it's perfect. i am doctor fulgurin. at the board we prove; here, we measure.",
+   "tech": "i am doctor fulgurin, master of the fulminary: here, the course practice."
+  },
+  "mt10_spawn": {
+   "magic": "read the bench, then the organ of measures. only then, the grimoire.",
+   "tech": "read the experiment, then the measures, then answer in the grimoire."
+  },
+  "mt10_inspect": {
+   "magic": "look closely. everything you need is written somewhere in this lab.",
+   "tech": "inspect: the card gives what you need."
+  },
+  "mt10_paillasse_lue": {
+   "magic": "there is the experiment. no numbers yet: the numbers are in the organ.",
+   "tech": "statement read; the data are on the organ."
+  },
+  "mt10_orgue_lu": {
+   "magic": "the measures. write the symbols first, the numbers after. then the grimoire.",
+   "tech": "data read; write the formula, then substitute."
+  },
+  "mt10_sans_methode": {
+   "magic": "no, no, no. a result without the experiment is a guess. read the bench and the organ first.",
+   "tech": "method: read the statement and the data before answering."
+  },
+  "mt10_calcul_faux": {
+   "magic": "wrong. never mind: an experiment that cannot fail is not an experiment. redo it line by line.",
+   "tech": "wrong answer: redo the computation line by line."
+  },
+  "mt10_trop_vague": {
+   "magic": "i want a result, not a poem. write it.",
+   "tech": "no readable value in the answer."
+  },
+  "mt10_preuve_juste": {
+   "magic": "right! listen to the coils… they are singing!",
+   "tech": "right answer."
+  },
+  "mt10_erreur_repetee": {
+   "magic": "the same mistake twice. stop. write the formula from the board, then replace each symbol.",
+   "tech": "the same mistake twice: start again from the course formula."
+  },
+  "mt10_porte_fermee": {
+   "magic": "the door is waiting for your proof. the grimoire is right there.",
+   "tech": "door closed: the answer is not right yet."
+  },
+  "mt10_validation": {
+   "magic": "the computation is right, and so is the method. a successful experiment.",
+   "tech": "criterion met: experiment read, measures read, right result."
+  },
+  "mt10_aide_h1": {
+   "magic": "what exactly is the bench asking you?",
+   "tech": "what does the statement ask?"
+  },
+  "mt10_aide_h2": {
+   "magic": "which formula from the board links what you know to what you are looking for?",
+   "tech": "which course formula links the data to the unknown?"
+  },
+  "mt10_aide_h3": {
+   "magic": "write the symbols first, then replace them with the organ's numbers.",
+   "tech": "set the formula in symbols, then substitute."
+  },
+  "mt10_prop_paillasse": {
+   "magic": "a three-box carousel turns on the bench; we want to measure its statistical arrow.",
+   "tech": "a three-box carousel turns on the bench; we want to measure its statistical arrow."
+  },
+  "mt10_prop_orgue": {
+   "magic": "forward: a = 0.6 · backward: b = 0.3 · stay: 0.1 · wanted: d per transition, in nats, three decimals.",
+   "tech": "forward: a = 0.6 · backward: b = 0.3 · stay: 0.1 · wanted: d per transition, in nats, three decimals."
+  },
+  "mt10_saisie_demontrer": {
+   "magic": "Write the asymmetry d, in nats",
+   "tech": "Write the asymmetry d, in nats"
+  },
+  "mt10_invite_demontrer": {
+   "magic": "a number, three decimals",
+   "tech": "a number, three decimals"
+  },
+  "mt10_aide_h4": {
+   "magic": "d = (a − b) ln(a / b).",
+   "tech": "d = (a − b) ln(a / b)."
+  },
+  "mt10_aide_h5": {
+   "magic": "d = 0.3 × ln 2 = …",
+   "tech": "d = 0.3 × ln 2 = …"
+  },
+  "mt10_transfert": {
+   "magic": "a succession is not enough to give an arrow: the dynamics' properties make it visible.",
+   "tech": "a succession is not enough to give an arrow: the dynamics' properties make it visible."
+  }
+ },
+ "scripting": {
+  "amphi_rejouer": "↺ replay the line",
+  "amphi_transcription": "what the teacher says",
+  "amphi_jeu": "the teacher acts",
+  "cours_craie_demande_eleve": "teacher, board {n}: “{titre}”, please."
+ }
+}

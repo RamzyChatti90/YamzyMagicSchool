@@ -1,0 +1,190 @@
+{
+ "regisseur": {
+  "nom": {
+   "magic": "Cintrel",
+   "tech": "Cintrel"
+  },
+  "role": {
+   "magic": "Stage Manager of the Theatre",
+   "tech": "Manager of the Theatre and its studios"
+  },
+  "fiche": {
+   "magic": "The stage manager of the Scarlet Curtain. He sets the scenery, places the actors and calls the curtain. He is the one you ask for a scene.",
+   "tech": "The person in charge of the Theatre and its studios (Scene Studio, film studio). He writes the lines of a scene from your request, you review them, then he has it played on stage."
+  },
+  "studio_titre": {
+   "magic": "Cintrel's studio",
+   "tech": "The Scene Studio, run by Cintrel"
+  },
+  "studio_demander": {
+   "magic": "Ask Cintrel for the scene",
+   "tech": "Generate with Cintrel"
+  },
+  "studio_ecrit": {
+   "magic": "Cintrel is writing your scene…",
+   "tech": "Cintrel is writing the lines…"
+  },
+  "studio_entrer": {
+   "magic": "Push the door of Cintrel's studio",
+   "tech": "Open the Scene Studio"
+  },
+  "accueil_1": {
+   "magic": "welcome to the theatre, young mage. i am cintrel, the stage manager: nothing steps onto these boards without going through me.",
+   "tech": "welcome to the theatre. i am cintrel, the stage manager: i set the scenery, i place the actors, and i call the curtain."
+  },
+  "accueil_2": {
+   "magic": "ramzy made me with yamzy arcanum and trusted me with what he loves most: telling the story of what was built. i set the scenery, i place the actors, and i call the curtain.",
+   "tech": "ramzy made me with yamzy arcanum for one thing: so that a team can show its work instead of describing it. here, a demo is called a scene."
+  },
+  "accueil_3": {
+   "magic": "do you want a scene of your own? push the studio door and tell me what you want to show: i write, you correct, we play.",
+   "tech": "to create a scene, open the studio and describe what you want to present: i write the lines, you review them, then we play it on stage."
+  },
+  "studio_1": {
+   "magic": "this is my studio. describe your scene in one sentence: who speaks, to whom, and what must be understood when the curtain falls.",
+   "tech": "this is the scene studio. describe your presentation in one sentence: the characters, the audience, and the message to remember at the end."
+  },
+  "studio_2": {
+   "magic": "choose your register and the number of lines. a stage manager's advice: a short, clear scene beats a long, muddled spell.",
+   "tech": "choose the register and the number of lines. a tip: a short, clear demo beats a long meeting."
+  },
+  "ecrit_1": {
+   "magic": "noted. quiet backstage, i am writing your scene.",
+   "tech": "got it. i am writing the lines, it takes a little while."
+  },
+  "pret_1": {
+   "magic": "the scene is written. read every line again, change what rings false, add a question for the audience if you like; then tell me: curtain.",
+   "tech": "the lines are ready. review them, fix what is inaccurate, add a quiz if needed; then start the playback."
+  },
+  "refus_1": {
+   "magic": "my quill slipped: this page cannot be read. tell me your scene another way, or write the first line yourself.",
+   "tech": "the answer is unusable, i will not show it to you. rephrase the request, or add the lines by hand."
+  },
+  "rideau_1": {
+   "magic": "places, everyone. lights. quiet in the house. curtain!",
+   "tech": "actors in place, lights ready. playback starts: curtain."
+  },
+  "salut_1": {
+   "magic": "blackout. well played. if you like it, keep it in your library: a scene that is not saved flies away with the applause.",
+   "tech": "end of playback. if the scene suits you, save it: it will join your library and can be played again."
+  },
+  "retour_1": {
+   "magic": "the studio stays open for you. come back when an idea knocks three times.",
+   "tech": "the studio stays available. come back when you have a new presentation to prepare."
+  },
+  "depart_1": {
+   "magic": "see you soon, young mage. i keep the backstage light on.",
+   "tech": "see you soon. the theatre awaits your next demo."
+  }
+ },
+ "cadreur": {
+  "nom": { "magic": "Manivel", "tech": "Manivel" },
+  "role": { "magic": "Camera Operator of the Theatre", "tech": "Camera operator of the Theatre and its studios" },
+  "fiche": {
+   "magic": "The camera operator of the Scarlet Curtain. He says little: he watches. He keeps whoever speaks in his frame, he starts the take and he stops it.",
+   "tech": "The cameraman of the Theatre and its studios. He frames the current scene, follows the speaking actor, starts and stops the take; a filmed take becomes a video."
+  },
+  "accueil_1": {
+   "magic": "i am manivel, the camera operator. i say little: i watch. tell me who speaks, i keep them in the frame.",
+   "tech": "i am manivel, the theatre's camera operator. i frame the current scene and i follow the actor who speaks."
+  },
+  "accueil_2": {
+   "magic": "ramzy made me with yamzy arcanum so that nothing played here is lost: what i film, you take with you.",
+   "tech": "ramzy made me with yamzy arcanum to keep a record of every scene: a filmed take becomes a video you can share."
+  },
+  "moteur_1": { "magic": "quiet. camera. rolling.", "tech": "recording started. rolling." },
+  "coupe_1": { "magic": "cut. that one is good, i keep it.", "tech": "cut. the take is recorded." },
+  "boite_1": {
+   "magic": "it is in the can: your scene is filmed, you can take it with you.",
+   "tech": "export finished: the video of your scene is ready."
+  },
+  "voile_1": {
+   "magic": "the take is fogged. we do it again: put everyone back in place.",
+   "tech": "the export failed. start the take again, i will redo it."
+  }
+ },
+ "scenariste": {
+  "nom": { "magic": "Didascal", "tech": "Didascal" },
+  "role": { "magic": "Scriptwriter of the Theatre", "tech": "Scriptwriter of the Theatre and its studios" },
+  "fiche": {
+   "magic": "The author of the Scarlet Curtain. Give him an idea, he hands back lines, acts and stage directions.",
+   "tech": "The one who writes the script of a scene: lines, acts, stage directions. His part of the studio: the writing desk."
+  },
+  "accueil_1": {
+   "magic": "i am didascal, the scriptwriter. give me an idea, i hand you back lines, acts and stage directions.",
+   "tech": "i am didascal, the theatre's scriptwriter. i write the script of a scene: the lines, the acts, the stage directions."
+  },
+  "accueil_2": {
+   "magic": "ramzy made me with yamzy arcanum. he taught me his rule: a scene says one single thing, and says it clearly.",
+   "tech": "ramzy made me with yamzy arcanum. his rule: a scene carries one message, and every line serves it."
+  },
+  "travail_1": { "magic": "i am writing. let the ink dry before you correct.", "tech": "i am writing the script. you can correct each line afterwards." },
+  "rendu_1": {
+   "magic": "here is your script. read it aloud: whatever catches the ear, we rewrite.",
+   "tech": "the script is ready. review it: whatever rings false is fixed here."
+  }
+ },
+ "scripte": {
+  "nom": { "magic": "Pagine", "tech": "Pagine" },
+  "role": { "magic": "Script Supervisor of the Theatre", "tech": "Script supervisor of the Theatre and its studios" },
+  "fiche": {
+   "magic": "The script supervisor of the Scarlet Curtain. She keeps every script, every version, every continuity note: her bun holds her pencil.",
+   "tech": "The one who keeps the scripts: create, read, update, delete, duplicate, and keep the versions. Her part of the studio: the script library."
+  },
+  "accueil_1": {
+   "magic": "i am pagine, the script supervisor. i keep every script, every version, every continuity note: here, nothing is lost.",
+   "tech": "i am pagine, the theatre's script supervisor. i create, open, edit, duplicate and delete scripts, and i keep their versions."
+  },
+  "accueil_2": {
+   "magic": "ramzy made me with yamzy arcanum. he hates losing a good page: i number everything.",
+   "tech": "ramzy made me with yamzy arcanum so that yesterday's work is still here tomorrow: every save is a version."
+  },
+  "travail_1": { "magic": "noted, filed, dated.", "tech": "saved. a new version is filed." },
+  "rendu_1": {
+   "magic": "do you really want to tear out this page? say it twice: i will not find it again.",
+   "tech": "deleting a script is permanent. confirm, and i remove it."
+  }
+ },
+ "ingenieur_son": {
+  "nom": { "magic": "Perchel", "tech": "Perchel" },
+  "role": { "magic": "Sound Engineer of the Theatre", "tech": "Sound engineer of the Theatre and its studios" },
+  "fiche": {
+   "magic": "The ear of the Scarlet Curtain. He gives a scene its music and its noises, and he lowers the music when someone speaks.",
+   "tech": "The one who puts sound on the scene: sounds and music, and their levels. His part of the studio: the scene's mixing desk."
+  },
+  "accueil_1": {
+   "magic": "i am perchel, the sound engineer. a scene without sound is a deaf scene: i give it its music and its noises.",
+   "tech": "i am perchel, the theatre's sound engineer. i place sounds and music on a scene and i set their levels."
+  },
+  "accueil_2": {
+   "magic": "ramzy made me with yamzy arcanum. he told me: the voice first. i lower the music when someone speaks.",
+   "tech": "ramzy made me with yamzy arcanum. his rule: the voice comes first; the music drops under the lines."
+  },
+  "travail_1": { "magic": "i am listening. one moment, i am finding the right level.", "tech": "i am setting the levels of the scene." },
+  "rendu_1": {
+   "magic": "listen: the voice in front, the music behind. if the needle touches the red, we turn it down.",
+   "tech": "the mix is ready: voice up front, music in the background. a level in the red is fixed here."
+  }
+ },
+ "monteur_son": {
+  "nom": { "magic": "Ciselin", "tech": "Ciselin" },
+  "role": { "magic": "Sound Editor of the Theatre", "tech": "Sound editor of the Theatre and its studios" },
+  "fiche": {
+   "magic": "The editor of the Scarlet Curtain. Bring him a raw sound: he cuts what sticks out, softens the edges and sets it on the scene.",
+   "tech": "The one who prepares the sounds: import, cut, fades, and timing against the scene's timer. His part of the studio: the sound bench."
+  },
+  "accueil_1": {
+   "magic": "i am ciselin, the sound editor. bring me a raw sound: i cut what sticks out, i soften the edges, i set it on the scene.",
+   "tech": "i am ciselin, the theatre's sound editor. i import a sound, cut it, set its fades and time it against the scene's timer."
+  },
+  "accueil_2": {
+   "magic": "ramzy made me with yamzy arcanum. he says a good edit is never heard: you only hear that it lands right.",
+   "tech": "ramzy made me with yamzy arcanum. his rule: a good edit goes unnoticed, the sound arrives at the right moment."
+  },
+  "travail_1": { "magic": "i am cutting. hold still, the blade is thin.", "tech": "i am preparing the sound: cut, fades, timing." },
+  "rendu_1": {
+   "magic": "it is set. it comes in on the beat and it leaves without a click.",
+   "tech": "the sound is ready: start, end and fades are set against the timer."
+  }
+ }
+}

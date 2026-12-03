@@ -1,0 +1,104 @@
+{
+  "revue": {
+    "titre": {
+      "magic": "les décrets qui attendent ton sceau",
+      "tech": "les tickets en revue"
+    },
+    "aide": {
+      "magic": "chaque ticket écrit par les sages s'arrête ici : il ne passe terminé qu'avec ta signature. lis, puis signe ou renvoie aux sages.",
+      "tech": "un ticket des sages ne passe DONE qu'avec ta signature. signer : terminé ; refuser : retour à faire, avec ta raison."
+    },
+    "n_attendent": {
+      "magic": "{n} attendent ton sceau",
+      "tech": "{n} en revue"
+    },
+    "relire": {
+      "magic": "relire",
+      "tech": "rafraîchir"
+    },
+    "chercher": {
+      "magic": "chercher un décret",
+      "tech": "chercher un ticket"
+    },
+    "tous": {
+      "magic": "tous",
+      "tech": "tous"
+    },
+    "tout_cocher": {
+      "magic": "les {n} montrés",
+      "tech": "tout cocher ({n})"
+    },
+    "signer_lot": {
+      "magic": "sceller la sélection ({n})",
+      "tech": "signer la sélection ({n})"
+    },
+    "signer": {
+      "magic": "sceller",
+      "tech": "signer"
+    },
+    "refuser": {
+      "magic": "renvoyer aux sages",
+      "tech": "refuser"
+    },
+    "raison": {
+      "magic": "pourquoi ? (laissé en commentaire)",
+      "tech": "raison du refus (commentaire)"
+    },
+    "description": {
+      "magic": "la demande",
+      "tech": "description"
+    },
+    "criteres": {
+      "magic": "ce qui doit être vrai",
+      "tech": "critères d'acceptation"
+    },
+    "analyse": {
+      "magic": "l'analyse d'architect",
+      "tech": "analyse architect"
+    },
+    "doc": {
+      "magic": "la doc",
+      "tech": "documentation"
+    },
+    "manque": {
+      "magic": "manque",
+      "tech": "manquante"
+    },
+    "commentaires": {
+      "magic": "{n} paroles",
+      "tech": "{n} commentaires"
+    },
+    "points": {
+      "magic": "{n} points de magie",
+      "tech": "{n} points"
+    },
+    "vide": {
+      "magic": "plus rien n'attend ton sceau",
+      "tech": "aucun ticket en revue"
+    },
+    "choisir": {
+      "magic": "choisis un décret",
+      "tech": "choisis un ticket"
+    },
+    "erreur": {
+      "magic": "les décrets ne se lisent pas",
+      "tech": "lecture des tickets impossible"
+    },
+    "bilan_signes": {
+      "magic": "{n} scellé(s)",
+      "tech": "{n} signé(s)"
+    },
+    "bilan_refuses": {
+      "magic": "{n} renvoyé(s) aux sages",
+      "tech": "{n} refusé(s)"
+    },
+    "bilan_echecs": {
+      "magic": "{n} échec(s)",
+      "tech": "{n} échec(s)"
+    },
+    "bilan_renonce": {
+      "magic": "sans signature, rien n'a changé",
+      "tech": "signature annulée : rien n'a changé"
+    }
+  }
+}

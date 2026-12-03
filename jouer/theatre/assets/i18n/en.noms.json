@@ -1,0 +1,328 @@
+{
+  "_lisez_moi": "Magic names of rooms and objects (magic lexicon, 22 Oct. 2026): same keys as the originals, { magic: the magic name, tech: the original technical name }. Loaded LAST by I18nService.SURCHARGES, so it wins.",
+  "salles": {
+    "ka01_obj_etal_appli_mobile": {
+      "magic": "the stall of the pocket grimoire",
+      "tech": "mobile app"
+    },
+    "ka04_obj_etal_appli_mobile": {
+      "magic": "the stall of the pocket grimoire",
+      "tech": "mobile app"
+    },
+    "ka01_obj_etal_correctif": {
+      "magic": "the stall of the remedy",
+      "tech": "bug fix"
+    },
+    "ka04_obj_etal_correctif": {
+      "magic": "the stall of the remedy",
+      "tech": "bug fix"
+    },
+    "ka01_obj_etal_ia": {
+      "magic": "the stall of the wise spirit",
+      "tech": "ai recommendations"
+    },
+    "ka04_obj_etal_ia": {
+      "magic": "the stall of the wise spirit",
+      "tech": "ai recommendations"
+    },
+    "ka01_obj_etal_palais": {
+      "magic": "the palace of the useless wonder",
+      "tech": "useless feature"
+    },
+    "ka04_obj_etal_palais": {
+      "magic": "the palace of the useless wonder",
+      "tech": "useless feature"
+    },
+    "ka01_obj_etal_prototype": {
+      "magic": "the stall of the mock-up",
+      "tech": "prototype"
+    },
+    "ka04_obj_etal_prototype": {
+      "magic": "the stall of the mock-up",
+      "tech": "prototype"
+    },
+    "ka01_obj_etal_statistiques": {
+      "magic": "the stall of the realm’s counts",
+      "tech": "statistics dashboard"
+    },
+    "ka04_obj_etal_statistiques": {
+      "magic": "the stall of the realm’s counts",
+      "tech": "statistics dashboard"
+    },
+    "ka02_obj_metrique_fonctionnalites": {
+      "magic": "the star of wonders",
+      "tech": "number of features shipped"
+    },
+    "ka03_obj_opinion_appli_mobile": {
+      "magic": "the opinion on the pocket grimoire",
+      "tech": "opinion: mobile app"
+    },
+    "ka03_obj_opinion_ia": {
+      "magic": "the opinion on the wise spirit",
+      "tech": "opinion: ai"
+    },
+    "ka03_obj_opinion_statistiques": {
+      "magic": "the opinion on the realm’s counts",
+      "tech": "opinion: statistics"
+    },
+    "ly01_hud_objet_central": {
+      "magic": "the notebook of imagined inhabitants",
+      "tech": "the notebook"
+    },
+    "ly01_obj_carnet": {
+      "magic": "the notebook of imagined inhabitants",
+      "tech": "notebook"
+    },
+    "ly01_obj_persona_developpeur": {
+      "magic": "the formula apprentice",
+      "tech": "developer persona"
+    },
+    "ly03_obj_persona_developpeur": {
+      "magic": "the formula apprentice",
+      "tech": "developer persona"
+    },
+    "ly04_obj_persona_developpeur": {
+      "magic": "the formula apprentice",
+      "tech": "developer persona"
+    },
+    "ly01_obj_persona_presse": {
+      "magic": "the hurried visitor",
+      "tech": "hurried persona"
+    },
+    "ly03_obj_persona_presse": {
+      "magic": "the hurried visitor",
+      "tech": "hurried persona"
+    },
+    "ly04_obj_persona_presse": {
+      "magic": "the hurried visitor",
+      "tech": "hurried persona"
+    },
+    "el01_obj_objet_notification": {
+      "magic": "the hanging owl",
+      "tech": "concept: notification"
+    },
+    "yz02_hud_objet_central": {
+      "magic": "the lectern of incantations",
+      "tech": "the terminal"
+    },
+    "yz02_obj_terminal": {
+      "magic": "the lectern of incantations",
+      "tech": "terminal"
+    },
+    "yz02_saisie_titre_spell": {
+      "magic": "The lectern of incantations",
+      "tech": "Terminal"
+    },
+    "or02_obj_table": {
+      "magic": "the table of visions",
+      "tech": "system table"
+    },
+    "or01_hud_objet_central": {
+      "magic": "the table of visions",
+      "tech": "the service graph"
+    },
+    "or01_obj_table": {
+      "magic": "the table of visions",
+      "tech": "system table"
+    },
+    "ny01_obj_pupitre": {
+      "magic": "the lectern of trials",
+      "tech": "the tests"
+    },
+    "th01_obj_pupitre_readme": {
+      "magic": "the lectern of the Welcome Book",
+      "tech": "the readme (to write)"
+    },
+    "ar03_hud_objet_central": {
+      "magic": "the dial of the Cycle",
+      "tech": "the sprint"
+    },
+    "ar03_obj_cadran": {
+      "magic": "the dial of the Cycle",
+      "tech": "Sprint clock"
+    },
+    "ar03_obj_cristal_goal": {
+      "magic": "the crystal of the Course",
+      "tech": "Sprint Goal"
+    },
+    "ar03_obj_tableau": {
+      "magic": "the board of the Cycle",
+      "tech": "Kanban board"
+    },
+    "ar03_obj_plan_index": {
+      "magic": "the map of the contents",
+      "tech": "Index design"
+    },
+    "sy01_hud_objet_central": {
+      "magic": "the crystal of the breakdown",
+      "tech": "the incident"
+    },
+    "sy01_obj_incident": {
+      "magic": "the crystal of the breakdown",
+      "tech": "incident"
+    },
+    "sy01_obj_registre": {
+      "magic": "the register of lanterns",
+      "tech": "log register"
+    },
+    "ka05_obj_conseiller_sprint": {
+      "magic": "the keeper of the Cycle",
+      "tech": "sprint owner"
+    },
+    "ka05_obj_conseiller_testeuse": {
+      "magic": "the trier",
+      "tech": "quality lead"
+    },
+    "ka05_obj_proposition_prototype": {
+      "magic": "the mock-up proposal",
+      "tech": "option: prototype tested with ten students"
+    },
+    "or03_obj_attaque_admin": {
+      "magic": "the high steward’s gesture",
+      "tech": "attack: administrative action"
+    },
+    "or03_obj_attaque_donnee": {
+      "magic": "the precious secret",
+      "tech": "attack: sensitive data"
+    },
+    "or03_obj_attaque_exces": {
+      "magic": "the too-powerful key",
+      "tech": "attack: excessive access"
+    },
+    "or03_obj_attaque_intrus": {
+      "magic": "the intruder without a seal",
+      "tech": "attack: unauthorized user"
+    },
+    "rh02_hud_objet_central": {
+      "magic": "the giant cog",
+      "tech": "processReturn"
+    },
+    "rh02_obj_fonction_geante": {
+      "magic": "The giant cog",
+      "tech": "processReturn()"
+    },
+    "rh03_obj_miroir": {
+      "magic": "The mirror of formulas",
+      "tech": "The code (fine)"
+    },
+    "yz05_obj_plateforme_2": {
+      "magic": "The second platform: the Sieve",
+      "tech": "Step 2: Filtering"
+    },
+    "yz05_obj_plateforme_4": {
+      "magic": "The fourth platform: the Metamorphosis",
+      "tech": "Step 4: Transformation"
+    },
+    "rh04_obj_cloche_tests": {
+      "magic": "The bell of trials",
+      "tech": "The tests"
+    },
+    "rh04_hud_objet_central": {
+      "magic": "the map of links",
+      "tech": "the dependency graph"
+    },
+    "rh04_obj_plan_dependances": {
+      "magic": "The map of links",
+      "tech": "The dependency graph"
+    },
+    "rh04_obj_fil_3": {
+      "magic": "The thread from the aviary to the accounts",
+      "tech": "Dependency messaging → accounts"
+    },
+    "rh05_obj_balance_tests": {
+      "magic": "The scales of trials",
+      "tech": "The tests"
+    },
+    "rh07_obj_balance_tests": {
+      "magic": "The scales of trials",
+      "tech": "The tests"
+    },
+    "rh05_obj_rouage_2": {
+      "magic": "The reserve chest",
+      "tech": "Component 2"
+    },
+    "sy03_obj_span_messagerie": {
+      "magic": "The owl aviary",
+      "tech": "Span: the messaging"
+    },
+    "sy04_obj_cloche_latence": {
+      "magic": "The bell of slowness",
+      "tech": "Alert: p95 latency"
+    },
+    "vg05_obj_branche_release": {
+      "magic": "The altar of the harvest",
+      "tech": "The release branch"
+    },
+    "sy06_obj_registre_incident": {
+      "magic": "The register of breakdowns",
+      "tech": "The post-mortem"
+    },
+    "sy07_obj_registre_incident": {
+      "magic": "The register of breakdowns",
+      "tech": "The post-mortem"
+    },
+    "sy07_obj_console_remedes": {
+      "magic": "The lectern of remedies",
+      "tech": "Remediation actions"
+    },
+    "sy07_obj_service_prets": {
+      "magic": "The lending building",
+      "tech": "Lending service"
+    },
+    "vg05_hud_objet_central": {
+      "magic": "the frieze of the trunk",
+      "tech": "the main branch"
+    },
+    "vg07_obj_frise_main": {
+      "magic": "The frieze of the trunk",
+      "tech": "main"
+    },
+    "sy01_titre": {
+      "magic": "The Tower of Lanterns",
+      "tech": "SY-01 — writing useful logs"
+    },
+    "mo01_titre": {
+      "magic": "The Museum of Smelly Formulas",
+      "tech": "MO-01 — recognising code smells"
+    },
+    "rh03_titre": {
+      "magic": "The Mirror of Formulas",
+      "tech": "RH-03 · Readability"
+    },
+    "sy02_titre": {
+      "magic": "The Hall of Measures",
+      "tech": "SY-02 · Metrics"
+    },
+    "sy05_titre": {
+      "magic": "The Gate of Flight",
+      "tech": "SY-05 · CI/CD"
+    },
+    "yz06_titre": {
+      "magic": "The Chamber of the Wise Spirit",
+      "tech": "YZ-06 · Reviewing AI"
+    },
+    "sy06_titre": {
+      "magic": "The Hall of the Step Back",
+      "tech": "SY-06 · Rollback and incident"
+    },
+    "rh07_titre": {
+      "magic": "The Exam of the Old Formulas",
+      "tech": "RH-07 · Clean Code exam"
+    }
+  },
+  "studio": {
+    "marque": {
+      "magic": "Workshop of Pages",
+      "tech": "HTML Studio"
+    }
+  },
+  "delivery_hub": {
+    "tut3_title": {
+      "magic": "The Tree of a Thousand Branches",
+      "tech": "Git Tree"
+    }
+  },
+  "corrections_magiques": {
+    "Cycle of Harmony Goal": "Course of the Cycle"
+  }
+}

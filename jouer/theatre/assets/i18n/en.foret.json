@@ -1,0 +1,588 @@
+{
+  "foret": {
+    "activer": {
+      "magic": "Activate",
+      "tech": "Interact"
+    },
+    "etape": {
+      "magic": "Step {k} of {n}",
+      "tech": "Step {k} / {n}"
+    },
+    "attendu": {
+      "magic": "The place awaits: {quoi}",
+      "tech": "Expected: {quoi}"
+    },
+    "erreurs": {
+      "magic": "{n} missteps",
+      "tech": "{n} error(s)"
+    },
+    "etat_actif": {
+      "magic": "To discover",
+      "tech": "Not started"
+    },
+    "etat_en_cours": {
+      "magic": "In progress",
+      "tech": "In progress"
+    },
+    "etat_resolu": {
+      "magic": "Solved",
+      "tech": "Done"
+    },
+    "verdict_avance": {
+      "magic": "The place stirs: that was the right move.",
+      "tech": "Step validated."
+    },
+    "verdict_hors_ordre": {
+      "magic": "Not yet. The place first awaits: {quoi}.",
+      "tech": "Out of sequence: the expected step is \"{quoi}\"."
+    },
+    "verdict_resolu": {
+      "magic": "The place bows: riddle solved!",
+      "tech": "Sequence complete: place solved."
+    },
+    "verdict_deja_resolu": {
+      "magic": "This place has already given up its secret.",
+      "tech": "Place already solved."
+    },
+    "verdict_deja_consomme": {
+      "magic": "That move is done; another one, now.",
+      "tech": "Trigger already used in this attempt."
+    },
+    "recompenses": {
+      "magic": "Rewards",
+      "tech": "Rewards"
+    },
+    "decouverts": {
+      "magic": "Discovered places",
+      "tech": "Visited places"
+    },
+    "pouvoir_requis": {
+      "magic": "Cast the spell {quoi}",
+      "tech": "The power {quoi} is required"
+    },
+    "recommencer": {
+      "magic": "Start this place over",
+      "tech": "Reset"
+    },
+    "enigme_feed": {
+      "magic": "Riddle — {lieu}: {texte}",
+      "tech": "{lieu}: {texte}"
+    },
+    "resolu_feed": {
+      "magic": "{lieu} solved! Rewards: {quoi}",
+      "tech": "{lieu} done. Rewards: {quoi}"
+    },
+    "mission1_hud": {
+      "magic": "Castle without dying · falls: {n}",
+      "tech": "Mission 1: castle · deaths: {n}"
+    },
+    "mission1_hud_resolu": {
+      "magic": "Castle reached ✓",
+      "tech": "Mission 1 complete ✓"
+    },
+    "mission1_depart": {
+      "magic": "Guardian, the castle awaits across the lake. Only one path is safe: free the spirit of the Spirits’ Village, the first riddle — its blessing keeps monsters at bay and the ferryman will open his boat. Without it, the road on foot runs through the monsters.",
+      "tech": "Mission 1: go from the station to the castle without dying. Only safe passage: solve the first riddle (Spirits’ Village) — immunity to monsters until the castle and access to the boat. Otherwise: on foot, hostile monsters."
+    },
+    "mission1_traversee": {
+      "magic": "The boat carries you across the lake… and sets you down in the heart of the bastion, before the ten wands.",
+      "tech": "Crossing done: arrived at the bastion centre (rack of 10 wands)."
+    },
+    "mission1_mort": {
+      "magic": "You fell. The forest returns you to the platform — fall no. {n}.",
+      "tech": "Health 0: back to the platform (death no. {n})."
+    },
+    "mission1_gagne": {
+      "magic": "The castle gates open: you made it alive!",
+      "tech": "Mission 1 complete: castle reached."
+    },
+    "mission1_detail": {
+      "magic": "{morts} fall(s), {tues} monster(s) driven off.",
+      "tech": "{morts} death(s), {tues} monster(s) killed."
+    },
+    "monstre_mort": {
+      "magic": "A {nom} vanishes in smoke.",
+      "tech": "{nom}: killed."
+    },
+    "pouvoirs_titre": {
+      "magic": "Known powers",
+      "tech": "Acquired powers"
+    },
+    "pouvoir_appris": {
+      "magic": "You learn {quoi}: {effet}",
+      "tech": "Power acquired: {quoi} — {effet}"
+    },
+    "pouvoir_appris_court": {
+      "magic": "New power: {quoi}",
+      "tech": "Power acquired: {quoi}"
+    },
+    "pouvoir_inconnu": {
+      "magic": "You do not know {quoi} yet: a place in the forest will teach it.",
+      "tech": "Power {quoi} not acquired: it is learnt in a place."
+    },
+    "pouvoir_sans_lieu": {
+      "magic": "{quoi} fades into the void: no place answers here.",
+      "tech": "{quoi} cast outside a place: no effect."
+    },
+    "pouvoir_lumos": {
+      "magic": "Reveals hidden things: what sleeps in the dark lights up.",
+      "tech": "Make the hidden visible: logs, flags, silent states."
+    },
+    "pouvoir_revelio": {
+      "magic": "Detects invisible information: runes, traces, breaths.",
+      "tech": "Detect invisible information: metrics, traces, weak signals."
+    },
+    "pouvoir_inspecta": {
+      "magic": "Reads the state of a thing: the stone says whether it is locked, rusted, alive.",
+      "tech": "Read an object's state: inspection, debugger, introspection."
+    },
+    "pouvoir_mutare": {
+      "magic": "Changes a thing in one gesture, and the world keeps the trace.",
+      "tech": "Change a state: one controlled mutation, never two at once."
+    },
+    "pouvoir_componere": {
+      "magic": "Combines two things into a third that holds.",
+      "tech": "Combine components: composition before invention."
+    },
+    "pouvoir_debugga": {
+      "magic": "Shows WHY a thing fails: the red thread back to the cause.",
+      "tech": "Find why it fails: reproduce, isolate, fix the cause."
+    },
+    "pouvoir_resilienta": {
+      "magic": "Withstands the storm: what is protected bends without breaking.",
+      "tech": "Withstand disturbances: resilience, recovery, load limits."
+    },
+    "pouvoir_clonare": {
+      "magic": "Creates a passing copy: try it on the double, not the original.",
+      "tech": "A temporary copy: branch, disposable environment, sandbox."
+    },
+    "pouvoir_temporis": {
+      "magic": "Brings a thing back to an earlier state, without erasing what was.",
+      "tech": "Return to a previous state: rollback, restore, history."
+    },
+    "pouvoir_simulacra": {
+      "magic": "Simulates the move before making it: the smoke tells what would happen.",
+      "tech": "Simulate before acting: test, dry run, prototype."
+    },
+    "pouvoir_architecta": {
+      "magic": "Builds or rebuilds a structure that carries.",
+      "tech": "Build or change a structure: architecture that bears the load."
+    },
+    "pouvoir_observa": {
+      "magic": "Observes the world's events: what moves, what repeats.",
+      "tech": "Observe events: observability, logs, what repeats."
+    },
+    "pouvoir_limitare_wip": {
+      "magic": "Makes the WIP wolves vanish: less work in progress, more work done.",
+      "tech": "Limit work in progress: the Kanban WIP limit."
+    },
+    "pouvoir_echo": {
+      "magic": "Replays a place's last events: luminous ghosts to observe again.",
+      "tech": "Reproduce a bug before fixing it."
+    },
+    "pouvoir_nomina": {
+      "magic": "Gives a thing its TRUE name: the sign, the stone or the creature reveals what it is.",
+      "tech": "Name things right: clean code, domain language."
+    },
+    "pouvoir_fractura": {
+      "magic": "Splits a too-big problem into pieces you can handle one at a time.",
+      "tech": "Split: stories, tasks, functions."
+    },
+    "pouvoir_testimonium": {
+      "magic": "Brings forth the PROOF: a witness of light shows what truly works.",
+      "tech": "A test is proof, not an opinion."
+    },
+    "pouvoir_cartographia": {
+      "magic": "Strings threads of light between things that depend on one another.",
+      "tech": "See the dependencies before touching anything."
+    },
+    "pouvoir_silentium": {
+      "magic": "Silences the noise: false leads go quiet, the true signal remains.",
+      "tech": "Signal versus noise: incidents, useful metrics."
+    },
+    "pouvoir_purgo": {
+      "magic": "Cleans what no longer serves: the patch, the dead code, the debt.",
+      "tech": "Pay the debt back: delete rather than pile up."
+    },
+    "pouvoir_vigilia": {
+      "magic": "Sets a watch: a lantern that changes colour when something drifts.",
+      "tech": "Monitoring and useful alerting."
+    },
+    "pouvoir_revertio": {
+      "magic": "Goes back WITHOUT erasing history: the previous step stays written.",
+      "tech": "Revert, not rewrite: history is public."
+    },
+    "pouvoir_epine": {
+      "magic": "Grows a thorn that cuts what clings: act on a living system, then watch how it reacts.",
+      "tech": "A targeted action on a living system, to observe its reaction."
+    },
+    "pouvoir_boules_de_feu": {
+      "magic": "Throws a fireball at a target: practise, measure, compare.",
+      "tech": "A trial shot at a target: practise, measure and compare safely."
+    },
+    "pouvoir_eclair": {
+      "magic": "Strikes what the storm points at with lightning: guide the disturbance instead of fighting it.",
+      "tech": "Triggers a controlled disturbance: guide it instead of fighting it."
+    },
+    "pouvoir_fundamenta": {
+      "magic": "Lays a foundation under what must hold; without it, everything built on top falls.",
+      "tech": "The foundations of an architecture."
+    },
+    "ouvrir": {
+      "magic": "Open",
+      "tech": "Open"
+    },
+    "fermer": {
+      "magic": "Close",
+      "tech": "Close"
+    },
+    "fenetre_ouvrir": {
+      "magic": "Open the window",
+      "tech": "Open the window"
+    },
+    "fenetre_fermer": {
+      "magic": "Close the window",
+      "tech": "Close the window"
+    },
+    "chargement": {
+      "magic": "the world awakens — the academy, the forest, the bridge, the lake, the sky",
+      "tech": "loading the world — academy, forest and station, bridge, lake, sky"
+    },
+    "embarquer": {
+      "magic": "Board: the boat takes you to the castle",
+      "tech": "Board (crossing to the castle)"
+    },
+    "loup_apparu": {
+      "magic": "A wolf comes out of the stump. Do not strike: watch where they come from.",
+      "tech": "WIP wolf: 1. One hit = one more wolf; find the source."
+    },
+    "loup_de_plus": {
+      "magic": "One more wolf! They are {n}: the limit goes on the source, not on the effect.",
+      "tech": "WIP wolves: {n}. Striking creates another; put the limit on the source."
+    },
+    "loups_disparus": {
+      "magic": "Limitare-WIP! The {n} wolves dissolve: the source is bounded.",
+      "tech": "WIP limit set: {n} wolves dissolved."
+    },
+    "baguette_invite": {
+      "magic": "Choose your wand",
+      "tech": "Choose a wand"
+    },
+    "baguette_titre": {
+      "magic": "The rack of ten wands",
+      "tech": "Wand choice (10)"
+    },
+    "baguette_sous_titre": {
+      "magic": "Ten wands, ten students: take the one that calls you. A wand already taken cannot be taken again.",
+      "tech": "One wand per student; greyed ones are already assigned."
+    },
+    "baguette_choisie": {
+      "magic": "Wand no. {n} has chosen you: {nom}.",
+      "tech": "Wand no. {n} assigned: {nom}."
+    },
+    "baguette_prise": {
+      "magic": "Wand no. {n} already belongs to another student.",
+      "tech": "Wand no. {n} already assigned."
+    },
+    "baguette_deja": {
+      "magic": "You already have your wand: one per student.",
+      "tech": "One wand per student."
+    },
+    "code_invite": {
+      "magic": "Read and sign the Academy Code",
+      "tech": "Read and sign the code of conduct"
+    },
+    "code_titre": {
+      "magic": "Code of Conduct",
+      "tech": "Code of Conduct"
+    },
+    "code_sous_titre": {
+      "magic": "Yamzy Magic Academy",
+      "tech": "Yamzy Magic Academy"
+    },
+    "yametoile_accueil": {
+      "magic": "Welcome to the Yamzy Magic Academy! Before you take your wand, read the Academy Code in the open grimoire, south of the tower, then sign it… or decline.",
+      "tech": "Welcome: read and sign the code of conduct (grimoire, south of the tower) before choosing a wand."
+    },
+    "code_signe": {
+      "magic": "Your name glows on the admission page: you are now a student of the Academy. Choose your wand!",
+      "tech": "Code signed: wand choice unlocked."
+    },
+    "code_refuse": {
+      "magic": "You declined to sign: without a pledge, no wand will obey you. The grimoire waits if you change your mind.",
+      "tech": "Code declined: no wand until it is signed."
+    },
+    "code_plus_tard": {
+      "magic": "The grimoire closes. Come back to read it whenever you like: no signature, no wand.",
+      "tech": "Reading interrupted: the code is still unsigned."
+    },
+    "code_requis": {
+      "magic": "Sign the Academy Code in the grimoire first: no wand without a pledge.",
+      "tech": "Sign the code of conduct before choosing a wand."
+    },
+    "eleve_anonyme": {
+      "magic": "Student",
+      "tech": "Student"
+    },
+    "benediction": {
+      "magic": "The freed spirit blesses you: no monster will hunt you until the castle, and the ferryman awaits at the pier.",
+      "tech": "First riddle solved: immunity to monsters until the castle, boat unlocked."
+    },
+    "barque_fermee": {
+      "magic": "The ferryman awaits the spirits’ blessing",
+      "tech": "Boat: solve the first riddle first"
+    },
+    "barque_refus": {
+      "magic": "The ferryman shakes his head: he only carries those the spirits have blessed. Free the spirit of the Spirits’ Village, the first riddle.",
+      "tech": "Crossing refused: solve the first riddle (Spirits’ Village)."
+    },
+    "directrice": {
+      "magic": "Yamétoile · Headmistress of the Academy",
+      "tech": "Yamétoile · headmistress"
+    },
+    "continuer": {
+      "magic": "Continue",
+      "tech": "Continue"
+    },
+    "trop_loin": {
+      "magic": "Come closer to touch it.",
+      "tech": "Too far: move closer to the object."
+    },
+    "yametoile_au_revoir": {
+      "magic": "Your wand has chosen you: off to your first lesson, student!",
+      "tech": "Wand chosen: next objective, the first lesson."
+    },
+    "visite_depart_1": {
+      "magic": "your wand is in hand. the other students are arriving: i want to welcome you all together.",
+      "tech": "wand in hand. the other students are arriving: a welcome for the whole class, then a tour of the academy."
+    },
+    "scene_accueil_1": {
+      "magic": "Welcome to the Yamzy Magic Academy, young student. I am Yamétoile, the headmistress of this school.",
+      "tech": "Welcome to the Yamzy Magic Academy. I am Yamétoile, the headmistress."
+    },
+    "scene_accueil_2": {
+      "magic": "Before you receive your wand, you must read our Code of Conduct, then choose: sign it… or decline it.",
+      "tech": "Before choosing a wand, read the code of conduct, then accept or decline it."
+    },
+    "scene_accueil_didascalie": {
+      "magic": "Yamétoile flies to the open grimoire, south of the tower.",
+      "tech": "Yamétoile moves next to the grimoire, south of the tower."
+    },
+    "scene_accueil_3": {
+      "magic": "Come closer and touch the grimoire: it will open, page after page.",
+      "tech": "Go to the grimoire and touch it (click or E) to read the code."
+    },
+    "stade_invite": {
+      "magic": "Enter the arena of the Guardians of the Source",
+      "tech": "Open the game “Guardians of the Source”"
+    },
+    "stade_trop_loin": {
+      "magic": "Come closer to the stadium: its forecourt opens the arena.",
+      "tech": "Walk onto the stadium forecourt to open the game."
+    },
+    "arrivee_loin": {
+      "magic": "The back-to-school train crosses the lake…",
+      "tech": "Arrival: the train crosses the lake viaduct"
+    },
+    "arrivee_gare": {
+      "magic": "Arriving at the Arcane Forest station",
+      "tech": "Arriving at the station: mission 1 starting point"
+    },
+    "arrivee_passer": {
+      "magic": "Skip",
+      "tech": "Skip the cutscene"
+    },
+    "lettre_crow": {
+      "magic": "Dear student, if you are reading these lines, the train is already carrying you towards my world. Here, every spell you learn is a true act of creation: we code the way we enchant. The castle you see through the window will be your home, the forest your training ground, and you will never be alone: Yamzy, Bagheera and the Crow will watch over you. Take your time, ask your questions, dare to make mistakes: that is how one becomes a mage. Welcome to the Academy. — Ramzi",
+      "tech": "Dear student, if you are reading these lines, the train is already carrying you towards my world. Here, every spell you learn is a true act of creation: we code the way we enchant. The castle you see through the window will be your home, the forest your training ground, and you will never be alone: Yamzy, Bagheera and the Crow will watch over you. Take your time, ask your questions, dare to make mistakes: that is how one becomes a mage. Welcome to the Academy. — Ramzi"
+    },
+    "lettre_crow_entete": {
+      "magic": "Yamzy Magic Academy",
+      "tech": "Yamzy Magic Academy"
+    },
+    "lettre_crow_qui": {
+      "magic": "The Crow · the Academy’s messenger",
+      "tech": "The Crow · notifications"
+    },
+    "lettre_de_pres": {
+      "magic": "Click the letter to read it up close",
+      "tech": "Click the letter: close-up reading"
+    },
+    "lettre_rendre": {
+      "magic": "Click the letter again to hand it back to the Crow",
+      "tech": "Click the letter: close it"
+    },
+    "chateau_ouverture": {
+      "magic": "The Academy’s doors open: the castle awakens around you.",
+      "tech": "Castle interiors loaded; forest and station switched to shells."
+    },
+    "foret_reveillee": {
+      "magic": "The boat brings you back to the forest: the trees and the station wake up.",
+      "tech": "Back to travel mode: forest and station loaded, castle back to a shell."
+    },
+    "retour_invite": {
+      "magic": "Take the boat back to the forest",
+      "tech": "Return to the forest (boat to the station)"
+    },
+    "mode_voyage": {
+      "magic": "Journey: the forest and the station are real",
+      "tech": "Travel mode (castle as a shell)"
+    },
+    "mode_academie": {
+      "magic": "Academy: the castle is open",
+      "tech": "Academy mode (forest and station as shells)"
+    },
+    "mode_attente": {
+      "magic": "The world awaits your project",
+      "tech": "Mode not decided yet (no tile loaded)"
+    },
+    "gardien_nom": {
+      "magic": "Orvald — the forest keeper",
+      "tech": "Orvald — forest keeper"
+    },
+    "cabane_nom": {
+      "magic": "The Keeper's Hut",
+      "tech": "The keeper's hut"
+    },
+    "cabane_accueil_1": {
+      "magic": "well met, young mage. i am orvald, the keeper. this forest is mine, from the station to the castle, and i have never chased anyone out of it.",
+      "tech": "welcome. i am orvald, keeper of the forest of arcana: this domain is mine, from the station to the castle."
+    },
+    "cabane_accueil_2": {
+      "magic": "it is the riddles that sort people here, not the monsters. the first one waits close by: the spirit village. i walk ahead, follow me.",
+      "tech": "here the riddles do the sorting. the first one is close: the spirit village. follow me, i show the way; solving it is your job."
+    },
+    "cabane_indice_1": {
+      "magic": "first hint: the ring of trees around the village opens on one side only. look for the gap, it faces my hut.",
+      "tech": "hint one: the village entrance is a single opening in the tree ring, on the north side, facing the hut."
+    },
+    "cabane_indice_2": {
+      "magic": "second hint: in there, a spirit is locked in an iron cage. it has no voice. watch what it does as you come near, before you touch anything.",
+      "tech": "hint two: inside the village, a spirit in a cage. it does not speak: observe its signals before acting. read first, write second."
+    },
+    "cabane_indice_3": {
+      "magic": "third hint: the spirit answers those who listen. each glow has a meaning, and you answer it in its own language, not with your hands. the rest is yours.",
+      "tech": "hint three: each glow of the spirit means something, it is a protocol. you answer in its own language, never by force. i will say no more."
+    },
+    "cabane_attend": {
+      "magic": "i will wait for you. take your time, the forest has no clock.",
+      "tech": "i wait here. join me when you are ready."
+    },
+    "cabane_arrive": {
+      "magic": "here is the entrance. i stop here: a keeper shows the way, he does not walk it for you. go.",
+      "tech": "this is it. i do not go in: solving it is yours. i stay within earshot."
+    },
+    "cabane_bravo": {
+      "magic": "the spirit is free, and it blesses you. you read before you acted: the forest will remember you, young mage.",
+      "tech": "riddle solved. you observed before acting: that is the rule of this forest. well done."
+    },
+    "cabane_decouverte": {
+      "magic": "You discover the Keeper's Hut: old Orvald, owner of the forest, opens the road to your first riddle.",
+      "tech": "Place discovered: the Keeper's Hut (welcome). Orvald guides you to the first riddle, without giving the answer."
+    },
+    "cabane_credit": {
+      "magic": "Keeper's hut: shape recreated after “Baba Yaga's Hut” by Inuciian (Sketchfab, CC-BY-4.0), no original element.",
+      "tech": "Keeper's hut: shape recreated after “Baba Yaga's Hut” by Inuciian (Sketchfab, CC-BY-4.0), no original element."
+    },
+    "voyage_vol": {
+      "magic": "The Crow leaves the Academy with your letter…",
+      "tech": "Notification on its way: the Crow flies to your train"
+    },
+    "voyage_arrivee_dans": {
+      "magic": "Arriving at the station in {temps}",
+      "tech": "Arrival at the station: {temps}"
+    },
+    "voyage_en_gare": {
+      "magic": "The train is at the station",
+      "tech": "Train arrived at the station"
+    },
+    "voyage_aide": {
+      "magic": "Explore the compartment: some objects are waiting for you",
+      "tech": "Move around the compartment and look for the objects"
+    },
+    "objet_cliquer": {
+      "magic": "Click to examine this object",
+      "tech": "Click: open the object's card"
+    },
+    "objet_fermer": {
+      "magic": "Put it back",
+      "tech": "Close"
+    },
+    "voyage_descendre": {
+      "magic": "Get off the train",
+      "tech": "Step onto the platform"
+    },
+    "objets_trouves": {
+      "magic": "Objects found {n}/{total}",
+      "tech": "Objects found: {n}/{total}"
+    },
+    "objet_malle_titre": {
+      "magic": "The student's trunk",
+      "tech": "The trunk (your inventory)"
+    },
+    "objet_malle_texte": {
+      "magic": "Dark leather, brass corners, straps sealed with violet wax: everything a mage brings for the new term sleeps inside, robe, spell notebook and a still silent wand. Bagheera has settled next to it: he guards it.",
+      "tech": "Your trunk holds what you bring along: your inventory. What you earn in the forest and at the castle will be stored here. Bagheera watches over it."
+    },
+    "objet_grimoires_titre": {
+      "magic": "The first-year grimoires",
+      "tech": "The first-year handbooks"
+    },
+    "objet_grimoires_texte": {
+      "magic": "Three bound volumes, spines gilded by hand. Each one teaches a gesture: naming things, repeating a spell, choosing between two paths. These are the first three spells of code, and you will soon cast them for real.",
+      "tech": "Three handbooks: variables (naming), loops (repeating), conditions (deciding). These are the first three coding notions you will practise at the Academy."
+    },
+    "objet_cage_titre": {
+      "magic": "The messenger's cage",
+      "tech": "The Crow's cage"
+    },
+    "objet_cage_texte": {
+      "magic": "A brass cage, its door open, a black feather left on the perch. This is where the Crow travels when he isn't flying. Tonight he went out: he was bringing you your letter.",
+      "tech": "The cage of the Crow, the notifications messenger. Its door is open: he has just delivered your admission letter."
+    },
+    "objet_lanterne_titre": {
+      "magic": "The travel lantern",
+      "tech": "The lantern"
+    },
+    "objet_lanterne_texte": {
+      "magic": "Its violet flame burns nothing and never goes out. They say it shines brighter when a mage is hunting a hidden mistake: keep it close on debugging nights.",
+      "tech": "A lantern with a violet flame. At the Academy it stands for debugging: shedding light on the code to find the hidden mistake."
+    },
+    "objet_plume_titre": {
+      "magic": "The quill and the inkwell",
+      "tech": "The quill"
+    },
+    "objet_plume_texte": {
+      "magic": "A long silver quill and its smoked-glass inkwell. With it you will sign the Academy Code, at the wand tower: your first promise as a mage.",
+      "tech": "The quill is used to sign the Academy Code, at the wand tower: the commitment that opens the castle."
+    },
+    "objet_billet_titre": {
+      "magic": "Your punched ticket",
+      "tech": "Your ticket"
+    },
+    "objet_billet_texte": {
+      "magic": "The new-term ticket, punched at the departure station, your name written in golden ink. Keep it: it proves you boarded the Academy train.",
+      "tech": "Your booking ticket, punched at departure: your invitation, account and licence in one."
+    },
+    "bagheera_monte": {
+      "magic": "Mrrr. I’m guarding your trunk. You, go explore the compartment.",
+      "tech": "Bagheera guards the trunk: explore the compartment."
+    },
+    "bagheera_trouve": {
+      "magic": "Mrrrow! You found it.",
+      "tech": "Object found: Bagheera approves."
+    },
+    "bagheera_gare": {
+      "magic": "We’re at the station. I’m getting off with you.",
+      "tech": "Arrived at the station: Bagheera gets off with you."
+    },
+    "compartiment_credit": {
+      "magic": "Compartment and objects: shapes recreated after “1930s Train Cabin” by thomas.rynne and a model by Kate Abaeva (Sketchfab, CC-BY-4.0), no original element.",
+      "tech": "Compartment and objects: shapes recreated after “1930s Train Cabin” by thomas.rynne and a model by Kate Abaeva (Sketchfab, CC-BY-4.0), no original element."
+    },
+    "train_credit": {
+      "magic": "Train: shape recreated after “Low Poly Locomotion” by James Truhlar (Sketchfab, CC-BY-4.0), no original element.",
+      "tech": "Train: shape recreated after “Low Poly Locomotion” by James Truhlar (Sketchfab, CC-BY-4.0), no original element."
+    }
+  }
+}

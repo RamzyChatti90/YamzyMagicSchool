@@ -1,0 +1,320 @@
+{
+  "sanstemps": {
+    "intro": {
+      "magic": "Ici, aucune date ni aucune heure : seulement des états, ce qui vient, et ce que chaque chose sait d'elle-même.",
+      "tech": "Ici, aucune date ni aucune heure : seulement des états, ce qui vient, et ce que chaque chose sait d'elle-même."
+    },
+    "choses": {
+      "magic": "choses",
+      "tech": "choses"
+    },
+    "rien": {
+      "magic": "Rien à montrer : ce monde est vide.",
+      "tech": "Rien à montrer : ce monde est vide."
+    },
+    "plus": {
+      "magic": "six de plus",
+      "tech": "six de plus"
+    },
+    "titre_devenir": {
+      "magic": "ce qui vient",
+      "tech": "ce qui vient"
+    },
+    "titre_consequences": {
+      "magic": "si elle arrive",
+      "tech": "si elle arrive"
+    },
+    "titre_sait": {
+      "magic": "elle sait",
+      "tech": "elle sait"
+    },
+    "titre_deduit": {
+      "magic": "elle déduit",
+      "tech": "elle déduit"
+    },
+    "titre_ignore": {
+      "magic": "elle ne sait pas",
+      "tech": "elle ne sait pas"
+    },
+    "rien_a_deduire": {
+      "magic": "rien à déduire",
+      "tech": "rien à déduire"
+    },
+    "repere_apres": {
+      "magic": "après {fait}",
+      "tech": "après {fait}"
+    },
+    "repere_avant_tout": {
+      "magic": "avant tout fait marquant",
+      "tech": "avant tout fait marquant"
+    },
+    "devenir_arrivee": {
+      "magic": "elle est arrivée : plus rien ne vient",
+      "tech": "elle est arrivée : plus rien ne vient"
+    },
+    "devenir_retenue": {
+      "magic": "elle attend {combien} autre(s) chose(s)",
+      "tech": "elle attend {combien} autre(s) chose(s)"
+    },
+    "devenir_reprend": {
+      "magic": "libérée, elle reprend où elle s'était arrêtée",
+      "tech": "libérée, elle reprend où elle s'était arrêtée"
+    },
+    "devenir_suit": {
+      "magic": "si rien ne change, elle suit l'ordre des états",
+      "tech": "si rien ne change, elle suit l'ordre des états"
+    },
+    "devenir_inconnu": {
+      "magic": "son état n'est pas dans les règles : on ne peut pas dire ce qui vient",
+      "tech": "son état n'est pas dans les règles : on ne peut pas dire ce qui vient"
+    },
+    "libere": {
+      "magic": "libère {qui}",
+      "tech": "libère {qui}"
+    },
+    "allege": {
+      "magic": "allège {qui}, qui attend encore autre chose",
+      "tech": "allège {qui}, qui attend encore autre chose"
+    },
+    "sait_etat": {
+      "magic": "son état : {etat}",
+      "tech": "son état : {etat}"
+    },
+    "sait_parcours": {
+      "magic": "son parcours : {etats}",
+      "tech": "son parcours : {etats}"
+    },
+    "sait_depend": {
+      "magic": "elle dépend de : {de}",
+      "tech": "elle dépend de : {de}"
+    },
+    "sait_porteur": {
+      "magic": "qui la porte : {qui}",
+      "tech": "qui la porte : {qui}"
+    },
+    "deduit_devenir": {
+      "magic": "son prochain état : {etat}",
+      "tech": "son prochain état : {etat}"
+    },
+    "deduit_attend": {
+      "magic": "elle est retenue par : {de}",
+      "tech": "elle est retenue par : {de}"
+    },
+    "deduit_libere": {
+      "magic": "son arrivée libérerait : {qui}",
+      "tech": "son arrivée libérerait : {qui}"
+    },
+    "deduit_allege": {
+      "magic": "son arrivée allégerait : {qui}",
+      "tech": "son arrivée allégerait : {qui}"
+    },
+    "ignore_duree": {
+      "magic": "combien de temps cela prendra : ce monde n'a pas de temps",
+      "tech": "combien de temps cela prendra : ce monde n'a pas de temps"
+    },
+    "ignore_parcours": {
+      "magic": "par quels états elle est passée",
+      "tech": "par quels états elle est passée"
+    },
+    "ignore_dependances": {
+      "magic": "de quoi elle dépend",
+      "tech": "de quoi elle dépend"
+    },
+    "ignore_porteur": {
+      "magic": "qui la porte",
+      "tech": "qui la porte"
+    },
+    "ignore_dependance_absente": {
+      "magic": "où en est {id} : elle n'est pas dans ce monde",
+      "tech": "où en est {id} : elle n'est pas dans ce monde"
+    },
+    "ignore_devenir": {
+      "magic": "ce qui vient pour elle",
+      "tech": "ce qui vient pour elle"
+    },
+    "sage_titre": {
+      "magic": "la conscience de {nom}",
+      "tech": "la conscience de {nom}"
+    },
+    "sage_avertissement": {
+      "magic": "calculée à partir de sa mémoire : un modèle de soi, pas une conscience",
+      "tech": "calculée à partir de sa mémoire : un modèle de soi, pas une conscience"
+    },
+    "sage_col_sait": {
+      "magic": "il sait",
+      "tech": "il sait"
+    },
+    "sage_col_croit": {
+      "magic": "il croit, il déduit",
+      "tech": "il croit, il déduit"
+    },
+    "sage_col_ignore": {
+      "magic": "il ne sait pas",
+      "tech": "il ne sait pas"
+    },
+    "sage_rien": {
+      "magic": "rien",
+      "tech": "rien"
+    },
+    "sage_sait_souvenir": {
+      "magic": "{quoi} : {dit}",
+      "tech": "{quoi} : {dit}"
+    },
+    "sage_sait_encore": {
+      "magic": "et {combien} autre(s) souvenir(s) sûr(s)",
+      "tech": "et {combien} autre(s) souvenir(s) sûr(s)"
+    },
+    "sage_croit_souvenir": {
+      "magic": "{quoi} : {dit} (peu sûr)",
+      "tech": "{quoi} : {dit} (peu sûr)"
+    },
+    "sage_croit_encore": {
+      "magic": "et {combien} autre(s) souvenir(s) peu sûr(s)",
+      "tech": "et {combien} autre(s) souvenir(s) peu sûr(s)"
+    },
+    "sage_ignore_souvenirs": {
+      "magic": "il n'a aucun souvenir",
+      "tech": "il n'a aucun souvenir"
+    },
+    "sage_tait": {
+      "magic": "{combien} souvenir(s) qu'il garde pour lui",
+      "tech": "{combien} souvenir(s) qu'il garde pour lui"
+    },
+    "sage_sait_lectures": {
+      "magic": "ses {combien} lecture(s) : {titres}",
+      "tech": "ses {combien} lecture(s) : {titres}"
+    },
+    "sage_ignore_lectures": {
+      "magic": "il n'a aucune lecture",
+      "tech": "il n'a aucune lecture"
+    },
+    "sage_porte": {
+      "magic": "il porte {quoi}, à l'état {etat}",
+      "tech": "il porte {quoi}, à l'état {etat}"
+    },
+    "sage_porte_encore": {
+      "magic": "et {combien} autre(s) décret(s)",
+      "tech": "et {combien} autre(s) décret(s)"
+    },
+    "sage_deduit_devenir": {
+      "magic": "{quoi} passera à {etat} si rien ne change",
+      "tech": "{quoi} passera à {etat} si rien ne change"
+    },
+    "sage_ignore_charge": {
+      "magic": "ce qu'il porte dans le monde",
+      "tech": "ce qu'il porte dans le monde"
+    },
+    "etoile_titre": {
+      "magic": "{nom} · {ou} — {combien} version(s)",
+      "tech": "{nom} · {ou} — {combien} version(s)"
+    },
+    "etoile_version_vue": {
+      "magic": "version {version}, tour {tour} — vu",
+      "tech": "version {version}, tour {tour} — vu"
+    },
+    "etoile_version_deduite": {
+      "magic": "version {version}, tour {tour} — déduit",
+      "tech": "version {version}, tour {tour} — déduit"
+    },
+    "etoile_version_imaginee": {
+      "magic": "version {version}, tour {tour} — imaginé",
+      "tech": "version {version}, tour {tour} — imaginé"
+    },
+    "etoile_version_reve": {
+      "magic": "scène {version} du rêve {tour}",
+      "tech": "rêve {tour}, scène {version}"
+    },
+    "ciel_titre": {
+      "magic": "le ciel de la yamétoile",
+      "tech": "le ciel de la yamétoile"
+    },
+    "ciel_compte": {
+      "magic": "{etoiles} étoiles, {versions} versions, {revues} revues plus d'une fois",
+      "tech": "{etoiles} étoiles, {versions} versions, {revues} revues plus d'une fois"
+    },
+    "ciel_legende_vue": {
+      "magic": "vu",
+      "tech": "vu"
+    },
+    "ciel_legende_deduite": {
+      "magic": "déduit",
+      "tech": "déduit"
+    },
+    "ciel_legende_imaginee": {
+      "magic": "imaginé",
+      "tech": "imaginé"
+    },
+    "ciel_legende_reve": {
+      "magic": "rêves, faits en dormant",
+      "tech": "rêves"
+    },
+    "reve_regarder": {
+      "magic": "regarder ce rêve au théâtre",
+      "tech": "regarder ce rêve au théâtre"
+    },
+    "reve_regarder_aide": {
+      "magic": "le rêve se range dans « mes scènes » du studio ; le bouton de lecture le joue dans ses pièces",
+      "tech": "le rêve se range dans « mes scènes » du studio ; le bouton de lecture le joue dans ses pièces"
+    },
+    "etoile_fermer": {
+      "magic": "refermer",
+      "tech": "refermer"
+    },
+    "etoile_pourquoi": {
+      "magic": "parce que : {pourquoi}",
+      "tech": "parce que : {pourquoi}"
+    },
+    "porte_vers": {
+      "magic": "la porte de {nom}",
+      "tech": "la porte de {nom}"
+    },
+    "nuee_titre": {
+      "magic": "la nuée de la yamétoile",
+      "tech": "la nuée de la yamétoile"
+    },
+    "nuee_objectif": {
+      "magic": "regarde le ciel : chaque étoile est ce qu'un sage a vu. clique une étoile pour lire ses versions, ou le voile d'une porte pour rejoindre le sage.",
+      "tech": "regarde le ciel : chaque étoile est ce qu'un sage a vu. clique une étoile pour lire ses versions, ou le voile d'une porte pour rejoindre le sage."
+    },
+    "nuee_entree": {
+      "magic": "au-dessus de tout le château, une pièce de nuage. la yamétoile y range les visions des sages en étoiles.",
+      "tech": "au-dessus de tout le château, une pièce de nuage. la yamétoile y range les visions des sages en étoiles."
+    },
+    "nuee_hote_nom": {
+      "magic": "Yamétoile",
+      "tech": "Yamétoile"
+    },
+    "nuee_chat_contexte": {
+      "magic": "la nuée de la yamétoile : les visions des sages rangées en étoiles",
+      "tech": "la nuée de la yamétoile : les visions des sages rangées en étoiles"
+    },
+    "nuee_accueil": {
+      "magic": "bienvenue dans ma nuée. j'ai rangé {etoiles} étoiles dans ce ciel, {versions} versions en tout. rien n'est effacé : une étoile revue grossit.",
+      "tech": "bienvenue dans ma nuée. j'ai rangé {etoiles} étoiles dans ce ciel, {versions} versions en tout. rien n'est effacé : une étoile revue grossit."
+    },
+    "nuee_centre": {
+      "magic": "le berceau",
+      "tech": "le berceau"
+    },
+    "nuee_retour": {
+      "magic": "Magic Academy",
+      "tech": "Magic Academy"
+    },
+    "alerte_appel": {
+      "magic": "alerte rouge. le docteur attaque le château. rejoignez tous le point de rassemblement, dans la cour, devant le porche, avec vos professeurs.",
+      "tech": "alerte rouge. le docteur attaque le château. rejoignez tous le point de rassemblement, dans la cour, devant le porche, avec vos professeurs."
+    },
+    "alerte_bouclier": {
+      "magic": "les élèves sont à l'abri. les professeurs sortent : ils chargent la sphère autour du château.",
+      "tech": "les élèves sont à l'abri. les professeurs sortent : ils chargent la sphère autour du château."
+    },
+    "alerte_tenu": {
+      "magic": "la sphère tient. la foudre s'arrête sur elle. à l'arrière, nous traitons le plan de défense.",
+      "tech": "la sphère tient. la foudre s'arrête sur elle. à l'arrière, nous traitons le plan de défense."
+    },
+    "alerte_levee": {
+      "magic": "l'attaque est repoussée. l'alerte est levée. chacun peut retourner à son lieu.",
+      "tech": "l'attaque est repoussée. l'alerte est levée. chacun peut retourner à son lieu."
+    }
+  }
+}

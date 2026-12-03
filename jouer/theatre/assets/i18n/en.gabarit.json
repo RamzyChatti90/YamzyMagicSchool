@@ -1,0 +1,722 @@
+{
+  "gabarit": {
+    "barre_aria": {
+      "magic": "The sage and the tasks",
+      "tech": "Sage and tasks"
+    },
+    "onglets_aria": {
+      "magic": "Filter places",
+      "tech": "Filter places"
+    },
+    "onglet_tableau": {
+      "magic": "Dashboard",
+      "tech": "Dashboard"
+    },
+    "onglet_lieux": {
+      "magic": "Castle places with a classroom",
+      "tech": "Castle locations with a classroom"
+    },
+    "taches": {
+      "magic": "Tasks",
+      "tech": "Tasks"
+    },
+    "taches_aria": {
+      "magic": "Filter tasks",
+      "tech": "Filter tasks"
+    },
+    "filtre_tout": {
+      "magic": "All",
+      "tech": "All"
+    },
+    "filtre_jour": {
+      "magic": "Today",
+      "tech": "Today"
+    },
+    "filtre_retard": {
+      "magic": "Overdue",
+      "tech": "Overdue"
+    },
+    "taches_vide": {
+      "magic": "No session here.",
+      "tech": "No task here."
+    },
+    "xp": {
+      "magic": "+{n} XP",
+      "tech": "+{n} XP"
+    },
+    "prof_tous": {
+      "magic": "All teachers",
+      "tech": "All teachers"
+    },
+    "case_prof": {
+      "magic": "Only the teacher validates a session",
+      "tech": "Only the teacher validates a session"
+    },
+    "en_cours_vide": {
+      "magic": "Nothing is running in the background.",
+      "tech": "No background task."
+    },
+    "liste_en_cours": { "magic": "Running", "tech": "Running" },
+    "liste_terminees": { "magic": "Done {n}", "tech": "Done {n}" },
+    "tache_terminee": { "magic": "Done", "tech": "Done" },
+    "tache_echec": { "magic": "Failed", "tech": "Failed" },
+    "tache_delai": { "magic": "Timed out", "tech": "Timed out" },
+    "tache_en_cours": { "magic": "Running", "tech": "Running" },
+    "attend_validation": {
+      "magic": "Waiting for your approval",
+      "tech": "Waiting for your approval"
+    },
+    "effacer": {
+      "magic": "Clear all",
+      "tech": "Clear all"
+    },
+    "precedent": {
+      "magic": "Previous task",
+      "tech": "Previous task"
+    },
+    "suivant": {
+      "magic": "Next task",
+      "tech": "Next task"
+    },
+    "voir_tout": {
+      "magic": "See all",
+      "tech": "See all"
+    },
+    "replier": {
+      "magic": "Collapse the sidebar",
+      "tech": "Collapse the sidebar"
+    },
+    "studio_general": {
+      "magic": "sprint, decrees, calendar",
+      "tech": "sprint, decrees, calendar"
+    },
+    "studio_portrait": {
+      "magic": "portrait",
+      "tech": "portrait"
+    },
+    "studio_dashboard": {
+      "magic": "dashboard",
+      "tech": "dashboard"
+    },
+    "studio_discussions": {
+      "magic": "discussions",
+      "tech": "discussions"
+    },
+    "studio_rapports": {
+      "magic": "sprint reports",
+      "tech": "sprint reports"
+    },
+    "studio_reglages": {
+      "magic": "my settings",
+      "tech": "my settings"
+    },
+    "studio_statistiques": {
+      "magic": "my statistics",
+      "tech": "my statistics"
+    },
+    "studio_comparer": {
+      "magic": "compare me",
+      "tech": "compare me"
+    },
+    "studio_notifications": {
+      "magic": "my notifications",
+      "tech": "my notifications"
+    },
+    "palais3d_titre": {
+      "magic": "{nom}’s memory palace",
+      "tech": "{nom}’s memory palace"
+    },
+    "palais3d_titre_court": {
+      "magic": "{nom}’s memory",
+      "tech": "{nom}’s memory"
+    },
+    "palais3d_centre": {
+      "magic": "the cloud mound",
+      "tech": "the cloud mound"
+    },
+    "palais3d_entree": {
+      "magic": "A plain of clouds. Each door keeps one conversation: walk up to it, and open it.",
+      "tech": "A plain of clouds. Each door keeps one conversation: walk up to it, and open it."
+    },
+    "palais3d_objectif": {
+      "magic": "Walk on the clouds and open a door.",
+      "tech": "Walk on the clouds and open a door."
+    },
+    "palais3d_compte": {
+      "magic": "{portes} doors on the plain · {fragments} conversations remembered",
+      "tech": "{portes} doors on the plain · {fragments} conversations remembered"
+    },
+    "palais3d_geste": {
+      "magic": "Click a door to open its conversation.",
+      "tech": "Click a door to open its conversation."
+    },
+    "palais3d_refermer": {
+      "magic": "‹ close the door",
+      "tech": "‹ close the door"
+    },
+    "palais3d_retour": {
+      "magic": "Magic Academy",
+      "tech": "Magic Academy"
+    },
+    "palais3d_chat": {
+      "magic": "You are in {nom}’s memory palace, on a plain of clouds. Each door opens one of their conversations.",
+      "tech": "You are in {nom}’s memory palace, on a plain of clouds. Each door opens one of their conversations."
+    },
+    "palais3d_liste": {
+      "magic": "the doors",
+      "tech": "the doors"
+    },
+    "palais3d_refermer_liste": {
+      "magic": "‹ close the list",
+      "tech": "‹ close the list"
+    },
+    "studio_memoire": {
+      "magic": "my memory palace",
+      "tech": "my memory palace"
+    },
+    "studio_lieux": {
+      "magic": "places",
+      "tech": "places"
+    },
+    "studios_titre": {
+      "magic": "all studios",
+      "tech": "all studios"
+    },
+    "diapo_precedent": {
+      "magic": "Previous",
+      "tech": "Previous"
+    },
+    "diapo_suivant": {
+      "magic": "Next",
+      "tech": "Next"
+    },
+    "diapo_fermer": {
+      "magic": "Close the professor page",
+      "tech": "Close the professor page"
+    },
+    "fermer": {
+      "magic": "Close the sidebar",
+      "tech": "Close the sidebar"
+    },
+    "cloche": {
+      "magic": "Open the sage and the tasks, {n} notifications",
+      "tech": "Open the sage and the tasks, {n} notifications"
+    },
+    "rail_agent": {
+      "magic": "Show the sage, {n} running tasks",
+      "tech": "Show the sage, {n} running tasks"
+    },
+    "rail_taches": {
+      "magic": "Show the tasks ({n})",
+      "tech": "Show the tasks ({n})"
+    },
+    "statut_mission": {
+      "magic": "On a mission",
+      "tech": "Running a task"
+    },
+    "statut_libre": {
+      "magic": "Available",
+      "tech": "Available"
+    },
+    "planning_vide": {
+      "magic": "No class scheduled yet.",
+      "tech": "No class planned yet."
+    },
+    "rejoindre": {
+      "magic": "Join",
+      "tech": "Join"
+    },
+    "titre_activites": {
+      "magic": "Popular Activities",
+      "tech": "Popular Activities"
+    },
+    "titre_planning": {
+      "magic": "Daily Schedule",
+      "tech": "Daily Schedule"
+    },
+    "chat_moi": {
+      "magic": "You",
+      "tech": "You"
+    },
+    "chat_piece_page": {
+      "magic": "Page opened",
+      "tech": "Page opened"
+    },
+    "chat_envoye": {
+      "magic": "sent",
+      "tech": "sent"
+    },
+    "chat_lu": {
+      "magic": "read by the sage",
+      "tech": "read"
+    },
+    "chat_direct_passer": {
+      "magic": "click: the whole message at once, then the next",
+      "tech": "click: show the whole message, then the next"
+    },
+    "chat_marque": {
+      "magic": "Yamzy Magic Academy",
+      "tech": "Yamzy Magic Academy"
+    },
+    "onglet_calendrier": {
+      "magic": "Calendar",
+      "tech": "Calendar"
+    },
+    "onglet_kanban": {
+      "magic": "Kanban/sprint",
+      "tech": "Kanban/sprint"
+    },
+    "onglet_cours": {
+      "magic": "Courses",
+      "tech": "Courses"
+    },
+    "onglet_prof": {
+      "magic": "Teachers",
+      "tech": "Teachers"
+    },
+    "onglet_sorts": {
+      "magic": "Spell (Studio)",
+      "tech": "Spell (Studio)"
+    },
+    "onglet_agents": {
+      "magic": "Sage creation (Studio)",
+      "tech": "Sage creation (Studio)"
+    },
+    "onglet_room": {
+      "magic": "room",
+      "tech": "room"
+    },
+    "onglet_workshop": {
+      "magic": "Workshop",
+      "tech": "Workshop"
+    },
+    "entete_profil": {
+      "magic": "My profile",
+      "tech": "My profile"
+    },
+    "entete_reglages": {
+      "magic": "Mage's eye settings",
+      "tech": "Mage's eye settings"
+    },
+    "entete_tout": {
+      "magic": "Open the sidebar",
+      "tech": "Open the sidebar"
+    },
+    "rail_notifs": {
+      "magic": "Notifications ({n})",
+      "tech": "Notifications ({n})"
+    },
+    "rail_yamzy": {
+      "magic": "Yamzy, {n} tasks running",
+      "tech": "Yamzy, {n} tasks running"
+    },
+    "rail_groupe": {
+      "magic": "Group chat: {nom}, Yametoile and you",
+      "tech": "Group chat: {nom}, Yametoile and you"
+    },
+    "groupe_titre": {
+      "magic": "Group",
+      "tech": "Group"
+    },
+    "groupe_membres": {
+      "magic": "{nom}, Yametoile and you",
+      "tech": "{nom}, Yametoile and you"
+    },
+    "reglages_titre": {
+      "magic": "Sage settings",
+      "tech": "Sage settings"
+    },
+    "reglages_eveil": {
+      "magic": "Wake the sages",
+      "tech": "Sage voice wake"
+    },
+    "reglages_micro": {
+      "magic": "Listen to the microphone",
+      "tech": "Microphone on"
+    },
+    "reglages_eveil_aide": {
+      "magic": "Say these words aloud: the sage's chat opens. Separate them with a comma.",
+      "tech": "Trigger words per sage, comma separated. The sage's chat opens."
+    },
+    "reglages_meteo": {
+      "magic": "The weather",
+      "tech": "Weather"
+    },
+    "reglages_meteo_choix": {
+      "magic": "Over the world",
+      "tech": "State"
+    },
+    "reglages_meteo_aide": {
+      "magic": "Let the sky decide, or choose: you see it outside and through the windows.",
+      "tech": "Automatic cycle or forced state, in the hub and the forest."
+    },
+    "meteo_auto": {
+      "magic": "The sky decides",
+      "tech": "Automatic cycle"
+    },
+    "meteo_clair": {
+      "magic": "Clear",
+      "tech": "Clear"
+    },
+    "meteo_neige": {
+      "magic": "Snow",
+      "tech": "Snow"
+    },
+    "meteo_pluie": {
+      "magic": "Rain",
+      "tech": "Rain"
+    },
+    "meteo_orage": {
+      "magic": "Storm",
+      "tech": "Storm"
+    },
+    "meteo_mer_agitee": {
+      "magic": "Rough sea",
+      "tech": "Rough sea"
+    },
+    "meteo_tourbillon": {
+      "magic": "Whirlpool",
+      "tech": "Whirlpool"
+    },
+    "reglages_git": {
+      "magic": "Install on Git",
+      "tech": "Git install and integrations"
+    },
+    "reglages_parametres": {
+      "magic": "Settings",
+      "tech": "Settings"
+    },
+    "rail_bagheera": {
+      "magic": "Bagheera's rats ({n})",
+      "tech": "Caught exceptions ({n})"
+    },
+    "rail_yametoile": {
+      "magic": "Yametoile",
+      "tech": "Yametoile"
+    },
+    "rail_mission": {
+      "magic": "The mission",
+      "tech": "The mission"
+    },
+    "rail_cours": {
+      "magic": "Courses ({n})",
+      "tech": "Courses ({n})"
+    },
+    "rail_timeline": {
+      "magic": "Today's schedule ({n})",
+      "tech": "Today's schedule ({n})"
+    },
+    "demander": {
+      "magic": "Ask {nom}",
+      "tech": "Ask {nom}"
+    },
+    "ajouter": {
+      "magic": "Add new",
+      "tech": "Add new"
+    },
+    "rail_env": {
+      "magic": "Project workshop",
+      "tech": "Project workshop"
+    },
+    "rail_terminal": {
+      "magic": "Command grimoire",
+      "tech": "Command grimoire"
+    },
+    "notifs_titre": {
+      "magic": "Notifications",
+      "tech": "Notifications"
+    },
+    "notifs_vide": {
+      "magic": "No notifications.",
+      "tech": "No notifications."
+    },
+    "notifs_tout_lu": {
+      "magic": "Mark all read",
+      "tech": "Mark all read"
+    },
+    "cal_titre": {
+      "magic": "Calendar",
+      "tech": "Calendar"
+    },
+    "cal_jour": {
+      "magic": "📅 Day",
+      "tech": "📅 Day"
+    },
+    "cal_mois": {
+      "magic": "🗓 Month",
+      "tech": "🗓 Month"
+    },
+    "cal_annee": {
+      "magic": "📆 Year",
+      "tech": "📆 Year"
+    },
+    "cal_vues_aria": {
+      "magic": "Calendar view",
+      "tech": "Calendar view"
+    },
+    "cal_precedent": {
+      "magic": "‹",
+      "tech": "‹"
+    },
+    "cal_aujourdhui": {
+      "magic": "Today",
+      "tech": "Today"
+    },
+    "cal_suivant": {
+      "magic": "›",
+      "tech": "›"
+    },
+    "cal_nouveau": {
+      "magic": "+ Event",
+      "tech": "+ Event"
+    },
+    "cal_regenerer": {
+      "magic": "🔄 Regenerate Scrum",
+      "tech": "🔄 Regenerate Scrum"
+    },
+    "cal_ical": {
+      "magic": "📥 iCal export (.ics)",
+      "tech": "📥 iCal export (.ics)"
+    },
+    "cal_vide_jour": {
+      "magic": "No event this day",
+      "tech": "No event this day"
+    },
+    "cal_planifier": {
+      "magic": "+ Plan a meeting",
+      "tech": "+ Plan a meeting"
+    },
+    "cal_chevauchement": {
+      "magic": "⚠ Overlap",
+      "tech": "⚠ Overlap"
+    },
+    "cal_detail": {
+      "magic": "Details",
+      "tech": "Details"
+    },
+    "cal_ajouter": {
+      "magic": "+ Add",
+      "tech": "+ Add"
+    },
+    "cal_legende": {
+      "magic": "Events:",
+      "tech": "Events:"
+    },
+    "cal_sans_projet": {
+      "magic": "No realm chosen: the calendar only shows the curriculum sessions.",
+      "tech": "No realm chosen: the calendar only shows the curriculum sessions."
+    },
+    "cal_erreur": {
+      "magic": "The calendar did not answer.",
+      "tech": "The calendar did not answer."
+    },
+    "cal_type_MEETING": {
+      "magic": "👥 Meeting",
+      "tech": "👥 Meeting"
+    },
+    "cal_type_CALL": {
+      "magic": "📞 Call",
+      "tech": "📞 Call"
+    },
+    "cal_type_DAILY": {
+      "magic": "🌅 The Circle of Whispers",
+      "tech": "📅 Daily Stand-up"
+    },
+    "cal_type_PLANNING": {
+      "magic": "🪐 The Rite of Preparation",
+      "tech": "🎯 Sprint Planning"
+    },
+    "cal_type_REVIEW": {
+      "magic": "☀️ The Mirror of Reflections",
+      "tech": "🔍 Sprint Review"
+    },
+    "cal_type_RETRO": {
+      "magic": "🌑 The Circle of Regrets",
+      "tech": "🔄 Retrospective"
+    },
+    "cal_type_OTHER": {
+      "magic": "📌 Other",
+      "tech": "📌 Other"
+    },
+    "cal_statut_SCHEDULED": {
+      "magic": "○ Scheduled",
+      "tech": "○ Scheduled"
+    },
+    "cal_statut_IN_PROGRESS": {
+      "magic": "● In progress",
+      "tech": "● In progress"
+    },
+    "cal_statut_COMPLETED": {
+      "magic": "✓ Done",
+      "tech": "✓ Done"
+    },
+    "cal_statut_MISSED": {
+      "magic": "✕ Missed",
+      "tech": "✕ Missed"
+    },
+    "cal_statut_CANCELLED": {
+      "magic": "✕ Cancelled",
+      "tech": "✕ Cancelled"
+    },
+    "cal_form_titre": {
+      "magic": "+ New event",
+      "tech": "+ New event"
+    },
+    "cal_f_type": {
+      "magic": "Type",
+      "tech": "Type"
+    },
+    "cal_f_titre": {
+      "magic": "Title *",
+      "tech": "Title *"
+    },
+    "cal_f_debut": {
+      "magic": "Start",
+      "tech": "Start"
+    },
+    "cal_f_fin": {
+      "magic": "End",
+      "tech": "End"
+    },
+    "cal_f_lieu": {
+      "magic": "Place / Link",
+      "tech": "Place / Link"
+    },
+    "cal_f_desc": {
+      "magic": "Description",
+      "tech": "Description"
+    },
+    "cal_f_participants": {
+      "magic": "Attendees ({n} selected)",
+      "tech": "Attendees ({n} selected)"
+    },
+    "cal_f_aucun_membre": {
+      "magic": "No member: add members in the Capacity page to invite them",
+      "tech": "No member: add members in the Capacity page to invite them"
+    },
+    "cal_creer": {
+      "magic": "⚔ Create the event",
+      "tech": "⚔ Create the event"
+    },
+    "cal_annuler": {
+      "magic": "Cancel",
+      "tech": "Cancel"
+    },
+    "cal_notes": {
+      "magic": "📝 Live notes (Yesterday / Today / Blockers, minutes…)",
+      "tech": "📝 Live notes (Yesterday / Today / Blockers, minutes…)"
+    },
+    "cal_participants": {
+      "magic": "👥 Attendees",
+      "tech": "👥 Attendees"
+    },
+    "cal_demarrer": {
+      "magic": "▶ Start now",
+      "tech": "▶ Start now"
+    },
+    "cal_terminer": {
+      "magic": "⏹ End (save notes)",
+      "tech": "⏹ End (save notes)"
+    },
+    "cal_supprimer": {
+      "magic": "🗑 Delete",
+      "tech": "🗑 Delete"
+    },
+    "cal_fermer": {
+      "magic": "Close",
+      "tech": "Close"
+    },
+    "cal_tickets": {
+      "magic": "tickets",
+      "tech": "tickets"
+    },
+    "cal_type_COURS": {
+      "magic": "📚 Course",
+      "tech": "📚 Course"
+    },
+    "cal_statut_DONE": {
+      "magic": "✓ Passed",
+      "tech": "✓ Passed"
+    },
+    "cal_statut_FAILED": {
+      "magic": "✗ To replay",
+      "tech": "✗ To replay"
+    },
+    "cal_cours_salles": {
+      "magic": "The rooms of this week:",
+      "tech": "The rooms of this week:"
+    },
+    "cal_cours_entrer": {
+      "magic": "Enter",
+      "tech": "Enter"
+    },
+    "lieux_aria": {
+      "magic": "The places of the castle",
+      "tech": "Castle places"
+    },
+    "lieux_groupe_coeur": {
+      "magic": "The keep",
+      "tech": "Main building"
+    },
+    "lieux_groupe_tours": {
+      "magic": "The towers",
+      "tech": "Towers"
+    },
+    "lieux_groupe_ailes": {
+      "magic": "The wings",
+      "tech": "Wings"
+    },
+    "lieux_groupe_souterrain": {
+      "magic": "The undercroft",
+      "tech": "Undercroft"
+    },
+    "lieux_groupe_dehors": {
+      "magic": "Outside",
+      "tech": "Outdoors"
+    },
+    "lieux_etages": {
+      "magic": "{n} floors",
+      "tech": "{n} floors"
+    },
+    "lieux_salles": {
+      "magic": "{n} rooms",
+      "tech": "{n} rooms"
+    },
+    "salles_titre": {
+      "magic": "The rooms of the castle",
+      "tech": "Castle rooms"
+    },
+    "salles_vide": {
+      "magic": "No room to show yet.",
+      "tech": "No room to display."
+    },
+    "salle_etat_ouverte": {
+      "magic": "open",
+      "tech": "open"
+    },
+    "salle_etat_en_cours": {
+      "magic": "in progress",
+      "tech": "in progress"
+    },
+    "salle_etat_finie": {
+      "magic": "done",
+      "tech": "completed"
+    },
+    "salle_etat_a_rejouer": {
+      "magic": "to replay",
+      "tech": "to replay"
+    },
+    "salle_etat_fermee": {
+      "magic": "closed",
+      "tech": "locked"
+    },
+    "salle_y_aller": {
+      "magic": "Go there",
+      "tech": "Go"
+    },
+    "salle_mission": {
+      "magic": "to deliver: {quoi}",
+      "tech": "deliverable: {quoi}"
+    }
+  }
+}

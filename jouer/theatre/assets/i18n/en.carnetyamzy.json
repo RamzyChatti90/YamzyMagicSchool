@@ -1,0 +1,26 @@
+{
+  "carnetyamzy": {
+    "bouton": { "magic": "Yamzy's notebook", "tech": "Yamzy's journal" },
+    "nouvelles": { "magic": "{n} new pages", "tech": "{n} unread entries" },
+    "titre": { "magic": "Yamzy's notebook", "tech": "Yamzy's journal" },
+    "garde_1": { "magic": "This notebook belongs to Yamzy.", "tech": "This journal belongs to Yamzy." },
+    "garde_2": { "magic": "I write down every step of my adventure: the places I discover, the riddles I solve, the lessons I finish.", "tech": "Every step of the adventure is logged: places discovered, riddles solved, lessons completed." },
+    "garde_3": { "magic": "If you find it, bring it back to me at the castle.", "tech": "Updated automatically at every step." },
+    "vide": { "magic": "The pages are waiting for my first steps…", "tech": "No step yet: the journal fills up as you play." },
+    "lieu_1": { "magic": "Today I discovered {nom}. I had never been there!", "tech": "Place discovered: {nom}." },
+    "lieu_2": { "magic": "I walked into {nom}. I keep the way there in my head.", "tech": "First visit: {nom}." },
+    "lieu_3": { "magic": "My steps led me all the way to {nom}. What a place!", "tech": "New place explored: {nom}." },
+    "lieu_4": { "magic": "I found {nom}. Writing it down quickly, before I forget.", "tech": "Place added to the map: {nom}." },
+    "enigme_1": { "magic": "I solved the riddle of {nom}! It wasn't easy.", "tech": "Riddle solved: {nom}." },
+    "enigme_2": { "magic": "{nom} was keeping a secret. I cracked it.", "tech": "Riddle completed: {nom}." },
+    "enigme_3": { "magic": "At last! The riddle of {nom} gave me its answer.", "tech": "Answer found: {nom}." },
+    "cours_1": { "magic": "I finished the lesson “{nom}”. One more spell in my wand.", "tech": "Lesson completed: {nom}." },
+    "cours_2": { "magic": "The lesson “{nom}” is over. I learned something real.", "tech": "Session passed: {nom}." },
+    "cours_3": { "magic": "“{nom}”: done! My teachers would be proud.", "tech": "Lesson accomplished: {nom}." },
+    "precedente": { "magic": "previous page", "tech": "previous page" },
+    "suivante": { "magic": "next page", "tech": "next page" },
+    "fermer": { "magic": "close the notebook", "tech": "close" },
+    "page_n": { "magic": "pages {a} and {b} of {n}", "tech": "pages {a}–{b} / {n}" },
+    "page_une": { "magic": "page {a} of {n}", "tech": "page {a} / {n}" }
+  }
+}

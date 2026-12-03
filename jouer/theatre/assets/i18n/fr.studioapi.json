@@ -1,0 +1,372 @@
+{
+  "studioapi": {
+    "titre_observatoire": {
+      "magic": "l'observatoire des api",
+      "tech": "le studio des api"
+    },
+    "titre_telescope": {
+      "magic": "le télescope des api",
+      "tech": "les requêtes des api"
+    },
+    "sous_titre": {
+      "magic": "{n} étoiles lointaines : chaque connecteur, chaque api forgée",
+      "tech": "{n} api : les connecteurs du catalogue et les api du studio"
+    },
+    "api_ouverte": {
+      "magic": "l'étoile ouverte",
+      "tech": "api ouverte"
+    },
+    "aucune": {
+      "magic": "aucune",
+      "tech": "aucune"
+    },
+    "onglet_ciel": {
+      "magic": "le ciel",
+      "tech": "les api"
+    },
+    "onglet_studio": {
+      "magic": "la forge",
+      "tech": "le studio"
+    },
+    "onglet_yaml": {
+      "magic": "le yaml",
+      "tech": "yaml"
+    },
+    "onglet_requetes": {
+      "magic": "les requêtes",
+      "tech": "requêtes"
+    },
+    "onglet_code": {
+      "magic": "le code",
+      "tech": "code"
+    },
+    "ciel_titre": {
+      "magic": "les étoiles lointaines",
+      "tech": "les api du studio"
+    },
+    "ciel_aide": {
+      "magic": "chaque api brille au bord du ciel du château. vise-la à la lunette, ouvre son yaml, essaie ses requêtes.",
+      "tech": "chaque api est une étoile au bord du ciel du projet. lunette, yaml, requêtes et code depuis ici."
+    },
+    "nouvelle": {
+      "magic": "forger une api",
+      "tech": "nouvelle api"
+    },
+    "importer_yamzy": {
+      "magic": "importer yamzy world",
+      "tech": "importer /v3/api-docs"
+    },
+    "url_openapi": {
+      "magic": "adresse d'un openapi (json)",
+      "tech": "url d'un openapi (json)"
+    },
+    "importer": {
+      "magic": "importer",
+      "tech": "importer"
+    },
+    "import_echec": {
+      "magic": "aucun openapi lisible à cette adresse",
+      "tech": "import impossible : pas d'openapi lisible"
+    },
+    "catalogue_vide": {
+      "magic": "le catalogue des connecteurs ne répond pas",
+      "tech": "GET /api/integrations/catalog ne répond pas"
+    },
+    "origine_connecteur": {
+      "magic": "connecteur",
+      "tech": "connecteur"
+    },
+    "origine_studio": {
+      "magic": "forgée",
+      "tech": "studio"
+    },
+    "origine_import": {
+      "magic": "importée",
+      "tech": "import"
+    },
+    "origine_systeme": {
+      "magic": "royaume voisin",
+      "tech": "système externe"
+    },
+    "revenir_code": {
+      "magic": "revenir au contrat lu dans le code",
+      "tech": "rétablir le contrat lu dans le code"
+    },
+    "routes": {
+      "magic": "{n} chemins",
+      "tech": "{n} routes"
+    },
+    "retouchee": {
+      "magic": "retouchée",
+      "tech": "modifiée"
+    },
+    "ouvrir": {
+      "magic": "ouvrir",
+      "tech": "ouvrir"
+    },
+    "essayer": {
+      "magic": "essayer",
+      "tech": "requêtes"
+    },
+    "viser": {
+      "magic": "viser",
+      "tech": "lunette"
+    },
+    "rendre_lunette": {
+      "magic": "rendre la lunette",
+      "tech": "fermer la lunette"
+    },
+    "choisir_api": {
+      "magic": "choisis une étoile dans le ciel, ou forges-en une",
+      "tech": "choisis une api (onglet api) ou crée-en une"
+    },
+    "identite": {
+      "magic": "son identité",
+      "tech": "identité"
+    },
+    "nom": {
+      "magic": "nom",
+      "tech": "nom"
+    },
+    "adresse": {
+      "magic": "adresse de base",
+      "tech": "base url"
+    },
+    "version": {
+      "magic": "version",
+      "tech": "version"
+    },
+    "description": {
+      "magic": "description",
+      "tech": "description"
+    },
+    "couleur": {
+      "magic": "couleur de l'étoile",
+      "tech": "couleur"
+    },
+    "auth": {
+      "magic": "le sceau",
+      "tech": "authentification"
+    },
+    "auth_aucune": {
+      "magic": "aucun",
+      "tech": "aucune"
+    },
+    "auth_cle": {
+      "magic": "clé en en-tête",
+      "tech": "api key (en-tête)"
+    },
+    "auth_entete": {
+      "magic": "en-tête de la clé",
+      "tech": "nom de l'en-tête"
+    },
+    "routes_titre": {
+      "magic": "{n} chemins",
+      "tech": "{n} routes"
+    },
+    "resume": {
+      "magic": "ce qu'elle fait",
+      "tech": "résumé"
+    },
+    "corps": {
+      "magic": "ce qu'on envoie",
+      "tech": "corps"
+    },
+    "sans_corps": {
+      "magic": "rien envoyé",
+      "tech": "sans corps"
+    },
+    "reponse": {
+      "magic": "ce qui revient",
+      "tech": "réponse"
+    },
+    "reponse_libre": {
+      "magic": "réponse libre",
+      "tech": "réponse libre"
+    },
+    "au_chateau": {
+      "magic": "au château",
+      "tech": "yamzy"
+    },
+    "retirer": {
+      "magic": "retirer",
+      "tech": "retirer"
+    },
+    "modeles_titre": {
+      "magic": "{n} modèles",
+      "tech": "{n} modèles"
+    },
+    "champ": {
+      "magic": "champ",
+      "tech": "champ"
+    },
+    "requis": {
+      "magic": "requis",
+      "tech": "requis"
+    },
+    "forger": {
+      "magic": "forger",
+      "tech": "générer l'openapi"
+    },
+    "forgee": {
+      "magic": "forgée : son yaml et son étoile sont à jour",
+      "tech": "openapi généré, yaml et étoile à jour"
+    },
+    "revenir_catalogue": {
+      "magic": "revenir au catalogue",
+      "tech": "rétablir le catalogue"
+    },
+    "oublier": {
+      "magic": "oublier cette api",
+      "tech": "supprimer"
+    },
+    "appliquer": {
+      "magic": "appliquer le yaml",
+      "tech": "appliquer"
+    },
+    "copier": {
+      "magic": "copier",
+      "tech": "copier"
+    },
+    "copie": {
+      "magic": "copié",
+      "tech": "copié"
+    },
+    "telecharger": {
+      "magic": "télécharger .yaml",
+      "tech": "télécharger .yaml"
+    },
+    "vers_requetes": {
+      "magic": "ses requêtes",
+      "tech": "requêtes"
+    },
+    "yaml_lignes": {
+      "magic": "{n} lignes",
+      "tech": "{n} lignes"
+    },
+    "yaml_applique": {
+      "magic": "appliqué : requêtes, code et étoile suivent",
+      "tech": "appliqué"
+    },
+    "yaml_pas-un-objet": {
+      "magic": "ce yaml n'est pas un objet",
+      "tech": "le yaml n'est pas un objet"
+    },
+    "yaml_sans-version": {
+      "magic": "il manque « openapi: 3.0.3 »",
+      "tech": "champ openapi manquant"
+    },
+    "yaml_sans-chemins": {
+      "magic": "il manque « paths: »",
+      "tech": "champ paths manquant"
+    },
+    "filtrer": {
+      "magic": "chercher parmi {n} requêtes",
+      "tech": "filtrer {n} opérations"
+    },
+    "variable": {
+      "magic": "variable",
+      "tech": "variable"
+    },
+    "jeton": {
+      "magic": "jeton",
+      "tech": "jeton"
+    },
+    "jetons_memoire": {
+      "magic": "les jetons restent dans cette page : ni dans le yaml, ni dans le code, ni enregistrés",
+      "tech": "jetons en mémoire seulement (jamais dans le yaml, le code ou le stockage)"
+    },
+    "envoi": {
+      "magic": "envoi…",
+      "tech": "envoi…"
+    },
+    "envoyer": {
+      "magic": "envoyer",
+      "tech": "envoyer"
+    },
+    "cible_chateau": {
+      "magic": "vers le château",
+      "tech": "même origine"
+    },
+    "cible_externe": {
+      "magic": "vers le fournisseur, par le relais du château",
+      "tech": "externe, par le relais"
+    },
+    "adresse_incomplete": {
+      "magic": "l'adresse a encore des trous",
+      "tech": "url incomplète"
+    },
+    "vers_code": {
+      "magic": "son code",
+      "tech": "code"
+    },
+    "duree": {
+      "magic": "{n} ms",
+      "tech": "{n} ms"
+    },
+    "erreur_reseau": {
+      "magic": "rien n'est revenu",
+      "tech": "erreur réseau (cors ?)"
+    },
+    "code_curl": {
+      "magic": "curl",
+      "tech": "curl"
+    },
+    "code_fetch": {
+      "magic": "typescript fetch",
+      "tech": "typescript fetch"
+    },
+    "code_spring": {
+      "magic": "java spring",
+      "tech": "java spring"
+    },
+    "code_client": {
+      "magic": "client de l'api",
+      "tech": "client typescript"
+    },
+    "code_aide": {
+      "magic": "les jetons y sont des paramètres : leur valeur n'est jamais écrite",
+      "tech": "jetons passés en paramètres, aucune valeur écrite"
+    },
+    "lunette_aide": {
+      "magic": "l'étoile est au centre, à travers la coupole",
+      "tech": "l'étoile visée est au centre de l'écran"
+    },
+    "par_relais": {
+      "magic": "par le relais du château",
+      "tech": "via le relais"
+    },
+    "tronque": {
+      "magic": "réponse trop longue : coupée",
+      "tech": "réponse tronquée (1 Mio)"
+    },
+    "refus_adresse-privee": {
+      "magic": "refusé : cette adresse est dans un réseau privé",
+      "tech": "refus : adresse privée ou interne (garde ssrf)"
+    },
+    "refus_hote-non-autorise": {
+      "magic": "refusé : cet hôte n'est celui d'aucune api du studio",
+      "tech": "refus : hôte hors des api du studio"
+    },
+    "refus_hote-inconnu": {
+      "magic": "refusé : cet hôte n'existe pas",
+      "tech": "refus : hôte introuvable"
+    },
+    "refus_url": {
+      "magic": "refusé : l'adresse a encore des trous",
+      "tech": "refus : url incomplète ou illisible"
+    },
+    "refus_schema": {
+      "magic": "refusé : seulement http et https",
+      "tech": "refus : schéma non http(s)"
+    },
+    "refus_methode": {
+      "magic": "refusé : méthode inconnue",
+      "tech": "refus : méthode non permise"
+    },
+    "refus_entete": {
+      "magic": "refusé : un en-tête est mal écrit",
+      "tech": "refus : en-tête invalide"
+    }
+  }
+}

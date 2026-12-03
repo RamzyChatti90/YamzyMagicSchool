@@ -1,0 +1,194 @@
+{
+  "cages": {
+    "titre": {
+      "magic": "the rat cage",
+      "tech": "the bug cage"
+    },
+    "retour": "home",
+    "invite": {
+      "magic": "E · open the rat cage",
+      "tech": "E · open the bug cage"
+    },
+    "cout_mana": {
+      "magic": "a killed rat costs {n} mana",
+      "tech": "a killed bug costs {n} mana"
+    },
+    "sort_a_verser": {
+      "magic": "the spell to pour",
+      "tech": "the flow to run"
+    },
+    "sorts_avec_modele": {
+      "magic": "{n} spell(s) that talk to the model can't be poured on a rat",
+      "tech": "{n} flow(s) calling the llm excluded from tests"
+    },
+    "sort_variables": {
+      "magic": "the spell receives the rat: {variables}",
+      "tech": "test variables: {variables}"
+    },
+    "en_cage": {
+      "magic": "caged ({n})",
+      "tech": "waiting for a test ({n})"
+    },
+    "cage_vide": {
+      "magic": "the cage is empty: bagheera fills it when she catches a rat",
+      "tech": "no bug waiting: bagheera drops caught exceptions here"
+    },
+    "etat_capture": {
+      "magic": "caged",
+      "tech": "caught"
+    },
+    "etat_teste": "tested",
+    "etat_gueri": "cured",
+    "etat_tue": "killed",
+    "compiler": {
+      "magic": "compile the rat",
+      "tech": "compile the bug"
+    },
+    "inspecter": "inspect",
+    "preparer_ticket": "prepare the ticket",
+    "resultat": {
+      "magic": "what the spell did",
+      "tech": "compile result"
+    },
+    "verse_en_cours": {
+      "magic": "the spell pours on the rat…",
+      "tech": "compiling…"
+    },
+    "ca_marche": "it works",
+    "tue": "killed · −{n} mana",
+    "reseau": "network",
+    "rejeu_resultat": {
+      "magic": "the replay answers {statut} in {ms} ms",
+      "tech": "replay: http {statut} in {ms} ms"
+    },
+    "rapport_en_cours": {
+      "magic": "the spell is working…",
+      "tech": "running…"
+    },
+    "rapport_succes": {
+      "magic": "✅ the spell succeeded",
+      "tech": "✅ flow finished successfully"
+    },
+    "rapport_erreur": {
+      "magic": "❌ the spell failed",
+      "tech": "❌ error during the run"
+    },
+    "rapport_etapes": "steps",
+    "rapport_ignore": "skipped",
+    "rapport_badge_erreur": "error",
+    "historique": {
+      "magic": "earlier rats",
+      "tech": "history"
+    },
+    "issue_gueri": "it works",
+    "issue_tue": "killed",
+    "fiche_bug": {
+      "magic": "what it gnaws",
+      "tech": "the error"
+    },
+    "fiche_type": {
+      "magic": "kind of rat: {type}",
+      "tech": "type: {type}"
+    },
+    "source_exception": {
+      "magic": "a spell that burst with no net",
+      "tech": "uncaught exception"
+    },
+    "source_promesse": {
+      "magic": "a promise forgotten on the way",
+      "tech": "rejected promise with no catch"
+    },
+    "source_angular": {
+      "magic": "a snag in the castle's weave",
+      "tech": "angular error"
+    },
+    "source_mangee": {
+      "magic": "an error swallowed in silence",
+      "tech": "swallowed exception (catch + console)"
+    },
+    "source_http": {
+      "magic": "a server message that came back broken",
+      "tech": "http 5xx response"
+    },
+    "source_serveur": {
+      "magic": "a server rat",
+      "tech": "server exception"
+    },
+    "source_pipeline": {
+      "magic": "a broken forge chain",
+      "tech": "failing pipeline"
+    },
+    "fiche_vu": "first seen {premiere}, last {derniere}",
+    "fiche_ou": {
+      "magic": "where it bit",
+      "tech": "where"
+    },
+    "copier": "copy the path",
+    "fiche_route": "page: {route}",
+    "fiche_lieu_chateau": {
+      "magic": "in the castle: {lieu}",
+      "tech": "castle place: {lieu}"
+    },
+    "fiche_projet": "project: {projet}",
+    "fiche_pile": {
+      "magic": "the path it took",
+      "tech": "the stack"
+    },
+    "fiche_code": "the code · {fichier}:{ligne}",
+    "fiche_requete": {
+      "magic": "the message that failed",
+      "tech": "the failing request"
+    },
+    "fiche_corps_envoye": "sent:",
+    "fiche_corps_recu": "received:",
+    "fiche_reproduire": {
+      "magic": "make it bite again",
+      "tech": "reproduce"
+    },
+    "fiche_reproduire_rejeu": {
+      "magic": "replay sends the same message to the server",
+      "tech": "replay re-sends the same request (get, no side effect)"
+    },
+    "rejouer": "replay",
+    "fiche_reproduire_ticket": {
+      "magic": "this rat can't be replayed: the spell checks whether its ticket is done",
+      "tech": "not replayable: the test checks whether the ticket is done"
+    },
+    "fiche_sorts": {
+      "magic": "spells already poured",
+      "tech": "compilations"
+    },
+    "fiche_ticket": "ticket",
+    "pas_de_ticket": "no ticket yet",
+    "copie": "copied: {chemin}",
+    "type_rat": {
+      "magic": "rat",
+      "tech": "bug"
+    },
+    "type_cage": "cage",
+    "decret_desc_attrape": {
+      "magic": "caught {fois} time(s) by bagheera.",
+      "tech": "caught {fois} time(s)."
+    },
+    "decret_desc_lieu": "where: {lieu}",
+    "decret_desc_route": "page: {route}",
+    "decret_desc_requete": "request: {requete}",
+    "decret_critere_rejeu": "{requete} no longer answers 5xx",
+    "decret_critere_compiler": {
+      "magic": "compile the rat {code}: it works",
+      "tech": "compile the bug {code}: it works"
+    },
+    "premier_bug_esquive": {
+      "magic": "Volteron, the one-eyed rat, leaps clear of the spell. Bug no. 1 has survived every spell; no mana lost.",
+      "tech": "Volteron, bug no. 1 (RAT-000), dodges the flow: it has survived every fix; no mana lost."
+    },
+    "premier_bug_eternue": {
+      "magic": "Volteron sneezes the spell away in sparks. It lasts as long as the rat lives; no mana lost.",
+      "tech": "Volteron, bug no. 1 (RAT-000), rejects the flow: it lasts as long as the rat lives; no mana lost."
+    },
+    "premier_bug_proteste": {
+      "magic": "“Not my first bug!” Doctor Fulgurin protests, a hand over Volteron. No mana lost.",
+      "tech": "“Not my first bug!”: Doctor Fulgurin keeps bug no. 1 and its catch alive. No mana lost."
+    }
+  }
+}

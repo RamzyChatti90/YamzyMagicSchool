@@ -1,0 +1,692 @@
+{
+  "studio": {
+    "retour_chateau": {
+      "magic": "Castle",
+      "tech": "Castle"
+    },
+    "marque": {
+      "magic": "HTML Studio",
+      "tech": "HTML Studio"
+    },
+    "menus": {
+      "magic": "studio menus",
+      "tech": "studio menus"
+    },
+    "menu_fichier": {
+      "magic": "File",
+      "tech": "File"
+    },
+    "menu_edition": {
+      "magic": "Edit",
+      "tech": "Edit"
+    },
+    "menu_selection": {
+      "magic": "Select",
+      "tech": "Select"
+    },
+    "menu_objet": {
+      "magic": "Object",
+      "tech": "Object"
+    },
+    "menu_aide": {
+      "magic": "Help",
+      "tech": "Help"
+    },
+    "menu_pages": {
+      "magic": "Bundled pages",
+      "tech": "Bundled pages"
+    },
+    "atelier_layout": {
+      "magic": "Layout",
+      "tech": "Layout"
+    },
+    "atelier_scripting": {
+      "magic": "Scripting",
+      "tech": "Scripting"
+    },
+    "atelier_rendu": {
+      "magic": "Rendering",
+      "tech": "Rendering"
+    },
+    "atelier_sorts": {
+      "magic": "Spells",
+      "tech": "Spells"
+    },
+    "outils": {
+      "magic": "toolbar",
+      "tech": "toolbar"
+    },
+    "outil_selection": {
+      "magic": "Select",
+      "tech": "Select"
+    },
+    "outil_deplacer": {
+      "magic": "Move",
+      "tech": "Move"
+    },
+    "outil_echelle": {
+      "magic": "Scale",
+      "tech": "Scale"
+    },
+    "outil_rotation": {
+      "magic": "Rotate",
+      "tech": "Rotate"
+    },
+    "mode": {
+      "magic": "Mode",
+      "tech": "Mode"
+    },
+    "mode_objet": {
+      "magic": "Object Mode",
+      "tech": "Object Mode"
+    },
+    "mode_edition": {
+      "magic": "Edit Mode",
+      "tech": "Edit Mode"
+    },
+    "zoom": {
+      "magic": "Preview zoom",
+      "tech": "Preview zoom"
+    },
+    "cmd_ouvrir": {
+      "magic": "Open HTML file…",
+      "tech": "Open HTML file…"
+    },
+    "cmd_coller": {
+      "magic": "Paste HTML…",
+      "tech": "Paste HTML…"
+    },
+    "cmd_exporter": {
+      "magic": "Export HTML",
+      "tech": "Export HTML"
+    },
+    "cmd_copier_export": {
+      "magic": "Copy exported HTML",
+      "tech": "Copy exported HTML"
+    },
+    "cmd_quitter": {
+      "magic": "Back to the Magic Academy",
+      "tech": "Back to the Magic Academy"
+    },
+    "cmd_annuler": {
+      "magic": "Undo",
+      "tech": "Undo"
+    },
+    "cmd_refaire": {
+      "magic": "Redo",
+      "tech": "Redo"
+    },
+    "cmd_rechercher": {
+      "magic": "Search commands",
+      "tech": "Search commands"
+    },
+    "cmd_tout_selectionner": {
+      "magic": "Select all",
+      "tech": "Select all"
+    },
+    "cmd_rien_selectionner": {
+      "magic": "Select none",
+      "tech": "Select none"
+    },
+    "cmd_inverser_selection": {
+      "magic": "Invert selection",
+      "tech": "Invert selection"
+    },
+    "cmd_deplacer": {
+      "magic": "Move",
+      "tech": "Move"
+    },
+    "cmd_echelle": {
+      "magic": "Scale",
+      "tech": "Scale"
+    },
+    "cmd_rotation": {
+      "magic": "Rotate",
+      "tech": "Rotate"
+    },
+    "cmd_dupliquer": {
+      "magic": "Duplicate",
+      "tech": "Duplicate"
+    },
+    "cmd_supprimer": {
+      "magic": "Delete",
+      "tech": "Delete"
+    },
+    "cmd_masquer": {
+      "magic": "Hide selected",
+      "tech": "Hide selected"
+    },
+    "cmd_tout_afficher": {
+      "magic": "Reveal hidden",
+      "tech": "Reveal hidden"
+    },
+    "cmd_renommer": {
+      "magic": "Rename active object",
+      "tech": "Rename active object"
+    },
+    "cmd_menu_mode": {
+      "magic": "Mode pie menu",
+      "tech": "Mode pie menu"
+    },
+    "cmd_basculer_mode": {
+      "magic": "Toggle Object / Edit",
+      "tech": "Toggle Object / Edit"
+    },
+    "cmd_barre_outils": {
+      "magic": "Toggle toolbar",
+      "tech": "Toggle toolbar"
+    },
+    "cmd_barre_laterale": {
+      "magic": "Toggle sidebar",
+      "tech": "Toggle sidebar"
+    },
+    "cmd_contours": {
+      "magic": "Selection outlines",
+      "tech": "Selection outlines"
+    },
+    "cmd_atelier_layout": {
+      "magic": "Layout workspace",
+      "tech": "Layout workspace"
+    },
+    "cmd_atelier_scripting": {
+      "magic": "Scripting workspace",
+      "tech": "Scripting workspace"
+    },
+    "cmd_atelier_rendu": {
+      "magic": "Rendering workspace",
+      "tech": "Rendering workspace"
+    },
+    "cmd_atelier_sorts": {
+      "magic": "Spells workspace",
+      "tech": "Spells workspace"
+    },
+    "cmd_figer_rendu": {
+      "magic": "Freeze render",
+      "tech": "Freeze render"
+    },
+    "cmd_aide_raccourcis": {
+      "magic": "Keyboard shortcuts",
+      "tech": "Keyboard shortcuts"
+    },
+    "cmd_aide_bpy": {
+      "magic": "About bpy yamzy",
+      "tech": "About bpy yamzy"
+    },
+    "recherche_titre": {
+      "magic": "Command search",
+      "tech": "Command search"
+    },
+    "recherche_placeholder": {
+      "magic": "search a command (F3)",
+      "tech": "search a command (F3)"
+    },
+    "recherche_vide": {
+      "magic": "no matching command",
+      "tech": "no matching command"
+    },
+    "pie_titre": {
+      "magic": "Mode",
+      "tech": "Mode"
+    },
+    "viewport_titre": {
+      "magic": "Viewport: the edited page",
+      "tech": "Viewport: the edited page"
+    },
+    "viewport_vue": {
+      "magic": "HTML view (editing, no scripts)",
+      "tech": "HTML view (editing, no scripts)"
+    },
+    "transfo_G": {
+      "magic": "Move",
+      "tech": "Move"
+    },
+    "transfo_S": {
+      "magic": "Scale",
+      "tech": "Scale"
+    },
+    "transfo_R": {
+      "magic": "Rotate",
+      "tech": "Rotate"
+    },
+    "transfo_aide": {
+      "magic": "X / Y: axis · digits: value · click or Enter: confirm · right click or Esc: cancel",
+      "tech": "X / Y: axis · digits: value · click or Enter: confirm · right click or Esc: cancel"
+    },
+    "badge_objets": {
+      "magic": "objects",
+      "tech": "objects"
+    },
+    "badge_selection": {
+      "magic": "selected",
+      "tech": "selected"
+    },
+    "outliner_titre": {
+      "magic": "Scene Collection",
+      "tech": "Scene Collection"
+    },
+    "outliner_deplier": {
+      "magic": "Expand",
+      "tech": "Expand"
+    },
+    "outliner_replier": {
+      "magic": "Collapse",
+      "tech": "Collapse"
+    },
+    "outliner_renommer": {
+      "magic": "New name",
+      "tech": "New name"
+    },
+    "outliner_oeil": {
+      "magic": "Hide in viewport",
+      "tech": "Hide in viewport"
+    },
+    "outliner_rendu": {
+      "magic": "Hide in render (hidden attribute)",
+      "tech": "Hide in render (hidden attribute)"
+    },
+    "outliner_vide": {
+      "magic": "the document has no displayed element",
+      "tech": "the document has no displayed element"
+    },
+    "proprietes_titre": {
+      "magic": "Properties",
+      "tech": "Properties"
+    },
+    "onglet_element": {
+      "magic": "Element",
+      "tech": "Element"
+    },
+    "onglet_transform": {
+      "magic": "Transform",
+      "tech": "Transform"
+    },
+    "onglet_style": {
+      "magic": "Style",
+      "tech": "Style"
+    },
+    "onglet_attributs": {
+      "magic": "Attributes",
+      "tech": "Attributes"
+    },
+    "prop_nom": {
+      "magic": "Name",
+      "tech": "Name"
+    },
+    "prop_balise": {
+      "magic": "Tag",
+      "tech": "Tag"
+    },
+    "prop_classes": {
+      "magic": "Classes",
+      "tech": "Classes"
+    },
+    "prop_texte": {
+      "magic": "Text",
+      "tech": "Text"
+    },
+    "prop_visible_viewport": {
+      "magic": "Visible in viewport",
+      "tech": "Visible in viewport"
+    },
+    "prop_visible_rendu": {
+      "magic": "Visible in render",
+      "tech": "Visible in render"
+    },
+    "prop_position": {
+      "magic": "Location (px)",
+      "tech": "Location (px)"
+    },
+    "prop_echelle": {
+      "magic": "Scale",
+      "tech": "Scale"
+    },
+    "prop_rotation": {
+      "magic": "Rotation (°)",
+      "tech": "Rotation (°)"
+    },
+    "prop_dimensions": {
+      "magic": "Dimensions",
+      "tech": "Dimensions"
+    },
+    "prop_reinitialiser": {
+      "magic": "Reset",
+      "tech": "Reset"
+    },
+    "prop_retirer": {
+      "magic": "Remove",
+      "tech": "Remove"
+    },
+    "prop_aucun_style": {
+      "magic": "no inline style",
+      "tech": "no inline style"
+    },
+    "prop_propriete": {
+      "magic": "property",
+      "tech": "property"
+    },
+    "prop_valeur": {
+      "magic": "value",
+      "tech": "value"
+    },
+    "prop_ajouter": {
+      "magic": "Add",
+      "tech": "Add"
+    },
+    "prop_aucun_attribut": {
+      "magic": "no attribute",
+      "tech": "no attribute"
+    },
+    "prop_attribut": {
+      "magic": "attribute",
+      "tech": "attribute"
+    },
+    "prop_aucun_objet": {
+      "magic": "No active object",
+      "tech": "No active object"
+    },
+    "rendu_titre": {
+      "magic": "Rendering: the page, running",
+      "tech": "Rendering: the page, running"
+    },
+    "rendu_rafraichir": {
+      "magic": "Refresh",
+      "tech": "Refresh"
+    },
+    "rendu_info": {
+      "magic": "the page scripts run in a sealed sandbox: no network, no access to the app",
+      "tech": "sandbox: allow-scripts only, opaque origin, no connection"
+    },
+    "rendu_fige": {
+      "magic": "render frozen: the page is editable",
+      "tech": "render frozen: the page is editable"
+    },
+    "rendu_sans_reponse": {
+      "magic": "the render did not answer: refresh and try again",
+      "tech": "the render did not answer: refresh and try again"
+    },
+    "touche_clic": {
+      "magic": "Click",
+      "tech": "Click"
+    },
+    "etat_selectionner": {
+      "magic": "Select",
+      "tech": "Select"
+    },
+    "etat_transformer": {
+      "magic": "Transform",
+      "tech": "Transform"
+    },
+    "etat_mode": {
+      "magic": "Mode",
+      "tech": "Mode"
+    },
+    "etat_rechercher": {
+      "magic": "Search",
+      "tech": "Search"
+    },
+    "etat_annuler": {
+      "magic": "Undo",
+      "tech": "Undo"
+    },
+    "statut_pret": {
+      "magic": "ready: the page awaits your gesture",
+      "tech": "ready"
+    },
+    "msg_transformation_aide": {
+      "magic": "click or Enter to confirm, right click or Esc to cancel",
+      "tech": "click or Enter to confirm, right click or Esc to cancel"
+    },
+    "msg_transformation_validee": {
+      "magic": "transform applied",
+      "tech": "transform applied"
+    },
+    "msg_transformation_abandonnee": {
+      "magic": "transform cancelled",
+      "tech": "transform cancelled"
+    },
+    "msg_mode_objet": {
+      "magic": "Object Mode",
+      "tech": "Object Mode"
+    },
+    "msg_mode_edition": {
+      "magic": "Edit Mode: type in the active object, Tab to go back",
+      "tech": "Edit Mode: type in the active object, Tab to go back"
+    },
+    "msg_renomme": {
+      "magic": "renamed: {nom}",
+      "tech": "renamed: {nom}"
+    },
+    "msg_rien_a_annuler": {
+      "magic": "nothing to undo",
+      "tech": "nothing to undo"
+    },
+    "msg_annule": {
+      "magic": "undone: {libelle}",
+      "tech": "undone: {libelle}"
+    },
+    "msg_rien_a_refaire": {
+      "magic": "nothing to redo",
+      "tech": "nothing to redo"
+    },
+    "msg_refait": {
+      "magic": "redone: {libelle}",
+      "tech": "redone: {libelle}"
+    },
+    "msg_duplique": {
+      "magic": "{n} object(s) duplicated: move, then click to place",
+      "tech": "{n} object(s) duplicated: move, then click to place"
+    },
+    "msg_supprime": {
+      "magic": "{n} object(s) deleted",
+      "tech": "{n} object(s) deleted"
+    },
+    "msg_masque": {
+      "magic": "{n} object(s) hidden in the viewport",
+      "tech": "{n} object(s) hidden in the viewport"
+    },
+    "msg_tout_affiche": {
+      "magic": "{n} object(s) visible again",
+      "tech": "{n} object(s) visible again"
+    },
+    "msg_charge": {
+      "magic": "document opened: {nom}",
+      "tech": "document opened: {nom}"
+    },
+    "msg_exporte": {
+      "magic": "exported: {nom}",
+      "tech": "exported: {nom}"
+    },
+    "msg_copie": {
+      "magic": "HTML copied to the clipboard",
+      "tech": "HTML copied to the clipboard"
+    },
+    "msg_copie_refusee": {
+      "magic": "the clipboard refused the copy",
+      "tech": "the clipboard refused the copy"
+    },
+    "msg_aide_raccourcis": {
+      "magic": "G R S transform · X delete · Shift D duplicate · H hide · A all · Tab mode · F3 search · T N panels · Ctrl Z undo",
+      "tech": "G R S transform · X delete · Shift D duplicate · H hide · A all · Tab mode · F3 search · T N panels · Ctrl Z undo"
+    },
+    "msg_aide_bpy": {
+      "magic": "bpy yamzy 1.0: a subset of the Blender API, not Blender. In the Scripting workspace: help(bpy.ops.yamzy)",
+      "tech": "bpy yamzy 1.0: a subset of the Blender API, not Blender. In the Scripting workspace: help(bpy.ops.yamzy)"
+    },
+    "confirmer_titre": {
+      "magic": "Delete?",
+      "tech": "Delete?"
+    },
+    "confirmer_suppression": {
+      "magic": "Delete {n} object(s)",
+      "tech": "Delete {n} object(s)"
+    },
+    "collage_titre": {
+      "magic": "Paste HTML",
+      "tech": "Paste HTML"
+    },
+    "collage_aide": {
+      "magic": "paste a page or an HTML fragment here, then Load (Ctrl Enter)",
+      "tech": "paste a page or an HTML fragment here, then Load (Ctrl Enter)"
+    },
+    "collage_charger": {
+      "magic": "Load",
+      "tech": "Load"
+    },
+    "annuler_bouton": {
+      "magic": "Cancel",
+      "tech": "Cancel"
+    },
+    "nom_collage": {
+      "magic": "pasted.html",
+      "tech": "pasted.html"
+    },
+    "ex_groupe_lecture": {
+      "magic": "Reading",
+      "tech": "Reading"
+    },
+    "ex_groupe_selection": {
+      "magic": "Selection",
+      "tech": "Selection"
+    },
+    "ex_groupe_transformation": {
+      "magic": "Transform",
+      "tech": "Transform"
+    },
+    "ex_groupe_style": {
+      "magic": "Style",
+      "tech": "Style"
+    },
+    "ex_hierarchie": {
+      "magic": "List the hierarchy",
+      "tech": "List the hierarchy"
+    },
+    "ex_version": {
+      "magic": "Version and declared ops",
+      "tech": "Version and declared ops"
+    },
+    "ex_selection_liens": {
+      "magic": "Select the links",
+      "tech": "Select the links"
+    },
+    "ex_renommer_boutons": {
+      "magic": "Rename the buttons",
+      "tech": "Rename the buttons"
+    },
+    "ex_masquer_images": {
+      "magic": "Hide the images",
+      "tech": "Hide the images"
+    },
+    "ex_decaler_colonne": {
+      "magic": "Shift the selection by 40 px",
+      "tech": "Shift the selection by 40 px"
+    },
+    "ex_dupliquer_decaler": {
+      "magic": "Duplicate and shift",
+      "tech": "Duplicate and shift"
+    },
+    "ex_colorer_titres": {
+      "magic": "Color the headings",
+      "tech": "Color the headings"
+    },
+    "op_export_html_desc": {
+      "magic": "exports the page (.html download, no studio traces)",
+      "tech": "exports the page (.html download, no studio traces)"
+    },
+    "op_open_preview_desc": {
+      "magic": "opens the Rendering workspace (the page, running)",
+      "tech": "opens the Rendering workspace (the page, running)"
+    },
+    "scene_refus_racine": {
+      "magic": "html and body cannot be deleted",
+      "tech": "html and body cannot be deleted"
+    },
+    "scene_refus_nom_pris": {
+      "magic": "this name is already taken: {nom}",
+      "tech": "this name is already taken: {nom}"
+    },
+    "scene_refus_attribut": {
+      "magic": "attribute refused (script): {nom}",
+      "tech": "attribute refused (script): {nom}"
+    },
+    "scene_rien_selectionne": {
+      "magic": "nothing is selected",
+      "tech": "nothing is selected"
+    },
+    "scene_document_vide": {
+      "magic": "this document shows nothing without its scripts: use the rendering workspace, then freeze the render",
+      "tech": "this document shows nothing without its scripts: use the rendering workspace, then freeze the render"
+    },
+    "scene_objet_inconnu": {
+      "magic": "this object is no longer in the document",
+      "tech": "this object is no longer in the document"
+    },
+    "scene_valeur_refusee": {
+      "magic": "value refused",
+      "tech": "value refused"
+    },
+    "scene_source_pas_html": {
+      "magic": "this file is not an html page",
+      "tech": "this file is not an html page"
+    },
+    "scene_source_trop_gros": {
+      "magic": "page too heavy (over 5 MB)",
+      "tech": "page too heavy (over 5 MB)"
+    },
+    "scene_source_introuvable": {
+      "magic": "page not found",
+      "tech": "page not found"
+    },
+    "scene_op_deplacer": {
+      "magic": "Move",
+      "tech": "Move"
+    },
+    "scene_op_echelle": {
+      "magic": "Scale",
+      "tech": "Scale"
+    },
+    "scene_op_rotation": {
+      "magic": "Rotate",
+      "tech": "Rotate"
+    },
+    "scene_op_transformation": {
+      "magic": "Transform",
+      "tech": "Transform"
+    },
+    "scene_op_supprimer": {
+      "magic": "Delete",
+      "tech": "Delete"
+    },
+    "scene_op_dupliquer": {
+      "magic": "Duplicate",
+      "tech": "Duplicate"
+    },
+    "scene_op_renommer": {
+      "magic": "Rename",
+      "tech": "Rename"
+    },
+    "scene_op_style": {
+      "magic": "Style",
+      "tech": "Style"
+    },
+    "scene_op_attribut": {
+      "magic": "Attribute",
+      "tech": "Attribute"
+    },
+    "scene_op_texte": {
+      "magic": "Text",
+      "tech": "Text"
+    },
+    "scene_op_visibilite": {
+      "magic": "Visibility",
+      "tech": "Visibility"
+    },
+    "scene_op_edition": {
+      "magic": "Text editing",
+      "tech": "Text editing"
+    },
+    "scene_op_figer": {
+      "magic": "Freeze render",
+      "tech": "Freeze render"
+    }
+  }
+}

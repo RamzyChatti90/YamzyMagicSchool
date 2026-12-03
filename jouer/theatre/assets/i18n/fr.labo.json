@@ -1,0 +1,1616 @@
+{
+  "labo": {
+    "titre": { "magic": "le fulminaire", "tech": "le labo des clones" },
+    "objectif": { "magic": "fais naître un sage sur la table du docteur, sous la foudre, et façonne son comportement, son prompt et ses droits", "tech": "créer et paramétrer un agent (identité, persona, prompt composé, droits), cloner, gagner la doc des sorts" },
+    "porte_entree": { "magic": "le labo du docteur fulgurin, au bord de la falaise : la table, les tiges, la foudre ; tous les sages du château naissent ici", "tech": "le labo de création des agents : identité, prompt, droits" },
+    "hud_objet_central": "le gémellaire",
+    "hote_nom": "docteur fulgurin",
+    "coque_accueil": { "magic": "magic academy", "tech": "accueil" },
+    "coque_chat_contexte": { "magic": "tu es au fulminaire, chez le docteur fulgurin, un sage devenu fou : tous les sages du château naissent ici, sur sa table, sous la foudre, et il ne crée rien sans la signature du créateur", "tech": "labo de création des agents : nom, rôle, persona, prompt composé, droits ; toute création est validée et signée par le créateur" },
+    "etape_original": { "magic": "l'original", "tech": "1. original" },
+    "etape_recette": { "magic": "la recette", "tech": "2. recette" },
+    "etape_foudre": { "magic": "la foudre", "tech": "3. expérience" },
+    "meuble_orgue": { "magic": "l'orgue des manifestes", "tech": "manifeste : prompts, sages, expériences" },
+    "meuble_casier": { "magic": "le casier aux rouleaux", "tech": "récompenses : la doc des sorts" },
+    "meuble_potion": { "magic": "les fioles aux bêtes", "tech": "le code du jeu" },
+    "meuble_grimoire": { "magic": "le grimoire du fulminaire", "tech": "la doc du jeu" },
+    "meuble_gemellaire": { "magic": "le gémellaire", "tech": "la machine à clones" },
+    "fermer": "fermer",
+    "hud_phase": "{phase}",
+    "hud_clones": { "magic": "doubles : {n}", "tech": "clones : {n}" },
+    "hud_rouleaux": { "magic": "rouleaux : {n} / {total}", "tech": "docs gagnées : {n} / {total}" },
+    "phase_accueil": { "magic": "le docteur t'attend", "tech": "accueil" },
+    "phase_original": { "magic": "l'original est choisi", "tech": "original choisi" },
+    "phase_recette": { "magic": "la recette est prête", "tech": "recette prête" },
+    "phase_charge": { "magic": "les bobines se chargent", "tech": "charge" },
+    "phase_foudre": { "magic": "la foudre tombe", "tech": "éclair" },
+    "phase_naissance": { "magic": "le double prend forme", "tech": "naissance du clone" },
+    "phase_sortie": { "magic": "le double sort de la cuve", "tech": "sortie" },
+    "phase_recompense": { "magic": "un rouleau t'attend", "tech": "récompense" },
+    "phase_libre": { "magic": "le labo est à toi", "tech": "libre" },
+    "original_titre": { "magic": "qui veux-tu doubler ?", "tech": "choisir l'original" },
+    "original_maison": { "magic": "les sages de la maison", "tech": "agents du jeu" },
+    "original_mes_sages": { "magic": "tes sages", "tech": "mes agents" },
+    "original_aucun_sage": { "magic": "tu n'as pas encore de sage : fais-en naître un sur la table", "tech": "aucun agent personnel : station « naître »" },
+    "original_choisir": { "magic": "doubler", "tech": "choisir" },
+    "recette_titre": { "magic": "la recette du double, derrière la vitre", "tech": "recette d'avatar du clone" },
+    "recette_nom": { "magic": "son nom", "tech": "nom" },
+    "recette_couleur": { "magic": "sa couleur", "tech": "couleur signature" },
+    "recette_portes": { "magic": "ce qu'il porte", "tech": "accessoires portés" },
+    "recette_droite": { "magic": "main droite", "tech": "objet tenu (droite)" },
+    "recette_gauche": { "magic": "main gauche", "tech": "objet tenu (gauche)" },
+    "recette_rien": { "magic": "rien", "tech": "aucun" },
+    "recette_valider": { "magic": "la recette est prête", "tech": "valider la recette" },
+    "foudre_titre": { "magic": "l'expérience", "tech": "lancer l'expérience" },
+    "foudre_levier": { "magic": "tirer le grand levier", "tech": "lancer" },
+    "foudre_en_cours": { "magic": "la machine travaille…", "tech": "en cours…" },
+    "refus_sans_original": { "magic": "il me faut un original ! je suis fou, pas devin", "tech": "choisir un original d'abord" },
+    "refus_sans_recette": { "magic": "et la recette ? je ne double pas à l'aveugle : hypothèse, éclair, preuve, dans cet ordre !", "tech": "valider la recette d'abord" },
+    "refus_en_cours": { "magic": "patience ! on ne réveille pas une cuve qui travaille", "tech": "expérience en cours" },
+    "graver": { "magic": "graver le double parmi tes sages", "tech": "enregistrer le clone comme agent" },
+    "grave": { "magic": "{nom} est gravé parmi tes sages", "tech": "agent {nom} enregistré" },
+    "graver_erreur": { "magic": "le double n'a pas pu être gravé : {erreur}", "tech": "échec de l'enregistrement : {erreur}" },
+    "recompense_titre": { "magic": "un rouleau sort du casier", "tech": "doc gagnée" },
+    "recompense_lire": { "magic": "lire le rouleau", "tech": "ouvrir la fiche du sort" },
+    "recompense_vide": { "magic": "le casier est vide : tu as tous les rouleaux", "tech": "toutes les docs sont gagnées" },
+    "casier_titre": { "magic": "le casier aux rouleaux", "tech": "les docs des sorts" },
+    "casier_famille": "{famille} : {n} / {total}",
+    "famille_moteur": { "magic": "les sorts du moteur", "tech": "moteur" },
+    "famille_action": { "magic": "les sorts d'action", "tech": "actions" },
+    "famille_pouvoir": { "magic": "les pouvoirs de la forêt", "tech": "pouvoirs" },
+    "famille_formule": { "magic": "les formules de la baguette", "tech": "formules" },
+    "famille_metier": { "magic": "les sorts des sept", "tech": "métiers" },
+    "famille_rune": { "magic": "les runes du chaudron", "tech": "runes" },
+    "casier_gagne": { "magic": "gagné", "tech": "gagné" },
+    "casier_a_gagner": { "magic": "encore roulé", "tech": "à gagner" },
+    "potion_titre": { "magic": "la fiole au {animal} : {fichier}", "tech": "{fichier}" },
+    "potion_absente": { "magic": "cette fiole est vide pour l'instant", "tech": "contenu non généré (generer_potions.mjs)" },
+    "animal_hibou": "hibou",
+    "animal_chat": "chat",
+    "animal_corbeau": "corbeau",
+    "animal_renard": "renard",
+    "animal_crapaud": "crapaud",
+    "animal_loup": "loup",
+    "animal_serpent": "serpent",
+    "animal_rat": "rat",
+    "animal_cerf": "cerf",
+    "animal_chauve_souris": "chauve-souris",
+    "animal_ours": "ours",
+    "animal_lievre": "lièvre",
+    "orgue_titre": { "magic": "l'orgue des manifestes", "tech": "manifeste de l'agent" },
+    "orgue_prompts": { "magic": "les prompts", "tech": "prompt lab" },
+    "orgue_sages": { "magic": "les sages", "tech": "agents" },
+    "orgue_experiences": { "magic": "les expériences", "tech": "expériences" },
+    "orgue_aucune_experience": { "magic": "aucun double encore : la cuve attend", "tech": "aucune expérience dans cette séance" },
+    "orgue_experience": "{numero}. {nom} — {original}",
+    "grimoire_titre": { "magic": "le grimoire du fulminaire", "tech": "la doc du jeu" },
+    "grimoire_1_titre": { "magic": "ce qu'on fait ici", "tech": "le but" },
+    "grimoire_1": { "magic": "le docteur fulgurin fait naître tous les sages du château sur sa table, sous la foudre, et fabrique leurs doubles. un double essaie à la place de l'original ce qui pourrait casser. chaque double réussi rapporte un rouleau : la doc d'un sort du jeu.", "tech": "les agents sont créés ici (station « naître ») ; on y clone aussi un agent : sa recette d'avatar est copiée, modifiée, puis l'expérience fait naître le clone. chaque clone rapporte la documentation d'un sort existant du registre." },
+    "grimoire_2_titre": { "magic": "les trois étapes", "tech": "le parcours" },
+    "grimoire_2": { "magic": "un : choisis l'original, un sage de la maison ou l'un des tiens. deux : écris la recette du double derrière la vitre. trois : tire le grand levier et regarde la foudre.", "tech": "1. original (agents du jeu ou personnels). 2. recette d'avatar (couleur, accessoires, objets tenus). 3. expérience : éclair, arcs, naissance." },
+    "grimoire_3_titre": { "magic": "la foudre", "tech": "l'énergie" },
+    "grimoire_3": { "magic": "l'éclair tombe du ciel sur la flèche-foudre, au sommet de la tour. il descend le câble de cuivre, saute entre les bobines et allume la cuve.", "tech": "l'éclair de la météo du jeu frappe le paratonnerre ; le câble (shader d'électricité) mène l'énergie aux bobines et à la cuve." },
+    "grimoire_4_titre": { "magic": "les rouleaux", "tech": "les récompenses" },
+    "grimoire_4": { "magic": "le casier garde un rouleau pour chaque sort qui existe. la famille la moins avancée sort la première. lis-les au lutrin, ou dans le livre de sorts.", "tech": "un parchemin par sort existant du registre (117), famille la moins avancée d'abord ; la fiche s'ouvre dans le livre de sorts." },
+    "grimoire_5_titre": { "magic": "les fioles aux bêtes", "tech": "le code du jeu" },
+    "grimoire_5": { "magic": "chaque fiole porte une tête de bête et un morceau du code de ce labo. débouche-la pour le lire.", "tech": "douze fioles, douze fichiers du jeu (config, états, foudre, room, gabarit, récompenses, potions, clone, blender, mesure, tenue, textes)." },
+    "grimoire_6_titre": { "magic": "l'orgue", "tech": "le manifeste" },
+    "grimoire_6": { "magic": "l'orgue montre les prompts des sages, les sages eux-mêmes et les expériences du labo.", "tech": "prompt lab (variantes de prompt), agents, journal des expériences." },
+    "dit_accueil_1": { "magic": "ah ! un visiteur ! entre, entre : le ciel gronde, c'est un temps idéal pour la science", "tech": "bienvenue au labo de création des agents" },
+    "dit_accueil_2": { "magic": "ici naissent tous les sages du château. sur ma table. sous la foudre. avec la signature du créateur, bien sûr : je suis fou, pas hors-la-loi", "tech": "chaque agent est créé ici, validé et signé par le créateur" },
+    "dit_accueil_3": { "magic": "et voici volteron, mon premier bug. je l'ai gardé au lieu de le corriger : il ne plante plus, il couine. n'est-ce pas, volteron ? couic !", "tech": "choisis une station dans la barre ou clique un meuble" },
+    "dit_original": { "magic": "{nom} ! excellent choix. un double, c'est un original qui a le droit de se tromper. la recette, derrière la vitre !", "tech": "original : {nom}. passe à la recette" },
+    "dit_recette": { "magic": "la recette est prête. le grand levier t'attend. non, pas celui-là : celui-là, c'est la soupe", "tech": "recette validée. lance l'expérience" },
+    "dit_charge": { "magic": "les bobines chantent ! en mi bémol, je crois. mon rat préfère le do", "tech": "charge des bobines" },
+    "dit_foudre": { "magic": "la foudre ! mes cheveux n'ont jamais été aussi bien coiffés", "tech": "éclair" },
+    "dit_naissance": { "magic": "il respire… il respire… il respiiire !", "tech": "clone en cours de naissance" },
+    "dit_recompense": { "magic": "un rouleau pour toi ! chaque expérience réussie me coûte un rouleau, et un peu de raison", "tech": "doc gagnée" },
+    "dit_potion": { "magic": "doucement avec mes fioles : celle-là a mordu un stagiaire. bon, c'était un bug, mais quand même", "tech": "fichier ouvert" },
+    "decor_absent": { "magic": "le labo n'est pas encore arrivé : voici sa dalle", "tech": "GLB du labo absent : décor de secours" },
+    "station_naitre": { "magic": "la table et la foudre", "tech": "créer un agent" },
+    "station_etabli": { "magic": "l'établi des comportements", "tech": "prompts et comportements" },
+    "station_registre": { "magic": "le registre des droits", "tech": "droits des agents" },
+    "station_miroir": { "magic": "le miroir des personas", "tech": "personas" },
+    "station_bocaux": { "magic": "les bocaux des sages nés", "tech": "liste des agents" },
+    "station_naitre_dit": { "magic": "ma table ! c'est ici que tout commence : un nom, un rôle, une âme… enfin, un ton. et beaucoup de volts", "tech": "création d'un agent, étape par étape" },
+    "station_etabli_dit": { "magic": "l'orgue des manifestes ! chaque sage a son prompt, et je le montre tel que le serveur le compose : pas une virgule inventée", "tech": "prompt composé, versions, flows" },
+    "station_registre_dit": { "magic": "le registre : qui peut lire, créer, modifier, supprimer. le créateur coche ; moi, je tiens la plume", "tech": "matrice des droits" },
+    "station_miroir_dit": { "magic": "la baie ! chaque sage s'y reflète tel que les personas le décrivent. moi, j'évite : le reflet me trouve trop calme", "tech": "personas des agents" },
+    "station_bocaux_dit": { "magic": "mes bocaux ! tous les sages déjà nés. ne tapote pas le verre, ils détestent ça", "tech": "liste des agents" },
+    "onglet_nouveau": { "magic": "un nouveau sage", "tech": "nouvel agent" },
+    "onglet_page_complete": { "magic": "la page complète de création", "tech": "sage builder" },
+    "onglet_double": { "magic": "un double", "tech": "clone" },
+    "onglet_prompt": { "magic": "le prompt composé", "tech": "prompt composé" },
+    "onglet_versions": { "magic": "les versions des prompts", "tech": "agent prompts" },
+    "onglet_flows": { "magic": "les comportements en flows", "tech": "flow builder" },
+    "onglet_experiences": { "magic": "les expériences", "tech": "expériences" },
+    "onglet_matrice": { "magic": "la matrice des droits", "tech": "matrice crud" },
+    "onglet_personas": { "magic": "les personas", "tech": "personas" },
+    "onglet_liste": { "magic": "les sages nés", "tech": "agents" },
+    "page_complete_note": { "magic": "la page complète demande aussi l'avis de yamzy arcanum à l'enregistrement ; la naissance sur la table, elle, n'interroge personne", "tech": "l'enregistrement de cette page enchaîne la validation par le modèle ; la création guidée non" },
+    "naissance_etape_nom": { "magic": "son nom", "tech": "1. nom" },
+    "naissance_etape_role": { "magic": "son rôle", "tech": "2. rôle" },
+    "naissance_etape_persona": { "magic": "son âme", "tech": "3. persona" },
+    "naissance_etape_comportement": { "magic": "son comportement", "tech": "4. prompt" },
+    "naissance_etape_droits": { "magic": "ses droits", "tech": "5. droits" },
+    "naissance_etape_confirmer": { "magic": "la foudre", "tech": "6. confirmer" },
+    "naissance_dit_nom": { "magic": "d'abord, un nom ! un sage sans nom, c'est une variable non déclarée", "tech": "nom et icône de l'agent" },
+    "naissance_dit_role": { "magic": "son rôle, maintenant : que fera-t-il quand il ouvrira les yeux ?", "tech": "rôle de l'agent" },
+    "naissance_dit_persona": { "magic": "son âme ! enfin, son ton : je le prends dans les personas du château, je n'invente rien", "tech": "persona de départ (ton)" },
+    "naissance_dit_comportement": { "magic": "son comportement : sa mission, ses limites. regarde le prompt se composer, comme le serveur le composera", "tech": "mission, limites, aperçu du prompt composé" },
+    "naissance_dit_droits": { "magic": "ses droits : tant que le créateur n'a rien coché, il peut lire ; créer, modifier, supprimer attendent sa coche", "tech": "droits par défaut de l'agent" },
+    "naissance_dit_confirmer": { "magic": "tout est prêt. le créateur confirme, je tire le levier. personne ne crée de sage dans mon dos, pas même moi", "tech": "confirmation par le créateur" },
+    "naissance_nom": { "magic": "son nom", "tech": "nom" },
+    "naissance_icone": { "magic": "son signe", "tech": "icône" },
+    "naissance_role": { "magic": "son rôle", "tech": "rôle" },
+    "naissance_persona_aucune": { "magic": "aucune persona : son ton viendra de sa mission", "tech": "aucune persona" },
+    "naissance_ton": { "magic": "son ton, tel que les personas le disent", "tech": "ton de la persona" },
+    "naissance_mission": { "magic": "sa mission", "tech": "description" },
+    "naissance_limites": { "magic": "ses limites", "tech": "garde-fous" },
+    "naissance_prompt_titre": { "magic": "le prompt qu'il recevra, composé par le contrat des sages", "tech": "prompt composé (AgentContract)" },
+    "naissance_droits_texte": { "magic": "sa clé au registre : {cle}. tant que le créateur n'a rien coché, il peut lire ; créer, modifier et supprimer attendent sa coche", "tech": "clé {cle} : lecture par défaut ; création, modification, suppression sur décision du créateur" },
+    "naissance_droits_lus": { "magic": "j'ai lu ses droits", "tech": "droits lus" },
+    "naissance_ouvrir_registre": { "magic": "ouvrir le registre", "tech": "ouvrir la matrice" },
+    "naissance_precedent": { "magic": "revenir", "tech": "précédent" },
+    "naissance_suivant": { "magic": "continuer", "tech": "suivant" },
+    "naissance_confirmer": { "magic": "le créateur confirme : que la foudre tombe !", "tech": "confirmer et créer" },
+    "naissance_createur_seul": { "magic": "seul le créateur confirme une naissance : je prépare, il signe", "tech": "création réservée au créateur" },
+    "naissance_erreur": { "magic": "la foudre a raté sa cible : {erreur}", "tech": "échec de la création : {erreur}" },
+    "naissance_reussie": { "magic": "{nom} est né ! il est dans mes bocaux", "tech": "agent {nom} créé (id {id})" },
+    "naissance_passer": { "magic": "passer", "tech": "passer" },
+    "naissance_rejouer": { "magic": "revoir la naissance", "tech": "rejouer la cinématique" },
+    "hud_ne": { "magic": "dernier né : {nom}", "tech": "dernier agent créé : {nom}" },
+    "refus_sans_nom": { "magic": "un nom ! un sage sans nom, c'est une variable non déclarée", "tech": "nom requis" },
+    "refus_nom_trop_long": { "magic": "trop long : même volteron a un nom plus court. enfin, presque", "tech": "nom trop long (60 au plus)" },
+    "refus_nom_illisible": { "magic": "ce nom n'a ni lettre ni chiffre : le registre ne saura pas l'écrire", "tech": "nom sans caractère utilisable" },
+    "refus_sans_role": { "magic": "un rôle ! même volteron en a un : goûteur de fromage", "tech": "rôle requis" },
+    "refus_sans_mission": { "magic": "une mission ! sans elle, il brode. et je déteste la broderie", "tech": "mission requise" },
+    "refus_droits_non_lus": { "magic": "lis d'abord ses droits : on ne lâche pas un sage sans laisse", "tech": "lire les droits d'abord" },
+    "refus_pas_le_createur": { "magic": "seul le créateur confirme une naissance : je prépare, il signe", "tech": "création réservée au créateur" },
+    "cine_orage": { "magic": "que gronde l'orage, que crépite la science !", "tech": "orage" },
+    "cine_levier": { "magic": "levier numéro un… non, deux… ah, c'est le même. tant pis : on tire !", "tech": "levier" },
+    "cine_table": { "magic": "montez, montez ! vers le ciel, mon petit !", "tech": "la table monte" },
+    "cine_eclair": { "magic": "aaah ! la foudre ! mes cheveux !", "tech": "éclair sur les tiges" },
+    "cine_sursaut": { "magic": "il bouge… il a bougé ! le petit doigt ! c'est un début !", "tech": "le corps réagit" },
+    "cine_eveil": { "magic": "ses yeux… ses yeux s'ouvrent…", "tech": "éveil" },
+    "cine_debout": { "magic": "vivaaant ! il est vivaaant !", "tech": "l'agent se lève" },
+    "cine_hourra": { "magic": "hypothèse, éclair, preuve ! et un sage de plus au château !", "tech": "création terminée" },
+    "cine_couic": { "magic": "oui, volteron, toi aussi tu as été vivant comme ça. couic !", "tech": "le rat couine" },
+    "etabli_choisir": { "magic": "choisis un sage", "tech": "agent" },
+    "etabli_contrat": { "magic": "le prompt du contrat, composé comme le serveur le compose", "tech": "AgentContract.pour" },
+    "etabli_chat": { "magic": "ce que le chat lui envoie en tête", "tech": "en-tête du chat (handleCustomAgent)" },
+    "etabli_chat_note": { "magic": "son prompt enregistré, s'il en a un, n'est pas rendu par le serveur : il n'est pas montré ici", "tech": "system_prompt non exposé par l'API" },
+    "etabli_orageon": { "magic": "le docteur lui-même", "tech": "MEDECIN_FOU" },
+    "etabli_aucun": { "magic": "aucun sage ici encore", "tech": "aucun agent" },
+    "miroir_titre": { "magic": "le miroir des personas", "tech": "personas" },
+    "miroir_ton": { "magic": "son ton", "tech": "ton" },
+    "miroir_phrases": { "magic": "ses phrases", "tech": "phrases signatures" },
+    "miroir_format": { "magic": "sa façon de répondre", "tech": "format de sortie" },
+    "miroir_vide": { "magic": "le miroir est embué : les personas ne sont pas arrivées", "tech": "personas absentes" },
+    "humeur_jubilation": { "magic": "vivaaant !", "tech": "joie" },
+    "humeur_eureka": { "magic": "eurêka ! … ah non, fausse alerte", "tech": "idée" },
+    "humeur_malice": { "magic": "psst. tu veux voir un sage naître ? moi aussi. tout le temps", "tech": "malice" },
+    "humeur_foudroye": { "magic": "bzzt ! … je vais bien. mes cheveux, moins", "tech": "foudroyé" },
+    "humeur_tendresse": { "magic": "qui c'est le plus beau bug du château ? c'est volteron !", "tech": "tendresse" },
+    "humeur_concentration": { "magic": "chut. levier. concentration. volts", "tech": "concentration" },
+    "humeur_perplexe": { "magic": "hum. il manque quelque chose. et ce n'est pas un boulon", "tech": "perplexe" },
+    "station_diagnostic": { "magic": "le banc de diagnostic", "tech": "debug studio" },
+    "station_actions": { "magic": "l'armoire aux actions", "tech": "registre des actions" },
+    "station_pipelines": { "magic": "l'orgue des pipelines", "tech": "pipelines" },
+    "station_diagnostic_dit": { "magic": "mon banc ! on y ausculte les sages, étape par étape. dis « aaah ». non, pas toi, le flow", "tech": "lecture pas à pas des flows et des actions" },
+    "station_actions_dit": { "magic": "l'armoire aux actions ! chaque outil qu'un sage peut employer. attention, la clé de douze mord", "tech": "actions sur mesure des agents" },
+    "station_pipelines_dit": { "magic": "l'orgue des pipelines ! un sage, puis un autre, puis un flow : une fugue en sages majeurs", "tech": "chaînes d'agents, de flows et d'actions" },
+    "onglet_faconner": { "magic": "façonner un sage", "tech": "modifier un agent" },
+    "onglet_diagnostic": { "magic": "ausculter", "tech": "pas à pas" },
+    "onglet_armoire": { "magic": "l'armoire", "tech": "actions" },
+    "onglet_orgue": { "magic": "l'orgue", "tech": "pipelines" },
+    "st_chargement": { "magic": "le labo chauffe ses bobines…", "tech": "chargement…" },
+    "st_erreur": { "magic": "un court-circuit : {erreur}", "tech": "erreur : {erreur}" },
+    "st_reessayer": { "magic": "relancer la dynamo", "tech": "réessayer" },
+    "st_annuler": { "magic": "non, finalement", "tech": "annuler" },
+    "st_chercher": { "magic": "chercher", "tech": "rechercher" },
+    "st_naissance_etapes": { "magic": "les étapes de la naissance", "tech": "étapes de création" },
+    "st_bocaux_titre": { "magic": "les bocaux des sages nés", "tech": "agents" },
+    "st_bocaux_sous": { "magic": "{n} sages dans mes bocaux, dont {labo} nés sur ma table", "tech": "{n} agents, dont {labo} créés au labo" },
+    "st_bocaux_naitre": { "magic": "faire naître un sage", "tech": "créer un agent" },
+    "st_bocaux_filtres": { "magic": "les étagères", "tech": "filtres" },
+    "st_bocaux_filtre_tous": { "magic": "tous", "tech": "tous" },
+    "st_bocaux_filtre_labo": { "magic": "nés au labo", "tech": "créés au labo" },
+    "st_bocaux_filtre_miens": { "magic": "les tiens", "tech": "les miens" },
+    "st_bocaux_filtre_maison": { "magic": "la maison", "tech": "système" },
+    "st_bocaux_vide": { "magic": "aucun bocal ici : la table attend son premier sage", "tech": "aucun agent" },
+    "st_bocaux_ne_au_labo": { "magic": "né au labo", "tech": "créé au labo" },
+    "st_bocaux_maison": { "magic": "de la maison", "tech": "système" },
+    "st_bocaux_prompt": { "magic": "son prompt", "tech": "prompt" },
+    "st_bocaux_faconner": { "magic": "le façonner", "tech": "modifier" },
+    "st_bocaux_renvoyer": { "magic": "le renvoyer à la poussière", "tech": "supprimer" },
+    "st_bocaux_renvoyer_oui": { "magic": "oui, vraiment", "tech": "confirmer" },
+    "st_faconner_titre": { "magic": "façonner un sage", "tech": "modifier un agent" },
+    "st_faconner_sous": { "magic": "son nom, son rôle, sa mission, ses limites : le prompt se recompose sous tes yeux", "tech": "identité et garde-fous ; prompt recomposé en direct" },
+    "st_faconner_choisir": { "magic": "quel sage ?", "tech": "agent" },
+    "st_faconner_vide": { "magic": "choisis un sage né, ou passe par les bocaux", "tech": "aucun agent choisi" },
+    "st_faconner_maison": { "magic": "un sage de la maison : on regarde, on ne touche pas", "tech": "agent système : lecture seule" },
+    "st_faconner_enregistrer": { "magic": "le créateur signe : on recoud !", "tech": "enregistrer" },
+    "st_versions_titre": { "magic": "les versions des prompts", "tech": "agent prompts" },
+    "st_versions_sous": { "magic": "{n} prompts gravés, chacun avec ses versions", "tech": "{n} prompts versionnés" },
+    "st_versions_vide": { "magic": "aucun prompt gravé pour l'instant", "tech": "aucun prompt" },
+    "st_versions_compte": { "magic": "{n} versions · {car} caractères", "tech": "{n} versions · {car} car." },
+    "st_versions_active": { "magic": "active", "tech": "active" },
+    "st_versions_choisir": { "magic": "choisis un prompt à gauche", "tech": "choisir un prompt" },
+    "st_versions_graver_titre": { "magic": "graver une nouvelle version", "tech": "nouvelle version" },
+    "st_versions_nom": { "magic": "son nom", "tech": "version" },
+    "st_versions_texte": { "magic": "son texte", "tech": "contenu" },
+    "st_versions_pourquoi": { "magic": "pourquoi ce changement", "tech": "description" },
+    "st_versions_pas_active": { "magic": "la nouvelle version n'est pas activée d'office : l'activer change ce que le sage reçoit", "tech": "la version n'est pas activée" },
+    "st_versions_graver": { "magic": "graver la version", "tech": "créer la version" },
+    "st_diag_titre": { "magic": "le banc de diagnostic", "tech": "debug studio" },
+    "st_flows_titre": { "magic": "les comportements en flows", "tech": "flows" },
+    "st_diag_sous": { "magic": "{flows} flows et {actions} actions sur la table d'auscultation", "tech": "{flows} flows, {actions} actions" },
+    "st_diag_lecture": { "magic": "on écoute, on ne lance rien", "tech": "lecture seule" },
+    "st_diag_sujets": { "magic": "ce qu'on ausculte", "tech": "éléments" },
+    "st_diag_flows": { "magic": "les flows", "tech": "flows" },
+    "st_diag_actions": { "magic": "les actions", "tech": "actions" },
+    "st_diag_aucun_flow": { "magic": "aucun flow encore", "tech": "aucun flow" },
+    "st_diag_aucune_action": { "magic": "aucune action encore", "tech": "aucune action" },
+    "st_diag_sans_etape": { "magic": "aucune étape : ce flow ne fait rien. c'est reposant", "tech": "aucune étape" },
+    "st_diag_choisir": { "magic": "pose un flow ou une action sur le banc", "tech": "choisir un élément" },
+    "st_diag_pas_d_execution": { "magic": "le lancer pas à pas réveillerait yamzy arcanum : ce banc écoute seulement", "tech": "l'exécution pas à pas n'est pas lancée ici" },
+    "st_actions_titre": { "magic": "l'armoire aux actions", "tech": "actions sur mesure" },
+    "st_actions_sous": { "magic": "{n} outils pendus dans l'armoire", "tech": "{n} actions disponibles" },
+    "st_actions_forger": { "magic": "forger une action", "tech": "créer une action" },
+    "st_actions_nom": { "magic": "son nom", "tech": "nom" },
+    "st_actions_description": { "magic": "ce qu'elle fait", "tech": "description" },
+    "st_actions_sorte": { "magic": "sa sorte", "tech": "type" },
+    "st_actions_sorte_HTTP": { "magic": "un appel", "tech": "http" },
+    "st_actions_sorte_SCRIPT": { "magic": "un script", "tech": "script" },
+    "st_actions_sorte_TRANSFORM": { "magic": "une transformation", "tech": "transformation" },
+    "st_actions_methode": { "magic": "la méthode", "tech": "méthode" },
+    "st_actions_url": { "magic": "l'adresse", "tech": "url" },
+    "st_actions_code": { "magic": "le code", "tech": "code" },
+    "st_actions_expression": { "magic": "l'expression", "tech": "expression" },
+    "st_actions_refus_sans_nom": { "magic": "un nom ! même une clé de douze a un nom", "tech": "nom requis" },
+    "st_actions_refus_sans_url": { "magic": "et l'adresse ? on n'appelle pas le vide", "tech": "url requise" },
+    "st_actions_refus_sans_code": { "magic": "un script sans code, c'est une fiole sans potion", "tech": "code requis" },
+    "st_actions_refus_sans_expression": { "magic": "une transformation de quoi ? il faut l'expression", "tech": "expression requise" },
+    "st_actions_forger_oui": { "magic": "à l'enclume !", "tech": "créer" },
+    "st_actions_vide": { "magic": "l'armoire est vide : forge le premier outil", "tech": "aucune action" },
+    "st_actions_tienne": { "magic": "la tienne", "tech": "à moi" },
+    "st_actions_jeter": { "magic": "la jeter", "tech": "supprimer" },
+    "st_pipes_titre": { "magic": "l'orgue des pipelines", "tech": "pipelines" },
+    "st_pipes_sous": { "magic": "{n} airs à l'orgue", "tech": "{n} pipelines" },
+    "st_pipes_composer": { "magic": "composer un pipeline", "tech": "créer un pipeline" },
+    "st_pipes_nom": { "magic": "son nom", "tech": "nom" },
+    "st_pipes_description": { "magic": "ce qu'il chante", "tech": "description" },
+    "st_pipes_ajouter": { "magic": "ajouter un tuyau", "tech": "ajouter une étape" },
+    "st_pipes_sages": { "magic": "les sages", "tech": "agents" },
+    "st_pipes_type_agent": { "magic": "sage", "tech": "agent" },
+    "st_pipes_type_flow": { "magic": "flow", "tech": "flow" },
+    "st_pipes_type_action": { "magic": "action", "tech": "action" },
+    "st_pipes_retirer": { "magic": "retirer ce tuyau", "tech": "retirer" },
+    "st_pipes_sans_tuyau": { "magic": "un orgue sans tuyau ne joue rien : ajoute un sage, un flow ou une action", "tech": "aucune étape" },
+    "st_pipes_eteint": { "magic": "il naît éteint, joué à la main : rien ne part sans toi", "tech": "créé désactivé, déclenchement manuel" },
+    "st_pipes_composer_oui": { "magic": "que l'orgue joue !", "tech": "créer" },
+    "st_pipes_vide": { "magic": "l'orgue se tait : compose le premier air", "tech": "aucun pipeline" },
+    "st_pipes_allume": { "magic": "allumé", "tech": "actif" },
+    "st_pipes_eteint_court": { "magic": "éteint", "tech": "inactif" },
+    "st_pipes_etapes": { "magic": "{n} tuyaux · déclenché : {declencheur}", "tech": "{n} étapes · {declencheur}" },
+    "st_pipes_jeter": { "magic": "le démonter", "tech": "supprimer" },
+    "st_registre_titre": { "magic": "le registre des droits", "tech": "droits des agents" },
+    "st_registre_sous": { "magic": "{sages} sages, {objets} objets du monde : un sage à la fois", "tech": "{sages} agents · {objets} objets" },
+    "st_registre_createur": { "magic": "tu es le créateur : tu coches", "tech": "créateur : modification" },
+    "st_registre_lecture": { "magic": "lecture seule : seul le créateur coche", "tech": "lecture seule" },
+    "st_registre_porte_allumee": { "magic": "la porte des droits est allumée", "tech": "droits appliqués" },
+    "st_registre_porte_eteinte": { "magic": "la porte des droits est éteinte", "tech": "droits non appliqués" },
+    "st_registre_sage": { "magic": "le sage", "tech": "agent" },
+    "st_registre_lieu": { "magic": "le lieu", "tech": "room" },
+    "st_registre_tous_lieux": { "magic": "tous les lieux", "tech": "toutes les rooms" },
+    "st_registre_vide": { "magic": "rien ne correspond", "tech": "aucun objet" },
+    "st_registre_defaut": { "magic": "par défaut", "tech": "défaut" },
+    "st_registre_defaut_detail": { "magic": "rien n'est coché : lire est permis, le reste attend le créateur", "tech": "valeur par défaut : lecture seule" },
+    "st_registre_actions": { "magic": "actions", "tech": "actions" },
+    "st_registre_lettres": { "magic": "les droits de {sage} sur {objet}", "tech": "droits de {sage} sur {objet}" },
+    "st_registre_lettre_C": { "magic": "créer", "tech": "create" },
+    "st_registre_lettre_R": { "magic": "lire", "tech": "read" },
+    "st_registre_lettre_U": { "magic": "modifier", "tech": "update" },
+    "st_registre_lettre_D": { "magic": "supprimer", "tech": "delete" },
+    "st_registre_compte": { "magic": "{vus} objets sur {total}", "tech": "{vus} / {total}" },
+    "st_registre_plus": { "magic": "douze de plus", "tech": "afficher plus" },
+    "st_registre_enregistre": { "magic": "gravé au registre : {sage} · {objet}", "tech": "enregistré : {sage} · {objet}" },
+    "st_miroir_sous": { "magic": "{n} personas, telles que le château les décrit", "tech": "{n} personas" },
+    "fete_sage": { "magic": "{nom} est né ! vivaaant !", "tech": "agent {nom} créé" },
+    "fete_faconne": { "magic": "{nom}, recousu de frais ! le créateur a signé, le prompt a suivi", "tech": "agent {nom} modifié" },
+    "fete_action": { "magic": "une action toute neuve : {nom} ! accrochée dans l'armoire, encore tiède", "tech": "action {nom} créée" },
+    "fete_pipeline": { "magic": "{nom} ! l'orgue joue un accord nouveau, volteron en tremble des moustaches", "tech": "pipeline {nom} créé" },
+    "fete_prompt": { "magic": "gravé : {nom} ! une version de plus au grimoire des prompts", "tech": "version {nom} créée" },
+    "fete_droit": { "magic": "droit accordé : {nom}. le registre a frémi", "tech": "droit accordé : {nom}" },
+    "fete_suppression": { "magic": "{nom}, renvoyé à la poussière. adieu, petite chose", "tech": "{nom} supprimé" },
+    "rituel_titre_nom": { "magic": "grave son nom", "tech": "nom de l'agent" },
+    "rituel_titre_ame": { "magic": "une fiole pour son âme", "tech": "persona" },
+    "rituel_titre_ingredients": { "magic": "verse ses limites dans la cuve", "tech": "garde-fous" },
+    "rituel_titre_droits": { "magic": "tamponne le registre", "tech": "droits" },
+    "rituel_titre_levier": { "magic": "tire le grand levier !", "tech": "confirmer" },
+    "rituel_dit_nom": { "magic": "touche le plateau de la table, puis grave son nom au clavier ; entrée le scelle", "tech": "clique la table, tape le nom, entrée" },
+    "rituel_dit_ame": { "magic": "prends une fiole à l'apothicairerie : sa bête lui donnera une âme et un rôle", "tech": "clique une fiole : persona et rôle" },
+    "rituel_dit_ingredients": { "magic": "verse dans la cuve : chaque versement, une limite. ensuite, tamponne le registre", "tech": "clique la cuve (garde-fous), puis le lutrin" },
+    "rituel_dit_droits": { "magic": "tamponne le registre, au lutrin", "tech": "clique le lutrin" },
+    "rituel_dit_levier": { "magic": "tout est prêt. tire le grand levier de la table ! enfin, le créateur le tire", "tech": "clique le grand levier (créateur)" },
+    "rituel_plaque": { "magic": "la plaque est chaude : grave, grave ! entrée pour sceller", "tech": "saisie du nom active" },
+    "rituel_scelle": { "magic": "{nom} ! un beau nom, il claque comme un éclair", "tech": "nom : {nom}" },
+    "rituel_fiole": { "magic": "la fiole est bue : {role} ! volteron a goûté, il va bien. je crois", "tech": "rôle : {role}" },
+    "rituel_verse": { "magic": "glouglou : « {trait} » ({n} / {total})", "tech": "garde-fou {n}/{total} : {trait}" },
+    "rituel_tampon": { "magic": "tamponné ! ses droits sont lus, le registre a frémi", "tech": "droits lus" },
+    "rituel_pas_ca": { "magic": "pas ça ! {attendu}", "tech": "étape attendue : {attendu}" },
+    "rituel_miroir": { "magic": "ce que tu fais dans le labo s'écrit ici", "tech": "synchronisé avec le labo 3d" },
+    "orgue_relie": { "magic": "tuyau relié : {sage} (le {n}ᵉ de l'air)", "tech": "étape {n} : {sage}" },
+    "orgue_tuyau_vide": { "magic": "ce tuyau-là ne porte aucun sage. il siffle, c'est tout", "tech": "aucun agent sur ce tuyau" },
+    "orgue_sans_tuyau": { "magic": "un air sans tuyau ? relie d'abord un tuyau à un sage", "tech": "aucune étape reliée" },
+    "orgue_air_description": { "magic": "joué à l'orgue du labo de fulgurin", "tech": "créé dans le labo 3d" },
+    "orgue_chaine_3d": { "magic": "l'air en train de naître à l'orgue", "tech": "pipeline en cours (3d)" },
+    "orgue_jouer_au_clavier": { "magic": "touche le clavier de l'orgue pour le jouer", "tech": "cliquer le clavier pour créer" },
+    "recompense_prendre": { "magic": "prendre le rouleau, et doubler encore", "tech": "prendre le rouleau et recommencer" }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

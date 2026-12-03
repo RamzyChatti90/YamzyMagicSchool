@@ -1,0 +1,368 @@
+{
+  "carnet": {
+    "onglet": {
+      "magic": "Livre de sorts",
+      "tech": "Livre des spells"
+    },
+    "titre": {
+      "magic": "Le Livre de sorts",
+      "tech": "Livre des spells"
+    },
+    "surtitre_gauche": {
+      "magic": "les sorts de Yamzy World",
+      "tech": "les spells de Yamzy World"
+    },
+    "titre_gauche_1": {
+      "magic": "Le livre",
+      "tech": "Le livre"
+    },
+    "titre_gauche_2": {
+      "magic": "des sorts",
+      "tech": "des spells"
+    },
+    "choisir_un_sort": {
+      "magic": "Choisis un sort dans la liste : il s'écrira ici.",
+      "tech": "Choisis un spell dans la liste : il s'écrit ici."
+    },
+    "en_cours": {
+      "magic": "En cours :",
+      "tech": "En cours :"
+    },
+    "aucun_en_cours": {
+      "magic": "aucun sort",
+      "tech": "aucun spell"
+    },
+    "pied_gauche": {
+      "magic": "écrit à la plume, glyphe à glyphe, à la cadence des sages",
+      "tech": "écrit lettre à lettre, à la cadence du chat des sages"
+    },
+    "tome": {
+      "magic": "Tome I · la collection de {collection}",
+      "tech": "Tome I · collection : {collection}"
+    },
+    "collection_tous": {
+      "magic": "tous les sorts",
+      "tech": "tous les spells"
+    },
+    "titre_droite": {
+      "magic": "Le catalogue des sorts",
+      "tech": "Catalogue des spells"
+    },
+    "pied_droit": {
+      "magic": "{total} sorts · page {p} sur {n}",
+      "tech": "{total} spells · page {p} / {n}"
+    },
+    "accueil": {
+      "magic": "accueil",
+      "tech": "accueil"
+    },
+    "invite_livre": {
+      "magic": "lire le livre de sorts",
+      "tech": "ouvrir le livre des spells"
+    },
+    "lancer": {
+      "magic": "Lancer le sort",
+      "tech": "Lancer"
+    },
+    "voir_trace": {
+      "magic": "Voir sa trace",
+      "tech": "Trace"
+    },
+    "composer": {
+      "magic": "Le composer à la baguette",
+      "tech": "Tracer à la baguette"
+    },
+    "trace_titre": {
+      "magic": "Ce que ce sort a fait",
+      "tech": "Trace du spell"
+    },
+    "trace_lancements": {
+      "magic": "lancé {n} fois",
+      "tech": "{n} lancement(s)"
+    },
+    "trace_jamais": {
+      "magic": "jamais lancé",
+      "tech": "0 lancement"
+    },
+    "trace_dernier": {
+      "magic": "dernier lancer : {origine}, {verdict}, à {heure}",
+      "tech": "dernier : {origine} · {verdict} · {heure}"
+    },
+    "trace_pas_le_dernier": {
+      "magic": "ce n'est pas le dernier sort parti",
+      "tech": "pas le dernier lancé"
+    },
+    "trace_recharge": {
+      "magic": "se recharge encore {s} s",
+      "tech": "recharge : {s} s"
+    },
+    "trace_pret": {
+      "magic": "prêt à partir ici",
+      "tech": "lançable ici"
+    },
+    "trace_pas_ici": {
+      "magic": "ne part pas d'ici",
+      "tech": "non lançable ici"
+    },
+    "origine_trace": {
+      "magic": "à la baguette",
+      "tech": "tracé"
+    },
+    "origine_roue": {
+      "magic": "par la roue",
+      "tech": "roue"
+    },
+    "origine_voix": {
+      "magic": "à la voix",
+      "tech": "voix"
+    },
+    "origine_catalogue": {
+      "magic": "depuis le livre",
+      "tech": "catalogue"
+    },
+    "origine_script": {
+      "magic": "par un script",
+      "tech": "script"
+    },
+    "verdict_lance": {
+      "magic": "parti",
+      "tech": "lancé"
+    },
+    "verdict_recharge": {
+      "magic": "en recharge",
+      "tech": "recharge"
+    },
+    "verdict_interdit": {
+      "magic": "refusé",
+      "tech": "interdit"
+    },
+    "verdict_indisponible": {
+      "magic": "pas disponible ici",
+      "tech": "indisponible"
+    },
+    "verdict_inconnu": {
+      "magic": "inconnu",
+      "tech": "inconnu"
+    },
+    "cout_usages": {
+      "magic": "×{n}",
+      "tech": "×{n}"
+    },
+    "cout_recharge": {
+      "magic": "{s} s",
+      "tech": "{s} s"
+    },
+    "sage": {
+      "magic": "sage {nom}",
+      "tech": "{nom}"
+    },
+    "chercher": {
+      "magic": "Cherche un sort : son nom, son mot, un lieu, une famille",
+      "tech": "Chercher : nom, mot vocal, lieu, famille"
+    },
+    "filtre_lieu": {
+      "magic": "Filtrer par lieu",
+      "tech": "Filtrer par lieu"
+    },
+    "filtre_famille": {
+      "magic": "Filtrer par famille",
+      "tech": "Filtrer par famille"
+    },
+    "tous_lieux": {
+      "magic": "Tous les lieux",
+      "tech": "Tous les lieux"
+    },
+    "toutes": {
+      "magic": "Toutes",
+      "tech": "Toutes"
+    },
+    "famille_spell": {
+      "magic": "Spell",
+      "tech": "Spell"
+    },
+    "famille_attaque": {
+      "magic": "Attaque",
+      "tech": "Attaque"
+    },
+    "famille_pouvoir": {
+      "magic": "Pouvoir",
+      "tech": "Pouvoir"
+    },
+    "famille_potion": {
+      "magic": "Potion",
+      "tech": "Potion"
+    },
+    "famille_avatar": {
+      "magic": "Avatar à pouvoir",
+      "tech": "Avatar à pouvoir"
+    },
+    "famille_rune": {
+      "magic": "Rune",
+      "tech": "Rune"
+    },
+    "famille_a_part": {
+      "magic": "À part",
+      "tech": "À part"
+    },
+    "groupe_partout": {
+      "magic": "Partout",
+      "tech": "Partout"
+    },
+    "groupe_chateau": {
+      "magic": "Au château",
+      "tech": "Château"
+    },
+    "groupe_room": {
+      "magic": "Dans les rooms",
+      "tech": "Rooms"
+    },
+    "groupe_cours": {
+      "magic": "En cours",
+      "tech": "Cours"
+    },
+    "groupe_agent": {
+      "magic": "Chez les sages",
+      "tech": "Sages"
+    },
+    "groupe_foret": {
+      "magic": "Dans la forêt",
+      "tech": "Forêt"
+    },
+    "groupe_lac": {
+      "magic": "Au lac",
+      "tech": "Lac"
+    },
+    "groupe_contre_chateau": {
+      "magic": "Au Contre-Château",
+      "tech": "Contre-Château"
+    },
+    "groupe_annonce": {
+      "magic": "Annoncé",
+      "tech": "Annoncé"
+    },
+    "preuve_code": {
+      "magic": "branché dans le jeu",
+      "tech": "branché par le code"
+    },
+    "preuve_consigne": {
+      "magic": "seulement cité par le cours",
+      "tech": "cité par une consigne"
+    },
+    "preuve_annonce": {
+      "magic": "pas encore dans le jeu",
+      "tech": "pas encore livré"
+    },
+    "annonce": {
+      "magic": "annoncé",
+      "tech": "annoncé"
+    },
+    "retour": {
+      "magic": "Retour au carnet",
+      "tech": "Retour à la liste"
+    },
+    "trace_aria": {
+      "magic": "Le tracé de {nom}",
+      "tech": "Tracé de {nom}"
+    },
+    "sans_trace": {
+      "magic": "Ce sort ne se trace pas encore.",
+      "tech": "Pas de motif pour ce sort."
+    },
+    "sens": {
+      "magic": "Pars du point plein, et suis la bille sans lever la baguette.",
+      "tech": "Départ au point plein, un seul trait."
+    },
+    "entrainer": {
+      "magic": "M'entraîner à le tracer",
+      "tech": "Essayer le tracé"
+    },
+    "aide_tablette": {
+      "magic": "Trace-le ici d'un seul trait : rien n'est lancé.",
+      "tech": "Un seul trait ; rien ne part."
+    },
+    "verdict_reussi": {
+      "magic": "Bien tracé : le jeu le reconnaît.",
+      "tech": "Reconnu."
+    },
+    "verdict_rate": {
+      "magic": "Pas encore : suis le guide, et recommence.",
+      "tech": "Non reconnu."
+    },
+    "tracer_lancer": {
+      "magic": "Trace-le pour le lancer",
+      "tech": "Tracer pour lancer"
+    },
+    "aide_lancer": {
+      "magic": "Trace-le ici d'un seul trait : bien tracé, il part comme à la baguette.",
+      "tech": "Un seul trait ; reconnu, le sort est lancé, comme depuis la roue."
+    },
+    "verdict_autre": {
+      "magic": "Ton trait dessine {nom}, pas ce sort : rien n'est parti. Suis le tracé qui brille, et recommence.",
+      "tech": "Tracé reconnu comme {nom} : rien n'est lancé. Suis le guide et recommence."
+    },
+    "verdict_rien": {
+      "magic": "Pas encore : la baguette ne reconnaît pas ce trait. Suis le tracé qui brille, et recommence.",
+      "tech": "Tracé non reconnu : rien n'est lancé. Suis le guide et recommence."
+    },
+    "verdict_pas_parti": {
+      "magic": "Bien tracé ! Mais le sort n'est pas parti : {raison}.",
+      "tech": "Tracé reconnu ; non lancé : {raison}."
+    },
+    "forme": {
+      "magic": "À tracer",
+      "tech": "Forme"
+    },
+    "voix": {
+      "magic": "À dire",
+      "tech": "Mots vocaux"
+    },
+    "touche": {
+      "magic": "Touche",
+      "tech": "Touche"
+    },
+    "aucun": {
+      "magic": "aucun",
+      "tech": "aucun"
+    },
+    "aucune": {
+      "magic": "aucune",
+      "tech": "aucune"
+    },
+    "lieux": {
+      "magic": "Où le lancer",
+      "tech": "Lieux"
+    },
+    "y_aller": {
+      "magic": "Y aller",
+      "tech": "Y aller"
+    },
+    "sans_lieu": {
+      "magic": "Aucun lieu n'est relié à ce sort.",
+      "tech": "Aucun lieu relié."
+    },
+    "erreur": {
+      "magic": "Le carnet ne se lit pas pour le moment.",
+      "tech": "Lecture du carnet impossible."
+    },
+    "rien": {
+      "magic": "Aucun sort ne répond à cette recherche.",
+      "tech": "Aucun résultat."
+    },
+    "nb_lieux": {
+      "magic": "{n} lieux",
+      "tech": "{n} lieux"
+    },
+    "page": {
+      "magic": "Page {p} sur {n} · {total} sorts",
+      "tech": "Page {p} / {n} · {total} sorts"
+    },
+    "precedente": {
+      "magic": "Précédents",
+      "tech": "Précédente"
+    },
+    "suivante": {
+      "magic": "Suivants",
+      "tech": "Suivante"
+    }
+  }
+}

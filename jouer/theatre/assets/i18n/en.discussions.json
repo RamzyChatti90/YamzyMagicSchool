@@ -1,0 +1,636 @@
+{
+  "discussions": {
+    "onglet": {
+      "magic": "discussions",
+      "tech": "discussions"
+    },
+    "titre": {
+      "magic": "the discussions",
+      "tech": "discussions"
+    },
+    "retour": {
+      "magic": "back",
+      "tech": "back"
+    },
+    "projet": {
+      "magic": "realm",
+      "tech": "project"
+    },
+    "derniers": {
+      "magic": "the last {n} messages of {total}",
+      "tech": "last {n} of {total} messages"
+    },
+    "presents": {
+      "magic": "present",
+      "tech": "attendees"
+    },
+    "erreur_fil": {
+      "magic": "this thread will not open: the server did not return it",
+      "tech": "thread unreadable (the server did not return it)"
+    },
+    "a_venir_vide": {
+      "magic": "this meeting has not happened yet: its report comes after",
+      "tech": "upcoming meeting: report after it"
+    },
+    "fil_vide": {
+      "magic": "nothing was written in this thread",
+      "tech": "empty thread"
+    },
+    "voir_page": {
+      "magic": "see the page",
+      "tech": "see the page"
+    },
+    "refermer_page": {
+      "magic": "close the page",
+      "tech": "close the page"
+    },
+    "plus_anciens": {
+      "magic": "{n} older messages",
+      "tech": "{n} older messages"
+    },
+    "regrouper": {
+      "magic": "group the discussions",
+      "tech": "grouping"
+    },
+    "mode_tout": {
+      "magic": "all",
+      "tech": "all"
+    },
+    "mode_sage": {
+      "magic": "by sage",
+      "tech": "by sage"
+    },
+    "mode_projet": {
+      "magic": "by realm",
+      "tech": "by project"
+    },
+    "mode_groupe": {
+      "magic": "many voices",
+      "tech": "group"
+    },
+    "mode_daily": {
+      "magic": "the dailies",
+      "tech": "daily"
+    },
+    "mode_reunion": {
+      "magic": "the meetings",
+      "tech": "meetings"
+    },
+    "chercher": {
+      "magic": "search a word, a sage, a ticket",
+      "tech": "search: word, sage, ticket"
+    },
+    "du": {
+      "magic": "from",
+      "tech": "from"
+    },
+    "au": {
+      "magic": "to",
+      "tech": "to"
+    },
+    "chargement": {
+      "magic": "the scrolls are coming…",
+      "tech": "loading…"
+    },
+    "erreur": {
+      "magic": "part of the discussions is missing ({raison})",
+      "tech": "incomplete discussions ({raison})"
+    },
+    "aucun": {
+      "magic": "no discussion here",
+      "tech": "no result"
+    },
+    "ouverture": {
+      "magic": "the thread is opening…",
+      "tech": "opening…"
+    },
+    "fils": {
+      "magic": "{n} threads",
+      "tech": "{n} threads"
+    },
+    "non_lus": {
+      "magic": "{n} unread threads",
+      "tech": "{n} unread"
+    },
+    "nouveau": {
+      "magic": "new",
+      "tech": "unread"
+    },
+    "a_venir": {
+      "magic": "upcoming",
+      "tech": "upcoming"
+    },
+    "messages": {
+      "magic": "{n} messages",
+      "tech": "{n} messages"
+    },
+    "encore": {
+      "magic": "{n} more",
+      "tech": "{n} more"
+    },
+    "groupe_tout": {
+      "magic": "all the discussions",
+      "tech": "all"
+    },
+    "genre_ticket": {
+      "magic": "the commented tickets",
+      "tech": "tickets"
+    },
+    "genre_reunion": {
+      "magic": "the meetings and dailies",
+      "tech": "meetings"
+    },
+    "genre_echange": {
+      "magic": "the common rooms",
+      "tech": "exchanges"
+    },
+    "reunion_planning": {
+      "magic": "the plannings",
+      "tech": "sprint planning"
+    },
+    "reunion_daily": {
+      "magic": "the dailies",
+      "tech": "daily stand-up"
+    },
+    "reunion_refinement": {
+      "magic": "the refinements",
+      "tech": "refinement"
+    },
+    "reunion_review": {
+      "magic": "the reviews",
+      "tech": "sprint review"
+    },
+    "reunion_retro": {
+      "magic": "the retros",
+      "tech": "retrospective"
+    },
+    "reunion_meeting": {
+      "magic": "the meetings",
+      "tech": "meetings"
+    },
+    "reunion_call": {
+      "magic": "the calls",
+      "tech": "calls"
+    },
+    "fil_annonces": {
+      "magic": "{nom}’s announcements",
+      "tech": "{nom} announcements"
+    },
+    "fil_studio": {
+      "magic": "{nom} at the workshop · {chemin}",
+      "tech": "{nom} · studio · {chemin}"
+    },
+    "fil_chat": {
+      "magic": "{nom}’s chat",
+      "tech": "{nom} chat"
+    },
+    "source": {
+      "magic": "the source",
+      "tech": "source"
+    },
+    "source_conversation": {
+      "magic": "chat",
+      "tech": "chat"
+    },
+    "source_ticket": {
+      "magic": "realm ticket",
+      "tech": "ticket"
+    },
+    "source_conclave_ticket": {
+      "magic": "Conclave ticket",
+      "tech": "Conclave ticket"
+    },
+    "source_daily": {
+      "magic": "Conclave daily",
+      "tech": "daily"
+    },
+    "source_reunion": {
+      "magic": "Conclave meeting",
+      "tech": "meeting"
+    },
+    "source_annonces": {
+      "magic": "announcements kept here",
+      "tech": "local announcements"
+    },
+    "action_chat": {
+      "magic": "talk to {nom}",
+      "tech": "open {nom} chat"
+    },
+    "action_ticket": {
+      "magic": "see the ticket",
+      "tech": "see the ticket"
+    },
+    "action_reunion": {
+      "magic": "see the meeting",
+      "tech": "see the meeting"
+    },
+    "section_hier": {
+      "magic": "yesterday",
+      "tech": "yesterday"
+    },
+    "section_aujourdhui": {
+      "magic": "today",
+      "tech": "today"
+    },
+    "section_blocages": {
+      "magic": "what blocks",
+      "tech": "blockers"
+    },
+    "presentation_voir": {
+      "magic": "see the presentation",
+      "tech": "see the presentation"
+    },
+    "presentation_preparer": {
+      "magic": "prepare the presentation",
+      "tech": "prepare the presentation"
+    },
+    "presentation_preparation": {
+      "magic": "the sages rehearse…",
+      "tech": "preparing…"
+    },
+    "presentation_pas_encore": {
+      "magic": "no presentation yet",
+      "tech": "no presentation yet"
+    },
+    "presentation_erreur": {
+      "magic": "the presentation could not be prepared",
+      "tech": "preparation failed"
+    },
+    "pres_exporter": {
+      "magic": "export to presentation",
+      "tech": "export to presentation"
+    },
+    "pres_generation": {
+      "magic": "the stage manager is writing the scene…",
+      "tech": "generating…"
+    },
+    "pres_voir": {
+      "magic": "watch",
+      "tech": "watch"
+    },
+    "pres_erreur": {
+      "magic": "the presentation could not be written",
+      "tech": "generation failed"
+    },
+    "pres_versions": {
+      "magic": "versions",
+      "tech": "versions"
+    },
+    "pres_versions_lecture": {
+      "magic": "reading versions…",
+      "tech": "reading versions…"
+    },
+    "pres_versions_vide": {
+      "magic": "no version yet",
+      "tech": "no version yet"
+    },
+    "pres_versions_erreur": {
+      "magic": "versions cannot be read",
+      "tech": "versions cannot be read"
+    },
+    "pres_version_courante": {
+      "magic": "current",
+      "tech": "current"
+    },
+    "pres_source_simule": {
+      "magic": "simulated",
+      "tech": "simulated"
+    },
+    "pres_source_grave": {
+      "magic": "engraved",
+      "tech": "engraved"
+    },
+    "pres_source_modele": {
+      "magic": "written by yamzy arcanum",
+      "tech": "model"
+    },
+    "pres_reunion_n": {
+      "magic": "meeting {n}",
+      "tech": "meeting {n}"
+    },
+    "pres_tickets_n": {
+      "magic": "decrees: {n}",
+      "tech": "tickets: {n}"
+    },
+    "pres_masquer": {
+      "magic": "hide",
+      "tech": "hide"
+    },
+    "pres_restaurer": {
+      "magic": "restore",
+      "tech": "restore"
+    },
+    "pres_comparer": {
+      "magic": "compare",
+      "tech": "compare"
+    },
+    "pres_ecart_titre": {
+      "magic": "v{n} against current",
+      "tech": "v{n} against current"
+    },
+    "pres_ecart_lignes": {
+      "magic": "{a} lines added, {r} removed, {m} changed",
+      "tech": "{a} lines added, {r} removed, {m} changed"
+    },
+    "pres_ecart_pareil": {
+      "magic": "same slides",
+      "tech": "same slides"
+    },
+    "pres_auteur_nexus": {
+      "magic": "tempo",
+      "tech": "tempo"
+    },
+    "pres_auteur_regisseur": {
+      "magic": "cintrel, the stage manager",
+      "tech": "cintrel"
+    },
+    "pres_sprints_titre": {
+      "magic": "cycle presentations",
+      "tech": "sprint presentations"
+    },
+    "pres_sprints_lecture": {
+      "magic": "reading cycles…",
+      "tech": "loading sprints…"
+    },
+    "pres_sprints_erreur": {
+      "magic": "cycles cannot be read",
+      "tech": "sprints unavailable"
+    },
+    "pres_sprints_vide": {
+      "magic": "this realm has no cycle",
+      "tech": "no sprint"
+    },
+    "pres_tickets": {
+      "magic": "decrees",
+      "tech": "tickets"
+    },
+    "pres_livres": {
+      "magic": "delivered",
+      "tech": "delivered"
+    },
+    "pres_col_presentation": {
+      "magic": "presentation",
+      "tech": "presentation"
+    },
+    "pres_col_moment": {
+      "magic": "held or planned",
+      "tech": "state"
+    },
+    "pres_col_quand": {
+      "magic": "when",
+      "tech": "when"
+    },
+    "pres_moment_tenue": {
+      "magic": "held",
+      "tech": "held"
+    },
+    "pres_moment_prevue": {
+      "magic": "planned",
+      "tech": "planned"
+    },
+    "pres_la_reunion": {
+      "magic": "the meeting",
+      "tech": "the meeting"
+    },
+    "pres_en_direct": {
+      "magic": "live",
+      "tech": "live"
+    },
+    "pres_preparation": {
+      "magic": "the sages are rehearsing…",
+      "tech": "preparing…"
+    },
+    "pres_demo_client": {
+      "magic": "the demo to the general",
+      "tech": "client demo"
+    },
+    "pres_lieu_theatre": {
+      "magic": "at the theatre, before the general",
+      "tech": "at the theatre"
+    },
+    "pres_lieu_cour": {
+      "magic": "in the courtyard sky",
+      "tech": "in the courtyard sky"
+    },
+    "pres_retour": {
+      "magic": "back",
+      "tech": "back"
+    },
+    "pres_reunion_lecture": {
+      "magic": "reading the meeting…",
+      "tech": "loading…"
+    },
+    "pres_reunion_erreur": {
+      "magic": "this meeting cannot be read",
+      "tech": "this meeting cannot be read"
+    },
+    "pres_participants": {
+      "magic": "attendees",
+      "tech": "attendees"
+    },
+    "pres_participants_vide": {
+      "magic": "nobody was noted",
+      "tech": "no attendee noted"
+    },
+    "pres_decisions": {
+      "magic": "what was decided",
+      "tech": "decisions"
+    },
+    "pres_decisions_vide": {
+      "magic": "no decision noted",
+      "tech": "no decision noted"
+    },
+    "pres_reunion_a_venir": {
+      "magic": "planned: the meeting has not happened yet",
+      "tech": "planned: the meeting has not happened yet"
+    },
+    "pres_compte_rendu": {
+      "magic": "the minutes",
+      "tech": "minutes"
+    },
+    "pres_compte_rendu_lire": {
+      "magic": "read the minutes ({n} characters)",
+      "tech": "read the minutes ({n} characters)"
+    },
+    "pres_compte_rendu_vide": {
+      "magic": "no minutes yet",
+      "tech": "no minutes yet"
+    },
+    "pres_presentation": {
+      "magic": "the presentation",
+      "tech": "the presentation"
+    },
+    "pres_direct_en_direct": {
+      "magic": "live",
+      "tech": "live"
+    },
+    "pres_direct_onglet": {
+      "magic": "open in a new tab",
+      "tech": "open in a new tab"
+    },
+    "pres_direct_fermer": {
+      "magic": "close the screen",
+      "tech": "close the screen"
+    },
+    "pres_direct_refuse": {
+      "magic": "this site refuses to be framed: open it in a new tab",
+      "tech": "this site refuses to be framed: open it in a new tab"
+    },
+    "pres_direct_incertain": {
+      "magic": "if the screen stays blank, the site refuses framing: open it in a new tab",
+      "tech": "if the screen stays blank, the site refuses framing: open it in a new tab"
+    },
+    "pres_direct_montrer": {
+      "magic": "show live",
+      "tech": "show live"
+    },
+    "pres_livraison_voir": {
+      "magic": "the delivery scene",
+      "tech": "the delivery scene"
+    },
+    "pres_livraison_preparer": {
+      "magic": "prepare the delivery scene",
+      "tech": "prepare the delivery scene"
+    },
+    "pres_livraison_sans": {
+      "magic": "no session to replay",
+      "tech": "no session to replay"
+    },
+    "pres_ticket_fiche_complete": {
+      "magic": "the full card",
+      "tech": "the full card"
+    },
+    "pres_ticket_lecture": {
+      "magic": "reading the decree…",
+      "tech": "loading the ticket…"
+    },
+    "pres_ticket_erreur": {
+      "magic": "this decree cannot be read",
+      "tech": "ticket unavailable"
+    },
+    "pres_ticket_etat": {
+      "magic": "state",
+      "tech": "state"
+    },
+    "pres_ticket_sage": {
+      "magic": "sage",
+      "tech": "sage"
+    },
+    "pres_ticket_points": {
+      "magic": "points",
+      "tech": "points"
+    },
+    "pres_ticket_sprint": {
+      "magic": "cycle",
+      "tech": "sprint"
+    },
+    "pres_ticket_hors_sprint": {
+      "magic": "no cycle",
+      "tech": "no sprint"
+    },
+    "pres_ticket_demande": {
+      "magic": "the request",
+      "tech": "description"
+    },
+    "pres_ticket_demande_vide": {
+      "magic": "this decree has no description",
+      "tech": "no description"
+    },
+    "pres_ticket_criteres": {
+      "magic": "the criteria",
+      "tech": "acceptance criteria"
+    },
+    "pres_ticket_criteres_vide": {
+      "magic": "no criteria written",
+      "tech": "no criteria written"
+    },
+    "pres_ticket_analyse": {
+      "magic": "architect’s breakdown",
+      "tech": "architect analysis"
+    },
+    "pres_ticket_complexite": {
+      "magic": "complexity",
+      "tech": "complexity"
+    },
+    "pres_ticket_decret": {
+      "magic": "decree",
+      "tech": "action"
+    },
+    "pres_ticket_fichier": {
+      "magic": "file",
+      "tech": "file"
+    },
+    "pres_ticket_pourquoi": {
+      "magic": "why",
+      "tech": "why"
+    },
+    "pres_ticket_risques": {
+      "magic": "risks",
+      "tech": "risks"
+    },
+    "pres_ticket_ordre": {
+      "magic": "order of work",
+      "tech": "implementation order"
+    },
+    "pres_ticket_preuve": {
+      "magic": "the proof",
+      "tech": "test strategy"
+    },
+    "pres_ticket_analyse_vide": {
+      "magic": "no architect breakdown yet",
+      "tech": "no analysis yet"
+    },
+    "pres_ticket_doc": {
+      "magic": "the documentation, attached",
+      "tech": "documentation"
+    },
+    "pres_ticket_doc_vide": {
+      "magic": "no generated documentation yet",
+      "tech": "no generated documentation yet"
+    },
+    "pres_ticket_doc_lire": {
+      "magic": "read the documentation",
+      "tech": "read the documentation"
+    },
+    "pres_ticket_caracteres": {
+      "magic": "{n} characters",
+      "tech": "{n} characters"
+    },
+    "pres_ticket_historique": {
+      "magic": "the history",
+      "tech": "history"
+    },
+    "pres_ticket_dix_de_plus": {
+      "magic": "ten more",
+      "tech": "ten more"
+    },
+    "pres_ticket_de_plus": {
+      "magic": "{n} more",
+      "tech": "{n} more"
+    },
+    "pres_ticket_historique_vide": {
+      "magic": "no comment on this decree",
+      "tech": "no comment"
+    },
+    "pres_ticket_eau": {
+      "magic": "water and tokens",
+      "tech": "consumption"
+    },
+    "pres_ticket_jetons": {
+      "magic": "tokens",
+      "tech": "tokens"
+    },
+    "pres_ticket_eau_vide": {
+      "magic": "no water recorded for this decree",
+      "tech": "no consumption recorded"
+    },
+    "pres_ticket_rat": {
+      "magic": "the rat",
+      "tech": "tracked bug"
+    },
+    "pres_ticket_rat_vide": {
+      "magic": "this decree hunts no rat",
+      "tech": "no tracked bug"
+    }
+  }
+}

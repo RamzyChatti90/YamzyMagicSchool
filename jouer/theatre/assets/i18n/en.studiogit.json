@@ -1,0 +1,172 @@
+{
+  "studiogit": {
+    "titre": {
+      "magic": "the grimoire of lineages",
+      "tech": "the git studio"
+    },
+    "modifs": {
+      "magic": "{n} leaves touched, {s} new seeds",
+      "tech": "{n} modified files, {s} untracked"
+    },
+    "lecture_seule": {
+      "magic": "look, don't touch: nothing writes to git",
+      "tech": "read only"
+    },
+    "chercher": {
+      "magic": "search the messages",
+      "tech": "search commits (message)"
+    },
+    "rafraichir": {
+      "magic": "reread the repository",
+      "tech": "refresh"
+    },
+    "filtrer_branches": {
+      "magic": "filter the branches",
+      "tech": "filter branches"
+    },
+    "toutes": {
+      "magic": "the whole tree",
+      "tech": "all branches"
+    },
+    "groupe_locale": {
+      "magic": "castle branches",
+      "tech": "local branches"
+    },
+    "groupe_distante": {
+      "magic": "distant branches",
+      "tech": "remote branches"
+    },
+    "groupe_etiquette": {
+      "magic": "seals",
+      "tech": "tags"
+    },
+    "aucune": {
+      "magic": "none",
+      "tech": "none"
+    },
+    "n_commits": {
+      "magic": "{n} leaves",
+      "tech": "{n} commits"
+    },
+    "journal_vide": {
+      "magic": "no leaf here",
+      "tech": "no commit"
+    },
+    "plus": {
+      "magic": "show older leaves",
+      "tech": "load more"
+    },
+    "auteur": {
+      "magic": "author",
+      "tech": "author"
+    },
+    "commiteur": {
+      "magic": "sealed by",
+      "tech": "committer"
+    },
+    "parent": {
+      "magic": "parent",
+      "tech": "parent"
+    },
+    "parents": {
+      "magic": "parents (a merge)",
+      "tech": "parents (merge)"
+    },
+    "racine": {
+      "magic": "the root of the tree",
+      "tech": "root commit"
+    },
+    "copier": {
+      "magic": "copy",
+      "tech": "copy sha"
+    },
+    "n_fichiers": {
+      "magic": "{n} files",
+      "tech": "{n} files"
+    },
+    "fichiers_coupes": {
+      "magic": "first {n} shown",
+      "tech": "first {n} shown"
+    },
+    "binaire": {
+      "magic": "binary",
+      "tech": "binary"
+    },
+    "lecture": {
+      "magic": "reading…",
+      "tech": "loading…"
+    },
+    "diff_vide": {
+      "magic": "no line changed",
+      "tech": "no difference"
+    },
+    "diff_coupee": {
+      "magic": "too long: the rest is cut",
+      "tech": "diff truncated (too long)"
+    },
+    "choisir_commit": {
+      "magic": "pick a leaf of the tree",
+      "tech": "pick a commit"
+    },
+    "il_y_a_instant": {
+      "magic": "just now",
+      "tech": "just now"
+    },
+    "il_y_a_minutes": {
+      "magic": "{n} min ago",
+      "tech": "{n} min ago"
+    },
+    "il_y_a_heures": {
+      "magic": "{n} h ago",
+      "tech": "{n} h ago"
+    },
+    "il_y_a_jours": {
+      "magic": "{n} d ago",
+      "tech": "{n} d ago"
+    },
+    "il_y_a_mois": {
+      "magic": "{n} mo ago",
+      "tech": "{n} mo ago"
+    },
+    "il_y_a_ans": {
+      "magic": "{n} y ago",
+      "tech": "{n} y ago"
+    },
+    "erreur_DEPOT_ABSENT": {
+      "magic": "no git repository here",
+      "tech": "git repository missing"
+    },
+    "erreur_GIT_ILLISIBLE": {
+      "magic": "git does not answer",
+      "tech": "git unreadable"
+    },
+    "erreur_REF_INVALIDE": {
+      "magic": "unknown branch",
+      "tech": "invalid ref"
+    },
+    "erreur_SHA_INVALIDE": {
+      "magic": "unknown leaf",
+      "tech": "invalid sha"
+    },
+    "erreur_COMMIT_INCONNU": {
+      "magic": "leaf not found",
+      "tech": "commit not found"
+    },
+    "erreur_INTERROMPU": {
+      "magic": "reading interrupted",
+      "tech": "interrupted"
+    },
+    "erreur_RESEAU": {
+      "magic": "the castle does not answer",
+      "tech": "server unreachable"
+    },
+    "lignes_non_comptees": {
+      "magic": "too many files: lines not counted",
+      "tech": "lines not counted (over 1,500 files)"
+    },
+    "sur_l_arbre": {
+      "magic": "this branch grows on the greenhouse tree: a click turns you to it",
+      "tech": "branch on the 3D tree (a click turns the student to it)"
+    }
+  }
+}

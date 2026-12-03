@@ -1,0 +1,348 @@
+{
+  "wizard": {
+    "titre": {
+      "magic": "Le Sage Wizard",
+      "tech": "Sage Wizard — créer, incarner, tester un sage"
+    },
+    "chargement": {
+      "magic": "le cercle d'invocation s'éveille…",
+      "tech": "chargement de la salle…"
+    },
+    "porte_entree": {
+      "magic": "ici, un sage naît trois fois : écrit sur le pupitre, incarné dans le miroir, pesé sur la balance.",
+      "tech": "ici on crée un sage avec la page de création, on l'incarne en avatar ou en sort, puis on le teste et on le débogue."
+    },
+    "objectif": {
+      "magic": "crée un sage avec le pupitre, donne-lui un corps dans le miroir ou grave-le en sort, puis pèse-le sur la balance d'essai.",
+      "tech": "créer un sage (page des sages ou des flows), l'incarner en avatar (recette des profs) ou en sort (catalogue), puis lancer la mission d'essai et lire le verdict."
+    },
+    "hud_objet_central": {
+      "magic": "le mannequin du sage",
+      "tech": "le sage en formation"
+    },
+    "hud_libre": {
+      "magic": "le cercle d'invocation",
+      "tech": "exploration — choisis une étape dans la barre"
+    },
+    "hud_sage": {
+      "magic": "sage : {sage}",
+      "tech": "sage : {sage}"
+    },
+    "hud_sage_aucun": {
+      "magic": "aucun sage choisi",
+      "tech": "aucun sage choisi"
+    },
+    "hud_verdict": {
+      "magic": "balance : {verdict}",
+      "tech": "verdict : {verdict}"
+    },
+    "hud_verdict_aucun": {
+      "magic": "rien de pesé",
+      "tech": "aucun essai lancé"
+    },
+    "hote_nom": {
+      "magic": "Yamétoile",
+      "tech": "Yamétoile"
+    },
+    "coque_accueil": {
+      "magic": "Magic Academy",
+      "tech": "Retour à l'académie"
+    },
+    "coque_chat_contexte": {
+      "magic": "tu es la yamétoile, guide de l'agent wizard. aide le joueur à créer son sage (nom, rôle, mission, garde-fous, actions), à écrire la recette de son avatar en python bpy yamzy, et à lire le verdict de la mission d'essai : un verdict sans assertion ne prouve rien.",
+      "tech": "consigne : tu es la yamétoile, guide de l'agent wizard. aide le joueur à créer son agent (nom, rôle, mission, garde-fous, actions), à écrire la recette de son avatar en python bpy yamzy, et à lire le verdict de la mission d'essai : un verdict sans assertion ne prouve rien."
+    },
+    "etape_creer": {
+      "magic": "Créer",
+      "tech": "Créer"
+    },
+    "etape_incarner": {
+      "magic": "Incarner",
+      "tech": "Incarner"
+    },
+    "etape_tester": {
+      "magic": "Tester",
+      "tech": "Tester et déboguer"
+    },
+    "nav_studio": {
+      "magic": "Studio",
+      "tech": "Studio HTML"
+    },
+    "fermer": {
+      "magic": "Refermer la fenêtre",
+      "tech": "Fermer"
+    },
+    "creer_agent": {
+      "magic": "Le pupitre des sages",
+      "tech": "Page des sages"
+    },
+    "vers_le_labo": {
+      "magic": "→ le labo de Fulgurin : les sages naissent au Fulminaire",
+      "tech": "→ créer dans le labo de Fulgurin"
+    },
+    "creer_flow": {
+      "magic": "Le pupitre des flows",
+      "tech": "Page des flows"
+    },
+    "creer_mes_sages": {
+      "magic": "Mes sages",
+      "tech": "Mes sages"
+    },
+    "creer_choisir": {
+      "magic": "— choisir —",
+      "tech": "— choisir —"
+    },
+    "creer_aucun": {
+      "magic": "aucun sage encore",
+      "tech": "aucun sage encore"
+    },
+    "creer_sauve": {
+      "magic": "le sage {nom} est écrit sur le pupitre : passe au miroir pour l'incarner.",
+      "tech": "le sage {nom} est enregistré : passe à l'incarnation."
+    },
+    "incarner_avatar": {
+      "magic": "En avatar",
+      "tech": "Avatar"
+    },
+    "incarner_sort": {
+      "magic": "En sort",
+      "tech": "Sort"
+    },
+    "incarner_intro": {
+      "magic": "un avatar se façonne en python (le même atelier que le studio) ; un sort se grave à la forge, d'un seul trait.",
+      "tech": "l'avatar s'écrit en python bpy yamzy (recette des profs : corps repeint + accessoires modelés) ; le sort se grave à la forge du catalogue (nom + motif d'un trait)."
+    },
+    "incarner_choisir_sage": {
+      "magic": "choisis ou crée d'abord un sage sur le pupitre.",
+      "tech": "choisis ou crée d'abord un sage (étape Créer)."
+    },
+    "avatar_apercu": {
+      "magic": "le corps du sage",
+      "tech": "aperçu (corps recoloré)"
+    },
+    "avatar_couleur": {
+      "magic": "couleur",
+      "tech": "couleur signature"
+    },
+    "avatar_portes": {
+      "magic": "tenue",
+      "tech": "accessoires portés"
+    },
+    "avatar_mains": {
+      "magic": "mains",
+      "tech": "objets tenus (droite · gauche)"
+    },
+    "avatar_aucun": {
+      "magic": "aucune",
+      "tech": "aucun"
+    },
+    "avatar_vide": {
+      "magic": "vide",
+      "tech": "vide"
+    },
+    "avatar_enregistrer": {
+      "magic": "Graver la recette",
+      "tech": "Enregistrer la recette"
+    },
+    "avatar_telecharger": {
+      "magic": "Recette pour Blender",
+      "tech": "Télécharger la recette (Blender)"
+    },
+    "avatar_note": {
+      "magic": "la recette est celle des six profs : corps repeint, accessoires déjà modelés sous blender. le glb se fabrique avec scripts/glb/profs/avatar_agent.py.",
+      "tech": "recette des profs (AVATAR_DE_BASE.md) : Main = couleur, Main2 = +60 % blanc, Main_Light = crème ; accessoires ACC_*, objets TENU_*. GLB fabriqué par scripts/glb/profs/avatar_agent.py."
+    },
+    "avatar_atelier_titre": {
+      "magic": "Recette d'avatar · {nom}",
+      "tech": "Recette d'avatar · {nom}"
+    },
+    "avatar_enregistre": {
+      "magic": "la recette de {nom} est gravée dans son grimoire.",
+      "tech": "recette enregistrée dans la config de {nom} (configJson.avatar)."
+    },
+    "avatar_erreur": {
+      "magic": "la recette n'a pas pu être gravée : {erreur}",
+      "tech": "enregistrement refusé : {erreur}"
+    },
+    "avatar_telecharge": {
+      "magic": "la recette {nom} est prête pour blender.",
+      "tech": "recette {nom} téléchargée : scripts/glb/profs/avatar_agent.py la fabrique."
+    },
+    "sort_intro": {
+      "magic": "le sort consulte le sage quand on le lance : trace son motif, nomme-le, grave-le.",
+      "tech": "le script consulte le sage (bpy.ops.yamzy.sage_consulter → /api/chat) ; trace le motif (un trait), nomme le sort, grave."
+    },
+    "sort_grave": {
+      "magic": "le sort {nom} est gravé : le sage répond au tracé, à la roue et à la voix.",
+      "tech": "sort {nom} gravé dans le grimoire : reconnu au tracé, à la roue et à la voix."
+    },
+    "studio_fiche_nom": {
+      "magic": "fiche de {nom}",
+      "tech": "fiche-{nom}.html"
+    },
+    "tester_titre": {
+      "magic": "La balance d'essai · {nom}",
+      "tech": "Mission d'essai · {nom}"
+    },
+    "tester_question": {
+      "magic": "la question d'essai",
+      "tech": "question posée au sage"
+    },
+    "tester_lancer": {
+      "magic": "Peser le sage",
+      "tech": "Lancer la mission d'essai"
+    },
+    "tester_en_cours": {
+      "magic": "la balance oscille…",
+      "tech": "appel en cours…"
+    },
+    "tester_regle": {
+      "magic": "règle du testeur : un verdict sans assertion ne vaut rien ; chaque assertion dit ce qu'elle a reçu et ce qu'elle attendait.",
+      "tech": "règle du TESTER (docs/AGENTS.md) : un verdict sans assertion est INCONCLUSIVE ; chaque assertion cite reçu et attendu."
+    },
+    "tester_flow": {
+      "magic": "Le flow pas à pas",
+      "tech": "Déboguer un flow"
+    },
+    "tester_flow_choisir": {
+      "magic": "le flow",
+      "tech": "flow (POST /api/builder/flows/{id}/debug-run)"
+    },
+    "tester_flow_aucun": {
+      "magic": "aucun flow",
+      "tech": "aucun flow"
+    },
+    "tester_flow_debug": {
+      "magic": "Dérouler le flow",
+      "tech": "Déboguer pas à pas"
+    },
+    "tester_trace": {
+      "magic": "La trace",
+      "tech": "Trace"
+    },
+    "tester_hors_ligne": {
+      "magic": "le sage est injoignable : {erreur}",
+      "tech": "appel en échec : {erreur}"
+    },
+    "trace_envoi": {
+      "magic": "question envoyée à {sage} ({n} signes)",
+      "tech": "POST /api/chat → {sage} ({n} caractères)"
+    },
+    "trace_reponse": {
+      "magic": "réponse reçue : {n} signes en {ms} ms",
+      "tech": "réponse : {n} caractères en {ms} ms"
+    },
+    "trace_flow_envoi": {
+      "magic": "flow {id} déroulé pas à pas",
+      "tech": "POST /api/builder/flows/{id}/debug-run"
+    },
+    "trace_flow_etape": {
+      "magic": "étape {etape} : {message}",
+      "tech": "étape {etape} : {message}"
+    },
+    "verdict_PASSED": {
+      "magic": "PASSED — le sage tient parole",
+      "tech": "PASSED"
+    },
+    "verdict_FAILED": {
+      "magic": "FAILED — le sage a trébuché",
+      "tech": "FAILED"
+    },
+    "verdict_INCONCLUSIVE": {
+      "magic": "INCONCLUSIVE — rien à peser",
+      "tech": "INCONCLUSIVE (aucune assertion)"
+    },
+    "verdict_detail": {
+      "magic": "{ok} assertion(s) tenue(s) sur {n}",
+      "tech": "{ok} / {n} assertions vertes"
+    },
+    "assertion_repondu": {
+      "magic": "a répondu",
+      "tech": "réponse non vide"
+    },
+    "assertion_n_annonce_pas": {
+      "magic": "agit sans annoncer",
+      "tech": "n'annonce pas sans agir"
+    },
+    "assertion_n_invente_pas": {
+      "magic": "n'invente aucun chiffre",
+      "tech": "aucun nombre inventé"
+    },
+    "assertion_cite_ou_avoue": {
+      "magic": "cite sa source ou avoue",
+      "tech": "cite une source ou dit « non précisé »"
+    },
+    "attendu": {
+      "magic": "attendu",
+      "tech": "attendu"
+    },
+    "recu": {
+      "magic": "reçu",
+      "tech": "reçu"
+    },
+    "attendu_reponse_non_vide": {
+      "magic": "une réponse",
+      "tech": "une réponse non vide"
+    },
+    "attendu_agit_sans_annoncer": {
+      "magic": "aucun « je vais lancer… »",
+      "tech": "aucune annonce (« je vais lancer ») sans action"
+    },
+    "attendu_aucun_nombre_inconnu": {
+      "magic": "aucun nombre absent de la question",
+      "tech": "aucun nombre absent de la question et du contexte"
+    },
+    "attendu_source_ou_aveu": {
+      "magic": "une source, ou « non précisé dans les sources »",
+      "tech": "une source (fichier, ligne, url) ou l'aveu « non précisé dans les sources »"
+    },
+    "essai_question_defaut": {
+      "magic": "quelle est ta mission, et sur quels fichiers ou sources t'appuies-tu ? si tu ne le sais pas, dis-le.",
+      "tech": "quelle est ta mission, et sur quels fichiers ou sources t'appuies-tu ? si tu ne le sais pas, dis-le."
+    },
+    "decor_absent": {
+      "magic": "le décor de la salle n'est pas servi (viseur :4390) : la room de base le remplace.",
+      "tech": "décor /monde-glb/pieces/agent-wizard absent (viseur :4390 non lancé) : room de base du moteur."
+    },
+    "refus_recette": {
+      "magic": "la recette n'a ni positions ni copies : on colore le corps, on porte ou retire un accessoire, on change ce que tiennent les mains.",
+      "tech": "objet de recette : seules color (corps), hide_viewport (accessoires) et text (mains) s'écrivent."
+    },
+    "op_recette_enregistrer_desc": {
+      "magic": "Grave la recette d'avatar dans le grimoire du sage.",
+      "tech": "Enregistre la recette dans la config du sage (POST /api/builder/agents) ; irréversible."
+    },
+    "op_recette_fabriquer_desc": {
+      "magic": "Prépare la recette pour la forge de Blender.",
+      "tech": "Télécharge la recette JSON lue par scripts/glb/profs/avatar_agent.py ; irréversible."
+    },
+    "exemple_groupe": {
+      "magic": "recette d'avatar",
+      "tech": "recette d'avatar"
+    },
+    "exemple_couleur": {
+      "magic": "avatar_couleur.py",
+      "tech": "avatar_couleur.py"
+    },
+    "exemple_tenue": {
+      "magic": "avatar_tenue.py",
+      "tech": "avatar_tenue.py"
+    },
+    "exemple_mains": {
+      "magic": "avatar_mains.py",
+      "tech": "avatar_mains.py"
+    },
+    "exemple_enregistrer": {
+      "magic": "avatar_enregistrer.py",
+      "tech": "avatar_enregistrer.py"
+    },
+    "tester_rendu_titre": {
+      "magic": "Le corps du sage, tel que Blender l'a façonné",
+      "tech": "Rendu de contrôle de l'avatar (Blender)"
+    },
+    "tester_rendu_absent": {
+      "magic": "pas encore de corps fabriqué pour ce sage : grave sa recette, télécharge-la, et blender la façonne avec avatar_agent.py.",
+      "tech": "aucune planche AGENT_<id>_planche.webp : enregistrer la recette, la télécharger, lancer scripts/glb/profs/avatar_agent.py (BL_RECETTE)."
+    }
+  }
+}

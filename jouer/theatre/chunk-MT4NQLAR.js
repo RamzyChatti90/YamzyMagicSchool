@@ -1,0 +1,1 @@
+var a=["or","argent","bronze"];function n(e){return!e||!(e.faites>0)?null:e.max>0&&e.etoiles>=e.max?"or":e.validee?"argent":"bronze"}function i(e){let t={or:0,argent:0,bronze:0};for(let r of Object.values(e.lecons)){let o=n(r);o&&t[o]++}return t}export{a,n as b,i as c};

@@ -1,0 +1,36 @@
+{
+  "predictions": {
+    "titre": {
+      "magic": "what the sage guesses your next message will be",
+      "tech": "what the sage guesses your next message will be"
+    },
+    "oui": {
+      "magic": "yes, go ahead",
+      "tech": "yes, go ahead"
+    },
+    "non": {
+      "magic": "no, not now",
+      "tech": "no, not now"
+    },
+    "suite": {
+      "magic": "and then?",
+      "tech": "and then?"
+    },
+    "plus_simple": {
+      "magic": "explain it more simply",
+      "tech": "explain it more simply"
+    },
+    "bulle_titre": {
+      "magic": "the sage bets {n}% that this is your next message: one click sends it",
+      "tech": "the sage bets {n}% that this is your next message: one click sends it"
+    },
+    "taux": {
+      "magic": "guessed {d} of {m} · {p}%",
+      "tech": "guessed {d} of {m} · {p}%"
+    },
+    "taux_aucun": {
+      "magic": "no message judged yet",
+      "tech": "no message judged yet"
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "ciel": {
+    "sans_projet": {
+      "magic": "A nameless realm",
+      "tech": "No project"
+    },
+    "sans_sprint": {
+      "magic": "no sprint",
+      "tech": "no sprint"
+    },
+    "vide": {
+      "magic": "This realm's sky is still blank",
+      "tech": "No ticket and no ceremony for this project"
+    },
+    "vide_aide": {
+      "magic": "The first star will be born with the first ticket",
+      "tech": "Create a sprint and tickets to fill the sky"
+    },
+    "compte": {
+      "magic": "{sprint} · {etoiles} stars · {runes} runes",
+      "tech": "{sprint} · {etoiles} tickets · {runes} delivered · {ceremonies} ceremonies"
+    },
+    "aucune_prochaine": {
+      "magic": "No solar event ahead",
+      "tech": "No upcoming ceremony"
+    },
+    "nom_PLANNING": {
+      "magic": "The Rite of Preparation",
+      "tech": "Sprint Planning"
+    },
+    "nom_DAILY": {
+      "magic": "The Circle of Whispers",
+      "tech": "Daily Scrum"
+    },
+    "nom_REVIEW": {
+      "magic": "The Mirror of Reflections",
+      "tech": "Sprint Review"
+    },
+    "nom_RETRO": {
+      "magic": "The Circle of Regrets",
+      "tech": "Retrospective"
+    },
+    "etat_a-faire": {
+      "magic": "resting star",
+      "tech": "to do"
+    },
+    "etat_en-cours": {
+      "magic": "star in the forge",
+      "tech": "in progress"
+    },
+    "etat_en-revue": {
+      "magic": "under the guardians' eye",
+      "tech": "in review"
+    },
+    "etat_bloque": {
+      "magic": "shackled star",
+      "tech": "blocked"
+    },
+    "etat_livre": {
+      "magic": "turned to rune",
+      "tech": "delivered"
+    },
+    "etat_abandonne": {
+      "magic": "burnt-out star",
+      "tech": "abandoned"
+    },
+    "phase_passe": {
+      "magic": "already past",
+      "tech": "past"
+    },
+    "phase_a-venir": {
+      "magic": "ahead",
+      "tech": "upcoming"
+    },
+    "phase_prochain": {
+      "magic": "the next to rise",
+      "tech": "next"
+    },
+    "phase_en-cours": {
+      "magic": "the sun is there, now",
+      "tech": "in progress"
+    },
+    "genre_etoile": {
+      "magic": "✦ Star",
+      "tech": "Ticket"
+    },
+    "genre_rune": {
+      "magic": "ᚱ Rune",
+      "tech": "Delivered ticket"
+    },
+    "genre_evenement": {
+      "magic": "☀ Solar event",
+      "tech": "Ceremony"
+    },
+    "points": {
+      "magic": "{n} points of light",
+      "tech": "{n} points"
+    },
+    "personne": {
+      "magic": "No one carries it yet",
+      "tech": "Unassigned"
+    },
+    "derivee": {
+      "magic": "Read from the sprint's course · click to watch it",
+      "tech": "Derived from the sprint dates · click: the scene"
+    },
+    "voir_scene": {
+      "magic": "Click to watch the scene",
+      "tech": "Click: the scene"
+    },
+    "voir_la_scene": {
+      "magic": "Watch the scene in the sky",
+      "tech": "Watch the scene"
+    },
+    "qui_NEXUS": "Tempo",
+    "qui_AURA": "Aura",
+    "qui_ARCHITECT": "Architect",
+    "qui_FORGE": "Forge",
+    "qui_SENTINEL": "Sentinel",
+    "qui_BUG_HUNTER": "Bug Hunter",
+    "qui_ORACLE": "Oracle",
+    "qui_TESTER": "Tester",
+    "qui_YAMETOILE": "Yametoile",
+    "genre_astre": {
+      "magic": "the star of the watch",
+      "tech": "the main star"
+    },
+    "astre_titre": {
+      "magic": "The kingdom's main branch",
+      "tech": "Yamzy World's main branch"
+    },
+    "astre_version_inconnue": {
+      "magic": "unreadable version",
+      "tech": "version not read"
+    },
+    "astre_etat_succes": {
+      "magic": "the cascade holds",
+      "tech": "pipeline passed"
+    },
+    "astre_etat_echec": {
+      "magic": "the cascade gave way",
+      "tech": "pipeline failed"
+    },
+    "astre_etat_en-cours": {
+      "magic": "the cascade flows",
+      "tech": "pipeline running"
+    },
+    "astre_etat_annule": {
+      "magic": "cascade interrupted",
+      "tech": "pipeline cancelled"
+    },
+    "astre_etat_inconnu": {
+      "magic": "unreadable cascade",
+      "tech": "pipeline state unknown"
+    },
+    "astre_ouvrir": {
+      "magic": "click it to climb there",
+      "tech": "click: open its room"
+    },
+    "astre_depuis_observatoire": {
+      "magic": "aim at it from the Observatory's telescope",
+      "tech": "aim at it from the Observatory's telescope"
+    },
+    "genre_lointaine": {
+      "magic": "✧ distant star",
+      "tech": "api"
+    },
+    "lointaine_routes": {
+      "magic": "{n} paths of light",
+      "tech": "{n} routes"
+    },
+    "lointaine_studio": {
+      "magic": "it is forged in the observatory's api studio",
+      "tech": "open it in the api studio (observatory)"
+    },
+    "genre_systeme": {
+      "magic": "✧ star of a neighbouring realm",
+      "tech": "external system"
+    },
+    "systeme_branche": {
+      "magic": "the bridge to it is open",
+      "tech": "connected"
+    },
+    "systeme_eteint": {
+      "magic": "the bridge to it sleeps",
+      "tech": "not connected"
+    },
+    "systeme_contrat": {
+      "magic": "its pact, read in the code, opens in the api studio",
+      "tech": "contract read in the code: open it in the api studio"
+    },
+    "systeme_sans_api": {
+      "magic": "it has no pact to read",
+      "tech": "no route called: no contract"
+    },
+    "systeme_tourne": {
+      "magic": "it turns with the sky, one turn in ten minutes",
+      "tech": "turns around the zenith (one turn in 10 min)"
+    },
+    "film_passer": {
+      "magic": "skip",
+      "tech": "skip"
+    },
+    "film_rejouer": {
+      "magic": "replay",
+      "tech": "replay"
+    },
+    "film_retour": {
+      "magic": "back",
+      "tech": "back"
+    }
+  }
+}

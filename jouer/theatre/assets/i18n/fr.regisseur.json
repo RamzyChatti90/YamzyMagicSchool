@@ -1,0 +1,190 @@
+{
+ "regisseur": {
+  "nom": {
+   "magic": "Cintrel",
+   "tech": "Cintrel"
+  },
+  "role": {
+   "magic": "Régisseur du Théâtre",
+   "tech": "Régisseur du Théâtre et de ses studios"
+  },
+  "fiche": {
+   "magic": "Le régisseur du Rideau écarlate. Il règle les décors, place les acteurs et dit « rideau ». C'est à lui qu'on demande une scène.",
+   "tech": "Le responsable du Théâtre et de ses studios (Studio de Scènes, studio du film). Il écrit les répliques d'une scène à partir de ta demande, tu les relis, puis il la fait jouer sur le plateau."
+  },
+  "studio_titre": {
+   "magic": "Le studio de Cintrel",
+   "tech": "Le Studio de Scènes, tenu par Cintrel"
+  },
+  "studio_demander": {
+   "magic": "Demander la scène à Cintrel",
+   "tech": "Générer avec Cintrel"
+  },
+  "studio_ecrit": {
+   "magic": "Cintrel écrit ta scène…",
+   "tech": "Cintrel écrit les répliques…"
+  },
+  "studio_entrer": {
+   "magic": "Pousser la porte du studio de Cintrel",
+   "tech": "Ouvrir le Studio de Scènes"
+  },
+  "accueil_1": {
+   "magic": "bienvenue au théâtre, jeune mage. je suis cintrel, le régisseur : ici, rien ne monte sur les planches sans passer par moi.",
+   "tech": "bienvenue au théâtre. je suis cintrel, le régisseur : je règle les décors, je place les acteurs, et je donne le signal du rideau."
+  },
+  "accueil_2": {
+   "magic": "ramzy m'a créé avec yamzy arcanum et m'a confié ce qu'il aime le plus : raconter ce qu'on a bâti. je règle les décors, je place les acteurs, et je dis rideau.",
+   "tech": "ramzy m'a créé avec yamzy arcanum pour une chose : qu'une équipe puisse montrer son travail au lieu de le décrire. ici, une démonstration s'appelle une scène."
+  },
+  "accueil_3": {
+   "magic": "tu veux une scène à toi ? pousse la porte du studio et dis-moi ce que tu veux montrer : j'écris, tu corriges, nous jouons.",
+   "tech": "pour créer une scène, ouvre le studio et décris-moi ce que tu veux présenter : j'écris les répliques, tu les relis, puis on la joue sur le plateau."
+  },
+  "studio_1": {
+   "magic": "voici mon studio. décris ta scène en une phrase : qui parle, à qui, et ce qu'on doit avoir compris quand le rideau tombe.",
+   "tech": "voici le studio de scènes. décris ta présentation en une phrase : les personnages, le public, et le message à retenir à la fin."
+  },
+  "studio_2": {
+   "magic": "choisis ton registre et le nombre de répliques. un conseil de régisseur : une scène courte et claire vaut mieux qu'un long sortilège confus.",
+   "tech": "choisis le registre et le nombre de répliques. un conseil : une démonstration courte et claire vaut mieux qu'une longue réunion."
+  },
+  "ecrit_1": {
+   "magic": "je note. silence en coulisse, j'écris ta scène.",
+   "tech": "bien reçu. j'écris les répliques, cela prend un petit moment."
+  },
+  "pret_1": {
+   "magic": "la scène est écrite. relis chaque réplique, change ce qui sonne faux, ajoute une question pour la salle si tu veux ; puis dis-moi rideau.",
+   "tech": "les répliques sont prêtes. relis-les, corrige ce qui est inexact, ajoute un questionnaire si besoin ; puis lance la lecture."
+  },
+  "refus_1": {
+   "magic": "ma plume a glissé : cette page est illisible. redis-moi ta scène autrement, ou écris la première réplique toi-même.",
+   "tech": "la réponse est inutilisable, je ne te la montre pas. reformule la demande, ou ajoute les répliques à la main."
+  },
+  "rideau_1": {
+   "magic": "tout le monde en place. lumière. silence dans la salle. rideau !",
+   "tech": "acteurs en place, lumière prête. la lecture commence : rideau."
+  },
+  "salut_1": {
+   "magic": "noir. bien joué. si elle te plaît, garde-la dans ta bibliothèque : une scène qu'on n'enregistre pas s'envole avec les applaudissements.",
+   "tech": "fin de la lecture. si la scène te convient, enregistre-la : elle rejoindra ta bibliothèque et pourra être rejouée."
+  },
+  "retour_1": {
+   "magic": "le studio reste ouvert pour toi. reviens quand une idée frappe ses trois coups.",
+   "tech": "le studio reste disponible. reviens quand tu as une nouvelle présentation à préparer."
+  },
+  "depart_1": {
+   "magic": "à bientôt, jeune mage. je garde la lumière des coulisses allumée.",
+   "tech": "à bientôt. le théâtre t'attend pour la prochaine démonstration."
+  }
+ },
+ "cadreur": {
+  "nom": { "magic": "Manivel", "tech": "Manivel" },
+  "role": { "magic": "Cadreur du Théâtre", "tech": "Cadreur du Théâtre et de ses studios" },
+  "fiche": {
+   "magic": "Le cadreur du Rideau écarlate. Il parle peu : il regarde. Il garde dans son cadre celui qui parle, il lance la prise et il l'arrête.",
+   "tech": "Le caméraman du Théâtre et de ses studios. Il cadre la scène en cours, suit l'acteur qui parle, lance et arrête la prise ; une prise filmée devient une vidéo."
+  },
+  "accueil_1": {
+   "magic": "je suis manivel, le cadreur. je parle peu : je regarde. dis-moi qui parle, je le garde dans le cadre.",
+   "tech": "je suis manivel, le cadreur du théâtre. je cadre la scène en cours et je suis l'acteur qui parle."
+  },
+  "accueil_2": {
+   "magic": "ramzy m'a créé avec yamzy arcanum pour que rien de ce qu'on joue ici ne se perde : ce que je filme, tu l'emportes.",
+   "tech": "ramzy m'a créé avec yamzy arcanum pour garder une trace de chaque scène : une prise filmée devient une vidéo que tu peux partager."
+  },
+  "moteur_1": { "magic": "silence. moteur. ça tourne.", "tech": "enregistrement lancé. ça tourne." },
+  "coupe_1": { "magic": "coupez. elle est bonne, je la garde.", "tech": "coupez. la prise est enregistrée." },
+  "boite_1": {
+   "magic": "c'est dans la boîte : ta scène est filmée, tu peux l'emporter.",
+   "tech": "export terminé : la vidéo de ta scène est prête."
+  },
+  "voile_1": {
+   "magic": "la prise est voilée. on la refait : remets tout le monde en place.",
+   "tech": "l'export a échoué. relance la prise, je recommence."
+  }
+ },
+ "scenariste": {
+  "nom": { "magic": "Didascal", "tech": "Didascal" },
+  "role": { "magic": "Scénariste du Théâtre", "tech": "Scénariste du Théâtre et de ses studios" },
+  "fiche": {
+   "magic": "L'auteur du Rideau écarlate. On lui donne une idée, il rend des répliques, des actes et des didascalies.",
+   "tech": "Celui qui écrit le script d'une scène : les répliques, les actes, les indications de jeu. Sa partie du studio : l'écriture."
+  },
+  "accueil_1": {
+   "magic": "je suis didascal, le scénariste. donne-moi une idée, je te rends des répliques, des actes et des didascalies.",
+   "tech": "je suis didascal, le scénariste du théâtre. j'écris le script d'une scène : les répliques, les actes, les indications de jeu."
+  },
+  "accueil_2": {
+   "magic": "ramzy m'a créé avec yamzy arcanum. il m'a appris sa règle : une scène dit une seule chose, et elle la dit clairement.",
+   "tech": "ramzy m'a créé avec yamzy arcanum. sa règle : une scène porte un seul message, et chaque réplique le sert."
+  },
+  "travail_1": { "magic": "j'écris. laisse l'encre sécher avant de corriger.", "tech": "j'écris le script. tu pourras corriger chaque réplique ensuite." },
+  "rendu_1": {
+   "magic": "voilà ton script. relis-le à voix haute : ce qui accroche à l'oreille, on le réécrit.",
+   "tech": "le script est prêt. relis-le : ce qui sonne faux se corrige ici."
+  }
+ },
+ "scripte": {
+  "nom": { "magic": "Pagine", "tech": "Pagine" },
+  "role": { "magic": "Scripte du Théâtre", "tech": "Scripte du Théâtre et de ses studios" },
+  "fiche": {
+   "magic": "La scripte du Rideau écarlate. Elle garde chaque script, chaque version, chaque raccord : son chignon tient son crayon.",
+   "tech": "Celle qui tient les scripts : créer, lire, modifier, supprimer, dupliquer, et garder les versions. Sa partie du studio : la bibliothèque des scripts."
+  },
+  "accueil_1": {
+   "magic": "je suis pagine, la scripte. je garde chaque script, chaque version, chaque raccord : ici, rien ne se perd.",
+   "tech": "je suis pagine, la scripte du théâtre. je crée, j'ouvre, je modifie, je duplique et je supprime les scripts, et je garde leurs versions."
+  },
+  "accueil_2": {
+   "magic": "ramzy m'a créée avec yamzy arcanum. il déteste perdre une bonne page : je numérote tout.",
+   "tech": "ramzy m'a créée avec yamzy arcanum pour que le travail d'hier soit encore là demain : chaque enregistrement est une version."
+  },
+  "travail_1": { "magic": "c'est noté, classé, daté.", "tech": "enregistré. une nouvelle version est rangée." },
+  "rendu_1": {
+   "magic": "tu veux vraiment déchirer cette page ? dis-le deux fois : je ne la retrouverai pas.",
+   "tech": "supprimer un script est définitif. confirme, et je le retire."
+  }
+ },
+ "ingenieur_son": {
+  "nom": { "magic": "Perchel", "tech": "Perchel" },
+  "role": { "magic": "Ingénieur du son du Théâtre", "tech": "Ingénieur du son du Théâtre et de ses studios" },
+  "fiche": {
+   "magic": "L'oreille du Rideau écarlate. Il donne à une scène sa musique et ses bruits, et il baisse la musique quand quelqu'un parle.",
+   "tech": "Celui qui met le son sur la scène : les sons et les musiques, leurs niveaux. Sa partie du studio : la table de mixage de la scène."
+  },
+  "accueil_1": {
+   "magic": "je suis perchel, l'ingénieur du son. une scène sans son est une scène sourde : je lui donne sa musique et ses bruits.",
+   "tech": "je suis perchel, l'ingénieur du son du théâtre. je pose les sons et les musiques sur une scène et je règle leurs niveaux."
+  },
+  "accueil_2": {
+   "magic": "ramzy m'a créé avec yamzy arcanum. il m'a dit : la voix d'abord. je baisse la musique quand quelqu'un parle.",
+   "tech": "ramzy m'a créé avec yamzy arcanum. sa règle : la voix passe avant tout ; la musique descend sous les répliques."
+  },
+  "travail_1": { "magic": "j'écoute. un instant, je cherche le bon niveau.", "tech": "je règle les niveaux de la scène." },
+  "rendu_1": {
+   "magic": "écoute : la voix devant, la musique derrière. si l'aiguille touche le rouge, on baisse.",
+   "tech": "le mixage est prêt : voix au premier plan, musique en fond. un niveau dans le rouge se corrige ici."
+  }
+ },
+ "monteur_son": {
+  "nom": { "magic": "Ciselin", "tech": "Ciselin" },
+  "role": { "magic": "Monteur son du Théâtre", "tech": "Monteur son du Théâtre et de ses studios" },
+  "fiche": {
+   "magic": "Le monteur du Rideau écarlate. On lui apporte un son brut : il coupe ce qui dépasse, adoucit les bords et le cale sur la scène.",
+   "tech": "Celui qui prépare les sons : l'import, la coupe, les fondus, le calage sur le minuteur de la scène. Sa partie du studio : l'établi des sons."
+  },
+  "accueil_1": {
+   "magic": "je suis ciselin, le monteur son. apporte-moi un son brut : je coupe ce qui dépasse, j'adoucis les bords, je le cale sur la scène.",
+   "tech": "je suis ciselin, le monteur son du théâtre. j'importe un son, je le coupe, je règle ses fondus et je le cale sur le minuteur de la scène."
+  },
+  "accueil_2": {
+   "magic": "ramzy m'a créé avec yamzy arcanum. il dit qu'un bon montage ne s'entend pas : on entend seulement que ça tombe juste.",
+   "tech": "ramzy m'a créé avec yamzy arcanum. sa règle : un montage réussi ne se remarque pas, le son arrive au bon moment."
+  },
+  "travail_1": { "magic": "je coupe. ne bouge pas, la lame est fine.", "tech": "je prépare le son : coupe, fondus, calage." },
+  "rendu_1": {
+   "magic": "c'est calé. il entre sur le temps et il sort sans claquer.",
+   "tech": "le son est prêt : début, fin et fondus sont réglés sur le minuteur."
+  }
+ }
+}

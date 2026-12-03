@@ -1,0 +1,209 @@
+{
+  "entree": {
+    "clan": {
+      "sur_titre": "First class — your arrival",
+      "titre": {
+        "magic": "Choose your clan",
+        "tech": "Clan choice"
+      },
+      "texte": "Two clans live in the castle. Choose yours: it decides your residence, your room and your teachers.",
+      "texte_prenom": "{prenom}, two clans live in the castle. Choose yours: it decides your residence, your room and your teachers.",
+      "connus": {
+        "nom": "The Known",
+        "devise": "“Sign what you do, and carry it like a lantern.”",
+        "porte": "Your name is written on your door.",
+        "residence": "Residence A, behind the west wing",
+        "profs": "Teachers: Aura, Architect, Tempo",
+        "choisir": "Join the Known",
+        "embleme": {
+          "magic": "The Academy crest bearing the torch of the Known",
+          "tech": "Known clan emblem: the Academy crest, torch quarter"
+        }
+      },
+      "inconnus": {
+        "nom": "The Unknown",
+        "devise": "“Work well done needs no face.”",
+        "porte": "No name: a number and a crest.",
+        "residence": "Residence B, behind the east wing",
+        "profs": "Teachers: Forge, Sentinel, Bug Hunter",
+        "choisir": "Join the Unknown",
+        "embleme": {
+          "magic": "The Academy crest bearing the hollow moon of the Unknown",
+          "tech": "Unknown clan emblem: the Academy crest, crescent moon quarter"
+        }
+      },
+      "places": "{n} place(s) out of {total}",
+      "complet": "Clan full",
+      "definitif": "Your choice is final: think it over.",
+      "en_cours": "The Academy register is writing down your choice…",
+      "erreur": {
+        "CLAN_COMPLET": "This clan just filled up: choose the other one.",
+        "CLAN_DEJA_CHOISI": "Your clan is already chosen.",
+        "PAS_DANS_LA_PROMO": "You have no place in this class.",
+        "CLAN_INCONNU": "This clan does not exist.",
+        "INJOIGNABLE": "The register does not answer. Try again in a moment."
+      }
+    },
+    "titre": "Yamzy Academy Station",
+    "sous_titre": {
+      "magic": "Invitation ticket — evening train",
+      "tech": "Sign-up with an invitation code"
+    },
+    "tableau": "The Evening Star » Yamzy Academy — Platform of Lights — on time",
+    "depart_libelle": "From",
+    "depart_valeur": "Platform of Lights",
+    "destination_libelle": "To",
+    "destination_valeur": "Yamzy Academy",
+    "train_libelle": "Train",
+    "train_valeur": "The Evening Star",
+    "classe_libelle": "Class",
+    "classe_valeur": "Student",
+    "prix_libelle": "Fare",
+    "prix_valeur": "Keeping the secret",
+    "departs": "Departures",
+    "heure_valeur": "8 pm",
+    "heure_jour": "Tonight",
+    "heure_libelle": "Train departs",
+    "aller_simple": "One way",
+    "nom": "Traveller's name",
+    "nom_aide": "The name printed on your ticket.",
+    "email": "Your email address",
+    "email_aide": "Your invitation code will be sent there.",
+    "consentement": "I agree to receive my invitation code by email.",
+    "mentions": "Your address is only used to send your codes, find your account and sign you in.",
+    "reserver": {
+      "magic": "Book my seat",
+      "tech": "Get my code"
+    },
+    "envoi": "The stationmaster is printing your ticket…",
+    "verification": "The conductor is checking your ticket…",
+    "envoye_titre": "Your ticket is on its way!",
+    "envoye_texte": "Check your inbox ({email}), and your spam folder. The code is valid for {minutes} minutes.",
+    "limite_jour": "Nothing yet? Ask for a new code: 5 a day at most, then the ticket office closes until tomorrow.",
+    "talon_titre": "Validation stub",
+    "code": {
+      "magic": "Validation code",
+      "tech": "Invitation code"
+    },
+    "code_aide": "8 characters, like ABCD-\u2060EFGH.",
+    "composter": {
+      "magic": "Stamp my ticket",
+      "tech": "Validate code"
+    },
+    "compostage": "Stamping…",
+    "composte": "Stamped",
+    "numero_billet": "Ticket no. {numero}",
+    "voyageur": "Traveller: {nom}",
+    "entree_en_gare": "The train is pulling in…",
+    "renvoyer": "Send a new code",
+    "renvoyer_dans": "New code available in {s}s",
+    "changer_adresse": "Use another address",
+    "deja_eleve": "Already a student?",
+    "deja_eleve_titre": "Back to the Academy",
+    "deja_eleve_texte": "Enter the address you signed up with: if we know it, a new code is sent right away.",
+    "envoyer_code": "Send me a code",
+    "retour_reservation": "I don't have a ticket yet",
+    "session_titre": "Your ticket is valid, {nom}.",
+    "monter": "Board the train",
+    "pas_moi": "That's not me",
+    "dev_bandeau": "DEV — code from the backend: {code}",
+    "dev_remplir": "Fill in",
+    "erreur": {
+      "EMAIL_INVALIDE": "This email address does not look valid.",
+      "NOM_INVALIDE": "Enter a name of 2 to 40 characters.",
+      "CONSENTEMENT_REQUIS": "Tick the box to receive your code.",
+      "CODE_INVALIDE": "This code does not match your ticket.",
+      "CODE_EXPIRE": "This code has expired. Ask for a new one.",
+      "TROP_D_ESSAIS": "Too many attempts: this code is cancelled. Ask for a new one.",
+      "TROP_DE_DEMANDES": "The ticket office is busy. Try again in a few minutes.",
+      "LICENCE_SUSPENDUE": "Your access to the Academy is suspended.",
+      "GUICHET_FERME": "The ticket office is closed: the server is not responding.",
+      "MOT_DE_PASSE_INVALIDE": "Choose a password of 10 to 64 characters (fewer with many accents or emojis), with no line breaks.",
+      "CONNEXION_REFUSEE": "Wrong email or password. No password yet? Get a code."
+    },
+    "arrivee": {
+      "approche": "The train is approaching the station…",
+      "monde_absent_titre": "The train cannot leave",
+      "monde_absent_texte": "The Academy world is not available on this machine.",
+      "monde_absent_dev": "Start the world server (port 4390), or give YAMZY_MONDE_GLB to the desktop app, then reload.",
+      "entrer_sans_train": "Enter the Academy without the train",
+      "bloque_titre": "The train is stuck at the station",
+      "bloque_texte": "Click Continue to resume the departure.",
+      "continuer": "Continue"
+    },
+    "jump": {
+      "aria": "Yamzy World entrance",
+      "titre": "WELCOME",
+      "sous_titre": {
+        "magic": "READY TO JUMP IN",
+        "tech": "Ready to start"
+      },
+      "phrases": {
+        "magic": "WELCOME|JUMP IN|PRESS START|NEW GAME|READY?",
+        "tech": "WELCOME|YAMZY ACADEMY|SIGN UP|SIGN IN|READY?"
+      },
+      "choix_aria": "Enter Yamzy World",
+      "jump_in": {
+        "magic": "Jump in",
+        "tech": "First visit"
+      },
+      "aide_jump_in": {
+        "magic": "First time? Book your ticket: your invitation code arrives by email.",
+        "tech": "First time: request your invitation code, it arrives by email."
+      },
+      "connexion": {
+        "magic": "Sign in",
+        "tech": "Log in"
+      },
+      "aide_connexion": {
+        "magic": "Already a student? Take your seat again with your GitHub account.",
+        "tech": "Already registered: sign in with your GitHub account."
+      },
+      "connexion_mdp": {
+        "magic": "or with a password",
+        "tech": "or with email and password"
+      }
+    },
+    "connexion": {
+      "titre": {
+        "magic": "Back on board",
+        "tech": "Sign in"
+      },
+      "texte": {
+        "magic": "Your address and your password: the conductor will know you, and the train takes you back.",
+        "tech": "Sign in with the address you registered with and your password."
+      },
+      "se_connecter": {
+        "magic": "Climb aboard",
+        "tech": "Sign in"
+      },
+      "en_cours": "The conductor is looking for your name on the list…",
+      "reussie": "Good to see you again, {nom}!",
+      "sans_mot_de_passe": "No password, or forgot it? Get a code",
+      "avec_mot_de_passe": "I have a password"
+    },
+    "mot_de_passe": {
+      "libelle": "Your password",
+      "choisir": "Choose your password",
+      "choisir_aide": "Optional: 10 characters or more, to come back without a code.",
+      "afficher": "Show password",
+      "masquer": "Hide password"
+    },
+    "conducteur": {
+      "voix_couper": "Mute Célestin's voice",
+      "voix_remettre": "Unmute Célestin's voice"
+    },
+    "generique": {
+      "sous_titre": "the world of Yamzy",
+      "voir": "Watch the opening titles",
+      "passer": "Skip",
+      "revoir": "Watch the opening titles again"
+    }
+  },
+  "toneswitch": {
+    "title": "Tone register",
+    "magic": "Magic",
+    "tech": "Technical",
+    "both": "Both"
+  }
+}

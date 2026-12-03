@@ -1,0 +1,233 @@
+{
+  "runescode": {
+    "titre": {
+      "magic": "The file's runes",
+      "tech": "Code as runes"
+    },
+    "bascule": {
+      "magic": "Runes or original formula",
+      "tech": "Runes / code display"
+    },
+    "mode_runes": {
+      "magic": "Runes",
+      "tech": "Runes"
+    },
+    "mode_code": {
+      "magic": "Original formula",
+      "tech": "Code"
+    },
+    "grimoire": {
+      "magic": "Grimoire",
+      "tech": "Legend"
+    },
+    "chargement": {
+      "magic": "The crystal is deciphering the file…",
+      "tech": "Loading file…"
+    },
+    "erreur": {
+      "magic": "The scroll won't open",
+      "tech": "Could not read the file"
+    },
+    "vide": {
+      "magic": "This scroll is blank.",
+      "tech": "Empty file."
+    },
+    "suite": {
+      "magic": "Unroll {n} more lines",
+      "tech": "Show {n} more lines"
+    },
+    "tronque": {
+      "magic": "Scroll cut: {n} of {total} lines",
+      "tech": "File truncated: {n} of {total} lines"
+    },
+    "survol_aide": {
+      "magic": "Hover a rune to read the original formula; click to pin it.",
+      "tech": "Hover a symbol to see the source code; click to pin it."
+    },
+    "place": "L{l} · C{c}",
+    "compte": {
+      "magic": "{l} lines · {s} runes",
+      "tech": "{l} lines · {s} symbols"
+    },
+    "lire_runes": {
+      "magic": "Read the runes",
+      "tech": "View code (runes)"
+    },
+    "fermer": {
+      "magic": "Roll up the scroll",
+      "tech": "Close"
+    },
+    "groupe_runes": {
+      "magic": "Runes (gestures)",
+      "tech": "Operations"
+    },
+    "groupe_sorts": {
+      "magic": "Spells (structures)",
+      "tech": "Structures"
+    },
+    "groupe_ecritures": {
+      "magic": "Writings",
+      "tech": "Other symbols"
+    },
+    "genre_nom": {
+      "magic": "Runic name",
+      "tech": "Identifier"
+    },
+    "genre_mot": {
+      "magic": "Word of the tongue",
+      "tech": "Keyword"
+    },
+    "genre_texte": {
+      "magic": "Spoken words",
+      "tech": "String"
+    },
+    "genre_nombre": {
+      "magic": "Runic number",
+      "tech": "Number"
+    },
+    "genre_litteral": {
+      "magic": "Sun, moon, void",
+      "tech": "True / false / null"
+    },
+    "genre_parchemin": {
+      "magic": "Scroll (note)",
+      "tech": "Comment"
+    },
+    "genre_balise": {
+      "magic": "Page stone",
+      "tech": "Tag"
+    },
+    "genre_prose": {
+      "magic": "Page text",
+      "tech": "Text"
+    },
+    "genre_signe": {
+      "magic": "Sign",
+      "tech": "Punctuation"
+    },
+    "role_classe": {
+      "magic": "a plan that carries a whole family of objects",
+      "tech": "class, interface, enum"
+    },
+    "role_module": {
+      "magic": "the foundation the file lives on",
+      "tech": "package, module, namespace"
+    },
+    "role_import": {
+      "magic": "a thread to another grimoire",
+      "tech": "import, dependency"
+    },
+    "role_source": {
+      "magic": "where we go looking",
+      "tech": "source (FROM)"
+    },
+    "role_erreur": {
+      "magic": "a shield against the storm",
+      "tech": "error handling (try / catch / throw)"
+    },
+    "role_nouveau": {
+      "magic": "brings a new object to life",
+      "tech": "instantiation (new)"
+    },
+    "role_effacer": {
+      "magic": "makes it vanish",
+      "tech": "deletion"
+    },
+    "role_attente": {
+      "magic": "a vigil: waiting for the answer",
+      "tech": "asynchronous (async / await)"
+    },
+    "role_test": {
+      "magic": "the proof that it works",
+      "tech": "test, assertion"
+    },
+    "role_type": {
+      "magic": "reads what a thing is",
+      "tech": "type check"
+    },
+    "role_annotation": {
+      "magic": "the true name set on an object",
+      "tech": "annotation, decorator"
+    },
+    "role_reference": {
+      "magic": "a name set on a page stone",
+      "tech": "template reference (#ref)"
+    },
+    "role_requete": {
+      "magic": "looking into the chest",
+      "tech": "query (SELECT)"
+    },
+    "role_jointure": {
+      "magic": "two chests brought together",
+      "tech": "join"
+    },
+    "role_modifier": {
+      "magic": "changes what is stored",
+      "tech": "update"
+    },
+    "role_definition": {
+      "magic": "a spell written to be cast again",
+      "tech": "function / method definition"
+    },
+    "role_appel": {
+      "magic": "casting a spell already written",
+      "tech": "function call"
+    },
+    "role_commande": {
+      "magic": "an order given to the terminal",
+      "tech": "shell command"
+    },
+    "role_affichage": {
+      "magic": "makes a message appear",
+      "tech": "output, log"
+    },
+    "role_interpolation": {
+      "magic": "the value appears on the page",
+      "tech": "interpolation {{ }}"
+    },
+    "role_methode": {
+      "magic": "a gesture of the list",
+      "tech": "method"
+    },
+    "role_evenement": {
+      "magic": "when touched",
+      "tech": "event (click…)"
+    },
+    "role_animation": {
+      "magic": "a dance",
+      "tech": "animation (@keyframes)"
+    },
+    "role_cle": {
+      "magic": "the name of a drawer",
+      "tech": "key"
+    },
+    "role_propriete": {
+      "magic": "a quality of the look",
+      "tech": "CSS property"
+    },
+    "role_selecteur": {
+      "magic": "who the look applies to",
+      "tech": "CSS selector"
+    },
+    "role_attribut": {
+      "magic": "a quality of the page stone",
+      "tech": "attribute"
+    },
+    "role_balise": {
+      "magic": "a stone of the page",
+      "tech": "HTML element"
+    },
+    "role_titre": {
+      "magic": "a chapter title",
+      "tech": "heading"
+    },
+    "role_option": {
+      "magic": "a setting of the order",
+      "tech": "command option"
+    },
+    "role_commentaire": {
+      "magic": "a note left for the reader",
+      "tech": "comment"
+    }
+  }
+}

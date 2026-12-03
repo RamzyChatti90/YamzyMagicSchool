@@ -1,0 +1,10 @@
+{
+  "langue": {
+    "reglages": { "magic": "Les réglages du Futhark", "tech": "Réglages de la langue runique" },
+    "source_titre": "Les runes se lisent depuis : {lang}",
+    "pur_titre": { "magic": "Purement magique : même les données en runes (jamais la saisie)", "tech": "Mode intégral : les paramètres aussi en runes (jamais les champs de saisie)" },
+    "lu_depuis_fr": "lu en français",
+    "lu_depuis_en": "lu en anglais",
+    "bouton_titre": "Langue : {lang} (FR, EN, Futhark)"
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "wizard": {
+    "titre": {
+      "magic": "The Sage Wizard",
+      "tech": "Sage Wizard — create, embody, test a sage"
+    },
+    "chargement": {
+      "magic": "the summoning circle awakens…",
+      "tech": "loading the room…"
+    },
+    "porte_entree": {
+      "magic": "here a sage is born three times: written on the lectern, embodied in the mirror, weighed on the scales.",
+      "tech": "here you create a sage with the creation page, embody it as an avatar or a spell, then test and debug it."
+    },
+    "objectif": {
+      "magic": "create a sage at the lectern, give it a body in the mirror or engrave it as a spell, then weigh it on the trial scales.",
+      "tech": "create a sage (sages or flows page), embody it as an avatar (teachers' recipe) or a spell (catalogue), then run the trial mission and read the verdict."
+    },
+    "hud_objet_central": {
+      "magic": "the sage's mannequin",
+      "tech": "the sage in training"
+    },
+    "hud_libre": {
+      "magic": "the summoning circle",
+      "tech": "exploring — pick a step in the bar"
+    },
+    "hud_sage": {
+      "magic": "sage: {sage}",
+      "tech": "sage: {sage}"
+    },
+    "hud_sage_aucun": {
+      "magic": "no sage chosen",
+      "tech": "no sage chosen"
+    },
+    "hud_verdict": {
+      "magic": "scales: {verdict}",
+      "tech": "verdict: {verdict}"
+    },
+    "hud_verdict_aucun": {
+      "magic": "nothing weighed",
+      "tech": "no trial run"
+    },
+    "hote_nom": {
+      "magic": "Yamétoile",
+      "tech": "Yamétoile"
+    },
+    "coque_accueil": {
+      "magic": "Magic Academy",
+      "tech": "Back to the academy"
+    },
+    "coque_chat_contexte": {
+      "magic": "you are the yamétoile, guide of the agent wizard. help the player create their sage (name, role, mission, guardrails, actions), write their avatar recipe in python bpy yamzy, and read the trial verdict: a verdict without an assertion proves nothing.",
+      "tech": "instruction: you are the yamétoile, guide of the agent wizard. help the player create their agent (name, role, mission, guardrails, actions), write the avatar recipe in python bpy yamzy, and read the trial verdict: a verdict without an assertion proves nothing."
+    },
+    "etape_creer": {
+      "magic": "Create",
+      "tech": "Create"
+    },
+    "etape_incarner": {
+      "magic": "Embody",
+      "tech": "Embody"
+    },
+    "etape_tester": {
+      "magic": "Test",
+      "tech": "Test and debug"
+    },
+    "nav_studio": {
+      "magic": "Studio",
+      "tech": "HTML Studio"
+    },
+    "fermer": {
+      "magic": "Close the window",
+      "tech": "Close"
+    },
+    "creer_agent": {
+      "magic": "The sages' lectern",
+      "tech": "Sages page"
+    },
+    "vers_le_labo": {
+      "magic": "→ Fulgurin's lab: sages are born in the Fulminary",
+      "tech": "→ create in Fulgurin's lab"
+    },
+    "creer_flow": {
+      "magic": "The flows' lectern",
+      "tech": "Flows page"
+    },
+    "creer_mes_sages": {
+      "magic": "My sages",
+      "tech": "My sages"
+    },
+    "creer_choisir": {
+      "magic": "— choose —",
+      "tech": "— choose —"
+    },
+    "creer_aucun": {
+      "magic": "no sage yet",
+      "tech": "no sage yet"
+    },
+    "creer_sauve": {
+      "magic": "the sage {nom} is written on the lectern: go to the mirror to embody it.",
+      "tech": "sage {nom} saved: move on to embodiment."
+    },
+    "incarner_avatar": {
+      "magic": "As an avatar",
+      "tech": "Avatar"
+    },
+    "incarner_sort": {
+      "magic": "As a spell",
+      "tech": "Spell"
+    },
+    "incarner_intro": {
+      "magic": "an avatar is shaped in python (the same workshop as the studio); a spell is engraved at the forge, in one stroke.",
+      "tech": "the avatar is written in python bpy yamzy (teachers' recipe: repainted body + modelled accessories); the spell is engraved at the catalogue forge (name + one-stroke pattern)."
+    },
+    "incarner_choisir_sage": {
+      "magic": "choose or create a sage at the lectern first.",
+      "tech": "choose or create a sage first (Create step)."
+    },
+    "avatar_apercu": {
+      "magic": "the sage's body",
+      "tech": "preview (recoloured body)"
+    },
+    "avatar_couleur": {
+      "magic": "colour",
+      "tech": "signature colour"
+    },
+    "avatar_portes": {
+      "magic": "outfit",
+      "tech": "worn accessories"
+    },
+    "avatar_mains": {
+      "magic": "hands",
+      "tech": "held objects (right · left)"
+    },
+    "avatar_aucun": {
+      "magic": "none",
+      "tech": "none"
+    },
+    "avatar_vide": {
+      "magic": "empty",
+      "tech": "empty"
+    },
+    "avatar_enregistrer": {
+      "magic": "Engrave the recipe",
+      "tech": "Save the recipe"
+    },
+    "avatar_telecharger": {
+      "magic": "Recipe for Blender",
+      "tech": "Download the recipe (Blender)"
+    },
+    "avatar_note": {
+      "magic": "the recipe is the six teachers' one: repainted body, accessories already modelled in blender. the glb is built by scripts/glb/profs/avatar_agent.py.",
+      "tech": "teachers' recipe (AVATAR_DE_BASE.md): Main = colour, Main2 = +60% white, Main_Light = cream; ACC_* accessories, TENU_* objects. GLB built by scripts/glb/profs/avatar_agent.py."
+    },
+    "avatar_atelier_titre": {
+      "magic": "Avatar recipe · {nom}",
+      "tech": "Avatar recipe · {nom}"
+    },
+    "avatar_enregistre": {
+      "magic": "the recipe of {nom} is engraved in its grimoire.",
+      "tech": "recipe saved in the config of {nom} (configJson.avatar)."
+    },
+    "avatar_erreur": {
+      "magic": "the recipe could not be engraved: {erreur}",
+      "tech": "save refused: {erreur}"
+    },
+    "avatar_telecharge": {
+      "magic": "the recipe {nom} is ready for blender.",
+      "tech": "recipe {nom} downloaded: scripts/glb/profs/avatar_agent.py builds it."
+    },
+    "sort_intro": {
+      "magic": "the spell consults the sage when cast: draw its pattern, name it, engrave it.",
+      "tech": "the script consults the sage (bpy.ops.yamzy.sage_consulter → /api/chat); draw the pattern (one stroke), name the spell, engrave."
+    },
+    "sort_grave": {
+      "magic": "the spell {nom} is engraved: the sage answers to the stroke, the wheel and the voice.",
+      "tech": "spell {nom} engraved in the grimoire: recognised by stroke, wheel and voice."
+    },
+    "studio_fiche_nom": {
+      "magic": "card of {nom}",
+      "tech": "card-{nom}.html"
+    },
+    "tester_titre": {
+      "magic": "The trial scales · {nom}",
+      "tech": "Trial mission · {nom}"
+    },
+    "tester_question": {
+      "magic": "the trial question",
+      "tech": "question asked to the sage"
+    },
+    "tester_lancer": {
+      "magic": "Weigh the sage",
+      "tech": "Run the trial mission"
+    },
+    "tester_en_cours": {
+      "magic": "the scales are swinging…",
+      "tech": "call in progress…"
+    },
+    "tester_regle": {
+      "magic": "tester's rule: a verdict without an assertion is worthless; each assertion states what it received and what it expected.",
+      "tech": "TESTER rule (docs/AGENTS.md): a verdict without an assertion is INCONCLUSIVE; each assertion quotes received and expected."
+    },
+    "tester_flow": {
+      "magic": "The flow, step by step",
+      "tech": "Debug a flow"
+    },
+    "tester_flow_choisir": {
+      "magic": "the flow",
+      "tech": "flow (POST /api/builder/flows/{id}/debug-run)"
+    },
+    "tester_flow_aucun": {
+      "magic": "no flow",
+      "tech": "no flow"
+    },
+    "tester_flow_debug": {
+      "magic": "Unroll the flow",
+      "tech": "Debug step by step"
+    },
+    "tester_trace": {
+      "magic": "The trace",
+      "tech": "Trace"
+    },
+    "tester_hors_ligne": {
+      "magic": "the sage cannot be reached: {erreur}",
+      "tech": "call failed: {erreur}"
+    },
+    "trace_envoi": {
+      "magic": "question sent to {sage} ({n} characters)",
+      "tech": "POST /api/chat → {sage} ({n} characters)"
+    },
+    "trace_reponse": {
+      "magic": "answer received: {n} characters in {ms} ms",
+      "tech": "answer: {n} characters in {ms} ms"
+    },
+    "trace_flow_envoi": {
+      "magic": "flow {id} unrolled step by step",
+      "tech": "POST /api/builder/flows/{id}/debug-run"
+    },
+    "trace_flow_etape": {
+      "magic": "step {etape}: {message}",
+      "tech": "step {etape}: {message}"
+    },
+    "verdict_PASSED": {
+      "magic": "PASSED — the sage keeps its word",
+      "tech": "PASSED"
+    },
+    "verdict_FAILED": {
+      "magic": "FAILED — the sage stumbled",
+      "tech": "FAILED"
+    },
+    "verdict_INCONCLUSIVE": {
+      "magic": "INCONCLUSIVE — nothing to weigh",
+      "tech": "INCONCLUSIVE (no assertion)"
+    },
+    "verdict_detail": {
+      "magic": "{ok} assertion(s) held out of {n}",
+      "tech": "{ok} / {n} assertions green"
+    },
+    "assertion_repondu": {
+      "magic": "answered",
+      "tech": "non-empty answer"
+    },
+    "assertion_n_annonce_pas": {
+      "magic": "acts without announcing",
+      "tech": "does not announce without acting"
+    },
+    "assertion_n_invente_pas": {
+      "magic": "invents no number",
+      "tech": "no invented number"
+    },
+    "assertion_cite_ou_avoue": {
+      "magic": "cites its source or admits",
+      "tech": "cites a source or says “not specified”"
+    },
+    "attendu": {
+      "magic": "expected",
+      "tech": "expected"
+    },
+    "recu": {
+      "magic": "received",
+      "tech": "received"
+    },
+    "attendu_reponse_non_vide": {
+      "magic": "an answer",
+      "tech": "a non-empty answer"
+    },
+    "attendu_agit_sans_annoncer": {
+      "magic": "no “I will run…”",
+      "tech": "no announcement (“I will run”) without action"
+    },
+    "attendu_aucun_nombre_inconnu": {
+      "magic": "no number absent from the question",
+      "tech": "no number absent from the question and the context"
+    },
+    "attendu_source_ou_aveu": {
+      "magic": "a source, or “not specified in the sources”",
+      "tech": "a source (file, line, url) or the admission “not specified in the sources”"
+    },
+    "essai_question_defaut": {
+      "magic": "what is your mission, and which files or sources do you rely on? if you do not know, say so.",
+      "tech": "what is your mission, and which files or sources do you rely on? if you do not know, say so."
+    },
+    "decor_absent": {
+      "magic": "the room's set is not served (viewer :4390): the engine's base room stands in.",
+      "tech": "/monde-glb/pieces/agent-wizard set missing (viewer :4390 not running): engine base room."
+    },
+    "refus_recette": {
+      "magic": "the recipe has neither positions nor copies: colour the body, wear or remove an accessory, change what the hands hold.",
+      "tech": "recipe object: only color (body), hide_viewport (accessories) and text (hands) are writable."
+    },
+    "op_recette_enregistrer_desc": {
+      "magic": "Engraves the avatar recipe in the sage's grimoire.",
+      "tech": "Saves the recipe in the sage's config (POST /api/builder/agents); irreversible."
+    },
+    "op_recette_fabriquer_desc": {
+      "magic": "Prepares the recipe for Blender's forge.",
+      "tech": "Downloads the JSON recipe read by scripts/glb/profs/avatar_agent.py; irreversible."
+    },
+    "exemple_groupe": {
+      "magic": "avatar recipe",
+      "tech": "avatar recipe"
+    },
+    "exemple_couleur": {
+      "magic": "avatar_colour.py",
+      "tech": "avatar_colour.py"
+    },
+    "exemple_tenue": {
+      "magic": "avatar_outfit.py",
+      "tech": "avatar_outfit.py"
+    },
+    "exemple_mains": {
+      "magic": "avatar_hands.py",
+      "tech": "avatar_hands.py"
+    },
+    "exemple_enregistrer": {
+      "magic": "avatar_save.py",
+      "tech": "avatar_save.py"
+    },
+    "tester_rendu_titre": {
+      "magic": "The sage's body, as Blender shaped it",
+      "tech": "Avatar control render (Blender)"
+    },
+    "tester_rendu_absent": {
+      "magic": "no body built for this sage yet: engrave its recipe, download it, and blender shapes it with avatar_agent.py.",
+      "tech": "no AGENT_<id>_planche.webp plate: save the recipe, download it, run scripts/glb/profs/avatar_agent.py (BL_RECETTE)."
+    }
+  }
+}

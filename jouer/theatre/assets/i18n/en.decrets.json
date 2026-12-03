@@ -1,0 +1,512 @@
+{
+  "decrets": {
+    "titre": {
+      "magic": "the book of decrees",
+      "tech": "the backlog"
+    },
+    "sous_titre": {
+      "magic": "{n} decrees in the grimoire, {ouverts} still open",
+      "tech": "{n} tickets, {ouverts} open"
+    },
+    "eau_aide": {
+      "magic": "the water Yamzy Arcanum drank to write these decrees",
+      "tech": "the real Yamzy Arcanum LLM consumption, per ticket"
+    },
+    "eau_du_livre": {
+      "magic": "the book drank {eau} · {tokens} tokens",
+      "tech": "consumption: {eau} · {tokens} tokens"
+    },
+    "le_livre": {
+      "magic": "the book",
+      "tech": "the backlog"
+    },
+    "ecrire": {
+      "magic": "write a decree",
+      "tech": "new ticket"
+    },
+    "filtre_tous": {
+      "magic": "all",
+      "tech": "all"
+    },
+    "filtre_ouverts": {
+      "magic": "open",
+      "tech": "open"
+    },
+    "filtre_miens": {
+      "magic": "mine",
+      "tech": "mine"
+    },
+    "filtre_agent": {
+      "magic": "by sage",
+      "tech": "by sage"
+    },
+    "chercher": {
+      "magic": "search a decree…",
+      "tech": "search (key, title, text)…"
+    },
+    "trouves": {
+      "magic": "{n} decrees",
+      "tech": "{n} tickets"
+    },
+    "chargement": {
+      "magic": "the grimoire opens…",
+      "tech": "loading…"
+    },
+    "erreur_lecture": {
+      "magic": "the grimoire will not open ({e})",
+      "tech": "read failed ({e})"
+    },
+    "sans_projet": {
+      "magic": "no realm chosen: the book is empty",
+      "tech": "no project: nothing to read"
+    },
+    "page_blanche": {
+      "magic": "blank page",
+      "tech": "no ticket"
+    },
+    "points": {
+      "magic": "{n} pts",
+      "tech": "{n} pts"
+    },
+    "precedente": {
+      "magic": "previous page",
+      "tech": "previous"
+    },
+    "suivante": {
+      "magic": "next page",
+      "tech": "next"
+    },
+    "feuille": {
+      "magic": "leaf {k} / {n}",
+      "tech": "page {k} / {n}"
+    },
+    "rat": {
+      "magic": "born of rat {code}",
+      "tech": "from rat {code}"
+    },
+    "description": {
+      "magic": "the decree",
+      "tech": "description"
+    },
+    "rien": {
+      "magic": "nothing written",
+      "tech": "empty"
+    },
+    "criteres": {
+      "magic": "the trials ({n})",
+      "tech": "acceptance criteria ({n})"
+    },
+    "eau_titre": {
+      "magic": "the water drunk",
+      "tech": "LLM consumption"
+    },
+    "tokens": {
+      "magic": "{n} tokens",
+      "tech": "{n} tokens"
+    },
+    "tokens_detail": {
+      "magic": "in {entree} · out {sortie} · cache {cache} · {sessions} sittings",
+      "tech": "in {entree} · out {sortie} · cache {cache} · {sessions} sessions"
+    },
+    "architect": {
+      "magic": "Architect’s decrees ({n})",
+      "tech": "Architect analysis ({n} changes)"
+    },
+    "architect_rien": {
+      "magic": "Architect has not ruled yet",
+      "tech": "no analysis yet"
+    },
+    "historique": {
+      "magic": "the chronicle ({n})",
+      "tech": "history ({n})"
+    },
+    "ecrire_titre": {
+      "magic": "write a decree",
+      "tech": "new ticket"
+    },
+    "rat_source_bagheera": {
+      "magic": "brought by Bagheera: rat {code}",
+      "tech": "Bagheera draft: rat {code}"
+    },
+    "rat_source_cage": {
+      "magic": "taken from a cage: rat {code}",
+      "tech": "cage draft: rat {code}"
+    },
+    "champ_titre": {
+      "magic": "title",
+      "tech": "title"
+    },
+    "titre_aide": {
+      "magic": "as a…, I want…, so that…",
+      "tech": "as a…, I want…, so that… (or a clear action)"
+    },
+    "champ_description": {
+      "magic": "the decree",
+      "tech": "description"
+    },
+    "champ_type": {
+      "magic": "kind",
+      "tech": "type"
+    },
+    "champ_priorite": {
+      "magic": "urgency",
+      "tech": "priority"
+    },
+    "champ_points": {
+      "magic": "weight",
+      "tech": "points"
+    },
+    "champ_agent": {
+      "magic": "the sage",
+      "tech": "assigned sage"
+    },
+    "choisir": {
+      "magic": "— choose —",
+      "tech": "— choose —"
+    },
+    "sans_agent": {
+      "magic": "no sage",
+      "tech": "unassigned"
+    },
+    "champ_criteres": {
+      "magic": "the trials (one per line)",
+      "tech": "acceptance criteria (one per line)"
+    },
+    "criteres_aide": {
+      "magic": "when I…, then…",
+      "tech": "given…, when…, then…"
+    },
+    "faute_titre_requis": {
+      "magic": "a title is needed",
+      "tech": "title required"
+    },
+    "faute_titre_trop_long": {
+      "magic": "title too long",
+      "tech": "title too long (200 max)"
+    },
+    "faute_type_inconnu": {
+      "magic": "unknown kind",
+      "tech": "unknown type"
+    },
+    "faute_priorite_inconnue": {
+      "magic": "unknown urgency",
+      "tech": "unknown priority"
+    },
+    "faute_points_hors_echelle": {
+      "magic": "weight off the scale",
+      "tech": "points off scale"
+    },
+    "faute_agent_inconnu": {
+      "magic": "unknown sage",
+      "tech": "unknown sage"
+    },
+    "qui_createur": {
+      "magic": "the creator",
+      "tech": "the creator"
+    },
+    "qui_atelier": {
+      "magic": "the workshop",
+      "tech": "the workshop"
+    },
+    "soumettre": {
+      "magic": "submit to Aura",
+      "tech": "send to PO review"
+    },
+    "envoi": {
+      "magic": "Aura is reading…",
+      "tech": "reviewing…"
+    },
+    "erreur_envoi": {
+      "magic": "the decree could not be sealed ({e})",
+      "tech": "creation failed ({e})"
+    },
+    "revue_titre": {
+      "magic": "Aura’s review",
+      "tech": "PO review (DoR)"
+    },
+    "revue_aide": {
+      "magic": "Aura seals a ready decree: clear title, testable trials, weighed (at most {seuil}), no duplicate",
+      "tech": "Definition of Ready / INVEST: clear title, testable AC, estimated (≤ {seuil} pts), no duplicate"
+    },
+    "verdict_accepte": {
+      "magic": "decree sealed",
+      "tech": "accepted into the backlog"
+    },
+    "verdict_refuse": {
+      "magic": "decree returned",
+      "tech": "refused"
+    },
+    "regle_titre": {
+      "magic": "clear title",
+      "tech": "clear title"
+    },
+    "regle_description": {
+      "magic": "decree written",
+      "tech": "description"
+    },
+    "regle_criteres": {
+      "magic": "testable trials",
+      "tech": "testable AC"
+    },
+    "regle_doublon": {
+      "magic": "no duplicate",
+      "tech": "no duplicate"
+    },
+    "regle_estimation": {
+      "magic": "weighed",
+      "tech": "estimated"
+    },
+    "regle_taille": {
+      "magic": "fits in one cycle",
+      "tech": "fits in a sprint"
+    },
+    "regle_champs": {
+      "magic": "kind and urgency",
+      "tech": "type and priority"
+    },
+    "motif_titre_absent": {
+      "magic": "the decree has no title",
+      "tech": "missing title"
+    },
+    "corriger_titre_absent": {
+      "magic": "give it a title",
+      "tech": "add a title"
+    },
+    "motif_titre_histoire_incomplete": {
+      "magic": "the story starts without saying “I want”",
+      "tech": "incomplete user story: no “I want”"
+    },
+    "corriger_titre_histoire_incomplete": {
+      "magic": "write “as a…, I want…, so that…”",
+      "tech": "use “as a…, I want…, so that…”"
+    },
+    "motif_titre_court": {
+      "magic": "the title is too short to understand",
+      "tech": "title too short (under {mots} words)"
+    },
+    "corriger_titre_court": {
+      "magic": "say who wants what, or the action, in {mots} words at least",
+      "tech": "a clear action or a user story, {mots} words minimum"
+    },
+    "motif_titre_vague": {
+      "magic": "the title is vague or asks a question",
+      "tech": "vague or interrogative title"
+    },
+    "corriger_titre_vague": {
+      "magic": "name the precise action, no “stuff” and no question",
+      "tech": "a precise action, no question or vague word"
+    },
+    "motif_description_absente": {
+      "magic": "the decree is not written",
+      "tech": "missing description"
+    },
+    "corriger_description_absente": {
+      "magic": "write the need in {min} characters at least",
+      "tech": "describe the need ({min} characters minimum)"
+    },
+    "motif_description_courte": {
+      "magic": "the decree is only {n} characters long",
+      "tech": "description too short ({n} / {min} characters)"
+    },
+    "corriger_description_courte": {
+      "magic": "give the context and the why, {min} characters at least",
+      "tech": "context and value, {min} characters minimum"
+    },
+    "motif_criteres_absents": {
+      "magic": "no trial to know when it is done",
+      "tech": "no acceptance criteria"
+    },
+    "corriger_criteres_absents": {
+      "magic": "add at least one trial: “when I…, then…”",
+      "tech": "add at least one testable AC (given / when / then)"
+    },
+    "motif_criteres_vagues": {
+      "magic": "none of the {n} trials can be checked",
+      "tech": "none of the {n} criteria is testable"
+    },
+    "corriger_criteres_vagues": {
+      "magic": "replace “fast”, “nice”… with what one sees or a number",
+      "tech": "replace adjectives with an observable result or a measure"
+    },
+    "motif_doublon": {
+      "magic": "this decree already exists: {cle}",
+      "tech": "duplicate of open ticket {cle}"
+    },
+    "corriger_doublon": {
+      "magic": "complete {cle} instead of writing a second one",
+      "tech": "refine {cle} instead of duplicating it"
+    },
+    "motif_non_estime": {
+      "magic": "the decree is not weighed",
+      "tech": "not estimated"
+    },
+    "corriger_non_estime": {
+      "magic": "choose its weight on the scale",
+      "tech": "pick story points (Fibonacci)"
+    },
+    "motif_hors_echelle": {
+      "magic": "{points} is not on the scale",
+      "tech": "{points} points: off scale"
+    },
+    "corriger_hors_echelle": {
+      "magic": "take 1, 2, 3, 5, 8 or 13",
+      "tech": "use 1, 2, 3, 5, 8 or 13"
+    },
+    "motif_a_decouper": {
+      "magic": "{points} points is too heavy for one cycle (at most {seuil})",
+      "tech": "{points} points > {seuil}: too big for a sprint"
+    },
+    "corriger_a_decouper": {
+      "magic": "split it into smaller decrees",
+      "tech": "split it into tickets of at most {seuil} points"
+    },
+    "motif_type_priorite": {
+      "magic": "neither kind nor urgency",
+      "tech": "type and priority missing"
+    },
+    "corriger_type_priorite": {
+      "magic": "choose its kind and urgency",
+      "tech": "pick a type and a priority"
+    },
+    "motif_type_absent": {
+      "magic": "no kind",
+      "tech": "type missing"
+    },
+    "corriger_type_absent": {
+      "magic": "story, task or bug?",
+      "tech": "story, task or bug"
+    },
+    "motif_priorite_absente": {
+      "magic": "no urgency",
+      "tech": "priority missing"
+    },
+    "corriger_priorite_absente": {
+      "magic": "say how urgent it is",
+      "tech": "pick a priority"
+    },
+    "aura_accepte": {
+      "magic": "I seal {cle} “{titre}”: it is ready, {n} rules of {total} held. it enters the book, to do.",
+      "tech": "{cle} “{titre}” accepted into the backlog: Definition of Ready met ({n}/{total}), status to do."
+    },
+    "aura_refuse": {
+      "magic": "I return “{titre}”: {n} rules do not hold. fix it and lay it again.",
+      "tech": "“{titre}” refused: {n} DoR criteria not met. fix it and resubmit."
+    },
+    "aura_sobre": {
+      "magic": "my review follows the rules, without Yamzy Arcanum: 0 token, Nérée’s water stays in the lake.",
+      "tech": "deterministic review, no LLM: 0 token (Nérée’s sober path)."
+    },
+    "aura_carte": {
+      "magic": "status {statut} · {points} pts",
+      "tech": "status {statut} · {points} pts"
+    },
+    "cree": {
+      "magic": "{cle} is in the book",
+      "tech": "{cle} created"
+    },
+    "ouvrir_le_decret": {
+      "magic": "open the decree",
+      "tech": "open the ticket"
+    },
+    "encore": {
+      "magic": "another decree",
+      "tech": "another ticket"
+    },
+    "corriger": {
+      "magic": "fix the decree",
+      "tech": "fix"
+    },
+    "type_STORY": {
+      "magic": "story",
+      "tech": "story"
+    },
+    "type_TASK": {
+      "magic": "task",
+      "tech": "task"
+    },
+    "type_BUG": {
+      "magic": "rat",
+      "tech": "bug"
+    },
+    "type_INIT": {
+      "magic": "foundation",
+      "tech": "init"
+    },
+    "prio_LOW": {
+      "magic": "gentle",
+      "tech": "low"
+    },
+    "prio_MEDIUM": {
+      "magic": "medium",
+      "tech": "medium"
+    },
+    "prio_HIGH": {
+      "magic": "high",
+      "tech": "high"
+    },
+    "prio_CRITICAL": {
+      "magic": "burning",
+      "tech": "critical"
+    },
+    "statut_TODO": {
+      "magic": "to do",
+      "tech": "to do"
+    },
+    "statut_IN_PROGRESS": {
+      "magic": "in the forge",
+      "tech": "in progress"
+    },
+    "statut_PLAN_PENDING_APPROVAL": {
+      "magic": "plan to approve",
+      "tech": "plan to approve"
+    },
+    "statut_IN_REVIEW": {
+      "magic": "under review",
+      "tech": "in review"
+    },
+    "statut_WAITING_REVIEW": {
+      "magic": "awaits a reviewer",
+      "tech": "waiting review"
+    },
+    "statut_BUILD_CHECK": {
+      "magic": "in the fire trial",
+      "tech": "build check"
+    },
+    "statut_BUILD_FAILED": {
+      "magic": "broken in the fire",
+      "tech": "build failed"
+    },
+    "statut_WAITING_FIX": {
+      "magic": "awaits a remedy",
+      "tech": "waiting fix"
+    },
+    "statut_FIX_IN_PROGRESS": {
+      "magic": "remedy brewing",
+      "tech": "fix in progress"
+    },
+    "statut_TESTING": {
+      "magic": "on trial",
+      "tech": "testing"
+    },
+    "statut_TEST_FAILED": {
+      "magic": "trial failed",
+      "tech": "test failed"
+    },
+    "statut_WAITING_ENV": {
+      "magic": "awaits its world",
+      "tech": "waiting environment"
+    },
+    "statut_DONE": {
+      "magic": "fulfilled",
+      "tech": "done"
+    },
+    "statut_BLOCKED": {
+      "magic": "bound",
+      "tech": "blocked"
+    },
+    "statut_ABANDONED": {
+      "magic": "abandoned",
+      "tech": "abandoned"
+    }
+  }
+}

@@ -1,0 +1,1840 @@
+{
+ "domaine": {
+  "invite_arbre": {
+   "magic": "Talk to the tree",
+   "tech": "Query the tree"
+  },
+  "invite_examiner": {
+   "magic": "Examine",
+   "tech": "Inspect"
+  },
+  "invite_ramasser": {
+   "magic": "Pick up",
+   "tech": "Take"
+  },
+  "invite_champignon": {
+   "magic": "Listen to this mushroom",
+   "tech": "Listen to this source"
+  },
+  "invite_grenouille": {
+   "magic": "Listen to the frog",
+   "tech": "Send the signal"
+  },
+  "invite_parler": {
+   "magic": "Talk",
+   "tech": "Talk"
+  },
+  "invite_chapeau": {
+   "magic": "Take this hat",
+   "tech": "Select this hat"
+  },
+  "invite_ecouter": {
+   "magic": "Listen to the stone",
+   "tech": "Listen to the stone"
+  },
+  "invite_chercher": {
+   "magic": "Search here",
+   "tech": "Search here"
+  },
+  "invite_balai": {
+   "magic": "Grab this broom",
+   "tech": "Select this broom"
+  },
+  "famille_lieu": {
+   "magic": "The Mages' Domain · {zone}",
+   "tech": "Mages' Domain · {zone}"
+  },
+  "lieu_numero": {
+   "magic": "Place {n} of {total} · {vus} visited",
+   "tech": "Place {n} / {total} · {vus} visited"
+  },
+  "gain": {
+   "magic": "In your bag: {objet}",
+   "tech": "Added to bag: {objet}"
+  },
+  "echo_titre": {
+   "magic": "The Whispering Cave",
+   "tech": "The Whispering Cave"
+  },
+  "echo_question": {
+   "magic": "repeat the echo's word, and the stone will answer you.",
+   "tech": "repeat the word you heard: the stone validates the input."
+  },
+  "echo_indice_1": {
+   "magic": "it is what the stone has been asking you to do from the start.",
+   "tech": "it is the very instruction the stone keeps repeating."
+  },
+  "echo_indice_2": {
+   "magic": "six letters, and it begins like the word for listening.",
+   "tech": "six letters, it starts with li."
+  },
+  "l01_accueil": {
+   "magic": "welcome to the mages' domain, little mage. catch me if you can!",
+   "tech": "welcome to the mages' domain. i'll go ahead: follow the path."
+  },
+  "l02_accueil": {
+   "magic": "hmmm… my leaves are shivering… achoo! oh! sorry, little mage. my seeds got away again.",
+   "tech": "hmmm… my leaves are shivering… achoo! sorry. come closer, i have a question for you."
+  },
+  "l03_accueil": {
+   "magic": "the forest is listening, follow its breath. this way, the light remembers the path.",
+   "tech": "the forest is listening. this way: the light keeps a trace of the path."
+  },
+  "l04_accueil": {
+   "magic": "three mushrooms talk at once. two are lying. only one never lies.",
+   "tech": "three sources talk at once. two are lying. only one can be trusted."
+  },
+  "l05_accueil": {
+   "magic": "three frogs watch you go by. they are waiting to be listened to.",
+   "tech": "three frogs are waiting: listen to the order of their signals."
+  },
+  "l06_accueil": {
+   "magic": "drink if you like. this water heals nothing, it remembers everything.",
+   "tech": "this spring heals nothing: it keeps a memory of what goes by."
+  },
+  "l07_accueil": {
+   "magic": "ah, a visitor. time always reveals the truth, but it took my hat. there are five left in the wind, and they move.",
+   "tech": "a visitor. time always reveals the truth, but i lost my hat among these five. they keep moving."
+  },
+  "l10_accueil": {
+   "magic": "prove your wisdom to pass. these three sorcerers have never lowered their staffs, and neither have i.",
+   "tech": "prove your wisdom to pass. i check everything that comes in: these three as well."
+  },
+  "l11_accueil": {
+   "magic": "listen… the stone always answers the one who takes the time.",
+   "tech": "listen… the stone always answers the one who takes the time."
+  },
+  "l12_accueil": {
+   "magic": "i was born of water, and this little lake is one of my mirrors. look closely: it does not copy your gestures, it keeps the ones you forgot.",
+   "tech": "this little lake is one of my mirrors. look closely: it keeps what you forgot to say."
+  },
+  "l13_accueil": {
+   "magic": "higher, mage. the next star does not wait for latecomers.",
+   "tech": "higher, mage. the next star does not wait for latecomers."
+  },
+  "l16_accueil": {
+   "magic": "catch a star if you can! they fall with the water, and i fall with them.",
+   "tech": "here the water falls with stars inside. don't try to count them, i tried."
+  },
+  "l18_accueil": {
+   "magic": "my cake! someone stole my cake, and i saw nobody. nobody at all.",
+   "tech": "report: the cake has gone from the table, no witness. nobody at all."
+  },
+  "l19_accueil": {
+   "magic": "i have rare treasures, come and see! here you trade what you found for what you lack.",
+   "tech": "i have what you need, come and see! trade here what you collected."
+  },
+  "l21_accueil": {
+   "magic": "at last! i thought you would let me take root here. which of us does not fly? up to you.",
+   "tech": "at last! which of these six brooms does not fly? up to you to spot it."
+  },
+  "l27_accueil": {
+   "magic": "mrrow. the shadows know… listen closely. do not follow the one who copies you.",
+   "tech": "mrrow. the shadows know… listen closely. do not follow the one who copies you."
+  },
+  "l28_accueil": {
+   "magic": "wow! you can really cast spells? we train here: power is not enough, you must know when to wait.",
+   "tech": "you can really cast spells? we train here: power is not enough, you must know when to wait."
+  },
+  "l29_accueil": {
+   "magic": "i followed a trail to this door: three empty sockets, and a stair down to the lake. i have been hunting what hides behind it for a long time.",
+   "tech": "i followed a trail to this door: three empty sockets, and a stair to the lake. i have not reproduced what is behind it yet."
+  },
+  "l30_accueil": {
+   "magic": "here they watched the sky before the castle had towers. time always reveals the truth, especially when the roof is gone.",
+   "tech": "an observatory older than the castle, roofless. time always reveals the truth, especially when the roof is gone."
+  },
+  "arbre_enigme": {
+   "magic": "achoo! i shine but i am not the sun. i grow without any legs. i vanish when the day breaks. who am i? bring her to me, and do not pick the wrong thing.",
+   "tech": "achoo! i shine but i am not the sun. i grow without any legs. i vanish when the day breaks. who am i? bring her to me."
+  },
+  "arbre_faux_fleur": {
+   "magic": "achoo! a glowing flower? it shines, yes. but it has roots, and daylight does nothing to it.",
+   "tech": "achoo! the flower shines, but daylight does nothing to it. wrong answer."
+  },
+  "arbre_faux_pierre": {
+   "magic": "achoo! a black stone. it does not shine, it does not grow, and it gives me a cold.",
+   "tech": "achoo! the black stone does not shine. wrong answer."
+  },
+  "arbre_faux_plume": {
+   "magic": "achoo! oh no, not the feather! not under my nose! achoo!",
+   "tech": "achoo! not the feather, not under my nose! wrong answer."
+  },
+  "arbre_bravo": {
+   "magic": "well done! you are less silly than you look. but don't get a big head, it could get stuck in my branches!",
+   "tech": "well done! you are less silly than you look. but don't get a big head, it could get stuck in my branches!"
+  },
+  "arbre_indice_gare": {
+   "magic": "my roots open. and remember this for the station: the name you seek hides where the stars touch the roof.",
+   "tech": "my roots open. for the station: the name you seek hides where the stars touch the roof."
+  },
+  "arbre_apres": {
+   "magic": "achoo! you again. just try not to grow, you might bump into my branches.",
+   "tech": "achoo! you again. just try not to grow, you might bump into my branches."
+  },
+  "luciole_prise": {
+   "magic": "she chose you. carry her gently to the sneezing tree, she is afraid of draughts.",
+   "tech": "you have her. take her to the sneezing tree, she is afraid of draughts."
+  },
+  "champi_rouge": {
+   "magic": "red: i tell the truth! and blue is lying, for sure!",
+   "tech": "red: the blue source is lying, for sure!"
+  },
+  "champi_bleu": {
+   "magic": "blue: let us observe before concluding. yellow is lying.",
+   "tech": "blue: let us observe before concluding. the yellow source is lying."
+  },
+  "champi_jaune": {
+   "magic": "yellow: i think… i think red and blue are both lying. well, i think.",
+   "tech": "yellow: i think red and blue are both lying. well, i think."
+  },
+  "champi_choisis": {
+   "magic": "only one tells the truth. think, then go back to the one who never lies.",
+   "tech": "only one can be trusted. think, then go back to that one."
+  },
+  "champi_juste": {
+   "magic": "blue: you reasoned instead of shouting. here is the golden key, it was sleeping under my cap.",
+   "tech": "blue: you reasoned instead of shouting. here is the golden key."
+  },
+  "champi_faux": {
+   "magic": "ha ha! that one fooled you. start again, listen to all three.",
+   "tech": "ha ha! unreliable source. start again, listen to all three."
+  },
+  "champi_fini": {
+   "magic": "blue: red is still sulking. that's a good sign.",
+   "tech": "blue: red is still sulking. that's a good sign."
+  },
+  "grenouilles_ecoute": {
+   "magic": "listen: high, middle, low. your turn, in the same order.",
+   "tech": "sequence: high, middle, low. replay it in the same order."
+  },
+  "grenouilles_faux": {
+   "magic": "croak! wrong order. listen again: high, middle, low.",
+   "tech": "croak! wrong order. again: high, middle, low."
+  },
+  "grenouilles_juste": {
+   "magic": "croak, croak, croak! without the magic word not even a frog could get on board, but you may pass. the way is open.",
+   "tech": "croak, croak, croak! sequence accepted: the way is open."
+  },
+  "grenouilles_fini": {
+   "magic": "croak. we remember you.",
+   "tech": "croak. we remember you."
+  },
+  "chapeau_indice": {
+   "magic": "mine is midnight blue, like the sky before the stars. the others think they are clever.",
+   "tech": "mine is midnight blue. the others are just copies."
+  },
+  "chapeau_faux": {
+   "magic": "no, that one would make me look like a lamp. look for midnight blue.",
+   "tech": "no, not that one. look for midnight blue."
+  },
+  "chapeau_juste": {
+   "magic": "my hat! you know how to use your head, not just your hat. take this potion, it restores you.",
+   "tech": "my hat! you know how to use your head. take this potion, it restores you."
+  },
+  "chapeau_fini": {
+   "magic": "thanks again. you know, it never fitted so well.",
+   "tech": "thanks again. it never fitted so well."
+  },
+  "echo_mot": {
+   "magic": "listen… listen… listen…",
+   "tech": "listen… listen… listen…"
+  },
+  "echo_juste": {
+   "magic": "the stone hums: you repeated without adding anything. that is rarer than you think. here is an ancient rune.",
+   "tech": "the stone hums: you repeated without adding anything. here is an ancient rune."
+  },
+  "echo_fini": {
+   "magic": "listen… do you hear it? nothing. it's listening to you now.",
+   "tech": "listen… nothing. it's listening to you now."
+  },
+  "gateau_vole": {
+   "magic": "look at these crumbs, they still glow. an invisible thief still leaves crumbs.",
+   "tech": "glowing crumbs: an invisible thief still leaves traces."
+  },
+  "gateau_juste": {
+   "magic": "there it is! he barely tasted it. you won't see him, but he left a coin to apologise.",
+   "tech": "found! barely touched. the thief left a coin to apologise."
+  },
+  "gateau_fini": {
+   "magic": "we cut a slice for the thief. just in case.",
+   "tech": "we cut a slice for the thief. just in case."
+  },
+  "balai_faux": {
+   "magic": "this broom takes off as soon as you touch it. look for the one that stays on the ground.",
+   "tech": "this one flies. look for the one that stays on the ground."
+  },
+  "balai_juste": {
+   "magic": "at last! it wasn't flying because it was waiting for someone. take it: for you, it will fly.",
+   "tech": "found! it was waiting for someone. take it: for you, it will fly."
+  },
+  "balai_fini": {
+   "magic": "the others are jealous. they spin faster since you came by.",
+   "tech": "the others spin faster since you came by."
+  },
+  "invite_lanterne": {
+   "magic": "Take the little lantern",
+   "tech": "Take the lantern"
+  },
+  "invite_poser": {
+   "magic": "Set the lantern down here",
+   "tech": "Set the lantern down"
+  },
+  "invite_lettre": {
+   "magic": "Set this letter in place",
+   "tech": "Select this letter"
+  },
+  "invite_tempo": {
+   "magic": "Talk to the inspector",
+   "tech": "Talk to Tempo"
+  },
+  "invite_barque": {
+   "magic": "Step into the boat",
+   "tech": "Board"
+  },
+  "ondine_titre": {
+   "magic": "The Pier Gate",
+   "tech": "The Pier Gate"
+  },
+  "ondine_indice_1": {
+   "magic": "look above your head, in the waiting room.",
+   "tech": "the word is on the waiting room ceiling."
+  },
+  "ondine_indice_2": {
+   "magic": "she is the queen of the mermaids.",
+   "tech": "she is the queen of the mermaids."
+  },
+  "gare_salle_accueil": {
+   "magic": "come in, come in. don't look at the clock, it has been lying for a hundred and twenty-seven years.",
+   "tech": "come in. don't look at the clock, it has been lying for a hundred and twenty-seven years."
+  },
+  "gare_tempo_accueil": {
+   "magic": "the boat leaves on time, and the time is me.",
+   "tech": "the boat leaves on time, and the time is me."
+  },
+  "gare_tempo_apres": {
+   "magic": "all aboard! well, a boat.",
+   "tech": "all aboard! well, a boat."
+  },
+  "gare_centre_vide": {
+   "magic": "the slab is waiting for something. there is a little lantern on the desk.",
+   "tech": "the slab needs a lantern: there is one on the desk."
+  },
+  "gare_lettres_tombent": {
+   "magic": "the light passes through the six stained glasses and falls as letters on the floor. they are out of order.",
+   "tech": "the light passes through the six stained glasses and projects six letters on the floor, out of order."
+  },
+  "gare_lettres_faux": {
+   "magic": "the mechanism resets. not this letter, not yet.",
+   "tech": "the mechanism resets: wrong letter."
+  },
+  "gare_lettres_juste": {
+   "magic": "six notches, six letters. now, go and say it at the pier gate.",
+   "tech": "all six notches are lit. go and say the word at the pier gate."
+  },
+  "gare_orvald_1": {
+   "magic": "ah! at last! the new mage! you are late by… let's see… a hundred and twenty-seven years!",
+   "tech": "ah! at last! the new mage! you are late by… let's see… a hundred and twenty-seven years!"
+  },
+  "gare_orvald_2": {
+   "magic": "the train is often ahead of time. you must prove you can use your head… not just your hat!",
+   "tech": "the train is often ahead of time. you must prove you can use your head… not just your hat!"
+  },
+  "gare_tempo_stop": {
+   "magic": "stop! not so fast! the boat doesn't take ordinary passengers!",
+   "tech": "stop! not so fast! the boat doesn't take ordinary passengers!"
+  },
+  "gare_tempo_grille": {
+   "magic": "oh really? and i'm a toaster!",
+   "tech": "oh really? and i'm a toaster!"
+  },
+  "gare_tempo_mot": {
+   "magic": "without it, not even a frog could get on board. it's right above your head… but careful, i don't mean your hat!",
+   "tech": "without it, not even a frog could get on board. it's right above your head… but careful, i don't mean your hat!"
+  },
+  "gare_tempo_bravo": {
+   "magic": "incredible! you found the word! i thought you'd stay here until you retired… and believe me, i'm already retired!",
+   "tech": "incredible! you found the word! i thought you'd stay here until you retired… and believe me, i'm already retired!"
+  },
+  "gare_enigme": {
+   "magic": "i was born of water, but i am no fish. i dance with the waves, but i have no legs. i can wake a sleeping boat. my name is hidden where the stars touch the roof. who am i?",
+   "tech": "i was born of water, but i am no fish. i dance with the waves, but i have no legs. i can wake a sleeping boat. my name is hidden where the stars touch the roof. who am i?"
+  },
+  "ae_assoc_valide": {
+   "magic": "these two clues answer each other: a link appears in your notebook.",
+   "tech": "these two clues are linked: the relation is recorded."
+  },
+  "ae_assoc_incomplete": {
+   "magic": "they belong together… but something is still missing.",
+   "tech": "the relation exists, but one input is still missing."
+  },
+  "ae_assoc_incorrecte": {
+   "magic": "no. these two do not tell the same story: read them again.",
+   "tech": "no relation: these two clues do not match."
+  },
+  "ae_refus_pas_encore": {
+   "magic": "not yet: you are missing something to understand this.",
+   "tech": "condition not met: a clue or an item is missing."
+  },
+  "ae_refus_pas_dans_le_sac": {
+   "magic": "it is not in your bag.",
+   "tech": "item not in the inventory."
+  },
+  "ae_refus_enigme_pas_prete": {
+   "magic": "the mechanism sleeps. first understand what it wants.",
+   "tech": "the mechanism needs a validated hypothesis first."
+  },
+  "ae_refus_rien": {
+   "magic": "nothing happens.",
+   "tech": "no effect."
+  },
+  "ae_refus_association": {
+   "magic": "you need two different clues, both in your notebook.",
+   "tech": "two distinct notebook clues are required."
+  },
+  "ae_lieu_inconnu": {
+   "magic": "this place is not on your map.",
+   "tech": "unknown place."
+  },
+  "ae_aide_1": {
+   "magic": "read this page of your notebook again: one detail shines.",
+   "tech": "read this clue again: one detail matters."
+  },
+  "ae_aide_2": {
+   "magic": "what if these two clues spoke of the same thing?",
+   "tech": "try linking these two clues."
+  },
+  "ae_aide_3": {
+   "magic": "one more clue waits for you, where the map lights up.",
+   "tech": "a clue is missing: its place is marked on the map."
+  },
+  "ae_mech_source": {
+   "magic": "the rune of light slides into the sluice: the spring water drops and shows its bottom.",
+   "tech": "the rune opens the sluice: the level drops, the bottom shows."
+  },
+  "ae_zone_z0": {
+   "magic": "The station",
+   "tech": "The station"
+  },
+  "ae_zone_z0_fermee": {
+   "magic": "the station is always open.",
+   "tech": "the station is always open."
+  },
+  "ae_zone_z1": {
+   "magic": "The bright forest",
+   "tech": "The bright forest"
+  },
+  "ae_zone_z1_fermee": {
+   "magic": "without orvald's map you would get lost: see him at the station.",
+   "tech": "you need the map given at the station."
+  },
+  "ae_zone_z3": {
+   "magic": "The edge of time",
+   "tech": "The edge of time"
+  },
+  "ae_zone_z3_fermee": {
+   "magic": "without orvald's map the edge of time cannot be found.",
+   "tech": "you need the map given at the station."
+  },
+  "ae_zone_z2a": {
+   "magic": "The ruins",
+   "tech": "The ruins"
+  },
+  "ae_zone_z2a_fermee": {
+   "magic": "the ruins sleep in the dark. you need a light that never fades: the tree's rune.",
+   "tech": "locked: the rune of light is required."
+  },
+  "ae_zone_z2b": {
+   "magic": "The water realm",
+   "tech": "The water realm"
+  },
+  "ae_zone_z2b_fermee": {
+   "magic": "the water realm waits for the spring to wake.",
+   "tech": "locked: the spring mechanism must be activated."
+  },
+  "ae_zone_z3a": {
+   "magic": "The roots",
+   "tech": "The roots"
+  },
+  "ae_zone_z3a_fermee": {
+   "magic": "the roots open for whoever has already linked three clues.",
+   "tech": "locked: a first validated hypothesis is required."
+  },
+  "ae_zone_z3b": {
+   "magic": "The observatory",
+   "tech": "The observatory"
+  },
+  "ae_zone_z3b_fermee": {
+   "magic": "the observatory door waits for the archives of time.",
+   "tech": "locked: the time archives are required."
+  },
+  "ae_zone_z4": {
+   "magic": "The Sanctuary of Origins",
+   "tech": "The Sanctuary of Origins"
+  },
+  "ae_zone_z4_fermee": {
+   "magic": "five forces, five fragments: the sanctuary only opens when they meet.",
+   "tech": "locked: the five seals and the final map are required."
+  },
+  "ae_obj_miroir_1": {
+   "magic": "The first mirror",
+   "tech": "The first mirror"
+  },
+  "ae_obj_miroir_2": {
+   "magic": "The second mirror",
+   "tech": "The second mirror"
+  },
+  "ae_obj_miroir_3": {
+   "magic": "The third mirror",
+   "tech": "The third mirror"
+  },
+  "ae_obj_pierre_reflet": {
+   "magic": "The light-returning stone",
+   "tech": "The light-returning stone"
+  },
+  "ae_obj_graine_lisse": {
+   "magic": "The smooth seed",
+   "tech": "The smooth seed"
+  },
+  "ae_obj_graine_ridee": {
+   "magic": "The wrinkled seed",
+   "tech": "The wrinkled seed"
+  },
+  "ae_obj_graine_epineuse": {
+   "magic": "The thorny seed",
+   "tech": "The thorny seed"
+  },
+  "ae_obj_graine_ailee": {
+   "magic": "The winged seed",
+   "tech": "The winged seed"
+  },
+  "ae_obj_fragment_horloge": {
+   "magic": "The clock fragment",
+   "tech": "The clock fragment"
+  },
+  "ae_obj_aiguille_minutes": {
+   "magic": "The minute hand",
+   "tech": "The minute hand"
+  },
+  "ae_obj_aiguille_heures": {
+   "magic": "The hour hand",
+   "tech": "The hour hand"
+  },
+  "ae_clue_solar_001_nom": {
+   "magic": "The sun in the bark",
+   "tech": "The sun in the bark"
+  },
+  "ae_clue_solar_001": {
+   "magic": "under the moss the tree moved aside, a carved sun: only three rays.",
+   "tech": "under the moss the tree moved aside, a carved sun: only three rays."
+  },
+  "ae_clue_solar_001_note": {
+   "magic": "a sun with three rays. not seven, not twelve: three. i will see it again, i am sure.",
+   "tech": "a sun with three rays. not seven, not twelve: three. i will see it again, i am sure."
+  },
+  "ae_clue_solar_002_nom": {
+   "magic": "The old mage's manuscript",
+   "tech": "The old mage's manuscript"
+  },
+  "ae_clue_solar_002": {
+   "magic": "“the sun reveals what the night hides. three rays for a single heart.”",
+   "tech": "“the sun reveals what the night hides. three rays for a single heart.”"
+  },
+  "ae_clue_solar_002_note": {
+   "magic": "three rays for one heart… the symbol in the bark says the same.",
+   "tech": "three rays for one heart… the symbol in the bark says the same."
+  },
+  "ae_clue_solar_003_nom": {
+   "magic": "The statue of the three sorcerers",
+   "tech": "The statue of the three sorcerers"
+  },
+  "ae_clue_solar_003": {
+   "magic": "three sorcerers reach for a stone sun. at their feet, three mirror-shaped hollows, empty.",
+   "tech": "three sorcerers reach for a stone sun. at their feet, three mirror-shaped hollows, empty."
+  },
+  "ae_clue_solar_003_note": {
+   "magic": "three mirrors are missing here. they are somewhere in the forest: i will know them when i see them.",
+   "tech": "three mirrors are missing here. they are somewhere in the forest: i will know them when i see them."
+  },
+  "ae_clue_solar_004_nom": {
+   "magic": "The drawing of three mirrors",
+   "tech": "The drawing of three mirrors"
+  },
+  "ae_clue_solar_004": {
+   "magic": "a drawing inside a hollow trunk: three mirrors facing a stone, and the stone facing a crystal, inside a ring of mushrooms.",
+   "tech": "a drawing inside a hollow trunk: three mirrors facing a stone, and the stone facing a crystal, inside a ring of mushrooms."
+  },
+  "ae_clue_solar_004_note": {
+   "magic": "a crystal inside a ring… the firefly glade has one. everything meets over there.",
+   "tech": "a crystal inside a ring… the firefly glade has one. everything meets over there."
+  },
+  "ae_clue_solar_005_nom": {
+   "magic": "The square's fresco",
+   "tech": "The square's fresco"
+  },
+  "ae_clue_solar_005": {
+   "magic": "a night fresco: around a glade, three mirrors, north-east, south and west; none of them faces the centre.",
+   "tech": "a night fresco: around a glade, three mirrors, north-east, south and west; none of them faces the centre."
+  },
+  "ae_clue_solar_005_note": {
+   "magic": "no mirror aims at the crystal. so what do they aim at?",
+   "tech": "no mirror aims at the crystal. so what do they aim at?"
+  },
+  "ae_clue_solar_006_nom": {
+   "magic": "The polished stone",
+   "tech": "The polished stone"
+  },
+  "ae_clue_solar_006": {
+   "magic": "under the cap of the mushroom that never lies, a stone polished like a mirror sends your light back.",
+   "tech": "under the cap of the mushroom that never lies, a stone polished like a mirror sends your light back."
+  },
+  "ae_clue_solar_006_note": {
+   "magic": "a stone that returns light… the mirrors do not aim at the crystal: they aim at a stone.",
+   "tech": "a stone that returns light… the mirrors do not aim at the crystal: they aim at a stone."
+  },
+  "ae_hyp_solar_shrine": {
+   "magic": "the firefly glade is the sun's shrine: three rays must meet there in a single crystal heart.",
+   "tech": "hypothesis: the glade is the convergence point; three inputs for a single output."
+  },
+  "ae_hyp_solar_shrine_manque": {
+   "magic": "the manuscript and the statue speak of the same heart… but where is it? a drawing will tell you.",
+   "tech": "two clues agree; the one that locates the place is missing."
+  },
+  "ae_hyp_mirror_path": {
+   "magic": "the mirrors do not aim at the crystal: they aim at the polished stone in the centre, which sends the three rays into the heart.",
+   "tech": "hypothesis: an intermediate relay; the three sources go through one point before the target."
+  },
+  "ae_puzzle_solar_mirrors": {
+   "magic": "set the three mirrors on their pedestals and the stone in the centre, then turn each mirror until its ray touches the stone.",
+   "tech": "set the three sources and the relay, then point each source at the relay."
+  },
+  "ae_puzzle_solar_mirrors_juste": {
+   "magic": "the three rays meet: the crystal lights up, and the seal of light, solaris, settles in your hand.",
+   "tech": "the three rays meet: the crystal lights up, and the seal of light, solaris, settles in your hand."
+  },
+  "ae_puzzle_solar_mirrors_faux": {
+   "magic": "the ray misses. turn a little more: a few degrees are enough.",
+   "tech": "orientation offset: adjust by a few degrees."
+  },
+  "ae_clue_word_1_nom": {
+   "magic": "The line of the sun",
+   "tech": "The line of the sun"
+  },
+  "ae_clue_word_1": {
+   "magic": "carved under the sun altar: “i am neither light nor shadow.” and two runes: a, e.",
+   "tech": "carved under the sun altar: “i am neither light nor shadow.” and two runes: a, e."
+  },
+  "ae_clue_word_1_note": {
+   "magic": "two runes and a line of riddle. there must be others, one for each force.",
+   "tech": "two runes and a line of riddle. there must be others, one for each force."
+  },
+  "ae_clue_fire_001_nom": {
+   "magic": "The crystal's inscription",
+   "tech": "The crystal's inscription"
+  },
+  "ae_clue_fire_001": {
+   "magic": "at the foot of the glade's crystal: “fire is born of the sun.”",
+   "tech": "at the foot of the glade's crystal: “fire is born of the sun.”"
+  },
+  "ae_clue_fire_001_note": {
+   "magic": "fire is born of the sun… could the seal of fire sleep here, in the light?",
+   "tech": "fire is born of the sun… could the seal of fire sleep here, in the light?"
+  },
+  "ae_fp_fire_sun": {
+   "magic": "suspicion: the seal of fire sleeps in the glade, near the sun. to be checked.",
+   "tech": "suspicion: two correlated clues; causation is not proven."
+  },
+  "ae_fp_fire_sun_corrigee": {
+   "magic": "wrong: “the sun gives light, the ember keeps its heat.” fire does not sleep in the sun: it waits in the ruins.",
+   "tech": "corrected: correlation is not causation; a real clue puts fire elsewhere."
+  },
+  "ae_clue_fire_002_nom": {
+   "magic": "The ember archives",
+   "tech": "The ember archives"
+  },
+  "ae_clue_fire_002": {
+   "magic": "“the sun gives light. the ember keeps its heat.”",
+   "tech": "“the sun gives light. the ember keeps its heat.”"
+  },
+  "ae_clue_fire_002_note": {
+   "magic": "light and heat do not live in the same place. fire is somewhere else.",
+   "tech": "light and heat do not live in the same place. fire is somewhere else."
+  },
+  "ae_clue_fire_003_nom": {
+   "magic": "The echo of four sounds",
+   "tech": "The echo of four sounds"
+  },
+  "ae_clue_fire_003": {
+   "magic": "after your word, the stone repeats four sounds: a rumble, a whistle, a crackle, a breath.",
+   "tech": "after your word, the stone repeats four sounds: a rumble, a whistle, a crackle, a breath."
+  },
+  "ae_clue_fire_003_note": {
+   "magic": "rumble, whistle, crackle, breath. i write them in order: the order matters, i can feel it.",
+   "tech": "rumble, whistle, crackle, breath. i write them in order: the order matters, i can feel it."
+  },
+  "ae_clue_fire_004_nom": {
+   "magic": "The raven's map",
+   "tech": "The raven's map"
+  },
+  "ae_clue_fire_004": {
+   "magic": "the map fragment the crow dropped: four points around a forge, each marked with a season sign.",
+   "tech": "the map fragment the crow dropped: four points around a forge, each marked with a season sign."
+  },
+  "ae_clue_fire_004_note": {
+   "magic": "four seasons around a forge. the library plan has four empty circles: they would fit on top of each other.",
+   "tech": "four seasons around a forge. the library plan has four empty circles: they would fit on top of each other."
+  },
+  "ae_clue_fire_005_nom": {
+   "magic": "The seasons of fire",
+   "tech": "The seasons of fire"
+  },
+  "ae_clue_fire_005": {
+   "magic": "“winter rumbles, spring whistles, summer crackles, autumn breathes. the forge wakes when you follow the year.”",
+   "tech": "“winter rumbles, spring whistles, summer crackles, autumn breathes. the forge wakes when you follow the year.”"
+  },
+  "ae_clue_fire_005_note": {
+   "magic": "the four sounds of the cave are the four seasons. winter first.",
+   "tech": "the four sounds of the cave are the four seasons. winter first."
+  },
+  "ae_clue_fire_006_nom": {
+   "magic": "The four braziers",
+   "tech": "The four braziers"
+  },
+  "ae_clue_fire_006": {
+   "magic": "four cold braziers around a cold forge, each carved with a sign: a snowflake, a bud, an ear of wheat, a leaf.",
+   "tech": "four cold braziers around a cold forge, each carved with a sign: a snowflake, a bud, an ear of wheat, a leaf."
+  },
+  "ae_clue_fire_006_note": {
+   "magic": "snowflake, bud, ear of wheat, leaf: the seasons again. but which is where?",
+   "tech": "snowflake, bud, ear of wheat, leaf: the seasons again. but which is where?"
+  },
+  "ae_clue_fire_007_nom": {
+   "magic": "The forge plan",
+   "tech": "The forge plan"
+  },
+  "ae_clue_fire_007": {
+   "magic": "a plan of the forge seen from above: four empty circles around the hearth, and a note: “the raven's map completes this plan”.",
+   "tech": "a plan of the forge seen from above: four empty circles around the hearth, and a note: “the raven's map completes this plan”."
+  },
+  "ae_clue_fire_007_note": {
+   "magic": "i need the raven's map. they say in the village it loves shiny things.",
+   "tech": "i need the raven's map. they say in the village it loves shiny things."
+  },
+  "ae_hyp_fire_order": {
+   "magic": "the braziers follow the year: winter, spring, summer, autumn.",
+   "tech": "hypothesis: the execution sequence follows a known cycle."
+  },
+  "ae_hyp_fire_places": {
+   "magic": "laid on the plan, the raven's map gives each season its place: winter north, spring east, summer south, autumn west.",
+   "tech": "hypothesis: overlaying two sources gives each element its position."
+  },
+  "ae_puzzle_raven_trade": {
+   "magic": "the crow keeps its map fragment. it would give it for something shiny.",
+   "tech": "trade: an item for a piece of information."
+  },
+  "ae_puzzle_raven_trade_juste": {
+   "magic": "the crow takes the magic coin, makes it ring, and drops the map fragment.",
+   "tech": "the crow takes the magic coin, makes it ring, and drops the map fragment."
+  },
+  "ae_puzzle_raven_trade_faux": {
+   "magic": "the crow turns its head away. not shiny enough.",
+   "tech": "trade refused: worthless item to it."
+  },
+  "ae_puzzle_fire_braziers": {
+   "magic": "light the four braziers in the order of the year, then wake the forge.",
+   "tech": "run the four steps in order, then validate."
+  },
+  "ae_puzzle_fire_braziers_juste": {
+   "magic": "the forge blazes: the ember becomes a seal, ignis, warm in your hand.",
+   "tech": "the forge blazes: the ember becomes a seal, ignis, warm in your hand."
+  },
+  "ae_puzzle_fire_braziers_faux": {
+   "magic": "the flames flicker and all go out. that was not the order of the year.",
+   "tech": "wrong order: the sequence restarts."
+  },
+  "ae_clue_word_2_nom": {
+   "magic": "The line of the ember",
+   "tech": "The line of the ember"
+  },
+  "ae_clue_word_2": {
+   "magic": "in the forge's ashes: “i am neither past nor future.” and two runes: t, h.",
+   "tech": "in the forge's ashes: “i am neither past nor future.” and two runes: t, h."
+  },
+  "ae_clue_word_2_note": {
+   "magic": "a second line, two more runes. they follow each other, like the seals.",
+   "tech": "a second line, two more runes. they follow each other, like the seals."
+  },
+  "ae_clue_water_001_nom": {
+   "magic": "The spring's inscription",
+   "tech": "The spring's inscription"
+  },
+  "ae_clue_water_001": {
+   "magic": "a half-erased inscription: “…water turns with the stars… three wheels…”",
+   "tech": "a half-erased inscription: “…water turns with the stars… three wheels…”"
+  },
+  "ae_clue_water_001_note": {
+   "magic": "stars and three wheels. the spring hides something under its water.",
+   "tech": "stars and three wheels. the spring hides something under its water."
+  },
+  "ae_clue_water_002_nom": {
+   "magic": "The bottom of the spring",
+   "tech": "The bottom of the spring"
+  },
+  "ae_clue_water_002": {
+   "magic": "the low water shows three drawn wheels: two full, one hollow, and an arrow turning left.",
+   "tech": "the low water shows three drawn wheels: two full, one hollow, and an arrow turning left."
+  },
+  "ae_clue_water_002_note": {
+   "magic": "the arrow turns left: counter-clockwise. and the hollow one comes last.",
+   "tech": "the arrow turns left: counter-clockwise. and the hollow one comes last."
+  },
+  "ae_clue_water_003_nom": {
+   "magic": "The lake's reflection",
+   "tech": "The lake's reflection"
+  },
+  "ae_clue_water_003": {
+   "magic": "in the reflection of lake mana, an upside-down constellation: its tip points west.",
+   "tech": "in the reflection of lake mana, an upside-down constellation: its tip points west."
+  },
+  "ae_clue_water_003_note": {
+   "magic": "a star that points west, but only in the water. i will remember it when i look at the sky.",
+   "tech": "a star that points west, but only in the water. i will remember it when i look at the sky."
+  },
+  "ae_clue_water_004_nom": {
+   "magic": "The mill's axle",
+   "tech": "The mill's axle"
+  },
+  "ae_clue_water_004": {
+   "magic": "on the mill's axle, a carved arrow: “against the current”.",
+   "tech": "on the mill's axle, a carved arrow: “against the current”."
+  },
+  "ae_clue_water_004_note": {
+   "magic": "against the current… like the spring's arrow. the wheels turn backwards.",
+   "tech": "against the current… like the spring's arrow. the wheels turn backwards."
+  },
+  "ae_clue_water_005_nom": {
+   "magic": "The stones behind the falls",
+   "tech": "The stones behind the falls"
+  },
+  "ae_clue_water_005": {
+   "magic": "behind the curtain of water, three star-shaped stones: west, north, east. a pearl shines further in, dry.",
+   "tech": "behind the curtain of water, three star-shaped stones: west, north, east. a pearl shines further in, dry."
+  },
+  "ae_clue_water_005_note": {
+   "magic": "the pearl is not at the bottom of still water: it is behind falling water.",
+   "tech": "the pearl is not at the bottom of still water: it is behind falling water."
+  },
+  "ae_clue_water_006_nom": {
+   "magic": "The goblins' rumour",
+   "tech": "The goblins' rumour"
+  },
+  "ae_clue_water_006": {
+   "magic": "an invisible goblin whispers: “the pearl sleeps at the bottom of the lake, under the reflection.”",
+   "tech": "an invisible goblin whispers: “the pearl sleeps at the bottom of the lake, under the reflection.”"
+  },
+  "ae_clue_water_006_note": {
+   "magic": "a goblin rumour. goblins lie for fun… but not always.",
+   "tech": "a goblin rumour. goblins lie for fun… but not always."
+  },
+  "ae_fp_water_lake": {
+   "magic": "suspicion: the pearl sleeps at the bottom of the lake, under the constellation. to be checked.",
+   "tech": "suspicion: a rumour confirmed by a coincidence; unreliable source."
+  },
+  "ae_fp_water_lake_corrigee": {
+   "magic": "wrong: the pearl is behind the falls, dry. the goblin had great fun.",
+   "tech": "corrected: a direct observation contradicts the rumour."
+  },
+  "ae_hyp_water_wheels": {
+   "magic": "the mill's three wheels turn backwards, the hollow one last: the current will change its bed.",
+   "tech": "hypothesis: three settings in the same direction, in the given order."
+  },
+  "ae_hyp_water_stars": {
+   "magic": "the upside-down constellation gives the order of the stones: west, north, east.",
+   "tech": "hypothesis: the reflection flips the pattern; read the order in the flipped image."
+  },
+  "ae_puzzle_water_wheels": {
+   "magic": "turn the three wheels, then open the sluice towards the falls.",
+   "tech": "set the three wheels, then switch the sluice."
+  },
+  "ae_puzzle_water_wheels_juste": {
+   "magic": "the current changes its bed and rushes towards the falls.",
+   "tech": "the current changes its bed and rushes towards the falls."
+  },
+  "ae_puzzle_water_wheels_faux": {
+   "magic": "the wheels creak and go back. not that way.",
+   "tech": "setting refused: the mechanism resets."
+  },
+  "ae_puzzle_water_falls": {
+   "magic": "touch the stones behind the water in the right order, then go through.",
+   "tech": "activate the three stones in order, then the passage."
+  },
+  "ae_puzzle_water_falls_juste": {
+   "magic": "the falls part like a curtain: the pearl waits for you, and becomes undara, the seal of water.",
+   "tech": "the falls part like a curtain: the pearl waits for you, and becomes undara, the seal of water."
+  },
+  "ae_puzzle_water_falls_faux": {
+   "magic": "the water falls back over the stones. start again from the star's tip.",
+   "tech": "wrong order: the sequence restarts."
+  },
+  "ae_clue_word_3_nom": {
+   "magic": "The line of water",
+   "tech": "The line of water"
+  },
+  "ae_clue_word_3": {
+   "magic": "on the pearl, in letters of water: “i am neither birth nor end.” and two runes: e, r.",
+   "tech": "on the pearl, in letters of water: “i am neither birth nor end.” and two runes: e, r."
+  },
+  "ae_clue_word_3_note": {
+   "magic": "a third line. neither light, nor past, nor birth… it describes someone, or something.",
+   "tech": "a third line. neither light, nor past, nor birth… it describes someone, or something."
+  },
+  "ae_clue_nature_001_nom": {
+   "magic": "The four seeds",
+   "tech": "The four seeds"
+  },
+  "ae_clue_nature_001": {
+   "magic": "in the garden of mad plants, four seeds: a smooth one, a wrinkled one, a thorny one, a winged one.",
+   "tech": "in the garden of mad plants, four seeds: a smooth one, a wrinkled one, a thorny one, a winged one."
+  },
+  "ae_clue_nature_001_note": {
+   "magic": "smooth, wrinkled, thorny, winged. each must have its place.",
+   "tech": "smooth, wrinkled, thorny, winged. each must have its place."
+  },
+  "ae_clue_nature_002_nom": {
+   "magic": "The root patterns",
+   "tech": "The root patterns"
+  },
+  "ae_clue_nature_002": {
+   "magic": "the maze roots draw four patterns: a circle, a wrinkle, a thorn, a wing.",
+   "tech": "the maze roots draw four patterns: a circle, a wrinkle, a thorn, a wing."
+  },
+  "ae_clue_nature_002_note": {
+   "magic": "a circle for the smooth one, a wrinkle for the wrinkled one… the roots wait for the seeds.",
+   "tech": "a circle for the smooth one, a wrinkle for the wrinkled one… the roots wait for the seeds."
+  },
+  "ae_clue_nature_003_nom": {
+   "magic": "The memory of the tree of faces",
+   "tech": "The memory of the tree of faces"
+  },
+  "ae_clue_nature_003": {
+   "magic": "the tree tells: “the elders planted at the new moon, then at the first quarter, at the full moon, at the last quarter.”",
+   "tech": "the tree tells: “the elders planted at the new moon, then at the first quarter, at the full moon, at the last quarter.”"
+  },
+  "ae_clue_nature_003_note": {
+   "magic": "you plant with the moon, not with the sun. in the order of its phases.",
+   "tech": "you plant with the moon, not with the sun. in the order of its phases."
+  },
+  "ae_clue_nature_004_nom": {
+   "magic": "The altar's phases",
+   "tech": "The altar's phases"
+  },
+  "ae_clue_nature_004": {
+   "magic": "on the moon altar, four phases, each over a pattern: the wing under the new moon, the thorn under the first quarter, the circle under the full moon, the wrinkle under the last.",
+   "tech": "on the moon altar, four phases, each over a pattern: the wing under the new moon, the thorn under the first quarter, the circle under the full moon, the wrinkle under the last."
+  },
+  "ae_clue_nature_004_note": {
+   "magic": "wing, thorn, circle, wrinkle: that is the moon's order.",
+   "tech": "wing, thorn, circle, wrinkle: that is the moon's order."
+  },
+  "ae_clue_nature_005_nom": {
+   "magic": "The dead tree's pedestals",
+   "tech": "The dead tree's pedestals"
+  },
+  "ae_clue_nature_005": {
+   "magic": "the floating stones lead to a dead tree; at its foot, four pedestals, each carved with a root pattern.",
+   "tech": "the floating stones lead to a dead tree; at its foot, four pedestals, each carved with a root pattern."
+  },
+  "ae_clue_nature_005_note": {
+   "magic": "four pedestals, four patterns. this is where the tree of origins sleeps.",
+   "tech": "four pedestals, four patterns. this is where the tree of origins sleeps."
+  },
+  "ae_clue_nature_006_nom": {
+   "magic": "The mad plants' cry",
+   "tech": "The mad plants' cry"
+  },
+  "ae_clue_nature_006": {
+   "magic": "the mad plants shout together: “plant at noon, in full sun!”",
+   "tech": "the mad plants shout together: “plant at noon, in full sun!”"
+  },
+  "ae_clue_nature_006_note": {
+   "magic": "the mad plants are mad. but they look so sure of themselves…",
+   "tech": "the mad plants are mad. but they look so sure of themselves…"
+  },
+  "ae_fp_nature_noon": {
+   "magic": "suspicion: the seeds are planted at noon, in the sun. to be checked.",
+   "tech": "suspicion: a loud source is not a reliable source."
+  },
+  "ae_fp_nature_noon_corrigee": {
+   "magic": "wrong: the elders planted with the moon. the mad plants shouted for nothing again.",
+   "tech": "corrected: the elders' memory contradicts the plants."
+  },
+  "ae_hyp_seed_roots": {
+   "magic": "each seed goes on its root's pedestal: smooth on the circle, wrinkled on the wrinkle, thorny on the thorn, winged on the wing.",
+   "tech": "hypothesis: a one-to-one mapping between two sets."
+  },
+  "ae_hyp_moon_order": {
+   "magic": "the planting order follows the moon's phases: wing, thorn, circle, wrinkle.",
+   "tech": "hypothesis: the order comes from an external clock (the moon)."
+  },
+  "ae_puzzle_nature_tree": {
+   "magic": "place each seed on its pedestal, in the moon's order, then wake the roots.",
+   "tech": "place the four items in order, then activate."
+  },
+  "ae_puzzle_nature_tree_juste": {
+   "magic": "the roots twist, the tree of origins grows in one breath: sylva, the seal of nature, falls from a branch.",
+   "tech": "the roots twist, the tree of origins grows in one breath: sylva, the seal of nature, falls from a branch."
+  },
+  "ae_puzzle_nature_tree_faux": {
+   "magic": "the seeds roll off the pedestals. the moon did not agree.",
+   "tech": "wrong order: the items go back to your bag."
+  },
+  "ae_clue_word_4_nom": {
+   "magic": "The line of sap",
+   "tech": "The line of sap"
+  },
+  "ae_clue_word_4": {
+   "magic": "in the new bark of the tree of origins: “i am the force that binds all things.” and two runes: i, o.",
+   "tech": "in the new bark of the tree of origins: “i am the force that binds all things.” and two runes: i, o."
+  },
+  "ae_clue_word_4_note": {
+   "magic": "the force that binds all things. only one rune is missing.",
+   "tech": "the force that binds all things. only one rune is missing."
+  },
+  "ae_clue_time_001_nom": {
+   "magic": "The broom's date",
+   "tech": "The broom's date"
+  },
+  "ae_clue_time_001": {
+   "magic": "on the handle of the broom that does not fly, a carved date: “the year the clock fell silent”.",
+   "tech": "on the handle of the broom that does not fly, a carved date: “the year the clock fell silent”."
+  },
+  "ae_clue_time_001_note": {
+   "magic": "the clock fell silent… silence is an event too.",
+   "tech": "the clock fell silent… silence is an event too."
+  },
+  "ae_clue_time_002_nom": {
+   "magic": "The clock without hands",
+   "tech": "The clock without hands"
+  },
+  "ae_clue_time_002": {
+   "magic": "the tower bears a clock without hands. from the third flagstone, the tower's shadow lays a hand on the dial.",
+   "tech": "the tower bears a clock without hands. from the third flagstone, the tower's shadow lays a hand on the dial."
+  },
+  "ae_clue_time_002_note": {
+   "magic": "the sky clock is here, not underground. and its hands are elsewhere.",
+   "tech": "the sky clock is here, not underground. and its hands are elsewhere."
+  },
+  "ae_clue_time_003_nom": {
+   "magic": "The bubbles' memories",
+   "tech": "The bubbles' memories"
+  },
+  "ae_clue_time_003": {
+   "magic": "in the marsh bubbles, three memories drift by: the first mage plants a tree; a tower rises; a clock falls silent.",
+   "tech": "in the marsh bubbles, three memories drift by: the first mage plants a tree; a tower rises; a clock falls silent."
+  },
+  "ae_clue_time_003_note": {
+   "magic": "the tree, the tower, the silence. three moments, in this order.",
+   "tech": "the tree, the tower, the silence. three moments, in this order."
+  },
+  "ae_clue_time_archives_nom": {
+   "magic": "The owl's chronicle",
+   "tech": "The owl's chronicle"
+  },
+  "ae_clue_time_archives": {
+   "magic": "the owl's chronicle gives each memory an hour: the tree at three, the tower at seven, the silence at eleven.",
+   "tech": "the owl's chronicle gives each memory an hour: the tree at three, the tower at seven, the silence at eleven."
+  },
+  "ae_clue_time_archives_note": {
+   "magic": "three, seven, eleven. these are the archives of time: the observatory door was waiting for them.",
+   "tech": "three, seven, eleven. these are the archives of time: the observatory door was waiting for them."
+  },
+  "ae_clue_time_004_nom": {
+   "magic": "The sky chart",
+   "tech": "The sky chart"
+  },
+  "ae_clue_time_004": {
+   "magic": "the observatory's star chart: the telescope looks for the star that points west when seen in the water.",
+   "tech": "the observatory's star chart: the telescope looks for the star that points west when seen in the water."
+  },
+  "ae_clue_time_004_note": {
+   "magic": "the star from the lake's reflection! the telescope must aim west.",
+   "tech": "the star from the lake's reflection! the telescope must aim west."
+  },
+  "ae_clue_time_005_nom": {
+   "magic": "The epitaph",
+   "tech": "The epitaph"
+  },
+  "ae_clue_time_005": {
+   "magic": "on a graveyard stone: “here lies the sky clock”.",
+   "tech": "on a graveyard stone: “here lies the sky clock”."
+  },
+  "ae_clue_time_005_note": {
+   "magic": "a buried clock? the brooms here have a strange sense of humour.",
+   "tech": "a buried clock? the brooms here have a strange sense of humour."
+  },
+  "ae_fp_time_grave": {
+   "magic": "suspicion: the sky clock is buried in the graveyard. to be checked.",
+   "tech": "suspicion: a text naming a thing does not say where it is."
+  },
+  "ae_fp_time_grave_corrigee": {
+   "magic": "wrong: the clock is at the top of the tower, without hands. the epitaph was a broom's joke.",
+   "tech": "corrected: observing the tower locates the clock."
+  },
+  "ae_hyp_time_events": {
+   "magic": "the clock is set by the three memories, in order: three, seven, eleven.",
+   "tech": "hypothesis: replay the history, event by event."
+  },
+  "ae_hyp_time_star": {
+   "magic": "the telescope aims at the reflection's star, to the west: the clock and the sky must agree.",
+   "tech": "hypothesis: align two references, time and direction."
+  },
+  "ae_puzzle_time_clock": {
+   "magic": "set the fragment and both hands, set the three hours of the memories, align the telescope, then start the clock.",
+   "tech": "mount the parts, replay the three timestamps, align the telescope, then start."
+  },
+  "ae_puzzle_time_clock_juste": {
+   "magic": "the gears catch their breath, the sky clock starts again: chronos, the seal of time, stops in your hand.",
+   "tech": "the gears catch their breath, the sky clock starts again: chronos, the seal of time, stops in your hand."
+  },
+  "ae_puzzle_time_clock_faux": {
+   "magic": "the hand hesitates. it is not the right hour yet.",
+   "tech": "value out of tolerance: adjust."
+  },
+  "ae_clue_word_5_nom": {
+   "magic": "The line of time",
+   "tech": "The line of time"
+  },
+  "ae_clue_word_5": {
+   "magic": "on the sky clock's dial: “five forces and time.” and one last rune: n.",
+   "tech": "on the sky clock's dial: “five forces and time.” and one last rune: n."
+  },
+  "ae_clue_word_5_note": {
+   "magic": "a, e, t, h, e, r, i, o, n. the runes of the five forces, in the order of the seals…",
+   "tech": "a, e, t, h, e, r, i, o, n. the runes of the five forces, in the order of the seals…"
+  },
+  "ae_hyp_origin_word": {
+   "magic": "the runes of the five forces, read in the ritual's order, form a single name: the name of the force that binds everything.",
+   "tech": "hypothesis: five ordered fragments form a single key."
+  },
+  "ae_clue_final_voice_nom": {
+   "magic": "The ancient voice",
+   "tech": "The ancient voice"
+  },
+  "ae_clue_final_voice": {
+   "magic": "your notebook trembles. an ancient voice: “five forces. five fragments. a single origin. where the worlds meet, the last secret waits.”",
+   "tech": "your notebook trembles. an ancient voice: “five forces. five fragments. a single origin. where the worlds meet, the last secret waits.”"
+  },
+  "ae_clue_final_voice_note": {
+   "magic": "the five symbols light up on the cover. they form a map.",
+   "tech": "the five symbols light up on the cover. they form a map."
+  },
+  "ae_clue_final_map_nom": {
+   "magic": "The map of the five seals",
+   "tech": "The map of the five seals"
+  },
+  "ae_clue_final_map": {
+   "magic": "the three-dimensional map shows a point under the observatory, behind the library that turns.",
+   "tech": "the three-dimensional map shows a point under the observatory, behind the library that turns."
+  },
+  "ae_clue_final_map_note": {
+   "magic": "the sanctuary is under my feet. the library must turn.",
+   "tech": "the sanctuary is under my feet. the library must turn."
+  },
+  "ae_puzzle_final_map": {
+   "magic": "turn the map until its five symbols line up with the observatory, then turn the library.",
+   "tech": "align the map, then open the passage."
+  },
+  "ae_puzzle_final_map_juste": {
+   "magic": "the library swings round: a staircase leads down to the sanctuary of origins.",
+   "tech": "the library swings round: a staircase leads down to the sanctuary of origins."
+  },
+  "ae_puzzle_final_map_faux": {
+   "magic": "the symbols do not line up yet.",
+   "tech": "map not aligned."
+  },
+  "ae_clue_ritual_inscription_nom": {
+   "magic": "The pedestals' inscription",
+   "tech": "The pedestals' inscription"
+  },
+  "ae_clue_ritual_inscription": {
+   "magic": "“light shows the way, fire gives strength, water unites, nature gives life and time keeps the balance.”",
+   "tech": "“light shows the way, fire gives strength, water unites, nature gives life and time keeps the balance.”"
+  },
+  "ae_clue_ritual_inscription_note": {
+   "magic": "light, fire, water, nature, time: the order of the pedestals.",
+   "tech": "light, fire, water, nature, time: the order of the pedestals."
+  },
+  "ae_rituel_enigme": {
+   "magic": "i am neither light nor shadow. i am neither past nor future. i am neither birth nor end. i am the force that binds all things. what is my name?",
+   "tech": "i am neither light nor shadow. i am neither past nor future. i am neither birth nor end. i am the force that binds all things. what is my name?"
+  },
+  "ae_rituel_pas_maintenant": {
+   "magic": "the circle does not expect this now.",
+   "tech": "ritual step not available."
+  },
+  "ae_rituel_pose_faux": {
+   "magic": "the seals slide off their pedestals and come back to you. read the inscription again.",
+   "tech": "wrong placement order: the seals come back."
+  },
+  "ae_rituel_mot_faux": {
+   "magic": "the circle stays silent. that is not the name.",
+   "tech": "word refused."
+  },
+  "ae_rituel_mot_pas_deduit": {
+   "magic": "you said the right name… but your texts have not shown it yet. link the five lines first.",
+   "tech": "unjustified answer: validate the five-text hypothesis first."
+  },
+  "ae_pouvoir_inconnu": {
+   "magic": "you do not know this power yet.",
+   "tech": "power not acquired."
+  },
+  "ae_pouvoir_recharge": {
+   "magic": "aetherion is recharging: wait for your energy to return.",
+   "tech": "recharging."
+  },
+  "ae_pouvoir_sans_effet": {
+   "magic": "aetherion has no hold on this.",
+   "tech": "no effect on this target."
+  },
+  "ae_effet_reveler": {
+   "magic": "what was invisible appears.",
+   "tech": "hidden object revealed."
+  },
+  "ae_effet_souvenir": {
+   "magic": "the place's past plays again before you.",
+   "tech": "place history shown."
+  },
+  "ae_effet_remonter": {
+   "magic": "the mechanism goes back to an earlier moment.",
+   "tech": "previous state restored."
+  },
+  "ae_effet_pousser": {
+   "magic": "a bridge of roots grows under your feet.",
+   "tech": "plant structure created."
+  },
+  "ae_effet_deplacer": {
+   "magic": "the block slides, pushed by the five forces.",
+   "tech": "element moved."
+  },
+  "ae_effet_ouvrir": {
+   "magic": "the magic door recognises aetherion and opens.",
+   "tech": "magic door opened."
+  },
+  "ae_don_du_carnet": {
+   "magic": "and take this: your magic notebook. it does not write what you see, it writes what you understand. keep it close.",
+   "tech": "here is your notebook: it keeps your clues, your notes and your deductions."
+  },
+  "ae_touches_du_carnet": {
+   "magic": "Magic notebook received · Tab (or J): the notebook · I: the bag · V: arcane sight",
+   "tech": "Notebook received · Tab (or J): notebook · I: inventory · V: arcane sight"
+  },
+  "ae_nom_carnet": {
+   "magic": "Your notebook",
+   "tech": "Notebook"
+  },
+  "ae_invite_examiner": {
+   "magic": "Examine",
+   "tech": "Inspect"
+  },
+  "ae_invite_ramasser": {
+   "magic": "Pick up",
+   "tech": "Take"
+  },
+  "ae_invite_placer": {
+   "magic": "Set it here",
+   "tech": "Place"
+  },
+  "ae_invite_activer": {
+   "magic": "Activate",
+   "tech": "Activate"
+  },
+  "ae_invite_orienter": {
+   "magic": "Hold E to turn it",
+   "tech": "Hold E: rotate"
+  },
+  "ae_invite_tourner": {
+   "magic": "Turn (hold E: backwards)",
+   "tech": "Turn (hold E: reverse)"
+  },
+  "ae_deja": {
+   "magic": "you already have it, sleeping in your bag.",
+   "tech": "already in your bag."
+  },
+  "ae_zone_ouverte": {
+   "magic": "a new path draws itself on your map: {zone}.",
+   "tech": "zone unlocked: {zone}."
+  },
+  "ae_enigme_pas": {
+   "magic": "the mechanism quivers: {pas} of {total}.",
+   "tech": "step {pas} of {total}."
+  },
+  "ae_sceau_obtenu": {
+   "magic": "a seal wakes between the pages of your notebook: {sceau}.",
+   "tech": "seal obtained: {sceau}."
+  },
+  "ae_pouvoir_appris": {
+   "magic": "aetherion has chosen you. your energy comes back slowly: use it wisely.",
+   "tech": "aetherion power learned: 40 energy per cast, one point back per second."
+  },
+  "ae_vision": {
+   "magic": "your arcane sight opens: {n} traces glow around you.",
+   "tech": "arcane sight: {n} interactive elements here."
+  },
+  "ae_vision_rien": {
+   "magic": "your arcane sight opens… nothing glows here, for now.",
+   "tech": "arcane sight: no interactive element here for now."
+  },
+  "ae_aide_3_lieu": {
+   "magic": "a clue is still waiting for you, where the map lights up: {lieu}.",
+   "tech": "a clue is still missing: look around {lieu}."
+  },
+  "ae_aides_on": {
+   "magic": "the hints are back: if you get stuck, your notebook will whisper a detail.",
+   "tech": "hints on (2, 5 and 8 minutes without progress)."
+  },
+  "ae_aides_off": {
+   "magic": "the hints fall silent: your notebook lets you search alone.",
+   "tech": "hints off."
+  },
+  "ae_en_main": {
+   "magic": "in your hand: {objet}.",
+   "tech": "item in hand: {objet}."
+  },
+  "ae_reprise": {
+   "magic": "your notebook opens again at the page where you left it.",
+   "tech": "game resumed at the saved step."
+  },
+  "ae_carnet_titre": {
+   "magic": "the magic notebook",
+   "tech": "the investigation notebook"
+  },
+  "ae_carnet_resume": {
+   "magic": "{indices} clues · {hypotheses} hypotheses · {sceaux} seals out of {total}",
+   "tech": "{indices} clues · {hypotheses} hypotheses · {sceaux}/{total} seals"
+  },
+  "ae_carnet_fermer": {
+   "magic": "close the notebook",
+   "tech": "close the notebook"
+  },
+  "ae_carnet_chargement": {
+   "magic": "the notebook is opening…",
+   "tech": "loading the notebook…"
+  },
+  "ae_carnet_erreur": {
+   "magic": "the notebook won't open: its pages are stuck together.",
+   "tech": "the notebook failed to load (unreadable data)."
+  },
+  "ae_carnet_onglet_carte": {
+   "magic": "the map",
+   "tech": "the map"
+  },
+  "ae_carnet_onglet_indices": {
+   "magic": "the clues",
+   "tech": "the clues"
+  },
+  "ae_carnet_onglet_association": {
+   "magic": "linking",
+   "tech": "correlations"
+  },
+  "ae_carnet_onglet_inventaire": {
+   "magic": "the bag",
+   "tech": "the inventory"
+  },
+  "ae_carnet_onglet_progression": {
+   "magic": "the tree",
+   "tech": "progress"
+  },
+  "ae_carnet_onglet_memoire": {
+   "magic": "the memory",
+   "tech": "the log"
+  },
+  "ae_carnet_aide_niveau": {
+   "magic": "hint {n}",
+   "tech": "hint {n}"
+  },
+  "ae_carnet_aide_voir": {
+   "magic": "show me",
+   "tech": "show"
+  },
+  "ae_carnet_aide_pour": {
+   "magic": "about: {noms}",
+   "tech": "concerns: {noms}"
+  },
+  "ae_carnet_aide_cache": {
+   "magic": "a clue still hidden",
+   "tech": "a clue not yet found"
+  },
+  "ae_carnet_aide_lieu": {
+   "magic": "where the map lights up: {lieu}",
+   "tech": "marked place: {lieu}"
+  },
+  "ae_carnet_aides_actives": {
+   "magic": "hints: on",
+   "tech": "hints: on"
+  },
+  "ae_carnet_aides_coupees": {
+   "magic": "hints: off",
+   "tech": "hints: off"
+  },
+  "ae_carnet_horloge": {
+   "magic": "nothing has moved for {m} min {s} s · next hint at {p} min",
+   "tech": "no progress for {m} min {s} s · next hint at {p} min"
+  },
+  "ae_carnet_horloge_fin": {
+   "magic": "nothing has moved for {m} min {s} s · every hint is given",
+   "tech": "no progress for {m} min {s} s · last hint given"
+  },
+  "ae_carnet_horloge_coupee": {
+   "magic": "the hints are asleep: you search alone.",
+   "tech": "hints disabled."
+  },
+  "ae_carnet_touches": {
+   "magic": "tab or j: the notebook · i: the bag · esc: close",
+   "tech": "tab or j: notebook · i: inventory · esc: close"
+  },
+  "ae_carnet_carte_surtitre": {
+   "magic": "the notebook · the map",
+   "tech": "notebook · map"
+  },
+  "ae_carnet_carte_titre": {
+   "magic": "the map of the domain",
+   "tech": "the zone map"
+  },
+  "ae_carnet_carte_pied": {
+   "magic": "{n} places visited · {total} places open",
+   "tech": "{n} places visited / {total} reachable"
+  },
+  "ae_carnet_choisir_lieu": {
+   "magic": "touch a place on the map.",
+   "tech": "select a place."
+  },
+  "ae_carnet_lieu_visite": {
+   "magic": "already visited",
+   "tech": "visited"
+  },
+  "ae_carnet_lieu_pas_visite": {
+   "magic": "not visited yet",
+   "tech": "not visited"
+  },
+  "ae_carnet_lieu_indices": {
+   "magic": "clues found here: {n}",
+   "tech": "clues collected here: {n}"
+  },
+  "ae_carnet_zones_surtitre": {
+   "magic": "tome i · the paths",
+   "tech": "tome i · access"
+  },
+  "ae_carnet_zones_titre": {
+   "magic": "the zones",
+   "tech": "the zones"
+  },
+  "ae_carnet_hypotheses_titre": {
+   "magic": "the hypotheses",
+   "tech": "the hypotheses"
+  },
+  "ae_carnet_aucune_hypothese": {
+   "magic": "no hypothesis yet: link your clues.",
+   "tech": "no validated hypothesis."
+  },
+  "ae_carnet_hypothese_mene": {
+   "magic": "it leads to: {lieux}",
+   "tech": "related place: {lieux}"
+  },
+  "ae_carnet_hologramme": {
+   "magic": "see it in the hologram",
+   "tech": "open the hologram"
+  },
+  "ae_carnet_indices_surtitre": {
+   "magic": "the notebook · the clues",
+   "tech": "notebook · clues"
+  },
+  "ae_carnet_indices_titre": {
+   "magic": "the clue collection",
+   "tech": "the clue collection"
+  },
+  "ae_carnet_collection_surtitre": {
+   "magic": "tome ii · what you have found",
+   "tech": "tome ii · collected clues"
+  },
+  "ae_carnet_collection_titre": {
+   "magic": "the clues",
+   "tech": "the clues"
+  },
+  "ae_carnet_examine": {
+   "magic": "examined",
+   "tech": "selected"
+  },
+  "ae_carnet_designe": {
+   "magic": "a detail shines here",
+   "tech": "detail to reread"
+  },
+  "ae_carnet_geste_lire": {
+   "magic": "read",
+   "tech": "read"
+  },
+  "ae_carnet_geste_zoomer": {
+   "magic": "zoom",
+   "tech": "zoom"
+  },
+  "ae_carnet_geste_examiner": {
+   "magic": "examine",
+   "tech": "inspect"
+  },
+  "ae_carnet_geste_comparer": {
+   "magic": "compare",
+   "tech": "compare"
+  },
+  "ae_carnet_geste_ecouter": {
+   "magic": "listen",
+   "tech": "listen"
+  },
+  "ae_carnet_geste_reproduire": {
+   "magic": "repeat",
+   "tech": "reproduce"
+  },
+  "ae_carnet_geste_orienter": {
+   "magic": "turn",
+   "tech": "orient"
+  },
+  "ae_carnet_geste_superposer": {
+   "magic": "overlay",
+   "tech": "overlay"
+  },
+  "ae_carnet_geste_assembler": {
+   "magic": "assemble",
+   "tech": "assemble"
+  },
+  "ae_carnet_geste_manipuler": {
+   "magic": "handle",
+   "tech": "handle"
+  },
+  "ae_carnet_geste_observer": {
+   "magic": "look into the past",
+   "tech": "observe the trace"
+  },
+  "ae_carnet_zoom_moins": {
+   "magic": "smaller",
+   "tech": "zoom out"
+  },
+  "ae_carnet_zoom_plus": {
+   "magic": "bigger",
+   "tech": "zoom in"
+  },
+  "ae_carnet_examen_titre": {
+   "magic": "what you can do with it",
+   "tech": "possible actions"
+  },
+  "ae_carnet_trouve_ici": {
+   "magic": "found here: {lieu} · clue no. {n}",
+   "tech": "source: {lieu} · clue no. {n}"
+  },
+  "ae_carnet_comparer_titre": {
+   "magic": "side by side",
+   "tech": "comparison"
+  },
+  "ae_carnet_comparer_choisir": {
+   "magic": "pick another clue in the list to set it beside this one.",
+   "tech": "select a second clue in the list."
+  },
+  "ae_carnet_ta_note": {
+   "magic": "your note",
+   "tech": "note"
+  },
+  "ae_carnet_aucun_indice": {
+   "magic": "your notebook is still empty: look, examine, pick up.",
+   "tech": "no clue collected."
+  },
+  "ae_carnet_indices_pied": {
+   "magic": "{n} clues in your notebook",
+   "tech": "{n} clues collected"
+  },
+  "ae_carnet_tous_types": {
+   "magic": "all",
+   "tech": "all"
+  },
+  "ae_carnet_type_ecrit": {
+   "magic": "written",
+   "tech": "written"
+  },
+  "ae_carnet_type_visuel": {
+   "magic": "visual",
+   "tech": "visual"
+  },
+  "ae_carnet_type_sonore": {
+   "magic": "sound",
+   "tech": "audio"
+  },
+  "ae_carnet_type_spatial": {
+   "magic": "spatial",
+   "tech": "spatial"
+  },
+  "ae_carnet_type_materiel": {
+   "magic": "material",
+   "tech": "material"
+  },
+  "ae_carnet_type_temporel": {
+   "magic": "time",
+   "tech": "temporal"
+  },
+  "ae_carnet_rien_de_ce_type": {
+   "magic": "no clue of this kind yet.",
+   "tech": "no clue of this type."
+  },
+  "ae_carnet_liste_pied": {
+   "magic": "{n} of {total}",
+   "tech": "{n} / {total}"
+  },
+  "ae_carnet_assoc_surtitre": {
+   "magic": "the notebook · the board",
+   "tech": "notebook · correlations"
+  },
+  "ae_carnet_assoc_titre": {
+   "magic": "the linking board",
+   "tech": "the correlation board"
+  },
+  "ae_carnet_assoc_consigne": {
+   "magic": "drag one clue onto another (or touch them one after the other).",
+   "tech": "drag a clue onto another (or select them in turn)."
+  },
+  "ae_carnet_assoc_poser": {
+   "magic": "now touch the clue that answers it.",
+   "tech": "select the second clue."
+  },
+  "ae_carnet_assoc_trop_peu": {
+   "magic": "you need at least two clues.",
+   "tech": "two clues minimum."
+  },
+  "ae_carnet_issue_valide": {
+   "magic": "valid",
+   "tech": "valid"
+  },
+  "ae_carnet_issue_incorrecte": {
+   "magic": "wrong",
+   "tech": "incorrect"
+  },
+  "ae_carnet_issue_incomplete": {
+   "magic": "incomplete",
+   "tech": "incomplete"
+  },
+  "ae_carnet_issue_refus": {
+   "magic": "not possible",
+   "tech": "rejected"
+  },
+  "ae_carnet_nouvelle_hypothese": {
+   "magic": "new hypothesis",
+   "tech": "hypothesis validated"
+  },
+  "ae_carnet_assoc_pied": {
+   "magic": "{n} links noted",
+   "tech": "{n} correlations"
+  },
+  "ae_carnet_deductions_surtitre": {
+   "magic": "tome iii · what you have understood",
+   "tech": "tome iii · deductions"
+  },
+  "ae_carnet_deductions_titre": {
+   "magic": "the deductions",
+   "tech": "the deductions"
+  },
+  "ae_carnet_liens_titre": {
+   "magic": "the links",
+   "tech": "the correlations"
+  },
+  "ae_carnet_soupcons_titre": {
+   "magic": "the suspicions",
+   "tech": "leads to verify"
+  },
+  "ae_carnet_hypothese_validee": {
+   "magic": "hypothesis confirmed",
+   "tech": "hypothesis validated"
+  },
+  "ae_carnet_soupcon_corrige": {
+   "magic": "suspicion corrected",
+   "tech": "lead corrected"
+  },
+  "ae_carnet_rien_relie": {
+   "magic": "nothing is linked yet.",
+   "tech": "no correlation yet."
+  },
+  "ae_carnet_inv_surtitre": {
+   "magic": "the notebook · the bag",
+   "tech": "notebook · inventory"
+  },
+  "ae_carnet_inv_titre": {
+   "magic": "the bag",
+   "tech": "the inventory"
+  },
+  "ae_carnet_sac_vide": {
+   "magic": "your bag is empty.",
+   "tech": "empty inventory."
+  },
+  "ae_carnet_inv_pied": {
+   "magic": "{n} things in the bag",
+   "tech": "{n} items"
+  },
+  "ae_carnet_objet_surtitre": {
+   "magic": "tome iv · the object",
+   "tech": "tome iv · the item"
+  },
+  "ae_carnet_objet_titre": {
+   "magic": "in your hand",
+   "tech": "selected item"
+  },
+  "ae_carnet_choisir_objet": {
+   "magic": "touch something in the bag.",
+   "tech": "select an item."
+  },
+  "ae_carnet_objet_vient_de": {
+   "magic": "found at: {lieu}",
+   "tech": "origin: {lieu}"
+  },
+  "ae_carnet_objet_usage": {
+   "magic": "in the game, walk to its place and set it down.",
+   "tech": "in game: go to the socket and place it."
+  },
+  "ae_carnet_poses_titre": {
+   "magic": "set down for good",
+   "tech": "used items"
+  },
+  "ae_carnet_pose_pour_de_bon": {
+   "magic": "it has found its place.",
+   "tech": "used."
+  },
+  "ae_carnet_prog_surtitre": {
+   "magic": "the notebook · the tree",
+   "tech": "notebook · progress"
+  },
+  "ae_carnet_prog_titre": {
+   "magic": "the progress tree",
+   "tech": "the progress tree"
+  },
+  "ae_carnet_prog_hypotheses": {
+   "magic": "hypotheses {n}/{total}",
+   "tech": "hypotheses {n}/{total}"
+  },
+  "ae_carnet_prog_enigmes": {
+   "magic": "riddles {n}/{total}",
+   "tech": "puzzles {n}/{total}"
+  },
+  "ae_carnet_prog_exige": {
+   "magic": "opens with: {sceaux}",
+   "tech": "requires: {sceaux}"
+  },
+  "ae_carnet_prog_sceaux": {
+   "magic": "seals {n}/{total}",
+   "tech": "seals {n}/{total}"
+  },
+  "ae_carnet_prog_zones": {
+   "magic": "open zones: {n} of {total}",
+   "tech": "reachable zones: {n}/{total}"
+  },
+  "ae_carnet_prog_pied": {
+   "magic": "{n} seals out of {total}",
+   "tech": "{n}/{total} seals"
+  },
+  "ae_carnet_aetherion_nom": {
+   "magic": "Aetherion, the power of origins",
+   "tech": "Aetherion, the final power"
+  },
+  "ae_carnet_energie": {
+   "magic": "energy {n} of {max}",
+   "tech": "energy {n}/{max}"
+  },
+  "ae_carnet_pouvoir_dort": {
+   "magic": "the power is still asleep.",
+   "tech": "power not acquired."
+  },
+  "ae_carnet_chemin_surtitre": {
+   "magic": "tome v · the path of the ritual",
+   "tech": "tome v · ritual steps"
+  },
+  "ae_carnet_chemin_titre": {
+   "magic": "the ritual",
+   "tech": "the ritual"
+  },
+  "ae_carnet_rituel_a_venir": {
+   "magic": "a step still hidden",
+   "tech": "upcoming step"
+  },
+  "ae_carnet_rituel_ferme": {
+   "magic": "the sanctuary is still asleep: it awaits the five seals.",
+   "tech": "sanctuary locked: five seals required."
+  },
+  "ae_carnet_rituel_poser": {
+   "magic": "set the seals on their stones, in the right order.",
+   "tech": "place the seals in the order of the inscription."
+  },
+  "ae_carnet_rituel_synchroniser": {
+   "magic": "wake the five crystals together.",
+   "tech": "activate the five crystals within the window."
+  },
+  "ae_carnet_rituel_mot": {
+   "magic": "say the word the five lines have written.",
+   "tech": "enter the word deduced from the five lines."
+  },
+  "ae_carnet_rituel_fini": {
+   "magic": "the ritual is done: the power is yours.",
+   "tech": "ritual complete: power acquired."
+  },
+  "ae_carnet_mem_surtitre": {
+   "magic": "the notebook · the memory",
+   "tech": "notebook · log"
+  },
+  "ae_carnet_mem_titre": {
+   "magic": "the mage's memory",
+   "tech": "the note log"
+  },
+  "ae_carnet_note_n": {
+   "magic": "note {n}",
+   "tech": "note {n}"
+  },
+  "ae_carnet_note_sur": {
+   "magic": "written on finding: {nom}",
+   "tech": "linked to: {nom}"
+  },
+  "ae_carnet_voir_indice": {
+   "magic": "see the clue",
+   "tech": "see the clue"
+  },
+  "ae_carnet_aucune_note": {
+   "magic": "no note yet: every clue will make you write one.",
+   "tech": "no note."
+  },
+  "ae_carnet_journal_surtitre": {
+   "magic": "tome vi · the log",
+   "tech": "tome vi · log"
+  },
+  "ae_carnet_journal_titre": {
+   "magic": "your notes",
+   "tech": "the notes"
+  },
+  "ae_carnet_mem_pied": {
+   "magic": "{n} notes written",
+   "tech": "{n} notes"
+  },
+  "ae_carnet_quete_solaris": {
+   "magic": "Solaris, the seal of light",
+   "tech": "Solaris, the seal of light"
+  },
+  "ae_carnet_quete_ignis": {
+   "magic": "Ignis, the seal of fire",
+   "tech": "Ignis, the seal of fire"
+  },
+  "ae_carnet_quete_undara": {
+   "magic": "Undara, the seal of water",
+   "tech": "Undara, the seal of water"
+  },
+  "ae_carnet_quete_sylva": {
+   "magic": "Sylva, the seal of nature",
+   "tech": "Sylva, the seal of nature"
+  },
+  "ae_carnet_quete_chronos": {
+   "magic": "Chronos, the seal of time",
+   "tech": "Chronos, the seal of time"
+  },
+  "ae_carnet_quete_aetherion": {
+   "magic": "the ritual of origins",
+   "tech": "the final ritual"
+  }
+ }
+}

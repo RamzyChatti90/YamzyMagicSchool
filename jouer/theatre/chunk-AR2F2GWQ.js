@@ -1,0 +1,1 @@
+import{aa as n,gc as a}from"./chunk-3IRT4O2F.js";import"./chunk-HXRHERV5.js";var p=(()=>{class e{static{this.\u0275fac=function(t){return new(t||e)}}static{this.\u0275cmp=n({type:e,selectors:[["app-war-table"]],standalone:!0,features:[a],decls:0,vars:0,template:function(t,r){},encapsulation:2})}}return e})();export{p as WarTableComponent};

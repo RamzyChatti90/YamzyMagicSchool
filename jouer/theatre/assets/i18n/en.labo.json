@@ -1,0 +1,1547 @@
+{
+  "labo": {
+    "titre": { "magic": "the fulminary", "tech": "the clone lab" },
+    "objectif": { "magic": "bring a sage to life on the doctor's table, under the lightning, and shape its behaviour, its prompt and its rights", "tech": "create and configure an agent (identity, persona, composed prompt, rights), clone, earn the spell docs" },
+    "porte_entree": { "magic": "doctor fulgurin's lab, on the edge of the cliff: the table, the rods, the lightning; every sage of the castle is born here", "tech": "the agent creation lab: identity, prompt, rights" },
+    "hud_objet_central": "the gemellary",
+    "hote_nom": "doctor fulgurin",
+    "coque_accueil": { "magic": "magic academy", "tech": "magic academy" },
+    "coque_chat_contexte": { "magic": "you are in the fulminary, at doctor fulgurin's, a sage gone mad: every sage of the castle is born here, on his table, under the lightning, and he creates nothing without the creator's signature", "tech": "agent creation lab: name, role, persona, composed prompt, rights; every creation is validated and signed by the creator" },
+    "etape_original": { "magic": "the original", "tech": "original" },
+    "etape_recette": { "magic": "the recipe", "tech": "recipe" },
+    "etape_foudre": { "magic": "the lightning", "tech": "experiment" },
+    "meuble_orgue": { "magic": "the organ of manifests", "tech": "prompts, agents, experiments" },
+    "meuble_casier": { "magic": "the scroll rack", "tech": "spell docs" },
+    "meuble_potion": { "magic": "the beast vials", "tech": "code vials" },
+    "meuble_grimoire": { "magic": "the fulminary grimoire", "tech": "game doc" },
+    "meuble_gemellaire": { "magic": "the gemellary", "tech": "clone machine" },
+    "fermer": "close",
+    "hud_phase": "{phase}",
+    "hud_clones": { "magic": "doubles: {n}", "tech": "clones: {n}" },
+    "hud_rouleaux": { "magic": "scrolls: {n} / {total}", "tech": "spell docs: {n} / {total}" },
+    "phase_accueil": { "magic": "the doctor is waiting for you", "tech": "ready" },
+    "phase_original": { "magic": "the original is chosen", "tech": "original chosen" },
+    "phase_recette": { "magic": "the recipe is ready", "tech": "recipe ready" },
+    "phase_charge": { "magic": "the coils are charging", "tech": "charging" },
+    "phase_foudre": { "magic": "lightning strikes", "tech": "lightning" },
+    "phase_naissance": { "magic": "the double takes shape", "tech": "clone forming" },
+    "phase_sortie": { "magic": "the double steps out of the vat", "tech": "clone leaving the vat" },
+    "phase_recompense": { "magic": "a scroll is waiting for you", "tech": "reward ready" },
+    "phase_libre": { "magic": "the lab is yours", "tech": "idle" },
+    "original_titre": { "magic": "whom do you want to double?", "tech": "which agent do you clone?" },
+    "original_maison": { "magic": "the sages of the house", "tech": "built-in agents" },
+    "original_mes_sages": { "magic": "your sages", "tech": "your agents" },
+    "original_aucun_sage": { "magic": "you have no sage yet: bring one to life on the table", "tech": "no personal agent: “be born” station" },
+    "original_choisir": { "magic": "double", "tech": "clone" },
+    "recette_titre": { "magic": "the recipe of the double, behind the glass", "tech": "the clone's avatar recipe" },
+    "recette_nom": { "magic": "its name", "tech": "name" },
+    "recette_couleur": { "magic": "its colour", "tech": "colour" },
+    "recette_portes": { "magic": "what it wears", "tech": "accessories" },
+    "recette_droite": { "magic": "right hand", "tech": "right hand" },
+    "recette_gauche": { "magic": "left hand", "tech": "left hand" },
+    "recette_rien": { "magic": "nothing", "tech": "none" },
+    "recette_valider": { "magic": "the recipe is ready", "tech": "recipe ready" },
+    "foudre_titre": { "magic": "the experiment", "tech": "experiment" },
+    "foudre_levier": { "magic": "pull the great lever", "tech": "run the experiment" },
+    "foudre_en_cours": { "magic": "the machine is working…", "tech": "running…" },
+    "refus_sans_original": { "magic": "i need an original! i'm mad, not a mind reader", "tech": "pick an original first" },
+    "refus_sans_recette": { "magic": "and the recipe? i don't double blindly: hypothesis, lightning, proof, in that order!", "tech": "validate the recipe first" },
+    "refus_en_cours": { "magic": "patience! you don't wake a vat at work", "tech": "experiment running" },
+    "graver": { "magic": "engrave the double among your sages", "tech": "save the clone as an agent" },
+    "grave": { "magic": "{nom} is engraved among your sages", "tech": "{nom} saved as an agent" },
+    "graver_erreur": { "magic": "the double could not be engraved: {erreur}", "tech": "the clone could not be saved: {erreur}" },
+    "recompense_titre": { "magic": "a scroll leaves the rack", "tech": "you won a spell doc" },
+    "recompense_lire": { "magic": "read the scroll", "tech": "open in the spell book" },
+    "recompense_vide": { "magic": "the rack is empty: you have every scroll", "tech": "all spell docs won" },
+    "casier_titre": { "magic": "the scroll rack", "tech": "spell docs" },
+    "casier_famille": "{famille}: {n} / {total}",
+    "famille_moteur": { "magic": "the spells of the engine", "tech": "engine spells" },
+    "famille_action": { "magic": "the spells of action", "tech": "action spells" },
+    "famille_pouvoir": { "magic": "the powers of the forest", "tech": "forest powers" },
+    "famille_formule": { "magic": "the wand formulas", "tech": "wand formulas" },
+    "famille_metier": { "magic": "the spells of the seven", "tech": "the seven trades' spells" },
+    "famille_rune": { "magic": "the runes of the cauldron", "tech": "cauldron runes" },
+    "casier_gagne": { "magic": "won", "tech": "won" },
+    "casier_a_gagner": { "magic": "still rolled", "tech": "to win" },
+    "potion_titre": { "magic": "the {animal} vial: {fichier}", "tech": "{animal} vial: {fichier}" },
+    "potion_absente": { "magic": "this vial is empty for now", "tech": "this file does not exist yet" },
+    "animal_hibou": "owl",
+    "animal_chat": "cat",
+    "animal_corbeau": "raven",
+    "animal_renard": "fox",
+    "animal_crapaud": "toad",
+    "animal_loup": "wolf",
+    "animal_serpent": "snake",
+    "animal_rat": "rat",
+    "animal_cerf": "stag",
+    "animal_chauve_souris": "bat",
+    "animal_ours": "bear",
+    "animal_lievre": "hare",
+    "orgue_titre": { "magic": "the organ of manifests", "tech": "prompts, agents, experiments" },
+    "orgue_prompts": { "magic": "the prompts", "tech": "prompts" },
+    "orgue_sages": { "magic": "the sages", "tech": "agents" },
+    "orgue_experiences": { "magic": "the experiments", "tech": "experiments" },
+    "orgue_aucune_experience": { "magic": "no double yet: the vat is waiting", "tech": "no clone yet" },
+    "orgue_experience": "{numero}. {nom} — {original}",
+    "grimoire_titre": { "magic": "the fulminary grimoire", "tech": "how the clone lab works" },
+    "grimoire_1_titre": { "magic": "what is done here", "tech": "what this lab does" },
+    "grimoire_1": { "magic": "doctor fulgurin brings every sage of the castle to life on his table, under the lightning, and makes their doubles. a double tries what could break, in place of the original. every successful double earns a scroll: the doc of a spell of the game.", "tech": "agents are created here (“be born” station); agents can also be cloned: the avatar recipe is copied, edited, then the experiment gives birth to the clone. each clone earns the documentation of an existing spell of the registry." },
+    "grimoire_2_titre": { "magic": "the three steps", "tech": "three steps" },
+    "grimoire_2": { "magic": "one: choose the original, a sage of the house or one of yours. two: write the recipe of the double behind the glass. three: pull the great lever and watch the vat.", "tech": "1. pick an original agent. 2. edit the clone's avatar recipe. 3. run the experiment." },
+    "grimoire_3_titre": { "magic": "the lightning", "tech": "the lightning" },
+    "grimoire_3": { "magic": "the bolt falls from the sky onto the lightning spire, at the top of the tower. it runs down the copper cable, leaps between the coils and lights the vat.", "tech": "the lightning hits the rod on the tower, runs down the cable to the coils and powers the vat." },
+    "grimoire_4_titre": { "magic": "the scrolls", "tech": "spell docs" },
+    "grimoire_4": { "magic": "the rack keeps one scroll for every spell that exists. the least advanced family comes out first. read them at the lectern, or in the spell book.", "tech": "one doc per existing spell; the family with the fewest won comes first; each opens in the spell book." },
+    "grimoire_5_titre": { "magic": "the beast vials", "tech": "code vials" },
+    "grimoire_5": { "magic": "each vial bears a beast's head and a piece of this lab's code. uncork it to read it.", "tech": "each vial holds one source file of this lab, shown as a spell recipe." },
+    "grimoire_6_titre": { "magic": "the organ", "tech": "the organ" },
+    "grimoire_6": { "magic": "the organ shows the sages' prompts, the sages themselves and the lab's experiments.", "tech": "the organ shows the prompts, the agents and the experiments." },
+    "dit_accueil_1": { "magic": "ah! a visitor! come in, come in: the sky is rumbling, perfect weather for science", "tech": "welcome to the agent creation lab" },
+    "dit_accueil_2": { "magic": "every sage of the castle is born here. on my table. under the lightning. with the creator's signature, of course: i'm mad, not lawless", "tech": "every agent is created here, validated and signed by the creator" },
+    "dit_accueil_3": { "magic": "and here is volteron, my first bug. i kept him instead of fixing him: he doesn't crash anymore, he squeaks. right, volteron? squeak!", "tech": "pick a station in the bar or click a piece of furniture" },
+    "dit_original": { "magic": "{nom}! excellent choice. a double is an original that is allowed to be wrong. the recipe, behind the glass!", "tech": "original: {nom}. go to the recipe" },
+    "dit_recette": { "magic": "the recipe is ready. the big lever awaits. no, not that one: that one is for the soup", "tech": "recipe validated. start the experiment" },
+    "dit_charge": { "magic": "the coils are singing! in e flat, i believe. my rat prefers c", "tech": "coils charging" },
+    "dit_foudre": { "magic": "lightning! my hair has never looked so well combed", "tech": "lightning" },
+    "dit_naissance": { "magic": "it breathes… it breathes… it breeeathes!", "tech": "clone being born" },
+    "dit_recompense": { "magic": "a scroll for you! every successful experiment costs me a scroll, and a little sanity", "tech": "doc earned" },
+    "dit_potion": { "magic": "careful with my vials: that one bit an intern. well, it was a bug, but still", "tech": "file opened" },
+    "decor_absent": { "magic": "the lab has not arrived yet: here is its floor", "tech": "the lab's 3D model is not available yet" },
+    "station_naitre": { "magic": "the table and the lightning", "tech": "create an agent" },
+    "station_etabli": { "magic": "the bench of behaviours", "tech": "prompts and behaviours" },
+    "station_registre": { "magic": "the ledger of rights", "tech": "agent rights" },
+    "station_miroir": { "magic": "the mirror of personas", "tech": "personas" },
+    "station_bocaux": { "magic": "the jars of born sages", "tech": "agent list" },
+    "station_naitre_dit": { "magic": "my table! this is where it all begins: a name, a role, a soul… well, a tone. and a lot of volts", "tech": "agent creation, step by step" },
+    "station_etabli_dit": { "magic": "the organ of manifests! every sage has its prompt, and i show it as the server composes it: not one comma invented", "tech": "composed prompt, versions, flows" },
+    "station_registre_dit": { "magic": "the ledger: who may read, create, update, delete. the creator ticks; i hold the quill", "tech": "rights matrix" },
+    "station_miroir_dit": { "magic": "the bay window! every sage is reflected there as its persona describes it. me, i avoid it: my reflection finds me too calm", "tech": "agent personas" },
+    "station_bocaux_dit": { "magic": "my jars! every sage already born. don't tap the glass, they hate that", "tech": "agent list" },
+    "onglet_nouveau": { "magic": "a new sage", "tech": "new agent" },
+    "onglet_page_complete": { "magic": "the full creation page", "tech": "sage builder" },
+    "onglet_double": { "magic": "a double", "tech": "clone" },
+    "onglet_prompt": { "magic": "the composed prompt", "tech": "composed prompt" },
+    "onglet_versions": { "magic": "the prompt versions", "tech": "agent prompts" },
+    "onglet_flows": { "magic": "behaviours as flows", "tech": "flow builder" },
+    "onglet_experiences": { "magic": "the experiments", "tech": "experiments" },
+    "onglet_matrice": { "magic": "the rights matrix", "tech": "crud matrix" },
+    "onglet_personas": { "magic": "the personas", "tech": "personas" },
+    "onglet_liste": { "magic": "the born sages", "tech": "agents" },
+    "page_complete_note": { "magic": "the full page also asks yamzy arcanum for its opinion when saving; the birth on the table asks no one", "tech": "saving this page triggers the model validation; guided creation does not" },
+    "naissance_etape_nom": { "magic": "its name", "tech": "1. name" },
+    "naissance_etape_role": { "magic": "its role", "tech": "2. role" },
+    "naissance_etape_persona": { "magic": "its soul", "tech": "3. persona" },
+    "naissance_etape_comportement": { "magic": "its behaviour", "tech": "4. prompt" },
+    "naissance_etape_droits": { "magic": "its rights", "tech": "5. rights" },
+    "naissance_etape_confirmer": { "magic": "the lightning", "tech": "6. confirm" },
+    "naissance_dit_nom": { "magic": "first, a name! a sage without a name is an undeclared variable", "tech": "agent name and icon" },
+    "naissance_dit_role": { "magic": "its role, now: what will it do when it opens its eyes?", "tech": "agent role" },
+    "naissance_dit_persona": { "magic": "its soul! well, its tone: i take it from the castle's personas, i invent nothing", "tech": "starting persona (tone)" },
+    "naissance_dit_comportement": { "magic": "its behaviour: its mission, its limits. watch the prompt compose itself, as the server will compose it", "tech": "mission, guardrails, composed prompt preview" },
+    "naissance_dit_droits": { "magic": "its rights: until the creator ticks anything, it may read; create, update, delete wait for his tick", "tech": "default agent rights" },
+    "naissance_dit_confirmer": { "magic": "all is ready. the creator confirms, i pull the lever. nobody creates a sage behind my back, not even me", "tech": "confirmation by the creator" },
+    "naissance_nom": { "magic": "its name", "tech": "name" },
+    "naissance_icone": { "magic": "its sign", "tech": "icon" },
+    "naissance_role": { "magic": "its role", "tech": "role" },
+    "naissance_persona_aucune": { "magic": "no persona: its tone will come from its mission", "tech": "no persona" },
+    "naissance_ton": { "magic": "its tone, as the personas say it", "tech": "persona tone" },
+    "naissance_mission": { "magic": "its mission", "tech": "description" },
+    "naissance_limites": { "magic": "its limits", "tech": "guardrails" },
+    "naissance_prompt_titre": { "magic": "the prompt it will receive, composed by the sages' contract", "tech": "composed prompt (AgentContract)" },
+    "naissance_droits_texte": { "magic": "its key in the ledger: {cle}. until the creator ticks anything, it may read; create, update and delete wait for his tick", "tech": "key {cle}: read by default; create, update, delete on the creator's decision" },
+    "naissance_droits_lus": { "magic": "i have read its rights", "tech": "rights read" },
+    "naissance_ouvrir_registre": { "magic": "open the ledger", "tech": "open the matrix" },
+    "naissance_precedent": { "magic": "go back", "tech": "previous" },
+    "naissance_suivant": { "magic": "continue", "tech": "next" },
+    "naissance_confirmer": { "magic": "the creator confirms: let the lightning strike!", "tech": "confirm and create" },
+    "naissance_createur_seul": { "magic": "only the creator confirms a birth: i prepare, he signs", "tech": "creation reserved to the creator" },
+    "naissance_erreur": { "magic": "the lightning missed its target: {erreur}", "tech": "creation failed: {erreur}" },
+    "naissance_reussie": { "magic": "{nom} is born! it is in my jars", "tech": "agent {nom} created (id {id})" },
+    "naissance_passer": { "magic": "skip", "tech": "skip" },
+    "naissance_rejouer": { "magic": "watch the birth again", "tech": "replay the cinematic" },
+    "hud_ne": { "magic": "last born: {nom}", "tech": "last agent created: {nom}" },
+    "refus_sans_nom": { "magic": "a name! a sage without a name is an undeclared variable", "tech": "name required" },
+    "refus_nom_trop_long": { "magic": "too long: even volteron has a shorter name. well, almost", "tech": "name too long (60 max)" },
+    "refus_nom_illisible": { "magic": "this name has no letter nor digit: the ledger won't know how to write it", "tech": "name has no usable character" },
+    "refus_sans_role": { "magic": "a role! even volteron has one: cheese taster", "tech": "role required" },
+    "refus_sans_mission": { "magic": "a mission! without one, it makes things up. and i hate embroidery", "tech": "mission required" },
+    "refus_droits_non_lus": { "magic": "read its rights first: you don't let a sage loose without a leash", "tech": "read the rights first" },
+    "refus_pas_le_createur": { "magic": "only the creator confirms a birth: i prepare, he signs", "tech": "creation reserved to the creator" },
+    "cine_orage": { "magic": "let the storm rumble, let science crackle!", "tech": "storm" },
+    "cine_levier": { "magic": "lever number one… no, two… ah, it's the same one. never mind: pull!", "tech": "lever" },
+    "cine_table": { "magic": "up, up! to the sky, little one!", "tech": "the table rises" },
+    "cine_eclair": { "magic": "aaah! lightning! my hair!", "tech": "lightning on the rods" },
+    "cine_sursaut": { "magic": "it moves… it moved! the little finger! it's a start!", "tech": "the body reacts" },
+    "cine_eveil": { "magic": "its eyes… its eyes are opening…", "tech": "awakening" },
+    "cine_debout": { "magic": "aliiive! it's aliiive!", "tech": "the agent stands up" },
+    "cine_hourra": { "magic": "hypothesis, lightning, proof! and one more sage in the castle!", "tech": "creation complete" },
+    "cine_couic": { "magic": "yes, volteron, you were alive like that too once. squeak!", "tech": "the rat squeaks" },
+    "etabli_choisir": { "magic": "pick a sage", "tech": "agent" },
+    "etabli_contrat": { "magic": "the contract prompt, composed as the server composes it", "tech": "AgentContract.pour" },
+    "etabli_chat": { "magic": "what the chat sends it first", "tech": "chat header (handleCustomAgent)" },
+    "etabli_chat_note": { "magic": "its stored prompt, if it has one, is not returned by the server: it is not shown here", "tech": "system_prompt not exposed by the API" },
+    "etabli_orageon": { "magic": "the doctor himself", "tech": "MEDECIN_FOU" },
+    "etabli_aucun": { "magic": "no sage here yet", "tech": "no agent" },
+    "miroir_titre": { "magic": "the mirror of personas", "tech": "personas" },
+    "miroir_ton": { "magic": "its tone", "tech": "tone" },
+    "miroir_phrases": { "magic": "its phrases", "tech": "signature phrases" },
+    "miroir_format": { "magic": "its way of answering", "tech": "output format" },
+    "miroir_vide": { "magic": "the mirror is fogged up: the personas have not arrived", "tech": "personas missing" },
+    "humeur_jubilation": { "magic": "aliiive!", "tech": "joy" },
+    "humeur_eureka": { "magic": "eureka! … ah no, false alarm", "tech": "idea" },
+    "humeur_malice": { "magic": "psst. want to see a sage being born? me too. all the time", "tech": "mischief" },
+    "humeur_foudroye": { "magic": "bzzt! … i'm fine. my hair, less so", "tech": "thunderstruck" },
+    "humeur_tendresse": { "magic": "who's the finest bug in the castle? volteron is!", "tech": "fondness" },
+    "humeur_concentration": { "magic": "hush. lever. focus. volts", "tech": "focus" },
+    "humeur_perplexe": { "magic": "hmm. something is missing. and it's not a bolt", "tech": "puzzled" },
+    "station_diagnostic": { "magic": "the diagnostic bench", "tech": "debug studio" },
+    "station_actions": { "magic": "the cabinet of actions", "tech": "action registry" },
+    "station_pipelines": { "magic": "the pipeline organ", "tech": "pipelines" },
+    "station_diagnostic_dit": { "magic": "my bench! we listen to the sages here, step by step. say “aaah”. no, not you, the flow", "tech": "step-by-step reading of flows and actions" },
+    "station_actions_dit": { "magic": "the cabinet of actions! every tool a sage may use. careful, the wrench bites", "tech": "custom agent actions" },
+    "station_pipelines_dit": { "magic": "the pipeline organ! a sage, then another, then a flow: a fugue in sage major", "tech": "chains of agents, flows and actions" },
+    "onglet_faconner": { "magic": "shape a sage", "tech": "edit an agent" },
+    "onglet_diagnostic": { "magic": "listen", "tech": "step by step" },
+    "onglet_armoire": { "magic": "the cabinet", "tech": "actions" },
+    "onglet_orgue": { "magic": "the organ", "tech": "pipelines" },
+    "st_chargement": { "magic": "the lab is warming its coils…", "tech": "loading…" },
+    "st_erreur": { "magic": "a short circuit: {erreur}", "tech": "error: {erreur}" },
+    "st_reessayer": { "magic": "restart the dynamo", "tech": "retry" },
+    "st_annuler": { "magic": "no, never mind", "tech": "cancel" },
+    "st_chercher": { "magic": "search", "tech": "search" },
+    "st_naissance_etapes": { "magic": "the steps of the birth", "tech": "creation steps" },
+    "st_bocaux_titre": { "magic": "the jars of born sages", "tech": "agents" },
+    "st_bocaux_sous": { "magic": "{n} sages in my jars, {labo} of them born on my table", "tech": "{n} agents, {labo} created in the lab" },
+    "st_bocaux_naitre": { "magic": "bring a sage to life", "tech": "create an agent" },
+    "st_bocaux_filtres": { "magic": "the shelves", "tech": "filters" },
+    "st_bocaux_filtre_tous": { "magic": "all", "tech": "all" },
+    "st_bocaux_filtre_labo": { "magic": "born in the lab", "tech": "created in the lab" },
+    "st_bocaux_filtre_miens": { "magic": "yours", "tech": "mine" },
+    "st_bocaux_filtre_maison": { "magic": "the house", "tech": "system" },
+    "st_bocaux_vide": { "magic": "no jar here: the table awaits its first sage", "tech": "no agent" },
+    "st_bocaux_ne_au_labo": { "magic": "born in the lab", "tech": "created in the lab" },
+    "st_bocaux_maison": { "magic": "of the house", "tech": "system" },
+    "st_bocaux_prompt": { "magic": "its prompt", "tech": "prompt" },
+    "st_bocaux_faconner": { "magic": "shape it", "tech": "edit" },
+    "st_bocaux_renvoyer": { "magic": "send it back to dust", "tech": "delete" },
+    "st_bocaux_renvoyer_oui": { "magic": "yes, really", "tech": "confirm" },
+    "st_faconner_titre": { "magic": "shape a sage", "tech": "edit an agent" },
+    "st_faconner_sous": { "magic": "its name, its role, its mission, its limits: the prompt recomposes before your eyes", "tech": "identity and guardrails; prompt recomposed live" },
+    "st_faconner_choisir": { "magic": "which sage?", "tech": "agent" },
+    "st_faconner_vide": { "magic": "pick a born sage, or go through the jars", "tech": "no agent selected" },
+    "st_faconner_maison": { "magic": "a sage of the house: look, don't touch", "tech": "system agent: read only" },
+    "st_faconner_enregistrer": { "magic": "the creator signs: let's stitch!", "tech": "save" },
+    "st_versions_titre": { "magic": "the prompt versions", "tech": "agent prompts" },
+    "st_versions_sous": { "magic": "{n} engraved prompts, each with its versions", "tech": "{n} versioned prompts" },
+    "st_versions_vide": { "magic": "no engraved prompt yet", "tech": "no prompt" },
+    "st_versions_compte": { "magic": "{n} versions · {car} characters", "tech": "{n} versions · {car} chars" },
+    "st_versions_active": { "magic": "active", "tech": "active" },
+    "st_versions_choisir": { "magic": "pick a prompt on the left", "tech": "pick a prompt" },
+    "st_versions_graver_titre": { "magic": "engrave a new version", "tech": "new version" },
+    "st_versions_nom": { "magic": "its name", "tech": "version" },
+    "st_versions_texte": { "magic": "its text", "tech": "content" },
+    "st_versions_pourquoi": { "magic": "why this change", "tech": "description" },
+    "st_versions_pas_active": { "magic": "the new version is not activated right away: activating it changes what the sage receives", "tech": "the version is not activated" },
+    "st_versions_graver": { "magic": "engrave the version", "tech": "create the version" },
+    "st_diag_titre": { "magic": "the diagnostic bench", "tech": "debug studio" },
+    "st_flows_titre": { "magic": "behaviours as flows", "tech": "flows" },
+    "st_diag_sous": { "magic": "{flows} flows and {actions} actions on the examination table", "tech": "{flows} flows, {actions} actions" },
+    "st_diag_lecture": { "magic": "we listen, we launch nothing", "tech": "read only" },
+    "st_diag_sujets": { "magic": "what we examine", "tech": "items" },
+    "st_diag_flows": { "magic": "the flows", "tech": "flows" },
+    "st_diag_actions": { "magic": "the actions", "tech": "actions" },
+    "st_diag_aucun_flow": { "magic": "no flow yet", "tech": "no flow" },
+    "st_diag_aucune_action": { "magic": "no action yet", "tech": "no action" },
+    "st_diag_sans_etape": { "magic": "no step: this flow does nothing. how restful", "tech": "no step" },
+    "st_diag_choisir": { "magic": "put a flow or an action on the bench", "tech": "pick an item" },
+    "st_diag_pas_d_execution": { "magic": "running it step by step would wake yamzy arcanum: this bench only listens", "tech": "step-by-step execution is not run here" },
+    "st_actions_titre": { "magic": "the cabinet of actions", "tech": "custom actions" },
+    "st_actions_sous": { "magic": "{n} tools hanging in the cabinet", "tech": "{n} available actions" },
+    "st_actions_forger": { "magic": "forge an action", "tech": "create an action" },
+    "st_actions_nom": { "magic": "its name", "tech": "name" },
+    "st_actions_description": { "magic": "what it does", "tech": "description" },
+    "st_actions_sorte": { "magic": "its kind", "tech": "type" },
+    "st_actions_sorte_HTTP": { "magic": "a call", "tech": "http" },
+    "st_actions_sorte_SCRIPT": { "magic": "a script", "tech": "script" },
+    "st_actions_sorte_TRANSFORM": { "magic": "a transformation", "tech": "transform" },
+    "st_actions_methode": { "magic": "the method", "tech": "method" },
+    "st_actions_url": { "magic": "the address", "tech": "url" },
+    "st_actions_code": { "magic": "the code", "tech": "code" },
+    "st_actions_expression": { "magic": "the expression", "tech": "expression" },
+    "st_actions_refus_sans_nom": { "magic": "a name! even a wrench has a name", "tech": "name required" },
+    "st_actions_refus_sans_url": { "magic": "and the address? we don't call the void", "tech": "url required" },
+    "st_actions_refus_sans_code": { "magic": "a script without code is a vial without potion", "tech": "code required" },
+    "st_actions_refus_sans_expression": { "magic": "a transformation of what? we need the expression", "tech": "expression required" },
+    "st_actions_forger_oui": { "magic": "to the anvil!", "tech": "create" },
+    "st_actions_vide": { "magic": "the cabinet is empty: forge the first tool", "tech": "no action" },
+    "st_actions_tienne": { "magic": "yours", "tech": "mine" },
+    "st_actions_jeter": { "magic": "throw it away", "tech": "delete" },
+    "st_pipes_titre": { "magic": "the pipeline organ", "tech": "pipelines" },
+    "st_pipes_sous": { "magic": "{n} tunes on the organ", "tech": "{n} pipelines" },
+    "st_pipes_composer": { "magic": "compose a pipeline", "tech": "create a pipeline" },
+    "st_pipes_nom": { "magic": "its name", "tech": "name" },
+    "st_pipes_description": { "magic": "what it sings", "tech": "description" },
+    "st_pipes_ajouter": { "magic": "add a pipe", "tech": "add a step" },
+    "st_pipes_sages": { "magic": "the sages", "tech": "agents" },
+    "st_pipes_type_agent": { "magic": "sage", "tech": "agent" },
+    "st_pipes_type_flow": { "magic": "flow", "tech": "flow" },
+    "st_pipes_type_action": { "magic": "action", "tech": "action" },
+    "st_pipes_retirer": { "magic": "remove this pipe", "tech": "remove" },
+    "st_pipes_sans_tuyau": { "magic": "an organ without pipes plays nothing: add a sage, a flow or an action", "tech": "no step" },
+    "st_pipes_eteint": { "magic": "it is born switched off, played by hand: nothing leaves without you", "tech": "created disabled, manual trigger" },
+    "st_pipes_composer_oui": { "magic": "let the organ play!", "tech": "create" },
+    "st_pipes_vide": { "magic": "the organ is silent: compose the first tune", "tech": "no pipeline" },
+    "st_pipes_allume": { "magic": "on", "tech": "active" },
+    "st_pipes_eteint_court": { "magic": "off", "tech": "inactive" },
+    "st_pipes_etapes": { "magic": "{n} pipes · trigger: {declencheur}", "tech": "{n} steps · {declencheur}" },
+    "st_pipes_jeter": { "magic": "dismantle it", "tech": "delete" },
+    "st_registre_titre": { "magic": "the ledger of rights", "tech": "agent rights" },
+    "st_registre_sous": { "magic": "{sages} sages, {objets} objects of the world: one sage at a time", "tech": "{sages} agents · {objets} objects" },
+    "st_registre_createur": { "magic": "you are the creator: you tick", "tech": "creator: edit" },
+    "st_registre_lecture": { "magic": "read only: only the creator ticks", "tech": "read only" },
+    "st_registre_porte_allumee": { "magic": "the gate of rights is lit", "tech": "rights enforced" },
+    "st_registre_porte_eteinte": { "magic": "the gate of rights is dark", "tech": "rights not enforced" },
+    "st_registre_sage": { "magic": "the sage", "tech": "agent" },
+    "st_registre_lieu": { "magic": "the place", "tech": "room" },
+    "st_registre_tous_lieux": { "magic": "every place", "tech": "all rooms" },
+    "st_registre_vide": { "magic": "nothing matches", "tech": "no object" },
+    "st_registre_defaut": { "magic": "default", "tech": "default" },
+    "st_registre_defaut_detail": { "magic": "nothing ticked: reading is allowed, the rest waits for the creator", "tech": "default value: read only" },
+    "st_registre_actions": { "magic": "actions", "tech": "actions" },
+    "st_registre_lettres": { "magic": "{sage}'s rights on {objet}", "tech": "{sage} rights on {objet}" },
+    "st_registre_lettre_C": { "magic": "create", "tech": "create" },
+    "st_registre_lettre_R": { "magic": "read", "tech": "read" },
+    "st_registre_lettre_U": { "magic": "update", "tech": "update" },
+    "st_registre_lettre_D": { "magic": "delete", "tech": "delete" },
+    "st_registre_compte": { "magic": "{vus} objects out of {total}", "tech": "{vus} / {total}" },
+    "st_registre_plus": { "magic": "twelve more", "tech": "show more" },
+    "st_registre_enregistre": { "magic": "engraved in the ledger: {sage} · {objet}", "tech": "saved: {sage} · {objet}" },
+    "st_miroir_sous": { "magic": "{n} personas, as the castle describes them", "tech": "{n} personas" },
+    "fete_sage": { "magic": "{nom} is born! aliiive!", "tech": "agent {nom} created" },
+    "fete_faconne": { "magic": "{nom}, freshly stitched! the creator signed, the prompt followed", "tech": "agent {nom} edited" },
+    "fete_action": { "magic": "a brand-new action: {nom}! hung in the cabinet, still warm", "tech": "action {nom} created" },
+    "fete_pipeline": { "magic": "{nom}! the organ plays a new chord, volteron's whiskers tremble", "tech": "pipeline {nom} created" },
+    "fete_prompt": { "magic": "engraved: {nom}! one more version in the grimoire of prompts", "tech": "version {nom} created" },
+    "fete_droit": { "magic": "right granted: {nom}. the ledger shivered", "tech": "right granted: {nom}" },
+    "fete_suppression": { "magic": "{nom}, sent back to dust. farewell, little thing", "tech": "{nom} deleted" },
+    "rituel_titre_nom": { "magic": "engrave its name", "tech": "agent name" },
+    "rituel_titre_ame": { "magic": "a vial for its soul", "tech": "persona" },
+    "rituel_titre_ingredients": { "magic": "pour its limits into the vat", "tech": "guardrails" },
+    "rituel_titre_droits": { "magic": "stamp the ledger", "tech": "rights" },
+    "rituel_titre_levier": { "magic": "pull the big lever!", "tech": "confirm" },
+    "rituel_dit_nom": { "magic": "touch the table's slab, then engrave its name on the keyboard; enter seals it", "tech": "click the table, type the name, enter" },
+    "rituel_dit_ame": { "magic": "take a vial from the apothecary: its beast will give it a soul and a role", "tech": "click a vial: persona and role" },
+    "rituel_dit_ingredients": { "magic": "pour into the vat: each pour, one limit. then stamp the ledger", "tech": "click the vat (guardrails), then the lectern" },
+    "rituel_dit_droits": { "magic": "stamp the ledger, at the lectern", "tech": "click the lectern" },
+    "rituel_dit_levier": { "magic": "all is ready. pull the table's big lever! well, the creator pulls it", "tech": "click the big lever (creator)" },
+    "rituel_plaque": { "magic": "the plate is hot: engrave, engrave! enter to seal", "tech": "name entry active" },
+    "rituel_scelle": { "magic": "{nom}! a fine name, it cracks like lightning", "tech": "name: {nom}" },
+    "rituel_fiole": { "magic": "the vial is drunk: {role}! volteron tasted it, he's fine. i think", "tech": "role: {role}" },
+    "rituel_verse": { "magic": "glug glug: “{trait}” ({n} / {total})", "tech": "guardrail {n}/{total}: {trait}" },
+    "rituel_tampon": { "magic": "stamped! its rights are read, the ledger shivered", "tech": "rights read" },
+    "rituel_pas_ca": { "magic": "not that! {attendu}", "tech": "expected step: {attendu}" },
+    "rituel_miroir": { "magic": "what you do in the lab is written here", "tech": "synced with the 3d lab" },
+    "orgue_relie": { "magic": "pipe connected: {sage} (number {n} of the tune)", "tech": "step {n}: {sage}" },
+    "orgue_tuyau_vide": { "magic": "that pipe carries no sage. it whistles, that's all", "tech": "no agent on this pipe" },
+    "orgue_sans_tuyau": { "magic": "a tune without pipes? connect a pipe to a sage first", "tech": "no step connected" },
+    "orgue_air_description": { "magic": "played on the organ of fulgurin's lab", "tech": "created in the 3d lab" },
+    "orgue_chaine_3d": { "magic": "the tune being born at the organ", "tech": "pipeline in progress (3d)" },
+    "orgue_jouer_au_clavier": { "magic": "touch the organ's keyboard to play it", "tech": "click the keyboard to create" },
+    "recompense_prendre": { "magic": "take the scroll, and double again", "tech": "take it and start again" }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

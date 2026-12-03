@@ -1,0 +1,2290 @@
+{
+ "salles": {
+  "mt01_titre": {
+   "magic": "les lois sans le temps",
+   "tech": "MT-01 · où le temps se cache dans une loi"
+  },
+  "mt01_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt01_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « les lois sans le temps ».",
+   "tech": "mt-01 : la pratique du cours, au fulminaire."
+  },
+  "mt01_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt01_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt01_badge_titre": {
+   "magic": "Fulminaire · les lois sans le temps",
+   "tech": "mt-01 réussi"
+  },
+  "mt01_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt01_verdict_ok": {
+   "magic": "les lois sans le temps : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-01 validée : {xp} xp."
+  },
+  "mt01_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-01 non validée : la preuve n'a pas été écrite."
+  },
+  "mt01_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-01 : aucun verdict."
+  },
+  "mt01_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-01 non simulée : sortie."
+  },
+  "mt01_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt01_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt01_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt01_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt01_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt01_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt01_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt01_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt01_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt01_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt01_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt01_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt01_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt01_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt01_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt01_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt01_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt01_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt01_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt01_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt01_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt01_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt01_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt01_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-01."
+  },
+  "mt01_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt01_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt01_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt01_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt01_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt01_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt01_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt01_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt01_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt01_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt01_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt01_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt01_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt01_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt01_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt01_prop_paillasse": {
+   "magic": "un boulet de 2 kg roule sur la paillasse ; sa position suit x(t) = 3t² (mètres, secondes).",
+   "tech": "un boulet de 2 kg roule sur la paillasse ; sa position suit x(t) = 3t² (mètres, secondes)."
+  },
+  "mt01_prop_orgue": {
+   "magic": "masse : 2 kg · position : x(t) = 3t² · cherché : la force qui le pousse, en newtons.",
+   "tech": "masse : 2 kg · position : x(t) = 3t² · cherché : la force qui le pousse, en newtons."
+  },
+  "mt01_saisie_demontrer": {
+   "magic": "Écris la force, en newtons",
+   "tech": "Écris la force, en newtons"
+  },
+  "mt01_invite_demontrer": {
+   "magic": "un nombre : F = m·a, en newtons",
+   "tech": "un nombre : F = m·a, en newtons"
+  },
+  "mt01_aide_h4": {
+   "magic": "dérive deux fois x(t) pour obtenir l'accélération, puis multiplie par la masse : F = m·a.",
+   "tech": "dérive deux fois x(t) pour obtenir l'accélération, puis multiplie par la masse : F = m·a."
+  },
+  "mt01_aide_h5": {
+   "magic": "v(t) = 6t, puis a = 6 m/s², puis F = 2 × 6 = …",
+   "tech": "v(t) = 6t, puis a = 6 m/s², puis F = 2 × 6 = …"
+  },
+  "mt01_transfert": {
+   "magic": "le temps se cachait dans la dérivée seconde : sans t, pas d'accélération, pas de force.",
+   "tech": "le temps se cachait dans la dérivée seconde : sans t, pas d'accélération, pas de force."
+  },
+  "mt02_titre": {
+   "magic": "l'univers sans horloge",
+   "tech": "MT-02 · une évolution relative à une autre grandeur"
+  },
+  "mt02_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt02_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « l'univers sans horloge ».",
+   "tech": "mt-02 : la pratique du cours, au fulminaire."
+  },
+  "mt02_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt02_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt02_badge_titre": {
+   "magic": "Fulminaire · l'univers sans horloge",
+   "tech": "mt-02 réussi"
+  },
+  "mt02_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt02_verdict_ok": {
+   "magic": "l'univers sans horloge : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-02 validée : {xp} xp."
+  },
+  "mt02_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-02 non validée : la preuve n'a pas été écrite."
+  },
+  "mt02_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-02 : aucun verdict."
+  },
+  "mt02_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-02 non simulée : sortie."
+  },
+  "mt02_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt02_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt02_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt02_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt02_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt02_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt02_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt02_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt02_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt02_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt02_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt02_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt02_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt02_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt02_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt02_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt02_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt02_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt02_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt02_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt02_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt02_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt02_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt02_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-02."
+  },
+  "mt02_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt02_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt02_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt02_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt02_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt02_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt02_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt02_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt02_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt02_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt02_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt02_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt02_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt02_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt02_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt02_prop_paillasse": {
+   "magic": "deux particules filent sur la paillasse : X, et Y qui sert d'horloge ; toutes deux partent de zéro.",
+   "tech": "deux particules filent sur la paillasse : X, et Y qui sert d'horloge ; toutes deux partent de zéro."
+  },
+  "mt02_prop_orgue": {
+   "magic": "v_x = 3 · v_y = 1,5 · l'horloge Y marque 4 · cherché : la position de X.",
+   "tech": "v_x = 3 · v_y = 1,5 · l'horloge Y marque 4 · cherché : la position de X."
+  },
+  "mt02_saisie_demontrer": {
+   "magic": "Écris la position de X",
+   "tech": "Écris la position de X"
+  },
+  "mt02_invite_demontrer": {
+   "magic": "un nombre : x(y) = x₀ + (v_x / v_y)(y − y₀)",
+   "tech": "un nombre : x(y) = x₀ + (v_x / v_y)(y − y₀)"
+  },
+  "mt02_aide_h4": {
+   "magic": "élimine t : x(y) = x₀ + (v_x / v_y)(y − y₀), à condition que v_y ≠ 0.",
+   "tech": "élimine t : x(y) = x₀ + (v_x / v_y)(y − y₀), à condition que v_y ≠ 0."
+  },
+  "mt02_aide_h5": {
+   "magic": "x = 0 + (3 / 1,5) × (4 − 0) = …",
+   "tech": "x = 0 + (3 / 1,5) × (4 − 0) = …"
+  },
+  "mt02_transfert": {
+   "magic": "le temps a été remplacé par une horloge du même univers, pas supprimé.",
+   "tech": "le temps a été remplacé par une horloge du même univers, pas supprimé."
+  },
+  "mt03_titre": {
+   "magic": "la flèche et les traces",
+   "tech": "MT-03 · entropie et direction des phénomènes"
+  },
+  "mt03_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt03_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « la flèche et les traces ».",
+   "tech": "mt-03 : la pratique du cours, au fulminaire."
+  },
+  "mt03_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt03_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt03_badge_titre": {
+   "magic": "Fulminaire · la flèche et les traces",
+   "tech": "mt-03 réussi"
+  },
+  "mt03_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt03_verdict_ok": {
+   "magic": "la flèche et les traces : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-03 validée : {xp} xp."
+  },
+  "mt03_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-03 non validée : la preuve n'a pas été écrite."
+  },
+  "mt03_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-03 : aucun verdict."
+  },
+  "mt03_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-03 non simulée : sortie."
+  },
+  "mt03_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt03_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt03_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt03_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt03_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt03_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt03_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt03_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt03_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt03_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt03_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt03_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt03_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt03_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt03_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt03_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt03_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt03_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt03_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt03_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt03_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt03_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt03_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt03_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-03."
+  },
+  "mt03_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt03_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt03_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt03_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt03_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt03_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt03_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt03_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt03_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt03_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt03_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt03_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt03_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt03_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt03_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt03_prop_paillasse": {
+   "magic": "10 particules d'un gaz sont lâchées d'une demi-boîte dans la boîte entière.",
+   "tech": "10 particules d'un gaz sont lâchées d'une demi-boîte dans la boîte entière."
+  },
+  "mt03_prop_orgue": {
+   "magic": "N = 10 · volume multiplié par 2 · cherché : ΔS / k_B, avec deux décimales.",
+   "tech": "N = 10 · volume multiplié par 2 · cherché : ΔS / k_B, avec deux décimales."
+  },
+  "mt03_saisie_demontrer": {
+   "magic": "Écris ΔS / k_B",
+   "tech": "Écris ΔS / k_B"
+  },
+  "mt03_invite_demontrer": {
+   "magic": "un nombre, deux décimales",
+   "tech": "un nombre, deux décimales"
+  },
+  "mt03_aide_h4": {
+   "magic": "ΔS = N k_B ln(V_après / V_avant).",
+   "tech": "ΔS = N k_B ln(V_après / V_avant)."
+  },
+  "mt03_aide_h5": {
+   "magic": "ΔS / k_B = 10 × ln 2 = …",
+   "tech": "ΔS / k_B = 10 × ln 2 = …"
+  },
+  "mt03_transfert": {
+   "magic": "la flèche du temps n'est dans aucune équation microscopique : elle est dans le nombre des arrangements.",
+   "tech": "la flèche du temps n'est dans aucune équation microscopique : elle est dans le nombre des arrangements."
+  },
+  "mt04_titre": {
+   "magic": "le présent qui avance",
+   "tech": "MT-04 · les conceptions du présent"
+  },
+  "mt04_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt04_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « le présent qui avance ».",
+   "tech": "mt-04 : la pratique du cours, au fulminaire."
+  },
+  "mt04_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt04_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt04_badge_titre": {
+   "magic": "Fulminaire · le présent qui avance",
+   "tech": "mt-04 réussi"
+  },
+  "mt04_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt04_verdict_ok": {
+   "magic": "le présent qui avance : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-04 validée : {xp} xp."
+  },
+  "mt04_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-04 non validée : la preuve n'a pas été écrite."
+  },
+  "mt04_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-04 : aucun verdict."
+  },
+  "mt04_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-04 non simulée : sortie."
+  },
+  "mt04_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt04_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt04_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt04_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt04_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt04_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt04_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt04_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt04_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt04_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt04_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt04_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt04_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt04_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt04_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt04_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt04_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt04_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt04_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt04_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt04_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt04_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt04_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt04_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-04."
+  },
+  "mt04_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt04_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt04_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt04_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt04_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt04_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt04_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt04_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt04_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt04_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt04_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt04_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt04_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt04_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt04_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt04_prop_paillasse": {
+   "magic": "gravé sur la paillasse : « chaque événement nouveau s'ajoute au réel ; ce qui a eu lieu reste réel ; demain n'est encore rien. »",
+   "tech": "gravé sur la paillasse : « chaque événement nouveau s'ajoute au réel ; ce qui a eu lieu reste réel ; demain n'est encore rien. »"
+  },
+  "mt04_prop_orgue": {
+   "magic": "présentisme : seul le présent existe · éternalisme : passé, présent et futur appartiennent à l'espace-temps · bloc croissant : le passé et le présent existent, le futur pas encore.",
+   "tech": "présentisme : seul le présent existe · éternalisme : passé, présent et futur appartiennent à l'espace-temps · bloc croissant : le passé et le présent existent, le futur pas encore."
+  },
+  "mt04_saisie_demontrer": {
+   "magic": "Écris le nom de la conception",
+   "tech": "Écris le nom de la conception"
+  },
+  "mt04_invite_demontrer": {
+   "magic": "présentisme, éternalisme ou bloc croissant",
+   "tech": "présentisme, éternalisme ou bloc croissant"
+  },
+  "mt04_aide_h4": {
+   "magic": "compare ce qui existe selon la phrase : le passé ? le présent ? le futur ?",
+   "tech": "compare ce qui existe selon la phrase : le passé ? le présent ? le futur ?"
+  },
+  "mt04_aide_h5": {
+   "magic": "le passé : oui ; le présent : oui ; le futur : non. une seule conception dit exactement cela.",
+   "tech": "le passé : oui ; le présent : oui ; le futur : non. une seule conception dit exactement cela."
+  },
+  "mt04_transfert": {
+   "magic": "une seconde par seconde ne mesure rien : pas besoin d'un second temps pour faire avancer le premier.",
+   "tech": "une seconde par seconde ne mesure rien : pas besoin d'un second temps pour faire avancer le premier."
+  },
+  "mt05_titre": {
+   "magic": "l'épreuve de la relativité",
+   "tech": "MT-05 · le temps propre"
+  },
+  "mt05_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt05_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « l'épreuve de la relativité ».",
+   "tech": "mt-05 : la pratique du cours, au fulminaire."
+  },
+  "mt05_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt05_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt05_badge_titre": {
+   "magic": "Fulminaire · l'épreuve de la relativité",
+   "tech": "mt-05 réussi"
+  },
+  "mt05_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt05_verdict_ok": {
+   "magic": "l'épreuve de la relativité : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-05 validée : {xp} xp."
+  },
+  "mt05_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-05 non validée : la preuve n'a pas été écrite."
+  },
+  "mt05_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-05 : aucun verdict."
+  },
+  "mt05_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-05 non simulée : sortie."
+  },
+  "mt05_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt05_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt05_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt05_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt05_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt05_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt05_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt05_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt05_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt05_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt05_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt05_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt05_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt05_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt05_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt05_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt05_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt05_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt05_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt05_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt05_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt05_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt05_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt05_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-05."
+  },
+  "mt05_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt05_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt05_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt05_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt05_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt05_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt05_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt05_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt05_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt05_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt05_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt05_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt05_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt05_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt05_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt05_prop_paillasse": {
+   "magic": "une horloge est lancée à travers le labo à 0,8 c.",
+   "tech": "une horloge est lancée à travers le labo à 0,8 c."
+  },
+  "mt05_prop_orgue": {
+   "magic": "vitesse : 0,8 c · durée dans le référentiel du labo : 25 s · cherché : son temps propre, en secondes.",
+   "tech": "vitesse : 0,8 c · durée dans le référentiel du labo : 25 s · cherché : son temps propre, en secondes."
+  },
+  "mt05_saisie_demontrer": {
+   "magic": "Écris le temps propre, en secondes",
+   "tech": "Écris le temps propre, en secondes"
+  },
+  "mt05_invite_demontrer": {
+   "magic": "un nombre : Δτ = Δt √(1 − v²/c²)",
+   "tech": "un nombre : Δτ = Δt √(1 − v²/c²)"
+  },
+  "mt05_aide_h4": {
+   "magic": "Δτ = Δt √(1 − v²/c²) : n'oublie pas le carré.",
+   "tech": "Δτ = Δt √(1 − v²/c²) : n'oublie pas le carré."
+  },
+  "mt05_aide_h5": {
+   "magic": "√(1 − 0,64) = √0,36 = 0,6, puis Δτ = 25 × 0,6 = …",
+   "tech": "√(1 − 0,64) = √0,36 = 0,6, puis Δτ = 25 × 0,6 = …"
+  },
+  "mt05_transfert": {
+   "magic": "la dilatation du temps est physique : elle existe sans aucun observateur conscient.",
+   "tech": "la dilatation du temps est physique : elle existe sans aucun observateur conscient."
+  },
+  "mt06_titre": {
+   "magic": "éliminer t, puis départager",
+   "tech": "MT-06 · une loi sans temps explicite"
+  },
+  "mt06_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt06_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « éliminer t, puis départager ».",
+   "tech": "mt-06 : la pratique du cours, au fulminaire."
+  },
+  "mt06_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt06_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt06_badge_titre": {
+   "magic": "Fulminaire · éliminer t, puis départager",
+   "tech": "mt-06 réussi"
+  },
+  "mt06_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt06_verdict_ok": {
+   "magic": "éliminer t, puis départager : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-06 validée : {xp} xp."
+  },
+  "mt06_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-06 non validée : la preuve n'a pas été écrite."
+  },
+  "mt06_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-06 : aucun verdict."
+  },
+  "mt06_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-06 non simulée : sortie."
+  },
+  "mt06_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt06_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt06_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt06_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt06_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt06_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt06_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt06_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt06_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt06_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt06_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt06_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt06_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt06_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt06_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt06_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt06_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt06_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt06_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt06_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt06_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt06_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt06_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt06_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-06."
+  },
+  "mt06_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt06_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt06_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt06_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt06_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt06_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt06_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt06_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt06_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt06_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt06_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt06_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt06_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt06_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt06_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt06_prop_paillasse": {
+   "magic": "deux bocaux refroidissent dans le labo ; on lit le thermomètre de B, jamais l'horloge.",
+   "tech": "deux bocaux refroidissent dans le labo ; on lit le thermomètre de B, jamais l'horloge."
+  },
+  "mt06_prop_orgue": {
+   "magic": "T_amb = 20 °C · T_A0 = 60 °C · T_B0 = 40 °C · k_A / k_B = 2 · on lit T_B = 30 °C · cherché : T_A, en degrés.",
+   "tech": "T_amb = 20 °C · T_A0 = 60 °C · T_B0 = 40 °C · k_A / k_B = 2 · on lit T_B = 30 °C · cherché : T_A, en degrés."
+  },
+  "mt06_saisie_demontrer": {
+   "magic": "Écris la température de A, en degrés",
+   "tech": "Écris la température de A, en degrés"
+  },
+  "mt06_invite_demontrer": {
+   "magic": "un nombre, en °C",
+   "tech": "un nombre, en °C"
+  },
+  "mt06_aide_h4": {
+   "magic": "T_A = T_amb + (T_A0 − T_amb)((T_B − T_amb)/(T_B0 − T_amb))^(k_A/k_B).",
+   "tech": "T_A = T_amb + (T_A0 − T_amb)((T_B − T_amb)/(T_B0 − T_amb))^(k_A/k_B)."
+  },
+  "mt06_aide_h5": {
+   "magic": "T_A = 20 + 40 × ((30 − 20) / 20)² = 20 + 40 × 0,25 = …",
+   "tech": "T_A = 20 + 40 × ((30 − 20) / 20)² = 20 + 40 × 0,25 = …"
+  },
+  "mt06_transfert": {
+   "magic": "on peut décrire sans heure ; mais la relation vient d'une dynamique temporelle : elle ne prouve pas l'absence du temps.",
+   "tech": "on peut décrire sans heure ; mais la relation vient d'une dynamique temporelle : elle ne prouve pas l'absence du temps."
+  },
+  "mt07_titre": {
+   "magic": "prédire sans tout le passé",
+   "tech": "MT-07 · chaîne de Markov et décision"
+  },
+  "mt07_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt07_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « prédire sans tout le passé ».",
+   "tech": "mt-07 : la pratique du cours, au fulminaire."
+  },
+  "mt07_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt07_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt07_badge_titre": {
+   "magic": "Fulminaire · prédire sans tout le passé",
+   "tech": "mt-07 réussi"
+  },
+  "mt07_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt07_verdict_ok": {
+   "magic": "prédire sans tout le passé : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-07 validée : {xp} xp."
+  },
+  "mt07_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-07 non validée : la preuve n'a pas été écrite."
+  },
+  "mt07_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-07 : aucun verdict."
+  },
+  "mt07_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-07 non simulée : sortie."
+  },
+  "mt07_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt07_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt07_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt07_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt07_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt07_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt07_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt07_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt07_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt07_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt07_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt07_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt07_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt07_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt07_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt07_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt07_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt07_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt07_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt07_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt07_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt07_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt07_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt07_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-07."
+  },
+  "mt07_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt07_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt07_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt07_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt07_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt07_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt07_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt07_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt07_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt07_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt07_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt07_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt07_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt07_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt07_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt07_prop_paillasse": {
+   "magic": "une chaîne à deux états, A et B, part de A ; on regarde deux pas plus loin.",
+   "tech": "une chaîne à deux états, A et B, part de A ; on regarde deux pas plus loin."
+  },
+  "mt07_prop_orgue": {
+   "magic": "P(A→A) = 0,9 · P(A→B) = 0,1 · P(B→A) = 0,4 · P(B→B) = 0,6 · cherché : P(X_n+2 = A | X_n = A).",
+   "tech": "P(A→A) = 0,9 · P(A→B) = 0,1 · P(B→A) = 0,4 · P(B→B) = 0,6 · cherché : P(X_n+2 = A | X_n = A)."
+  },
+  "mt07_saisie_demontrer": {
+   "magic": "Écris la probabilité",
+   "tech": "Écris la probabilité"
+  },
+  "mt07_invite_demontrer": {
+   "magic": "un nombre (0,85 ou 85 %)",
+   "tech": "un nombre (0,85 ou 85 %)"
+  },
+  "mt07_aide_h4": {
+   "magic": "additionne les probabilités de tous les chemins de deux pas qui finissent en A.",
+   "tech": "additionne les probabilités de tous les chemins de deux pas qui finissent en A."
+  },
+  "mt07_aide_h5": {
+   "magic": "A→A→A : 0,9 × 0,9 ; A→B→A : 0,1 × 0,4 ; total = …",
+   "tech": "A→A→A : 0,9 × 0,9 ; A→B→A : 0,1 × 0,4 ; total = …"
+  },
+  "mt07_transfert": {
+   "magic": "on prédit une distribution, pas l'événement : le futur reste à tirer.",
+   "tech": "on prédit une distribution, pas l'événement : le futur reste à tirer."
+  },
+  "mt08_titre": {
+   "magic": "la totalité et ses projections",
+   "tech": "MT-08 · perception partielle et trace bruitée"
+  },
+  "mt08_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt08_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « la totalité et ses projections ».",
+   "tech": "mt-08 : la pratique du cours, au fulminaire."
+  },
+  "mt08_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt08_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt08_badge_titre": {
+   "magic": "Fulminaire · la totalité et ses projections",
+   "tech": "mt-08 réussi"
+  },
+  "mt08_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt08_verdict_ok": {
+   "magic": "la totalité et ses projections : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-08 validée : {xp} xp."
+  },
+  "mt08_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-08 non validée : la preuve n'a pas été écrite."
+  },
+  "mt08_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-08 : aucun verdict."
+  },
+  "mt08_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-08 non simulée : sortie."
+  },
+  "mt08_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt08_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt08_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt08_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt08_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt08_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt08_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt08_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt08_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt08_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt08_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt08_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt08_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt08_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt08_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt08_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt08_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt08_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt08_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt08_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt08_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt08_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt08_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt08_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-08."
+  },
+  "mt08_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt08_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt08_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt08_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt08_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt08_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt08_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt08_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt08_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt08_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt08_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt08_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt08_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt08_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt08_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt08_prop_paillasse": {
+   "magic": "un souvenir passe par un canal sensoriel, puis par la mémoire ; chaque canal peut inverser le bit.",
+   "tech": "un souvenir passe par un canal sensoriel, puis par la mémoire ; chaque canal peut inverser le bit."
+  },
+  "mt08_prop_orgue": {
+   "magic": "erreur du canal sensoriel : p = 0,05 · erreur de la mémoire : q = 0,1 · cherché : l'erreur r de la trace.",
+   "tech": "erreur du canal sensoriel : p = 0,05 · erreur de la mémoire : q = 0,1 · cherché : l'erreur r de la trace."
+  },
+  "mt08_saisie_demontrer": {
+   "magic": "Écris l'erreur de la trace",
+   "tech": "Écris l'erreur de la trace"
+  },
+  "mt08_invite_demontrer": {
+   "magic": "un nombre (0,14 ou 14 %)",
+   "tech": "un nombre (0,14 ou 14 %)"
+  },
+  "mt08_aide_h4": {
+   "magic": "r = p + q − 2pq : deux erreurs successives se compensent.",
+   "tech": "r = p + q − 2pq : deux erreurs successives se compensent."
+  },
+  "mt08_aide_h5": {
+   "magic": "r = 0,05 + 0,1 − 2 × 0,05 × 0,1 = …",
+   "tech": "r = 0,05 + 0,1 − 2 × 0,05 × 0,1 = …"
+  },
+  "mt08_transfert": {
+   "magic": "la trace en sait moins que le signal : une projection perd de l'information.",
+   "tech": "la trace en sait moins que le signal : une projection perd de l'information."
+  },
+  "mt09_titre": {
+   "magic": "peut-on prouver la totalité ?",
+   "tech": "MT-09 · équivalence observationnelle"
+  },
+  "mt09_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt09_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « peut-on prouver la totalité ? ».",
+   "tech": "mt-09 : la pratique du cours, au fulminaire."
+  },
+  "mt09_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt09_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt09_badge_titre": {
+   "magic": "Fulminaire · peut-on prouver la totalité ?",
+   "tech": "mt-09 réussi"
+  },
+  "mt09_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt09_verdict_ok": {
+   "magic": "peut-on prouver la totalité ? : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-09 validée : {xp} xp."
+  },
+  "mt09_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-09 non validée : la preuve n'a pas été écrite."
+  },
+  "mt09_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-09 : aucun verdict."
+  },
+  "mt09_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-09 non simulée : sortie."
+  },
+  "mt09_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt09_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt09_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt09_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt09_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt09_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt09_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt09_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt09_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt09_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt09_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt09_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt09_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt09_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt09_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt09_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt09_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt09_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt09_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt09_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt09_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt09_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt09_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt09_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-09."
+  },
+  "mt09_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt09_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt09_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt09_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt09_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt09_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt09_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt09_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt09_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt09_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt09_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt09_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt09_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt09_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt09_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt09_prop_paillasse": {
+   "magic": "deux coffrets, deux modèles du monde ; on veut les reconnaître au mieux.",
+   "tech": "deux coffrets, deux modèles du monde ; on veut les reconnaître au mieux."
+  },
+  "mt09_prop_orgue": {
+   "magic": "distance de variation totale entre leurs lois d'observation : TV = 0,4 · hypothèses équiprobables · cherché : la meilleure probabilité de succès.",
+   "tech": "distance de variation totale entre leurs lois d'observation : TV = 0,4 · hypothèses équiprobables · cherché : la meilleure probabilité de succès."
+  },
+  "mt09_saisie_demontrer": {
+   "magic": "Écris la meilleure probabilité de succès",
+   "tech": "Écris la meilleure probabilité de succès"
+  },
+  "mt09_invite_demontrer": {
+   "magic": "un nombre (0,7 ou 70 %)",
+   "tech": "un nombre (0,7 ou 70 %)"
+  },
+  "mt09_aide_h4": {
+   "magic": "P_succès = (1 + TV) / 2.",
+   "tech": "P_succès = (1 + TV) / 2."
+  },
+  "mt09_aide_h5": {
+   "magic": "P_succès = (1 + 0,4) / 2 = …",
+   "tech": "P_succès = (1 + 0,4) / 2 = …"
+  },
+  "mt09_transfert": {
+   "magic": "sans différence de prédictions, aucun test : la totalité reste à mériter.",
+   "tech": "sans différence de prédictions, aucun test : la totalité reste à mériter."
+  },
+  "mt10_titre": {
+   "magic": "souvenirs et flèche sans horloge",
+   "tech": "MT-10 · flèche statistique du temps"
+  },
+  "mt10_chargement": {
+   "magic": "les bobines du fulminaire se chargent…",
+   "tech": "chargement de la pratique…"
+  },
+  "mt10_porte_entree": {
+   "magic": "le fulminaire, sur la falaise : la pratique du cours « souvenirs et flèche sans horloge ».",
+   "tech": "mt-10 : la pratique du cours, au fulminaire."
+  },
+  "mt10_objectif": {
+   "magic": "lis la paillasse et l'orgue des mesures, puis écris ta preuve au grimoire, à la baguette.",
+   "tech": "lis l'expérience et les mesures, calcule, écris le résultat au grimoire."
+  },
+  "mt10_hud_objet_central": {
+   "magic": "la paillasse du docteur",
+   "tech": "l'expérience"
+  },
+  "mt10_badge_titre": {
+   "magic": "Fulminaire · souvenirs et flèche sans horloge",
+   "tech": "mt-10 réussi"
+  },
+  "mt10_badge": {
+   "magic": "le calcul juste, et la méthode qui va avec.",
+   "tech": "résultat juste, méthode suivie : expérience, mesures, preuve."
+  },
+  "mt10_verdict_ok": {
+   "magic": "souvenirs et flèche sans horloge : expérience réussie, {xp} points d'expérience.",
+   "tech": "mt-10 validée : {xp} xp."
+  },
+  "mt10_verdict_ko": {
+   "magic": "tu es sorti avant la preuve. le grimoire t'attend.",
+   "tech": "mt-10 non validée : la preuve n'a pas été écrite."
+  },
+  "mt10_verdict_absent": {
+   "magic": "pas encore de verdict pour cette expérience.",
+   "tech": "mt-10 : aucun verdict."
+  },
+  "mt10_sim_sortie": {
+   "magic": "le fulminaire n'est pas joué par la rentrée : on sort.",
+   "tech": "mt-10 non simulée : sortie."
+  },
+  "mt10_obj_paillasse": {
+   "magic": "la paillasse",
+   "tech": "l'expérience"
+  },
+  "mt10_obj_orgue": {
+   "magic": "l'orgue des mesures",
+   "tech": "les mesures"
+  },
+  "mt10_obj_grimoire": {
+   "magic": "le grimoire",
+   "tech": "la preuve"
+  },
+  "mt10_obj_porte": {
+   "magic": "la porte du labo",
+   "tech": "la sortie"
+  },
+  "mt10_obj_repere_prof": {
+   "magic": "la place du docteur",
+   "tech": "la place de l'hôte"
+  },
+  "mt10_obj_repere_yametoile": {
+   "magic": "la place de la yamétoile",
+   "tech": "la place de la guide"
+  },
+  "mt10_texte_paillasse": {
+   "magic": "la paillasse du docteur : l'expérience du jour y est posée.",
+   "tech": "l'énoncé de l'expérience."
+  },
+  "mt10_texte_orgue": {
+   "magic": "l'orgue des mesures : chaque tuyau porte une valeur.",
+   "tech": "les données de l'expérience."
+  },
+  "mt10_texte_grimoire": {
+   "magic": "le grimoire : on y écrit la preuve, à la baguette.",
+   "tech": "le champ de la réponse."
+  },
+  "mt10_texte_porte": {
+   "magic": "la porte du labo : elle s'ouvre quand la preuve est écrite.",
+   "tech": "la sortie, ouverte une fois la pratique réussie."
+  },
+  "mt10_prop_grimoire": {
+   "magic": "écrire ici la preuve, à la baguette",
+   "tech": "réponse attendue au grimoire"
+  },
+  "mt10_action_demontrer": {
+   "magic": "écrire la preuve",
+   "tech": "répondre"
+  },
+  "mt10_etat_a_lire": {
+   "magic": "à lire",
+   "tech": "à lire"
+  },
+  "mt10_etat_lu": {
+   "magic": "lu",
+   "tech": "lu"
+  },
+  "mt10_etat_attend": {
+   "magic": "attend la preuve",
+   "tech": "attend la réponse"
+  },
+  "mt10_etat_ecrit": {
+   "magic": "preuve écrite",
+   "tech": "répondu"
+  },
+  "mt10_toast_preuve": {
+   "magic": "la preuve est juste : les bobines chantent.",
+   "tech": "réponse juste."
+  },
+  "mt10_hud_paillasse_lue": {
+   "magic": "🧪 paillasse : lue",
+   "tech": "expérience : lue"
+  },
+  "mt10_hud_paillasse_a_lire": {
+   "magic": "🧪 paillasse : à lire",
+   "tech": "expérience : à lire"
+  },
+  "mt10_hud_orgue_lu": {
+   "magic": "🎹 orgue : lu",
+   "tech": "mesures : lues"
+  },
+  "mt10_hud_orgue_a_lire": {
+   "magic": "🎹 orgue : à lire",
+   "tech": "mesures : à lire"
+  },
+  "mt10_hud_preuve_attendue": {
+   "magic": "📜 la preuve : à écrire au grimoire",
+   "tech": "réponse : à écrire"
+  },
+  "mt10_hud_preuve_faite": {
+   "magic": "📜 la preuve : juste",
+   "tech": "réponse : juste"
+  },
+  "mt10_yametoile_accueil": {
+   "magic": "bienvenue au fulminaire, le labo du docteur fulgurin. ici, ce que tu as vu au tableau devient une expérience.",
+   "tech": "bienvenue au fulminaire : la pratique du cours mt-10."
+  },
+  "mt10_presentation": {
+   "magic": "ah, te voilà. entre, entre, le ciel gronde, c'est parfait. je suis le docteur fulgurin. au tableau on démontre ; ici, on mesure.",
+   "tech": "je suis le docteur fulgurin, maître du fulminaire : ici, la pratique du cours."
+  },
+  "mt10_spawn": {
+   "magic": "lis la paillasse, puis l'orgue des mesures. seulement après, le grimoire.",
+   "tech": "lis l'expérience, puis les mesures, puis réponds au grimoire."
+  },
+  "mt10_inspect": {
+   "magic": "regarde bien. tout ce qu'il faut est écrit quelque part dans ce labo.",
+   "tech": "inspecte : la fiche donne ce qu'il faut."
+  },
+  "mt10_paillasse_lue": {
+   "magic": "voilà l'expérience. pas de nombre encore : les nombres sont dans l'orgue.",
+   "tech": "énoncé lu ; les données sont sur l'orgue."
+  },
+  "mt10_orgue_lu": {
+   "magic": "les mesures. écris les symboles d'abord, les nombres ensuite. puis le grimoire.",
+   "tech": "données lues ; écris la formule, puis remplace."
+  },
+  "mt10_sans_methode": {
+   "magic": "non, non, non. un résultat sans l'expérience, c'est une devinette. lis la paillasse et l'orgue d'abord.",
+   "tech": "méthode : lis l'énoncé et les données avant de répondre."
+  },
+  "mt10_calcul_faux": {
+   "magic": "faux. pas grave : une expérience qu'on ne peut pas rater n'est pas une expérience. reprends ligne par ligne.",
+   "tech": "réponse fausse : reprends le calcul ligne par ligne."
+  },
+  "mt10_trop_vague": {
+   "magic": "je veux un résultat, pas un poème. écris-le.",
+   "tech": "aucune valeur lisible dans la réponse."
+  },
+  "mt10_preuve_juste": {
+   "magic": "juste ! écoute les bobines… elles chantent !",
+   "tech": "réponse juste."
+  },
+  "mt10_erreur_repetee": {
+   "magic": "deux fois la même erreur. arrête-toi. écris la formule du tableau, puis remplace chaque symbole.",
+   "tech": "la même erreur, deux fois : repars de la formule du cours."
+  },
+  "mt10_porte_fermee": {
+   "magic": "la porte attend ta preuve. le grimoire est là.",
+   "tech": "porte fermée : la réponse n'est pas encore juste."
+  },
+  "mt10_validation": {
+   "magic": "le calcul est juste, et la méthode aussi. c'est une expérience réussie.",
+   "tech": "critère atteint : expérience lue, mesures lues, résultat juste."
+  },
+  "mt10_aide_h1": {
+   "magic": "qu'est-ce que la paillasse te demande, exactement ?",
+   "tech": "que demande l'énoncé ?"
+  },
+  "mt10_aide_h2": {
+   "magic": "quelle formule du tableau relie ce que tu sais à ce que tu cherches ?",
+   "tech": "quelle formule du cours relie les données à l'inconnue ?"
+  },
+  "mt10_aide_h3": {
+   "magic": "écris d'abord les symboles, puis remplace par les nombres de l'orgue.",
+   "tech": "pose la formule en symboles, puis remplace."
+  },
+  "mt10_prop_paillasse": {
+   "magic": "un manège à trois cases tourne sur la paillasse ; on veut mesurer sa flèche statistique.",
+   "tech": "un manège à trois cases tourne sur la paillasse ; on veut mesurer sa flèche statistique."
+  },
+  "mt10_prop_orgue": {
+   "magic": "avancer : a = 0,6 · reculer : b = 0,3 · rester : 0,1 · cherché : d par transition, en nats, trois décimales.",
+   "tech": "avancer : a = 0,6 · reculer : b = 0,3 · rester : 0,1 · cherché : d par transition, en nats, trois décimales."
+  },
+  "mt10_saisie_demontrer": {
+   "magic": "Écris l'asymétrie d, en nats",
+   "tech": "Écris l'asymétrie d, en nats"
+  },
+  "mt10_invite_demontrer": {
+   "magic": "un nombre, trois décimales",
+   "tech": "un nombre, trois décimales"
+  },
+  "mt10_aide_h4": {
+   "magic": "d = (a − b) ln(a / b).",
+   "tech": "d = (a − b) ln(a / b)."
+  },
+  "mt10_aide_h5": {
+   "magic": "d = 0,3 × ln 2 = …",
+   "tech": "d = 0,3 × ln 2 = …"
+  },
+  "mt10_transfert": {
+   "magic": "une succession ne suffit pas à donner une flèche : ce sont les propriétés de la dynamique qui la rendent visible.",
+   "tech": "une succession ne suffit pas à donner une flèche : ce sont les propriétés de la dynamique qui la rendent visible."
+  }
+ },
+ "scripting": {
+  "amphi_rejouer": "↺ rejouer la ligne",
+  "amphi_transcription": "ce que dit le professeur",
+  "amphi_jeu": "le jeu du professeur",
+  "cours_craie_demande_eleve": "professeur, la planche {n} : « {titre} », s’il vous plaît."
+ }
+}
