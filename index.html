@@ -15,7 +15,6 @@
   <link rel="stylesheet" href="vitrine/trousse.css">
   <link rel="stylesheet" href="vitrine/vitrine.css">
   <!-- les objets 3D animés (three.js, MIT, copié dans vitrine/three/ : aucune adresse du dehors) ; chargés seulement si l'appareil le permet et que la diapositive est à l'écran -->
-  <script type="importmap">{"imports":{"three":"./vitrine/three/three.module.min.js","three/addons/":"./vitrine/three/addons/"}}</script>
 </head>
 <body>
   <a class="vt-passer yz-btn-2" href="#a-savoir">aller aux informations</a>
@@ -31,39 +30,102 @@
 
   <main id="contenu" class="vt-diapos">
 
-    <!-- L'ÉCOLE AU LEVER DU JOUR -->
-    <section class="vt-slide vt-s1" id="ecole" data-slide data-titre="l’école" aria-labelledby="t1">
-      <div class="vt-scene" aria-hidden="true">
-        <div class="vt-soleil"></div>
-        <div class="vt-bougies" data-bougies></div>
-        <div class="vt-nuages vt-c" style="--z:.15"><i></i><i></i><i></i></div>
-        <svg class="vt-hibou vt-c" viewBox="0 0 120 80" focusable="false" style="--z:.35">
-          <g fill="#0a0d2b" stroke="#f5c542" stroke-width="1" stroke-opacity=".55">
-            <path class="vt-aile vt-aile-g" d="M52 38C30 10 8 14 0 30c16-4 26 2 34 16 8 0 14-2 18-8z"/>
-            <path class="vt-aile vt-aile-d" d="M68 38c22-28 44-24 52-8-16-4-26 2-34 16-8 0-14-2-18-8z"/>
-            <ellipse cx="60" cy="46" rx="14" ry="20"/><circle cx="60" cy="26" r="11"/><path d="M51 18l-3-8 8 5zM69 18l3-8-8 5z"/>
-          </g>
-          <circle cx="55" cy="26" r="3.4" fill="#ffe08a"/><circle cx="65" cy="26" r="3.4" fill="#ffe08a"/><circle cx="55" cy="26" r="1.3" fill="#0a0d2b"/><circle cx="65" cy="26" r="1.3" fill="#0a0d2b"/>
-          <path d="M58 30l2 4 2-4z" fill="#f5c542"/>
-          <g transform="translate(52 61) rotate(-8)"><rect width="17" height="12" rx="1.5" fill="#f4e4bc"/><path d="M0 0l8.5 6.5L17 0" fill="none" stroke="#b9854a" stroke-width="1"/><circle cx="8.5" cy="6.5" r="2.2" fill="#c0261d"/></g>
-        </svg>
-        <div class="vt-lac vt-c" style="--z:.1"></div>
-        <img class="vt-c vt-chateau" src="vitrine/images/decoupes/chateau.webp" alt="" width="1600" height="796" decoding="async" fetchpriority="high" style="--z:.3">
-        <img class="vt-c vt-vole vt-aura" src="vitrine/images/decoupes/yamzy-auraciel.webp" alt="" width="951" height="960" decoding="async" style="--z:.9">
-        <img class="vt-c vt-flotte vt-yam1" src="vitrine/images/decoupes/yametoile.webp" alt="" width="462" height="449" decoding="async" style="--z:1.2;--d:5s">
-        <div class="vt-brume vt-c" style="--z:.5"></div>
+    <!-- L'AFFICHE, en plateforme de films (vitrine-affiche.js) : la grande image, puis les rangées ; la vignette choisie met la tête à jour -->
+    <section class="vt-nf" id="ecole" data-affiche data-slide data-titre="l’école" aria-labelledby="t1">
+      <div class="vt-nf-hero" id="vt-nf-hero" data-hero role="tabpanel">
+        <img class="vt-nf-fond" data-hero-image src="jouer/theatre/images/hero.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
+        <div class="vt-nf-texte">
+          <p class="vt-nf-infos">une école de magie pour les enfants de dix ans · un lieu du projet Yamzy World Arcanum</p>
+          <h1 class="vt-nf-titre" id="t1">Yamzy Magic School</h1>
+          <div aria-live="polite">
+            <p class="vt-nf-etiquette" data-hero-etiquette>L’école</p>
+            <p class="vt-nf-chapeau" data-hero-texte>Les leçons du CM1 se vivent dans une classe de magie en 3D, avec une directrice, des camarades, un jardin et des animaux. L’école suit chaque élève, et c’est le parent qui la règle.</p>
+          </div>
+          <p class="vt-nf-actions">
+            <a class="vt-nf-bouton" data-hero-principal href="jouer/">▶ Entrer dans l’école</a>
+            <a class="vt-nf-bouton vt-nf-autre" data-hero-second href="jouer/theatre/?annonce=saison">▶ Bande-annonce</a>
+            <a class="vt-nf-bouton vt-nf-autre" data-hero-suite href="#a-savoir">En savoir plus</a>
+          </p>
+          <p class="vt-nf-liens"><a href="jouer/?jeu=libre">se promener dans la classe</a> · <a href="#accessibilite">Pensée pour s’adapter à chaque enfant : jouer avec les yeux (expérimental), à la voix, au clavier</a></p>
+        </div>
       </div>
-      <div class="vt-texte vt-texte-centre">
-        <p class="yz-label vt-etiquette">une école de magie pour les enfants de dix ans · un lieu du projet Yamzy World Arcanum</p>
-        <h1 class="vt-titre" id="t1">Yamzy Magic School</h1>
-        <p class="vt-chapeau">Les leçons du CM1 se vivent dans une classe de magie en 3D, avec une directrice, des camarades, un jardin et des animaux. L’école suit chaque élève, et c’est le parent qui la règle.</p>
-        <p class="vt-acces"><a href="#accessibilite">Pensée pour s’adapter à chaque enfant : jouer avec les yeux (expérimental), à la voix, au clavier</a></p>
-        <p class="vt-actions">
-          <a class="yz-btn" href="jouer/">entrer dans l’école</a>
-          <a class="yz-btn-2" href="jouer/?jeu=libre">se promener dans la classe</a>
-        </p>
+      <div class="vt-nf-rangee">
+        <h2 id="vt-nf-t-episodes">Les épisodes</h2>
+        <ul role="tablist" aria-labelledby="vt-nf-t-episodes">
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="1" data-nom="le train de la rentrée" data-date="maintenant" aria-selected="false" tabindex="0" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-1.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">1</b></span>
+            <span class="vt-nf-nom">Épisode 1</span><span class="vt-nf-quand">maintenant</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="2" data-nom="la soirée des professeurs" data-date="vendredi 11 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-2.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">2</b></span>
+            <span class="vt-nf-nom">Épisode 2</span><span class="vt-nf-quand">vendredi 11 décembre</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="3" data-nom="le premier cours" data-date="vendredi 18 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-3.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">3</b></span>
+            <span class="vt-nf-nom">Épisode 3</span><span class="vt-nf-quand">vendredi 18 décembre</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="4" data-nom="l’école la nuit" data-date="vendredi 25 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-4.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">4</b></span>
+            <span class="vt-nf-nom">Épisode 4</span><span class="vt-nf-quand">vendredi 25 décembre</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="5" data-nom="le sceau de la lumière" data-date="vendredi 1er janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-5.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">5</b></span>
+            <span class="vt-nf-nom">Épisode 5</span><span class="vt-nf-quand">vendredi 1er janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="6" data-nom="le sceau de la garde" data-date="vendredi 8 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-6.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">6</b></span>
+            <span class="vt-nf-nom">Épisode 6</span><span class="vt-nf-quand">vendredi 8 janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="7" data-nom="le creux de la saison" data-date="vendredi 15 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-7.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">7</b></span>
+            <span class="vt-nf-nom">Épisode 7</span><span class="vt-nf-quand">vendredi 15 janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="8" data-nom="la mesure" data-date="vendredi 22 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-8.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">8</b></span>
+            <span class="vt-nf-nom">Épisode 8</span><span class="vt-nf-quand">vendredi 22 janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="9" data-nom="l’accord" data-date="vendredi 29 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-9.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">9</b></span>
+            <span class="vt-nf-nom">Épisode 9</span><span class="vt-nf-quand">vendredi 29 janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="10" data-nom="la fin de la saison" data-date="vendredi 5 février" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-10.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">10</b></span>
+            <span class="vt-nf-nom">Épisode 10</span><span class="vt-nf-quand">vendredi 5 février</span></button></li>
+        </ul>
       </div>
-      <div class="vt-bas1">
+      <div class="vt-nf-rangee">
+        <h2 id="vt-nf-t-mondes">Les mondes de l’école</h2>
+        <ul role="tablist" aria-labelledby="vt-nf-t-mondes">
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-ancre="#ecole" data-image="jouer/theatre/images/hero.webp" data-titre-hero="L’école" data-texte-hero="Les leçons du CM1 se vivent dans une classe de magie en 3D, avec une directrice, des camarades, un jardin et des animaux." aria-selected="true" tabindex="0" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/hero.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">L’école</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-decoupe data-ancre="#lettre" data-image="vitrine/images/decoupes/yametoile.webp" data-titre-hero="Une lettre pour toi" data-texte-hero="La lettre qui t’attend à la porte de l’école." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre vt-nf-decoupe"><img src="vitrine/images/decoupes/yametoile.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Une lettre pour toi</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-ancre="#classe" data-image="vitrine/images/classe-des-etoiles-en-jeu.jpg" data-titre-hero="La classe" data-texte-hero="On apprend dans la classe, pas devant un écran." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="vitrine/images/classe-des-etoiles-en-jeu.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">La classe</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-ancre="#monde" data-image="vitrine/images/le-chateau-sur-le-lac.jpg" data-titre-hero="Le monde" data-texte-hero="Le château, le lac, la gare : marcher, voler sur l’Auraciel, sauter, plonger en sirène." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="vitrine/images/le-chateau-sur-le-lac.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Le monde</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-ancre="#theatre" data-image="jouer/theatre/images/episode-2.webp" data-titre-hero="Le théâtre" data-texte-hero="« Les sceaux, la saison », un film joué en direct en 3D, un épisode chaque vendredi." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-2.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Le théâtre</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-decoupe data-ancre="#danse" data-image="vitrine/images/decoupes/yamzy-danse.webp" data-titre-hero="La danse" data-texte-hero="Les chansons de l’école, leurs paroles et un pas de danse à suivre." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre vt-nf-decoupe"><img src="vitrine/images/decoupes/yamzy-danse.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">La danse</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-ancre="#excursions" data-image="vitrine/images/scene-d-histoire.jpg" data-titre-hero="Les excursions" data-texte-hero="Des excursions magiques pour voir de près ce qu’on apprend." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="vitrine/images/scene-d-histoire.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Les excursions</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-ancre="#jardin" data-image="vitrine/images/jardin-et-animaux.jpg" data-titre-hero="Le jardin" data-texte-hero="Un jardin pour les sciences, des animaux pour compter." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="vitrine/images/jardin-et-animaux.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Le jardin</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-decoupe data-ancre="#noel" data-image="vitrine/images/decoupes/sapin.webp" data-titre-hero="Noël et les missions" data-texte-hero="Une lettre au Père Noël et des missions auprès des habitants." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre vt-nf-decoupe"><img src="vitrine/images/decoupes/sapin.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Noël et les missions</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-ancre="#livres" data-image="vitrine/images/histoire-en-bd.jpg" data-titre-hero="Les livres" data-texte-hero="Une histoire par leçon, en bande dessinée." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre"><img src="vitrine/images/histoire-en-bd.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Les livres</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-decoupe data-ancre="#parent" data-image="vitrine/images/decoupes/directrice.webp" data-titre-hero="Le parent" data-texte-hero="C’est le parent qui règle l’école." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre vt-nf-decoupe"><img src="vitrine/images/decoupes/directrice.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Le parent</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-decoupe data-ancre="#accessibilite" data-image="vitrine/images/decoupes/enfant.webp" data-titre-hero="Accessibilité" data-texte-hero="Pensée pour s’adapter à chaque enfant : jouer avec les yeux (expérimental), à la voix, au clavier." aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-cadre vt-nf-decoupe"><img src="vitrine/images/decoupes/enfant.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="vt-nf-nom">Accessibilité</span></button></li>
+        </ul>
+      </div>
+      <div class="vt-bas1 vt-nf-bref">
         <ul class="vt-pastilles" aria-label="en bref">
           <li class="yz-badge">CM1</li>
           <li class="yz-badge">129 leçons</li>
@@ -76,12 +138,10 @@
           <li class="yz-badge yz-badge-ok">sans but commercial</li>
           <li class="vt-badge-acces"><a class="yz-badge yz-badge-acces" href="#accessibilite">accessible : les yeux, la voix, le clavier</a></li>
         </ul>
-        <p class="vt-version" data-version>version 1.0.73 · 3 décembre 2026</p>
+        <p class="vt-version" data-version>version 1.0.74 · 3 décembre 2026</p>
       </div>
-      <a class="vt-suite" href="#arrivee" aria-label="écran suivant : l’arrivée"><span aria-hidden="true">⌄</span></a>
     </section>
 
-    <!-- L'ARRIVÉE : l'accueil de Yamétoile (première visite) et le clip « Un, Deux, Trois, Saber » (visites suivantes) — accueil/accueil-de-yametoile.ts, accueil/choix-de-l-accueil.ts, clip/ -->
     <section class="vt-slide vt-s-lettre" id="lettre" data-slide data-titre="une lettre" aria-labelledby="t-lettre">
       <h2 class="vt-lettre-titre" id="t-lettre">une lettre pour toi</h2>
       <details class="vt-lettre">
@@ -465,7 +525,7 @@
     </section>
       </div>
       <footer class="vt-pied yz-muted">
-        <p class="vt-version-pied" data-version-pied>Yamzy Magic School · version 1.0.73 · 3 décembre 2026</p>
+        <p class="vt-version-pied" data-version-pied>Yamzy Magic School · version 1.0.74 · 3 décembre 2026</p>
         <p>Yamzy Magic School fait partie du projet Yamzy World Arcanum, sorti du jeu Yamzy World. <a href="jouer/">entrer dans l’école</a> · <a href="#accessibilite">accessibilité</a> · <a href="LICENCE.md">droits d’usage</a> · <a href="REFERENCES.md">références</a></p>
       </footer>
     </section>
@@ -475,6 +535,6 @@
   <nav class="vt-points" aria-label="les écrans de la page" data-points></nav>
 
   <script src="vitrine/vitrine.js" defer></script>
-  <script type="module" src="vitrine/vitrine3d.js"></script>
+  <script src="vitrine/vitrine-affiche.js" defer></script>
 </body>
 </html>
