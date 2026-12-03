@@ -1,1 +1,0 @@
-import{a,b}from"./chunk-ULIE3CTK.js";import"./chunk-5XVXG2EU.js";import"./chunk-PYIFTTH4.js";import"./chunk-ZLOP3DLA.js";import"./chunk-FGPIYUJJ.js";import"./chunk-XDQPF3CT.js";import"./chunk-57ANKBL7.js";import"./chunk-G47MURKE.js";import"./chunk-Q2IM5FRW.js";import"./chunk-3IRT4O2F.js";import"./chunk-HXRHERV5.js";export{a as FERME,b as FermeEn3D};
