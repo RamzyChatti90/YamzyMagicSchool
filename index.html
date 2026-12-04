@@ -17,7 +17,7 @@
   <!-- les objets 3D animés (three.js, MIT, copié dans vitrine/three/ : aucune adresse du dehors) ; chargés seulement si l'appareil le permet et que la diapositive est à l'écran -->
 </head>
 <body>
-  <a class="vt-passer yz-btn-2" href="#a-savoir">aller aux informations</a>
+  <a class="vt-passer yz-btn-2" href="#a-savoir">Aller aux informations</a>
 
   <div class="vt-ciel" aria-hidden="true"><canvas data-ciel></canvas></div>
   <canvas class="vt-baguette" aria-hidden="true" data-baguette></canvas>
@@ -25,17 +25,17 @@
   <!-- toujours là : la marque, l'entrée dans l'école, et les points des écrans (vitrine.js les pose) -->
   <header class="vt-haut">
     <a class="vt-marque" href="#ecole" aria-label="Yamzy Magic School, retour au premier écran">Yamzy <span>Magic School</span></a>
-    <a class="yz-btn vt-entrer" href="jouer/" data-entrer>entrer dans l’école</a>
+    <a class="yz-btn vt-entrer" href="jouer/" data-entrer>Entrer dans l’école</a>
   </header>
 
   <main id="contenu" class="vt-diapos">
 
     <!-- L'AFFICHE, en plateforme de films (vitrine-affiche.js) : la grande image, puis les rangées ; la vignette choisie met la tête à jour -->
-    <section class="vt-nf" id="ecole" data-affiche data-slide data-titre="l’école" aria-labelledby="t1">
+    <section class="vt-nf" id="ecole" data-affiche data-slide data-titre="L’école" aria-labelledby="t1">
       <div class="vt-nf-hero" id="vt-nf-hero" data-hero role="tabpanel">
         <img class="vt-nf-fond" data-hero-image src="jouer/theatre/images/hero.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
         <div class="vt-nf-texte">
-          <p class="vt-nf-infos">une école de magie pour les enfants de dix ans · un lieu du projet Yamzy World Arcanum</p>
+          <p class="vt-nf-infos">Une école de magie pour les enfants de dix ans · un lieu du projet Yamzy World Arcanum</p>
           <h1 class="vt-nf-titre" id="t1">Yamzy Magic School</h1>
           <div aria-live="polite">
             <p class="vt-nf-etiquette" data-hero-etiquette>L’école</p>
@@ -46,42 +46,42 @@
             <a class="vt-nf-bouton vt-nf-autre" data-hero-second href="jouer/theatre/?annonce=saison">▶ Bande-annonce</a>
             <a class="vt-nf-bouton vt-nf-autre" data-hero-suite href="#a-savoir">En savoir plus</a>
           </p>
-          <p class="vt-nf-liens"><a href="jouer/?jeu=libre">se promener dans la classe</a> · <a href="#accessibilite">Pensée pour s’adapter à chaque enfant : jouer avec les yeux (expérimental), à la voix, au clavier</a></p>
+          <p class="vt-nf-liens"><a href="jouer/?jeu=libre">Se promener dans la classe</a> · <a href="#accessibilite">Pensée pour s’adapter à chaque enfant : jouer avec les yeux (expérimental), à la voix, au clavier</a></p>
         </div>
       </div>
       <div class="vt-nf-rangee">
         <h2 id="vt-nf-t-episodes">Les épisodes</h2>
         <ul role="tablist" aria-labelledby="vt-nf-t-episodes">
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="1" data-nom="le train de la rentrée" data-date="maintenant" aria-selected="false" tabindex="0" aria-controls="vt-nf-hero">
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="1" data-nom="Le train de la rentrée" data-date="maintenant" aria-selected="false" tabindex="0" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-1.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">1</b></span>
-            <span class="vt-nf-nom">Épisode 1</span><span class="vt-nf-quand">maintenant</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="2" data-nom="la soirée des professeurs" data-date="vendredi 11 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 1</span><span class="vt-nf-quand">Maintenant</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="2" data-nom="La soirée des professeurs" data-date="vendredi 11 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-2.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">2</b></span>
-            <span class="vt-nf-nom">Épisode 2</span><span class="vt-nf-quand">vendredi 11 décembre</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="3" data-nom="le premier cours" data-date="vendredi 18 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 2</span><span class="vt-nf-quand">Vendredi 11 décembre</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="3" data-nom="Le premier cours" data-date="vendredi 18 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-3.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">3</b></span>
-            <span class="vt-nf-nom">Épisode 3</span><span class="vt-nf-quand">vendredi 18 décembre</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="4" data-nom="l’école la nuit" data-date="vendredi 25 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 3</span><span class="vt-nf-quand">Vendredi 18 décembre</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="4" data-nom="L’école la nuit" data-date="vendredi 25 décembre" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-4.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">4</b></span>
-            <span class="vt-nf-nom">Épisode 4</span><span class="vt-nf-quand">vendredi 25 décembre</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="5" data-nom="le sceau de la lumière" data-date="vendredi 1er janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 4</span><span class="vt-nf-quand">Vendredi 25 décembre</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="5" data-nom="Le sceau de la lumière" data-date="vendredi 1er janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-5.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">5</b></span>
-            <span class="vt-nf-nom">Épisode 5</span><span class="vt-nf-quand">vendredi 1er janvier</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="6" data-nom="le sceau de la garde" data-date="vendredi 8 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 5</span><span class="vt-nf-quand">Vendredi 1er janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="6" data-nom="Le sceau de la garde" data-date="vendredi 8 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-6.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">6</b></span>
-            <span class="vt-nf-nom">Épisode 6</span><span class="vt-nf-quand">vendredi 8 janvier</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="7" data-nom="le creux de la saison" data-date="vendredi 15 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 6</span><span class="vt-nf-quand">Vendredi 8 janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="7" data-nom="Le creux de la saison" data-date="vendredi 15 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-7.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">7</b></span>
-            <span class="vt-nf-nom">Épisode 7</span><span class="vt-nf-quand">vendredi 15 janvier</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="8" data-nom="la mesure" data-date="vendredi 22 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 7</span><span class="vt-nf-quand">Vendredi 15 janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="8" data-nom="La mesure" data-date="vendredi 22 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-8.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">8</b></span>
-            <span class="vt-nf-nom">Épisode 8</span><span class="vt-nf-quand">vendredi 22 janvier</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="9" data-nom="l’accord" data-date="vendredi 29 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 8</span><span class="vt-nf-quand">Vendredi 22 janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="9" data-nom="L’accord" data-date="vendredi 29 janvier" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-9.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">9</b></span>
-            <span class="vt-nf-nom">Épisode 9</span><span class="vt-nf-quand">vendredi 29 janvier</span></button></li>
-          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="10" data-nom="la fin de la saison" data-date="vendredi 5 février" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
+            <span class="vt-nf-nom">Épisode 9</span><span class="vt-nf-quand">Vendredi 29 janvier</span></button></li>
+          <li role="presentation"><button type="button" role="tab" class="vt-nf-vignette" data-episode="10" data-nom="La fin de la saison" data-date="vendredi 5 février" aria-selected="false" tabindex="-1" aria-controls="vt-nf-hero">
             <span class="vt-nf-cadre"><img src="jouer/theatre/images/episode-10.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><b aria-hidden="true">10</b></span>
-            <span class="vt-nf-nom">Épisode 10</span><span class="vt-nf-quand">vendredi 5 février</span></button></li>
+            <span class="vt-nf-nom">Épisode 10</span><span class="vt-nf-quand">Vendredi 5 février</span></button></li>
         </ul>
       </div>
       <div class="vt-nf-rangee">
@@ -126,26 +126,26 @@
         </ul>
       </div>
       <div class="vt-bas1 vt-nf-bref">
-        <ul class="vt-pastilles" aria-label="en bref">
+        <ul class="vt-pastilles" aria-label="En bref">
           <li class="yz-badge">CM1</li>
           <li class="yz-badge">129 leçons</li>
           <li class="yz-badge">129 histoires</li>
-          <li class="yz-badge">plus de 90 excursions</li>
-          <li class="yz-badge">français, anglais, espagnol, arabe</li>
-          <li class="yz-badge">plus de 2 400 voix françaises enregistrées</li>
-          <li class="yz-badge yz-badge-ok">sans compte</li>
-          <li class="yz-badge yz-badge-ok">sans publicité</li>
-          <li class="yz-badge yz-badge-ok">sans but commercial</li>
-          <li class="vt-badge-acces"><a class="yz-badge yz-badge-acces" href="#accessibilite">accessible : les yeux, la voix, le clavier</a></li>
+          <li class="yz-badge">Plus de 90 excursions</li>
+          <li class="yz-badge">Français, anglais, espagnol, arabe</li>
+          <li class="yz-badge">Plus de 2 400 voix françaises enregistrées</li>
+          <li class="yz-badge yz-badge-ok">Sans compte</li>
+          <li class="yz-badge yz-badge-ok">Sans publicité</li>
+          <li class="yz-badge yz-badge-ok">Sans but commercial</li>
+          <li class="vt-badge-acces"><a class="yz-badge yz-badge-acces" href="#accessibilite">Accessible : les yeux, la voix, le clavier</a></li>
         </ul>
-        <p class="vt-version" data-version>version 1.0.77 · 4 décembre 2026</p>
+        <p class="vt-version" data-version>Version 1.0.78 · 4 décembre 2026</p>
       </div>
     </section>
 
-    <section class="vt-slide vt-s-lettre" id="lettre" data-slide data-titre="une lettre" aria-labelledby="t-lettre">
-      <h2 class="vt-lettre-titre" id="t-lettre">une lettre pour toi</h2>
+    <section class="vt-slide vt-s-lettre" id="lettre" data-slide data-titre="Une lettre" aria-labelledby="t-lettre">
+      <h2 class="vt-lettre-titre" id="t-lettre">Une lettre pour toi</h2>
       <details class="vt-lettre">
-        <summary><span class="vt-lettre-sceau" aria-hidden="true">Y</span> ouvrir la lettre</summary>
+        <summary><span class="vt-lettre-sceau" aria-hidden="true">Y</span> Ouvrir la lettre</summary>
         <article class="vt-lettre-page">
           <h3>À toi qui pousses la porte de l’école,</h3>
           <p>J’ai un rêve : une école de magie où chaque enfant a sa place. Un endroit loin de tout, pour les enfants curieux et gentils, où l’on apprend en jouant, en chantant, en dansant et en explorant.</p>
@@ -158,7 +158,7 @@
       </details>
     </section>
 
-    <section class="vt-slide vt-s-arrivee" id="arrivee" data-slide data-titre="l’arrivée" aria-labelledby="t-arr">
+    <section class="vt-slide vt-s-arrivee" id="arrivee" data-slide data-titre="L’arrivée" aria-labelledby="t-arr">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-nuages vt-c" style="--z:.2"><i></i><i></i><i></i></div>
         <img class="vt-c vt-chateau-loin" src="vitrine/images/decoupes/chateau.webp" alt="" width="1600" height="796" loading="lazy" decoding="async" style="--z:.35">
@@ -166,7 +166,7 @@
         <div class="vt-paroles vt-c" style="--z:.7"><span style="--k:0">Un, deux, trois…</span><span style="--k:1">¡Saber y poder!</span><span style="--k:2">The magic is real</span></div>
       </div>
       <div class="vt-texte vt-texte-gauche">
-        <p class="yz-label vt-etiquette">l’arrivée dans l’école</p>
+        <p class="yz-label vt-etiquette">L’arrivée dans l’école</p>
         <h2 id="t-arr">Yamétoile t’accueille</h2>
         <p>À la première visite sur un appareil, après « Chargement… » et avant « Commencer », Yamétoile, l’ange gardien de l’enfant, vole dans les nuages, le château se découvre au loin et elle raconte : « Il était une fois un monde magique, loin de tout, réservé aux enfants curieux et gentils. » Elle ne le raconte qu’une fois ; un lien « Revoir l’histoire » la rejoue.</p>
         <p class="vt-chiffre">Les visites suivantes, c’est le clip « Un, Deux, Trois, Saber » : de la 3D jouée en direct avec la chanson, dans la classe, sous l’eau avec des sirènes, dans la forêt, dans l’espace et à la danse, avec les paroles qui flottent et leur traduction. « Passer » est là dès le départ, et « ne plus montrer » se retient. Sur un appareil modeste, ou si le mouvement réduit est demandé, le clip ne se joue pas.</p>
@@ -174,7 +174,7 @@
     </section>
 
     <!-- LA CLASSE ET LE TABLEAU À LA CRAIE -->
-    <section class="vt-slide vt-s2" id="classe" data-slide data-titre="la classe" aria-labelledby="t2">
+    <section class="vt-slide vt-s2" id="classe" data-slide data-titre="La classe" aria-labelledby="t2">
       <div class="vt-scene" aria-hidden="true">
         <img class="vt-c vt-fond-capture" src="vitrine/images/classe-des-roses.jpg" alt="" width="1400" height="875" loading="lazy" decoding="async" style="--z:.1">
         <figure class="vt-c vt-tableau" style="--z:.45"><img src="vitrine/images/le-tableau.jpg" alt="" width="800" height="668" loading="lazy" decoding="async"><figcaption>Les fractions s’écrivent comme dans un cahier, aux craies de couleur.</figcaption></figure>
@@ -183,7 +183,7 @@
         <div class="vt-craie vt-c" style="--z:.7"><i>½</i><i>+</i><i>¾</i><i>=</i><i>?</i></div>
       </div>
       <div class="vt-texte vt-texte-gauche">
-        <p class="yz-label vt-etiquette">la leçon se joue dans la classe</p>
+        <p class="yz-label vt-etiquette">La leçon se joue dans la classe</p>
         <h2 id="t2">Dans la classe, pas devant un écran</h2>
         <p>L’enfant ne remplit pas des cases sous une image : il est <strong>dans</strong> la classe. Le professeur va au tableau et écrit à la craie ; la vue s’approche pour lire. Pour répondre, on va toucher une ardoise posée dans la salle, on peut lever la main, écrire soi-même au tableau, et un enfant tiré au sort passe l’éponge.</p>
         <p class="vt-chiffre"><b class="vt-nombre" data-compte>129</b> leçons du CM1 : 76 de mathématiques, 53 de français. Un indice vient toujours avant la réponse ; l’école ne dit jamais « faux ».</p>
@@ -191,7 +191,7 @@
     </section>
 
     <!-- LE MONDE : marcher, voler, sauter, plonger en sirène -->
-    <section class="vt-slide vt-s3" id="monde" data-slide data-titre="le monde" aria-labelledby="t3">
+    <section class="vt-slide vt-s3" id="monde" data-slide data-titre="Le monde" aria-labelledby="t3">
       <div class="vt-scene" aria-hidden="true">
         <img class="vt-c vt-fond-capture vt-lacphoto" src="vitrine/images/le-chateau-sur-le-lac.jpg" alt="" width="800" height="668" loading="lazy" decoding="async" style="--z:.1">
         <div class="vt-nuages vt-c" style="--z:.25"><i></i><i></i><i></i></div>
@@ -203,7 +203,7 @@
         <div class="vt-bulles vt-c" style="--z:.9"><i></i><i></i><i></i><i></i></div>
       </div>
       <div class="vt-texte vt-texte-droite">
-        <p class="yz-label vt-etiquette">un château, un lac, une gare</p>
+        <p class="yz-label vt-etiquette">Un château, un lac, une gare</p>
         <h2 id="t3">Un monde à explorer</h2>
         <p>L’école a son monde : le château sur son rocher, au milieu du lac, la gare et son train. L’enfant s’y promène à pied sans traverser les murs, <strong>vole sur l’Auraciel</strong>, <strong>saute avec la touche Espace</strong>, se téléporte d’un double-clic ou traverse en barque. Il peut aussi <strong>plonger en sirène</strong> dans le lac : une queue lui pousse et il nage, par le menu « m’emmener », un bouton près du lac ou le panneau d’Abyssia.</p>
         <p class="vt-chiffre">On entre dans la grande classe, la salle des langues et le grand hall ; la cour a ses jardins, un sapin géant, une porte aux quatre marques et un observatoire.</p>
@@ -211,7 +211,7 @@
     </section>
 
     <!-- LE THÉÂTRE : « Les sceaux, la saison » joué en direct en 3D — theatre/ (film-de-la-saison.ts, theatre-de-l-ecole.component.ts) -->
-    <section class="vt-slide vt-s-theatre" id="theatre" data-slide data-titre="le théâtre" aria-labelledby="t-theatre">
+    <section class="vt-slide vt-s-theatre" id="theatre" data-slide data-titre="Le théâtre" aria-labelledby="t-theatre">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-rideau vt-rideau-g vt-c" style="--z:.2"></div>
         <div class="vt-rideau vt-rideau-d vt-c" style="--z:.2"></div>
@@ -222,7 +222,7 @@
         <img class="vt-c vt-flotte vt-th-eleve" src="vitrine/images/decoupes/premier-eleve.webp" alt="" width="473" height="640" loading="lazy" decoding="async" style="--z:.95;--d:6s">
       </div>
       <div class="vt-texte vt-texte-gauche">
-        <p class="yz-label vt-etiquette">le théâtre de l’école</p>
+        <p class="yz-label vt-etiquette">Le théâtre de l’école</p>
         <h2 id="t-theatre">Un film joué en direct</h2>
         <p>Au théâtre, on regarde « Les sceaux, la saison », un film joué en direct en 3D, sans fichier vidéo : dix épisodes et plus de mille plans. Il commence tout au début, dans le train de la rentrée, avec Élio, le Crow et la lettre. On y va par le menu « m’emmener ».</p>
         <p class="vt-chiffre">Un épisode de plus chaque vendredi, avec lecture, pause et plein écran. Les répliques sont en français ; les voix enregistrées du film se posent sur celles qui en ont une.</p>
@@ -230,7 +230,7 @@
     </section>
 
     <!-- LE FEUILLETON DU VENDREDI : les dates sont celles de core/magic-school/theatre/feuilleton.ts (la seule source : les changer ici aussi) -->
-    <section class="vt-slide vt-s-feuilleton" id="feuilleton" data-slide data-titre="un épisode chaque vendredi" aria-labelledby="t-feuilleton">
+    <section class="vt-slide vt-s-feuilleton" id="feuilleton" data-slide data-titre="Un épisode chaque vendredi" aria-labelledby="t-feuilleton">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-rideau vt-rideau-g vt-c" style="--z:.2"></div>
         <div class="vt-rideau vt-rideau-d vt-c" style="--z:.2"></div>
@@ -239,22 +239,22 @@
         <h2 id="t-feuilleton">Le film, un épisode chaque vendredi</h2>
         <p>« Les sceaux, la saison » se découvre au théâtre de l’école, en dix rendez-vous. Un épisode ouvert se revoit quand on veut.</p>
         <ol class="vt-calendrier">
-          <li class="vt-cal-ouvert"><b>1</b><span>Épisode 1</span><em>maintenant</em></li>
-          <li><b>2</b><span>Épisode 2</span><em>vendredi 11 décembre</em></li>
-          <li><b>3</b><span>Épisode 3</span><em>vendredi 18 décembre</em></li>
-          <li><b>4</b><span>Épisode 4</span><em>vendredi 25 décembre</em></li>
-          <li><b>5</b><span>Épisode 5</span><em>vendredi 1er janvier</em></li>
-          <li><b>6</b><span>Épisode 6</span><em>vendredi 8 janvier</em></li>
-          <li><b>7</b><span>Épisode 7</span><em>vendredi 15 janvier</em></li>
-          <li><b>8</b><span>Épisode 8</span><em>vendredi 22 janvier</em></li>
-          <li><b>9</b><span>Épisode 9</span><em>vendredi 29 janvier</em></li>
-          <li><b>10</b><span>Épisode 10</span><em>vendredi 5 février</em></li>
+          <li class="vt-cal-ouvert"><b>1</b><span>Épisode 1</span><em>Maintenant</em></li>
+          <li><b>2</b><span>Épisode 2</span><em>Vendredi 11 décembre</em></li>
+          <li><b>3</b><span>Épisode 3</span><em>Vendredi 18 décembre</em></li>
+          <li><b>4</b><span>Épisode 4</span><em>Vendredi 25 décembre</em></li>
+          <li><b>5</b><span>Épisode 5</span><em>Vendredi 1er janvier</em></li>
+          <li><b>6</b><span>Épisode 6</span><em>Vendredi 8 janvier</em></li>
+          <li><b>7</b><span>Épisode 7</span><em>Vendredi 15 janvier</em></li>
+          <li><b>8</b><span>Épisode 8</span><em>Vendredi 22 janvier</em></li>
+          <li><b>9</b><span>Épisode 9</span><em>Vendredi 29 janvier</em></li>
+          <li><b>10</b><span>Épisode 10</span><em>Vendredi 5 février</em></li>
         </ol>
       </div>
     </section>
 
     <!-- LA DANSE ET LE CLIP : les treize chansons importées d'office (danse/tiroir-des-musiques.service.ts), « voir le clip » dans la salle de danse (clip/) -->
-    <section class="vt-slide vt-s7" id="danse" data-slide data-titre="la danse" aria-labelledby="t7">
+    <section class="vt-slide vt-s7" id="danse" data-slide data-titre="La danse" aria-labelledby="t7">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-projecteurs vt-c" style="--z:.2"></div>
         <div class="vt-notes vt-c" style="--z:.7" data-notes></div>
@@ -265,7 +265,7 @@
         <div class="vt-egaliseur vt-c" style="--z:.4"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       </div>
       <div class="vt-texte vt-texte-gauche">
-        <p class="yz-label vt-etiquette">la salle de danse</p>
+        <p class="yz-label vt-etiquette">La salle de danse</p>
         <h2 id="t7">Un, Deux, Trois, Saber !</h2>
         <p>La salle de danse a ses chansons : les <b class="vt-nombre" data-compte>13</b> chansons de l’école sont importées d’office, une fois par enfant, sans rien demander au parent (qui peut couper cet import). Cadence donne le rythme. Et dans la salle, « voir le clip » joue le clip « Un, Deux, Trois, Saber » si l’enfant le veut.</p>
         <p class="vt-chiffre">Des chansons, leurs paroles, un pas de danse à suivre.</p>
@@ -292,7 +292,7 @@
     </section>
 
     <!-- LES EXCURSIONS : SIX CERCLES, SIX PROFESSEURS -->
-    <section class="vt-slide vt-s4" id="excursions" data-slide data-titre="les excursions" aria-labelledby="t4">
+    <section class="vt-slide vt-s4" id="excursions" data-slide data-titre="Les excursions" aria-labelledby="t4">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-astres vt-c" style="--z:.2"><i></i><i></i><i></i><i></i></div>
         <div class="vt-cercle-rune vt-c" style="--z:.3"></div>
@@ -304,14 +304,14 @@
         <img class="vt-c vt-flotte vt-pr vt-pr6" src="vitrine/images/decoupes/prof-voltus.webp" alt="" width="500" height="640" loading="lazy" decoding="async" style="--z:1.05;--d:5.4s;--c:#facc15">
       </div>
       <div class="vt-texte vt-texte-bas">
-        <p class="yz-label vt-etiquette">les six cercles</p>
+        <p class="yz-label vt-etiquette">Les six cercles</p>
         <h2 id="t4">Des excursions magiques</h2>
         <p><b class="vt-nombre" data-compte>24</b> pages de livres et <b class="vt-nombre" data-compte>129</b> excursions de leçon (une par leçon, qui rejoue sa notion) s’ajoutent aux trente du premier sommaire, dont <b class="vt-nombre" data-compte>28</b> se jouent déjà : la ruche, les abysses, les planètes, le corps humain, le volcan… L’enfant trace la rune du sort, change de corps, explore, accomplit une mission, et rapporte un objet en 3D à son musée. Chaque cercle a son professeur : la nature avec Sylvana, l’océan avec Abyssia, le cosmos avec Orion, le corps humain avec Cellula, la Terre avec Terrax, les inventeurs avec Voltus.</p>
       </div>
     </section>
 
     <!-- LE JARDIN, LA FERME, LES ANIMAUX ET BAGHEERA -->
-    <section class="vt-slide vt-s5" id="jardin" data-slide data-titre="le jardin" aria-labelledby="t5">
+    <section class="vt-slide vt-s5" id="jardin" data-slide data-titre="Le jardin" aria-labelledby="t5">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-colline vt-c" style="--z:.15"></div>
         <img class="vt-c vt-fond-capture vt-jardinphoto" src="vitrine/images/jardin-et-animaux.jpg" alt="" width="1400" height="700" loading="lazy" decoding="async" style="--z:.3">
@@ -324,7 +324,7 @@
         <div class="vt-lucioles" data-lucioles></div>
       </div>
       <div class="vt-texte vt-texte-gauche">
-        <p class="yz-label vt-etiquette">le jardin, la ferme et les animaux</p>
+        <p class="yz-label vt-etiquette">Le jardin, la ferme et les animaux</p>
         <h2 id="t5">Un jardin pour les sciences, des animaux pour compter</h2>
         <p>On plante une graine, on l’arrose une fois par jour. Elle grandit quand elle a de l’eau <em>et</em> de la lumière : chaque leçon finie allume un soleil. Des lapins, des poules, des poussins, des œufs : on les compte, on les additionne, on multiplie les œufs des poules. L’enclos montre vraiment les animaux de la question.</p>
         <p class="vt-chiffre">Bagheera, le chat de la classe, accompagne l’enfant, se laisse caresser, rapporte la balle et traduit quand il le faut.</p>
@@ -332,7 +332,7 @@
     </section>
 
     <!-- LES LIVRES ET LES HISTOIRES EN BANDE DESSINÉE -->
-    <section class="vt-slide vt-s6" id="livres" data-slide data-titre="les livres" aria-labelledby="t6">
+    <section class="vt-slide vt-s6" id="livres" data-slide data-titre="Les livres" aria-labelledby="t6">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-rayons vt-c" style="--z:.15"></div>
         <figure class="vt-c vt-carte-bd vt-bd1" style="--z:.4"><img src="vitrine/images/histoire-en-bd.jpg" alt="" width="800" height="668" loading="lazy" decoding="async"></figure>
@@ -343,7 +343,7 @@
         <div class="vt-pages vt-c" style="--z:.8"><i></i><i></i><i></i><i></i><i></i></div>
       </div>
       <div class="vt-texte vt-texte-droite">
-        <p class="yz-label vt-etiquette">la bibliothèque</p>
+        <p class="yz-label vt-etiquette">La bibliothèque</p>
         <h2 id="t6">Une histoire par leçon, en bande dessinée</h2>
         <p><b class="vt-nombre" data-compte>129</b> petites histoires, chacune sur une planche de six cases en 3D : le récit sur sa plaque, la parole dans la bulle de celui qui parle. Un clic agrandit la case et sa scène se joue : les personnages bougent, la caméra avance, la voix lit. On peut aussi les lire dans un vrai livre en 3D dont les pages tournent.</p>
         <p class="vt-chiffre">Le Bestiaire, l’Herbier et l’Atlas cosmique sont posés dans la grande nef : leurs pages jouables mènent aux excursions.</p>
@@ -351,7 +351,7 @@
     </section>
 
     <!-- L'ESPACE PARENT : le chat de Yamétoile en bouton flottant, « le plan expliqué », le catalogue en livre -->
-    <section class="vt-slide vt-s9" id="parent" data-slide data-titre="le parent" aria-labelledby="t9">
+    <section class="vt-slide vt-s9" id="parent" data-slide data-titre="Le parent" aria-labelledby="t9">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-bulle-fond vt-c" style="--z:.2"></div>
         <div class="vt-3d vt-c vt-yam9" data-3d="agents/YAMETOILE.glb" data-clip="" data-lacet="0" style="--z:1">
@@ -362,15 +362,15 @@
         <span class="vt-c vt-fab-chat" style="--z:1.3"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 5h16v11h-7l-4 4v-4H4z"/></svg></span>
       </div>
       <div class="vt-texte vt-texte-gauche">
-        <p class="yz-label vt-etiquette">l’espace parent, derrière un code</p>
+        <p class="yz-label vt-etiquette">L’espace parent, derrière un code</p>
         <h2 id="t9">Le parent règle l’école</h2>
         <p>Il parle avec Yamétoile pour construire ou ajuster le plan de cours de son enfant : un bouton flottant ouvre le chat, qui pose ses questions en bulles et propose une semaine. Une page explique le plan et ses activités, et le catalogue de l’école se lit comme un livre. Il choisit les matières de chaque jour et suit chaque séance. Rien n’est appliqué sans son oui.</p>
-        <ul class="vt-pastilles vt-pastilles-ok" aria-label="vie privée">
-          <li class="yz-badge yz-badge-ok">sans compte</li>
-          <li class="yz-badge yz-badge-ok">sans publicité</li>
-          <li class="yz-badge yz-badge-ok">sans mesure d’audience</li>
-          <li class="yz-badge yz-badge-ok">micro éteint par défaut</li>
-          <li class="yz-badge yz-badge-ok">personnages qui parlent : éteints par défaut</li>
+        <ul class="vt-pastilles vt-pastilles-ok" aria-label="Vie privée">
+          <li class="yz-badge yz-badge-ok">Sans compte</li>
+          <li class="yz-badge yz-badge-ok">Sans publicité</li>
+          <li class="yz-badge yz-badge-ok">Sans mesure d’audience</li>
+          <li class="yz-badge yz-badge-ok">Micro éteint par défaut</li>
+          <li class="yz-badge yz-badge-ok">Personnages qui parlent : éteints par défaut</li>
         </ul>
         <p class="vt-chiffre">Ce que l’école garde reste dans le navigateur : elle ne parle à aucun serveur de jeu.</p>
       </div>
@@ -378,7 +378,7 @@
 
     <!-- UNE ÉCOLE POUR TOUS LES ENFANTS (accessibilité) : seulement ce qui existe dans l'école, vérifié dans le code (regard : magic-school-regard ; voix : magic-school-ecoute ; lecture : reglages/ecouter-l-ecran ;
          réglages : reglages-de-l-enfant ; langues : langue-de-l-ecole ; coin calme : calme/ ; plan de cours : espace parent) -->
-    <section class="vt-slide vt-s-acces" id="accessibilite" data-slide data-titre="accessibilité" aria-labelledby="t-acces">
+    <section class="vt-slide vt-s-acces" id="accessibilite" data-slide data-titre="Accessibilité" aria-labelledby="t-acces">
       <div class="vt-scene" aria-hidden="true">
         <div class="vt-ondes-acces vt-c" style="--z:.2"><i></i><i></i><i></i></div>
         <img class="vt-c vt-flotte vt-acc-yam" src="vitrine/images/decoupes/yametoile.webp" alt="" width="462" height="449" loading="lazy" decoding="async" style="--z:1.05;--d:5s">
@@ -392,37 +392,37 @@
         </svg>
       </div>
       <div class="vt-texte vt-texte-large">
-        <p class="yz-label vt-etiquette">accessibilité</p>
+        <p class="yz-label vt-etiquette">Accessibilité</p>
         <h2 id="t-acces">Une école pour tous les enfants</h2>
         <p>L’école est pensée pour s’adapter à chaque enfant : elle propose plusieurs moyens de jouer, et c’est le parent qui règle. Chacun est facultatif.</p>
-        <ul class="vt-puces" aria-label="les moyens de jouer">
-          <li style="--k:0"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12c3-5 6.500-7.500 10-7.500S19 7 22 12c-3 5-6.500 7.500-10 7.500S5 17 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span><strong>Jouer avec les yeux (expérimental)</strong><small>expérimental, si le parent l’autorise ; images gardées sur l’appareil</small></span></li>
-          <li style="--k:1"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2.500" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.500"/></svg><span><strong>Répondre en parlant</strong><small>dictée et micro mains libres</small></span></li>
-          <li style="--k:2"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.500v5h4l5 4v-13l-5 4zM16.500 8.500c1.800 2 1.800 5 0 7M19 6c3 3.500 3 8.500 0 12"/></svg><span><strong>Tout lire à voix haute</strong><small>écrans et leçons, voix enregistrées ou du navigateur</small></span></li>
-          <li style="--k:3"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="6" width="20" height="12" rx="2.500"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg><span><strong>Jouer au clavier</strong><small>marcher, voler, sauter</small></span></li>
+        <ul class="vt-puces" aria-label="Les moyens de jouer">
+          <li style="--k:0"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12c3-5 6.500-7.500 10-7.500S19 7 22 12c-3 5-6.500 7.500-10 7.500S5 17 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span><strong>Jouer avec les yeux (expérimental)</strong><small>Expérimental, si le parent l’autorise ; images gardées sur l’appareil</small></span></li>
+          <li style="--k:1"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2.500" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.500"/></svg><span><strong>Répondre en parlant</strong><small>Dictée et micro mains libres</small></span></li>
+          <li style="--k:2"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.500v5h4l5 4v-13l-5 4zM16.500 8.500c1.800 2 1.800 5 0 7M19 6c3 3.500 3 8.500 0 12"/></svg><span><strong>Tout lire à voix haute</strong><small>Écrans et leçons, voix enregistrées ou du navigateur</small></span></li>
+          <li style="--k:3"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="6" width="20" height="12" rx="2.500"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg><span><strong>Jouer au clavier</strong><small>Marcher, voler, sauter</small></span></li>
           <li style="--k:4"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg><span><strong>Gros boutons, lettres réglables</strong><small>44 px au moins, focus visible, texte et contraste réglables</small></span></li>
-          <li style="--k:5"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg><span><strong>Moins de mouvement</strong><small>l’école écoute l’appareil et l’enfant</small></span></li>
-          <li style="--k:6"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span><strong>Quatre langues, dont l’arabe</strong><small>français, anglais, espagnol, arabe (de droite à gauche) ; espagnol et arabe : brouillons non relus</small></span></li>
-          <li style="--k:7"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21c-5 0-8-3.500-8-8 5 0 8 2.500 8 8zM12 21c5 0 8-3.500 8-8-5 0-8 2.500-8 8zM12 14c-3-2-3-7 0-11 3 4 3 9 0 11z"/></svg><span><strong>Un coin calme</strong><small>respiration, pêche tranquille, « me calmer »</small></span></li>
-          <li style="--k:8"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.500"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><strong>Un rythme réglé par le parent</strong><small>plan de cours et séances courtes, avec Yamétoile</small></span></li>
-          <li style="--k:9"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2.500"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span><strong>Une vie privée respectée</strong><small>aucun compte d’enfant ; tout reste dans le navigateur</small></span></li>
+          <li style="--k:5"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg><span><strong>Moins de mouvement</strong><small>L’école écoute l’appareil et l’enfant</small></span></li>
+          <li style="--k:6"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span><strong>Quatre langues, dont l’arabe</strong><small>Français, anglais, espagnol, arabe (de droite à gauche) ; espagnol et arabe : brouillons non relus</small></span></li>
+          <li style="--k:7"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21c-5 0-8-3.500-8-8 5 0 8 2.500 8 8zM12 21c5 0 8-3.500 8-8-5 0-8 2.500-8 8zM12 14c-3-2-3-7 0-11 3 4 3 9 0 11z"/></svg><span><strong>Un coin calme</strong><small>Respiration, pêche tranquille, « me calmer »</small></span></li>
+          <li style="--k:8"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.500"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><strong>Un rythme réglé par le parent</strong><small>Plan de cours et séances courtes, avec Yamétoile</small></span></li>
+          <li style="--k:9"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2.500"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span><strong>Une vie privée respectée</strong><small>Aucun compte d’enfant ; tout reste dans le navigateur</small></span></li>
         </ul>
         <p class="vt-chiffre">Le suivi du regard par la webcam est une fonction <strong>expérimentale</strong> : elle ne s’allume que si le parent l’autorise, il faut la régler (une trentaine de secondes) et elle reste approximative. Aucune conformité d’accessibilité n’a été mesurée.</p>
       </div>
     </section>
 
     <!-- LES INFORMATIONS : LA PAROLE, LA VISION, CE QU'IL FAUT SAVOIR, LES RÉFÉRENCES, LA LICENCE -->
-    <section class="vt-slide vt-doc" id="a-savoir" data-slide data-titre="à savoir" aria-labelledby="t10">
+    <section class="vt-slide vt-doc" id="a-savoir" data-slide data-titre="À savoir" aria-labelledby="t10">
       <div class="vt-doc-corps">
-        <p class="yz-label vt-etiquette">références, licence, ce qu’il faut savoir</p>
+        <p class="yz-label vt-etiquette">Références, licence, ce qu’il faut savoir</p>
         <h2 id="t10">Tout ce qu’il faut savoir</h2>
         <p class="vt-chapeau">Yamzy Magic School fait partie du projet Yamzy World Arcanum, sorti du jeu Yamzy World. Voici, sans fard, ce que l’école fait, ce qu’elle ne fait pas, ce qu’elle doit aux autres et à quelles conditions on peut la partager.</p>
     <section class="yz-section" id="parole">
-      <div class="yz-section-head"><h2 class="yz-section-title">la parole et la vie privée</h2></div>
+      <div class="yz-section-head"><h2 class="yz-section-title">La parole et la vie privée</h2></div>
       <div class="yz-section-body">
         <div class="vt-deux">
           <article class="yz-card vt-carte">
-            <h3>ce que fait l’école</h3>
+            <h3>Ce que fait l’école</h3>
             <ul>
               <li>La voix du navigateur lit les phrases à voix haute ; un bouton la coupe.</li>
               <li>Le micro, si le parent l’a permis, reconnaît une réponse dite ; ce qui est dit n’est comparé qu’aux réponses de l’exercice.</li>
@@ -430,7 +430,7 @@
             </ul>
           </article>
           <article class="yz-card vt-carte">
-            <h3>ce qu’elle ne fait jamais</h3>
+            <h3>Ce qu’elle ne fait jamais</h3>
             <ul>
               <li>Elle ne décide jamais qu’une réponse est juste : les leçons, leurs exercices et leurs corrections sont écrits d’avance et vérifiés par des règles.</li>
               <li>Tout reste éteint tant que le parent ne l’a pas permis, et ce que le parent allume est écrit dans son journal.</li>
@@ -444,23 +444,23 @@
     </section>
 
 <section class="yz-section" id="vision">
-      <div class="yz-section-head"><h2 class="yz-section-title">la vision</h2></div>
+      <div class="yz-section-head"><h2 class="yz-section-title">La vision</h2></div>
       <div class="yz-section-body">
         <p><strong>Les connaissances sont les plus grands des pouvoirs.</strong> Une école où l’on vit, manipule et réutilise ce qu’on apprend, et où la magie s’adapte à chaque enfant, quelle que soit sa manière de voir, de parler, de bouger ou d’apprendre.</p>
         <blockquote><p>Voici où l’école veut aller. <strong>Ce n’est pas encore ce qu’elle fait</strong> : ce qui se joue aujourd’hui est décrit plus haut. Rien n’est promis ni daté. L’école n’est pas un outil médical, et aucune conformité d’accessibilité n’a été mesurée.</p></blockquote>
         <div class="vt-grille">
-          <article class="yz-card vt-carte"><h3>un monde vivant</h3><p>Un château, un lac, une forêt, un village&nbsp;: des personnages qui auraient leur journée, leur métier et leurs histoires, que l’enfant rejoindrait où il veut.</p></article>
-          <article class="yz-card vt-carte"><h3>une magie pour chacun</h3><p>Le regard, la voix, les gestes, le clavier, les pictogrammes : plusieurs façons d’agir, toutes facultatives, pour les mêmes aventures et les mêmes récompenses.</p></article>
-          <article class="yz-card vt-carte"><h3>un lieu calme</h3><p>Moins de bruit, moins de mouvement, aucun chronomètre qui presse, une pause à tout moment. Le regard ne servira jamais à juger l’attention ou les émotions.</p></article>
-          <article class="yz-card vt-carte"><h3>expérimenter</h3><p>Formuler une hypothèse, changer une seule chose, mesurer, recommencer ; et dire ce que la simulation simplifie.</p></article>
-          <article class="yz-card vt-carte"><h3>créer et présenter</h3><p>Un carnet de chercheur, des graphiques, un exposé dans l’amphithéâtre, un musée de ses travaux.</p></article>
-          <article class="yz-card vt-carte"><h3>sa planète</h3><p>Chaque savoir la transformerait : la botanique y ferait pousser des forêts, le cycle de l’eau des rivières, les maths des villes.</p></article>
+          <article class="yz-card vt-carte"><h3>Un monde vivant</h3><p>Un château, un lac, une forêt, un village&nbsp;: des personnages qui auraient leur journée, leur métier et leurs histoires, que l’enfant rejoindrait où il veut.</p></article>
+          <article class="yz-card vt-carte"><h3>Une magie pour chacun</h3><p>Le regard, la voix, les gestes, le clavier, les pictogrammes : plusieurs façons d’agir, toutes facultatives, pour les mêmes aventures et les mêmes récompenses.</p></article>
+          <article class="yz-card vt-carte"><h3>Un lieu calme</h3><p>Moins de bruit, moins de mouvement, aucun chronomètre qui presse, une pause à tout moment. Le regard ne servira jamais à juger l’attention ou les émotions.</p></article>
+          <article class="yz-card vt-carte"><h3>Expérimenter</h3><p>Formuler une hypothèse, changer une seule chose, mesurer, recommencer ; et dire ce que la simulation simplifie.</p></article>
+          <article class="yz-card vt-carte"><h3>Créer et présenter</h3><p>Un carnet de chercheur, des graphiques, un exposé dans l’amphithéâtre, un musée de ses travaux.</p></article>
+          <article class="yz-card vt-carte"><h3>Sa planète</h3><p>Chaque savoir la transformerait : la botanique y ferait pousser des forêts, le cycle de l’eau des rivières, les maths des villes.</p></article>
         </div>
       </div>
     </section>
 
 <section class="yz-section" id="savoir">
-      <div class="yz-section-head"><h2 class="yz-section-title">ce qu’il faut savoir</h2></div>
+      <div class="yz-section-head"><h2 class="yz-section-title">Ce qu’il faut savoir</h2></div>
       <div class="yz-section-body">
         <ul class="vt-liste">
           <li><strong>Les leçons sont des brouillons.</strong> Elles sont écrites avec nos mots, mais aucune n’a encore été relue par une personne : l’école les montre avec l’étiquette « à relire ». Avec l’adresse <code>jouer/?enfant=1</code>, elle n’en montre aucune tant qu’elles ne sont pas relues.</li>
@@ -476,13 +476,13 @@
     </section>
 
     <section class="yz-section" id="references">
-      <div class="yz-section-head"><h2 class="yz-section-title">les références</h2></div>
+      <div class="yz-section-head"><h2 class="yz-section-title">Les références</h2></div>
       <div class="yz-section-body">
         <p>Voici ce que l’école doit à d’autres. Cette liste est un fichier public, <a href="REFERENCES.md">Références (REFERENCES.md)</a> : la page le relit à chaque visite.</p>
         <p><strong>Vous êtes l’auteur ou l’autrice d’un élément utilisé ici, et vous ne vous voyez pas dans la liste, ou une ligne est fausse ?</strong> Faites-le savoir à RamzyChatti90 : elle sera ajoutée ou corrigée.</p>
         <div class="vt-table">
           <table data-references>
-            <thead><tr><th scope="col">ce qui est utilisé</th><th scope="col">auteur ou source</th><th scope="col">licence</th><th scope="col">où dans l’école</th></tr></thead>
+            <thead><tr><th scope="col">Ce qui est utilisé</th><th scope="col">Auteur ou source</th><th scope="col">Licence</th><th scope="col">Où dans l’école</th></tr></thead>
             <tbody>
               <tr><th scope="row">Le programme des leçons : quelles notions, dans quel ordre</th><td>Fiches de leçons et cahiers du CM1 de « La classe de Mallory », www.laclassedemallory.net</td><td>© leur autrice ; documents non redistribués</td><td>L’ordre et les titres des notions. Aucun texte ni exercice n’est repris : les leçons, les exemples et les exercices sont écrits par nous</td></tr>
               <tr><th scope="row">Le corps de base animé des avatars</th><td>Quaternius, quaternius.com</td><td>CC0 1.0</td><td>Tous les personnages : chaque avatar est habillé et modelé pour le jeu sur ce corps</td></tr>
@@ -517,7 +517,7 @@
     </section>
 
     <section class="yz-section" id="droits">
-      <div class="yz-section-head"><h2 class="yz-section-title">sans but commercial</h2></div>
+      <div class="yz-section-head"><h2 class="yz-section-title">Sans but commercial</h2></div>
       <div class="yz-section-body">
         <p><strong>La Yamzy Magic School n’a aucun but commercial, et toute utilisation commerciale est interdite</strong> : de l’école, de ses leçons, de ses histoires, de ses images ou de ses modèles 3D.</p>
         <p>© RamzyChatti90. Les leçons, les histoires, les images et les modèles 3D de l’école sont publiés sous licence <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.fr">CC BY-NC 4.0</a> : on peut les partager et les adapter en citant l’auteur, jamais pour un usage commercial. <strong>Le code source de l’école n’est pas publié et n’est pas sous cette licence : tous droits réservés.</strong> Ce que l’école doit à d’autres garde sa propre licence. Le texte complet : <a href="LICENCE.md">Droits d’usage (LICENCE.md)</a>.</p>
@@ -525,14 +525,14 @@
     </section>
       </div>
       <footer class="vt-pied yz-muted">
-        <p class="vt-version-pied" data-version-pied>Yamzy Magic School · version 1.0.77 · 4 décembre 2026</p>
-        <p>Yamzy Magic School fait partie du projet Yamzy World Arcanum, sorti du jeu Yamzy World. <a href="jouer/">entrer dans l’école</a> · <a href="#accessibilite">accessibilité</a> · <a href="LICENCE.md">droits d’usage</a> · <a href="REFERENCES.md">références</a></p>
+        <p class="vt-version-pied" data-version-pied>Yamzy Magic School · version 1.0.78 · 4 décembre 2026</p>
+        <p>Yamzy Magic School fait partie du projet Yamzy World Arcanum, sorti du jeu Yamzy World. <a href="jouer/">Entrer dans l’école</a> · <a href="#accessibilite">Accessibilité</a> · <a href="LICENCE.md">Droits d’usage</a> · <a href="REFERENCES.md">Références</a></p>
       </footer>
     </section>
   </main>
 
   <!-- les points des écrans : fixes à l'écran, mais APRÈS le contenu dans l'ordre de tabulation (le clavier arrive d'abord au contenu) -->
-  <nav class="vt-points" aria-label="les écrans de la page" data-points></nav>
+  <nav class="vt-points" aria-label="Les écrans de la page" data-points></nav>
 
   <script src="vitrine/vitrine.js" defer></script>
   <script src="vitrine/vitrine-affiche.js" defer></script>

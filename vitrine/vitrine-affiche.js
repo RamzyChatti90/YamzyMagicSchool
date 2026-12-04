@@ -18,7 +18,7 @@
     var ouvert = n === 1 || maintenant >= new Date(2026, 11, 11 + 7 * (n - 2)).getTime();
     v.classList.toggle('vt-nf-ferme', !ouvert);
     var nom = v.querySelector('.vt-nf-nom'), quand = v.querySelector('.vt-nf-quand');
-    if (ouvert) { nom.textContent = v.getAttribute('data-nom'); quand.textContent = 'à voir maintenant'; }
+    if (ouvert) { nom.textContent = v.getAttribute('data-nom'); quand.textContent = 'À voir maintenant'; }
     v.setAttribute('data-titre-hero', ouvert ? 'Épisode ' + n + ' — ' + v.getAttribute('data-nom') : 'Épisode ' + n + ' : ' + v.getAttribute('data-date'));
     v.setAttribute('data-texte-hero', ouvert ? 'À regarder au théâtre de l’école, dès maintenant.' : 'Il s’ouvre le ' + v.getAttribute('data-date') + '. Sa bande-annonce est déjà là.');
     v.setAttribute('data-bouton', ouvert ? '▶ Regarder' : '▶ Bande-annonce de l’épisode');
