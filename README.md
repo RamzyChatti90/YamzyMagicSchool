@@ -24,8 +24,7 @@ Pour me faire part de ton avis : ramzychatti90@gmail.com
 Chaque avis fait grandir l'école.
 
 Avec toute ma magie,
-Ramzy, créateur de la Yamzy Magic School (projet Yamzy World Arcanum)
-https://ramzychatti90.github.io/YamzyMagicSchool
+Ramzy, créateur de la Yamzy Magic School 
 
 **Jouer : https://ramzychatti90.github.io/YamzyMagicSchool/** — l’école de magie où l’on apprend en jouant (les leçons du CM1 dans une classe en 3D).
 
